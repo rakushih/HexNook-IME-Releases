@@ -122,22 +122,17 @@ jobs:
               if size > 99 * 1024 * 1024:
                   print(f"SKIP {f} ({size} bytes > 99 MiB Gitee limit)", flush=True)
                   continue
-              if f in existing:
-                  if f.endswith(".exe"):
-                      print(f"EXISTS {f}, skip", flush=True)
-                      continue
-                  call(
-                      "DELETE",
-                      f"{api}/releases/{rel['id']}/attach_files/{existing[f]}",
-                      params={"access_token": token},
-                  )
+              if f in existing and f.endswith(".exe"):
+                  print(f"EXISTS {f}, skip", flush=True)
+                  continue
               print(f"UPLOAD {f} ({size} bytes)...", flush=True)
               cmd = [
                   "curl", "-sS", "-w", "\n%{http_code}",
-                  "--connect-timeout", "30",
+                  "--connect-timeout", "120",
                   "--max-time", "2400",
-                  "--retry", "3",
-                  "--retry-delay", "5",
+                  "--retry", "8",
+                  "--retry-delay", "10",
+                  "--retry-max-time", "2400",
                   "--retry-all-errors",
                   "-X", "POST",
                   f"{api}/releases/{rel['id']}/attach_files",
@@ -151,4 +146,12 @@ jobs:
               if code < 200 or code >= 300:
                   print(out[:400], flush=True)
                   raise SystemExit(1)
+              if f in existing:
+                  delete = call(
+                      "DELETE",
+                      f"{api}/releases/{rel['id']}/attach_files/{existing[f]}",
+                      params={"access_token": token},
+                  )
+                  delete.raise_for_status()
+                  print(f"REPLACED {f}", flush=True)
           PY
