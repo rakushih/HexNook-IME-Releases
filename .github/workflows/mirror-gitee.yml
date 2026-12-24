@@ -63,8 +63,8 @@ jobs:
           prerelease = bool(gh_rel.get("prerelease", False))
 
           r = requests.get(f"{api}/releases/tags/{tag}", params={"access_token": token}, timeout=30)
-          if r.ok:
-              rel = r.json()
+          rel = r.json() if r.ok else None
+          if isinstance(rel, dict) and rel.get("id"):
               pr = requests.patch(
                   f"{api}/releases/{rel['id']}",
                   data={
