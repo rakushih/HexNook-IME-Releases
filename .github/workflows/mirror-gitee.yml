@@ -15,7 +15,7 @@ concurrency:
 jobs:
   mirror:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - name: download
         id: dl
@@ -49,12 +49,23 @@ jobs:
         run: |
           pip install -q requests
           python3 - <<'PY'
-          import json, os, requests
+          import json, os, subprocess, time, requests
 
           token = os.environ["GITEE_TOKEN"]
           tag = os.environ["TAG"]
           owner, repo = "corspii", "corspii-ime-releases"
           api = f"https://gitee.com/api/v5/repos/{owner}/{repo}"
+
+          def call(method, url, **kwargs):
+              last = None
+              for attempt in range(1, 5):
+                  try:
+                      return requests.request(method, url, timeout=30, **kwargs)
+                  except requests.RequestException as e:
+                      last = e
+                      print(f"retry {attempt}/4 {method} {url}: {e}", flush=True)
+                      time.sleep(3 * attempt)
+              raise last
 
           with open("release.json", "r", encoding="utf-8") as fh:
               gh_rel = json.load(fh)
@@ -62,10 +73,11 @@ jobs:
           body = gh_rel.get("body") or tag
           prerelease = bool(gh_rel.get("prerelease", False))
 
-          r = requests.get(f"{api}/releases/tags/{tag}", params={"access_token": token}, timeout=30)
+          r = call("GET", f"{api}/releases/tags/{tag}", params={"access_token": token})
           rel = r.json() if r.ok else None
           if isinstance(rel, dict) and rel.get("id"):
-              pr = requests.patch(
+              pr = call(
+                  "PATCH",
                   f"{api}/releases/{rel['id']}",
                   data={
                       "access_token": token,
@@ -74,11 +86,11 @@ jobs:
                       "body": body,
                       "prerelease": str(prerelease).lower(),
                   },
-                  timeout=30,
               )
-              print("PATCH release:", pr.status_code)
+              print("PATCH release:", pr.status_code, flush=True)
           else:
-              cr = requests.post(
+              cr = call(
+                  "POST",
                   f"{api}/releases",
                   data={
                       "access_token": token,
@@ -88,44 +100,55 @@ jobs:
                       "prerelease": str(prerelease).lower(),
                       "target_commitish": "master",
                   },
-                  timeout=30,
               )
-              print("CREATE release:", cr.status_code, cr.text[:200] if not cr.ok else "OK")
+              print("CREATE release:", cr.status_code, cr.text[:200] if not cr.ok else "OK", flush=True)
               cr.raise_for_status()
               rel = cr.json()
 
           existing = {}
-          ar = requests.get(
+          ar = call(
+              "GET",
               f"{api}/releases/{rel['id']}/attach_files",
               params={"access_token": token, "per_page": 100},
-              timeout=30,
           )
-          if ar.ok:
+          if ar.ok and isinstance(ar.json(), list):
               for a in ar.json():
                   existing[a["name"]] = a["id"]
 
-          for f in sorted(os.listdir("dist")):
+          files = sorted(os.listdir("dist"), key=lambda x: os.path.getsize(os.path.join("dist", x)))
+          for f in files:
               p = os.path.join("dist", f)
               size = os.path.getsize(p)
               if size > 99 * 1024 * 1024:
-                  print(f"SKIP {f} ({size} bytes > 99 MiB Gitee limit)")
+                  print(f"SKIP {f} ({size} bytes > 99 MiB Gitee limit)", flush=True)
                   continue
               if f in existing:
                   if f.endswith(".exe"):
-                      print(f"EXISTS {f}, skip")
+                      print(f"EXISTS {f}, skip", flush=True)
                       continue
-                  requests.delete(
+                  call(
+                      "DELETE",
                       f"{api}/releases/{rel['id']}/attach_files/{existing[f]}",
                       params={"access_token": token},
-                      timeout=30,
                   )
-              with open(p, "rb") as fh:
-                  rr = requests.post(
-                      f"{api}/releases/{rel['id']}/attach_files",
-                      data={"access_token": token},
-                      files={"file": (f, fh)},
-                      timeout=600,
-                  )
-              print(f, rr.status_code, rr.text[:200] if not rr.ok else "OK")
-              rr.raise_for_status()
+              print(f"UPLOAD {f} ({size} bytes)...", flush=True)
+              cmd = [
+                  "curl", "-sS", "-w", "\n%{http_code}",
+                  "--connect-timeout", "30",
+                  "--max-time", "2400",
+                  "--retry", "3",
+                  "--retry-delay", "5",
+                  "--retry-all-errors",
+                  "-X", "POST",
+                  f"{api}/releases/{rel['id']}/attach_files",
+                  "-F", f"access_token={token}",
+                  "-F", f"file=@{p};filename={f}",
+              ]
+              out = subprocess.check_output(cmd, text=True)
+              lines = out.strip().splitlines()
+              code = int(lines[-1]) if lines and lines[-1].isdigit() else 0
+              print(f"{f} -> HTTP {code}", flush=True)
+              if code < 200 or code >= 300:
+                  print(out[:400], flush=True)
+                  raise SystemExit(1)
           PY
