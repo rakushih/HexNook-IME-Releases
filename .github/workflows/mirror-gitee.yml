@@ -50,6 +50,7 @@ jobs:
           pip install -q requests
           python3 - <<'PY'
           import json, os, subprocess, time, requests
+          from urllib.parse import urlencode
 
           token = os.environ["GITEE_TOKEN"]
           tag = os.environ["TAG"]
@@ -137,8 +138,7 @@ jobs:
                   "--retry-max-time", "2400",
                   "--retry-all-errors",
 
-                  f"{api}/releases/{rel['id']}/attach_files",
-                  "-F", f"access_token={token}",
+                  f"{api}/releases/{rel['id']}/attach_files?{urlencode({'access_token': token})}",
                   "-F", f"file=@{p};filename={f}",
               ]
               out = subprocess.check_output(cmd, text=True)
