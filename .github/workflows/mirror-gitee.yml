@@ -1,0 +1,41 @@
+name: mirror-gitee
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: tag
+        required: true
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: download
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: |
+          mkdir -p dist
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir dist
+          ls -lh dist
+      - name: sync gitee
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: |
+          pip install -q requests
+          python3 - <<'PY'
+          import os, requests
+          token=os.environ["GITEE_TOKEN"]; tag=os.environ["TAG"]
+          owner,repo="corspii","corspii-ime-releases"
+          r=requests.post(f"https://gitee.com/api/v5/repos/{owner}/{repo}/releases",data={"access_token":token,"tag_name":tag,"name":tag,"body":tag,"target_commitish":"master"})
+          if r.ok: rel=r.json()
+          else:
+              rels=requests.get(f"https://gitee.com/api/v5/repos/{owner}/{repo}/releases",params={"access_token":token,"per_page":100}).json()
+              rel=next(x for x in rels if x["tag_name"]==tag)
+          for f in sorted(os.listdir("dist")):
+              with open(os.path.join("dist",f),"rb") as fh:
+                  rr=requests.post(f"https://gitee.com/api/v5/repos/{owner}/{repo}/releases/{rel['id']}/attach_files",data={"access_token":token},files={"file":(f,fh)})
+              print(f,rr.status_code)
+          PY
