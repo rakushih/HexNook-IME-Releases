@@ -7,35 +7,125 @@ on:
       tag:
         description: tag
         required: true
+
+concurrency:
+  group: mirror-gitee-${{ github.event.release.tag_name || inputs.tag }}
+  cancel-in-progress: false
+
 jobs:
   mirror:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: download
+        id: dl
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.event.release.tag_name || inputs.tag }}
         run: |
+          set -euo pipefail
+          if [[ "$TAG" == engine-* ]]; then
+            echo "跳过引擎发布 $TAG（客户端不从 Gitee 下载引擎包）"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "skip=false" >> "$GITHUB_OUTPUT"
           mkdir -p dist
-          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir dist
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" > release.json
+          if [[ "$TAG" == models-* ]]; then
+            gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir dist
+          else
+            for pat in CorspiiIME-Setup-x64.exe setup.txt setup.sig setup-win7.txt setup-win7.sig; do
+              gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern "$pat" --dir dist || true
+            done
+          fi
           ls -lh dist
+
       - name: sync gitee
+        if: steps.dl.outputs.skip != 'true'
         env:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
           TAG: ${{ github.event.release.tag_name || inputs.tag }}
         run: |
           pip install -q requests
           python3 - <<'PY'
-          import os, requests
-          token=os.environ["GITEE_TOKEN"]; tag=os.environ["TAG"]
-          owner,repo="corspii","corspii-ime-releases"
-          r=requests.post(f"https://gitee.com/api/v5/repos/{owner}/{repo}/releases",data={"access_token":token,"tag_name":tag,"name":tag,"body":tag,"target_commitish":"master"})
-          if r.ok: rel=r.json()
+          import json, os, requests
+
+          token = os.environ["GITEE_TOKEN"]
+          tag = os.environ["TAG"]
+          owner, repo = "corspii", "corspii-ime-releases"
+          api = f"https://gitee.com/api/v5/repos/{owner}/{repo}"
+
+          with open("release.json", "r", encoding="utf-8") as fh:
+              gh_rel = json.load(fh)
+          name = gh_rel.get("name") or tag
+          body = gh_rel.get("body") or tag
+          prerelease = bool(gh_rel.get("prerelease", False))
+
+          r = requests.get(f"{api}/releases/tags/{tag}", params={"access_token": token}, timeout=30)
+          if r.ok:
+              rel = r.json()
+              pr = requests.patch(
+                  f"{api}/releases/{rel['id']}",
+                  data={
+                      "access_token": token,
+                      "tag_name": tag,
+                      "name": name,
+                      "body": body,
+                      "prerelease": str(prerelease).lower(),
+                  },
+                  timeout=30,
+              )
+              print("PATCH release:", pr.status_code)
           else:
-              rels=requests.get(f"https://gitee.com/api/v5/repos/{owner}/{repo}/releases",params={"access_token":token,"per_page":100}).json()
-              rel=next(x for x in rels if x["tag_name"]==tag)
+              cr = requests.post(
+                  f"{api}/releases",
+                  data={
+                      "access_token": token,
+                      "tag_name": tag,
+                      "name": name,
+                      "body": body,
+                      "prerelease": str(prerelease).lower(),
+                      "target_commitish": "master",
+                  },
+                  timeout=30,
+              )
+              print("CREATE release:", cr.status_code, cr.text[:200] if not cr.ok else "OK")
+              cr.raise_for_status()
+              rel = cr.json()
+
+          existing = {}
+          ar = requests.get(
+              f"{api}/releases/{rel['id']}/attach_files",
+              params={"access_token": token, "per_page": 100},
+              timeout=30,
+          )
+          if ar.ok:
+              for a in ar.json():
+                  existing[a["name"]] = a["id"]
+
           for f in sorted(os.listdir("dist")):
-              with open(os.path.join("dist",f),"rb") as fh:
-                  rr=requests.post(f"https://gitee.com/api/v5/repos/{owner}/{repo}/releases/{rel['id']}/attach_files",data={"access_token":token},files={"file":(f,fh)})
-              print(f,rr.status_code)
+              p = os.path.join("dist", f)
+              size = os.path.getsize(p)
+              if size > 99 * 1024 * 1024:
+                  print(f"SKIP {f} ({size} bytes > 99 MiB Gitee limit)")
+                  continue
+              if f in existing:
+                  if f.endswith(".exe"):
+                      print(f"EXISTS {f}, skip")
+                      continue
+                  requests.delete(
+                      f"{api}/releases/{rel['id']}/attach_files/{existing[f]}",
+                      params={"access_token": token},
+                      timeout=30,
+                  )
+              with open(p, "rb") as fh:
+                  rr = requests.post(
+                      f"{api}/releases/{rel['id']}/attach_files",
+                      data={"access_token": token},
+                      files={"file": (f, fh)},
+                      timeout=600,
+                  )
+              print(f, rr.status_code, rr.text[:200] if not rr.ok else "OK")
+              rr.raise_for_status()
           PY
