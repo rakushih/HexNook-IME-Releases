@@ -41,6 +41,57 @@ jobs:
           fi
           ls -lh dist
 
+      - name: prune old gitee attachments
+        if: steps.dl.outputs.skip != 'true'
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: |
+          pip install -q requests
+          python3 - <<'PY'
+          import os, re, requests
+          token = os.environ['GITEE_TOKEN']; tag = os.environ['TAG']
+          base = 'https://gitee.com/api/v5/repos/corspii/corspii-ime-releases'
+          def ver(t):
+              m = re.fullmatch(r'(?:android-)?v(\d+)\.(\d+)\.(\d+)', t or '')
+              return tuple(map(int, m.groups())) if m else None
+          def kind(t):
+              if re.fullmatch(r'v\d+\.\d+\.\d+', t or ''): return 'windows'
+              if re.fullmatch(r'android-v\d+\.\d+\.\d+', t or ''): return 'android'
+              return None
+          releases = []
+          for page in range(1, 21):
+              r = requests.get(f'{base}/releases', params={'access_token': token, 'page': page, 'per_page': 100}, timeout=60)
+              print('list releases', page, r.status_code)
+              if r.status_code != 200: break
+              batch = r.json() or []
+              releases += batch
+              if len(batch) < 100: break
+          keep = {tag}
+          for k in ('windows', 'android'):
+              cand = [x for x in releases if kind(x.get('tag_name')) == k]
+              if not cand: continue
+              latest = max(cand, key=lambda x: ver(x['tag_name']))
+              if kind(tag) == k and ver(tag) > ver(latest['tag_name']):
+                  continue
+              keep.add(latest['tag_name'])
+          print('keep releases:', sorted(keep))
+          deleted = 0
+          for rel in releases:
+              t = rel.get('tag_name')
+              if t in keep or kind(t) is None: continue
+              rid = rel['id']
+              r = requests.get(f'{base}/releases/{rid}/attach_files', params={'access_token': token}, timeout=60)
+              if r.status_code != 200:
+                  print('list attach failed', t, r.status_code, r.text[:200]); continue
+              for f in r.json() or []:
+                  name = f.get('name', '')
+                  if not name.lower().endswith(('.exe', '.apk')): continue
+                  d = requests.delete(f"{base}/releases/{rid}/attach_files/{f['id']}", params={'access_token': token}, timeout=60)
+                  print('DELETE', t, name, d.status_code)
+                  if d.status_code in (200, 204): deleted += 1
+          print('pruned old attachments:', deleted)
+          PY
       - name: sync gitee
         if: steps.dl.outputs.skip != 'true'
         env:
