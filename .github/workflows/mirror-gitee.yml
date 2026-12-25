@@ -30,7 +30,7 @@ jobs:
             exit 0
           fi
           echo "skip=false" >> "$GITHUB_OUTPUT"
-          mkdir -p dist
+          rm -rf dist && mkdir -p dist
           gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" > release.json
           if [[ "$TAG" == models-* || "$TAG" == android-v* ]]; then
             gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir dist
