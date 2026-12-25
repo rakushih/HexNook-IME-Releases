@@ -35,7 +35,7 @@ jobs:
           if [[ "$TAG" == models-* || "$TAG" == android-v* ]]; then
             gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir dist
           else
-            for pat in CorspiiIME-Setup-x64.exe setup.txt setup.sig setup-win7.txt setup-win7.sig; do
+            for pat in CorspiiIME-Setup-x64.exe CorspiiIME-Setup-win7-x64.exe setup.txt setup.sig setup-win7.txt setup-win7.sig; do
               gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern "$pat" --dir dist || true
             done
           fi
@@ -116,28 +116,28 @@ jobs:
               for a in ar.json():
                   existing[a["name"]] = a["id"]
 
-          files = sorted(os.listdir("dist"), key=lambda x: os.path.getsize(os.path.join("dist", x)))
-          for f in files:
+          files = sorted(os.listdir("dist"), key=lambda x: -os.path.getsize(os.path.join("dist", x)))
+          from concurrent.futures import ThreadPoolExecutor
+          def upload(f):
               p = os.path.join("dist", f)
               size = os.path.getsize(p)
               if size > 99 * 1024 * 1024:
                   print(f"SKIP {f} ({size} bytes > 99 MiB Gitee limit)", flush=True)
-                  continue
+                  return
               if f in existing:
                   print(f"EXISTS {f}, skip", flush=True)
-                  continue
+                  return
               print(f"UPLOAD {f} ({size} bytes)...", flush=True)
               cmd = [
                   "curl", "-sS", "-w", "\n%{http_code}",
                   "--http1.1",
                   "-H", "Expect:",
                   "--connect-timeout", "120",
-                  "--max-time", "900",
-                  "--retry", "8",
+                  "--max-time", "600",
+                  "--retry", "3",
                   "--retry-delay", "10",
-                  "--retry-max-time", "2400",
+                  "--retry-max-time", "900",
                   "--retry-all-errors",
-
                   f"{api}/releases/{rel['id']}/attach_files?{urlencode({'access_token': token})}",
                   "-F", f"file=@{p};filename={f}",
               ]
@@ -149,4 +149,6 @@ jobs:
                   print(out[:400], flush=True)
                   raise SystemExit(1)
 
+          with ThreadPoolExecutor(max_workers=4) as ex:
+              list(ex.map(upload, files))
           PY
