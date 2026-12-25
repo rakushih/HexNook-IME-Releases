@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   mirror:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, tokyo]
     timeout-minutes: 60
     steps:
       - name: download
