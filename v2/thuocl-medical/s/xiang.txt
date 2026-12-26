@@ -1,0 +1,23 @@
+xiang zhen wei sheng yuan	乡镇卫生院	937
+xiang dui shu	相对数	282
+xiang jing you	香精油	199
+xiang sha yang wei wan	香砂养胃丸	187
+xiang gu duo tang	香菇多糖	170
+xiang dan zhu she ye	香丹注射液	156
+xiang guan xue ke ji chu	相关学科基础	112
+xiang sha liu jun zi tang	香砂六君子汤	103
+xiang sha liu jun wan	香砂六君丸	91
+xiang ju jiao nang	香菊胶囊	87
+xiang jia pi	香加皮	82
+xiang cao suan	香草酸	76
+xiang ju gan mao ke li	香菊感冒颗粒	69
+xiang mu fan ying li lun	项目反应理论	69
+xiang sha ping wei wan	香砂平胃丸	69
+xiang sha zhi shu wan	香砂枳术丸	69
+xiang chu xing	向触性	61
+xiang dui bu ying qi	相对不应期	61
+xiang ru san	香薷散	61
+xiang sha he wei wan	香砂和胃丸	61
+xiang su zheng wei wan	香苏正胃丸	61
+xiang cha xian wei jing	相差显微镜	48
+xiang sha yang wei pian	香砂养胃片	48

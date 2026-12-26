@@ -1,0 +1,10 @@
+kua jin cheng	跨进程	323
+kua liu lan qi	跨浏览器	283
+kua yu fang wen	跨域访问	246
+kua yu qing qiu	跨域请求	233
+kua xian cheng	跨线程	225
+kua ping tai kai fa	跨平台开发	224
+kua yu wen ti	跨域问题	224
+kua jin cheng tong xin	跨进程通信	205
+kua yu yan diao yong	跨语言调用	113
+kua xing he bing	跨行合并	78

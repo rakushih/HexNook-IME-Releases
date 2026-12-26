@@ -1,0 +1,16 @@
+swhg	事务回滚	293
+swgljb	事务隔离级别	292
+swsz	三维数组	243
+swgl	事务隔离	210
+swk	双网卡	192
+swxxx	生物信息学	172
+swclxt	事务处理系统	131
+swdtrj	思维导图软件	129
+swyxgc	生物医学工程	98
+swdd	事务调度	96
+swsmy	三维扫描仪	85
+sw	树网	84
+swtj	数位统计	83
+swjsj	生物计算机	73
+swbm	三位编码	64
+swxnxs	三维虚拟现实	55

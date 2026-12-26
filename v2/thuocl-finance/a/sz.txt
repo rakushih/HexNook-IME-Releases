@@ -1,0 +1,12 @@
+szzdy	深圳智多盈	233
+szzz	深证综指	197
+szbk	深圳比克	153
+szh	双账户	153
+szjc	深圳机场	131
+szfd	深圳方大	118
+szhj	苏州恒久	118
+sz	深值	102
+szgj	深圳国际	102
+szhwxc	深圳海王星辰	102
+szmr	深圳迈瑞	79
+szny	深圳能源	79

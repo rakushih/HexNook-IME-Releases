@@ -1,0 +1,99 @@
+zhi xing shun xu	执行顺序	475
+zhi ding mu lu	指定目录	455
+zhi zhen bian liang	指针变量	444
+zhi xing liu cheng	执行流程	384
+zhi zhen shu zu	指针数组	360
+zhi xing huan jing	执行环境	353
+zhi neng zhi zhen	智能指针	326
+zhi jie cha ru pai xu	直接插入排序	319
+zhi chi xiang liang ji	支持向量机	316
+zhi du shu xing	只读属性	309
+zhi xing zhuang tai	执行状态	307
+zhi shi fu	指示符	284
+zhi jie ying she	直接映射	279
+zhi xing xi tong	执行系统	279
+zhi xing yin qing	执行引擎	271
+zhi zhen chuan di	指针传递	266
+zhi zhen de zhi zhen	指针的指针	259
+zhi chuan di	值传递	256
+zhi yin zi	质因子	254
+zhi jie cun qu	直接存取	253
+zhi lei xing	值类型	249
+zhi ling di zhi	指令地址	247
+zhi zhen can shu	指针参数	247
+zhi xing shang xia wen	执行上下文	245
+zhi zhen yi dong	指针移动	245
+zhi yin shu	质因数	243
+zhi xing liu	执行流	233
+zhi jie xun zhi	直接寻址	222
+zhi ze lian mo shi	职责链模式	221
+zhi fu jie kou	支付接口	215
+zhi neng ji qi ren	智能机器人	203
+zhi fu bao zhi fu	支付宝支付	201
+zhi fang tu jun heng hua	直方图均衡化	194
+zhi huan qun	置换群	192
+zhi du cun chu qi	只读存储器	191
+zhi chi ruan jian	支持软件	190
+zhi ze lian	职责链	187
+zhi ling ji cun qi	指令寄存器	184
+zhi dui xiang	值对象	183
+zhi yin shu fen jie	质因数分解	182
+zhi ling zhou qi	指令周期	181
+zhi bo liu	直播流	180
+zhi ling liu	指令流	179
+zhi neng shou ji shi chang	智能手机市场	174
+zhi chi cheng xu	支持程序	173
+zhi xing kai xiao	执行开销	173
+zhi ling huan cun	指令缓存	163
+zhi wu da zhan jiang shi	植物大战僵尸	162
+zhi ling liu shui xian	指令流水线	158
+zhi xing zhan	执行栈	158
+zhi ling ma	指令码	156
+zhi ling you hua	指令优化	154
+zhi ling chu li	指令处理	153
+zhi zhan	值栈	153
+zhi ling yu qu	指令预取	150
+zhi fu bao jie kou	支付宝接口	148
+zhi ling ji bing xing	指令级并行	147
+zhi xian ni he	直线拟合	147
+zhi fang tu jun heng	直方图均衡	144
+zhi ling dui lie	指令队列	143
+zhi ling lei xing	指令类型	141
+zhi shu shi jian	指数时间	140
+zhi ling ji jia gou	指令集架构	136
+zhi ling sheng cheng	指令生成	135
+zhi xian jian ce	直线检测	135
+zhi chi guo cheng	支持过程	134
+zhi neng lu you qi	智能路由器	123
+zhi yin zi fen jie	质因子分解	123
+zhi jie mo shi	直接模式	120
+zhi chuan	值传	118
+zhi fang tu pi pei	直方图匹配	118
+zhi ling ge shi	指令格式	118
+zhi fu bao ji cheng	支付宝集成	117
+zhi ling diao du	指令调度	117
+zhi ling yi ma qi	指令译码器	115
+zhi ling ji shu qi	指令计数器	113
+zhi bo ji shu	直播技术	112
+zhi ling gao su huan cun	指令高速缓存	101
+zhi neng ji suan ji	智能计算机	99
+zhi xing huan chong qu	执行缓冲区	96
+zhi fang tu gui ding hua	直方图规定化	95
+zhi ye lu xian	职业路线	90
+zhi zao zhi xing xi tong	制造执行系统	90
+zhi meng fang zhan	织梦仿站	88
+zhi ling jie ma	指令解码	87
+zhi ling fen lei	指令分类	86
+zhi fu zhong xin	支付中心	85
+zhi huan mi ma	置换密码	82
+zhi ling gen zong	指令跟踪	82
+zhi shi ku xi tong	知识库系统	79
+zhi chang gui hua	职场规划	72
+zhi fang tu xiu zheng	直方图修正	71
+zhi liang gong cheng	质量工程	68
+zhi ling kong zhi qi	指令控制器	66
+zhi wen jian shu xing	置文件属性	63
+zhi xing zhu guan	执行主管	62
+zhi ling kong zhi dan yuan	指令控制单元	59
+zhi can	值参	58
+zhi shi fu za xing	知识复杂性	58

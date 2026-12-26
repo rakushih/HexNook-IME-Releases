@@ -1,0 +1,6 @@
+se cai fan wei	色彩范围	109
+se diao fen li	色调分离	98
+se mo xing	色模型	73
+se du zuo biao	色度坐标	67
+se jian	色键	65
+se ping heng	色平衡	63

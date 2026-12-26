@@ -1,0 +1,15 @@
+te zheng kong jian	特征空间	266
+te shu shu ju	特殊数据	216
+te zheng jian ce	特征检测	203
+te zheng pi pei	特征匹配	197
+te zheng chou qu	特征抽取	190
+te quan zhi ling	特权指令	178
+te zheng dian jian ce	特征点检测	173
+te shu suan fa	特殊算法	152
+te zheng shi bie	特征识别	146
+te zheng xiang	特征项	141
+te zheng mo xing	特征模型	107
+te zheng sheng cheng	特征生成	102
+te quan ming ling	特权命令	82
+te shu hui wen shu	特殊回文数	81
+te zheng jiao hu	特征交互	53

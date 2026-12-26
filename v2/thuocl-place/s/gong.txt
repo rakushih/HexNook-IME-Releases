@@ -1,0 +1,206 @@
+gong an fen ju	公安分局	511
+gong lu ju	公路局	330
+gong jiao zong gong si	公交总公司	316
+gong ji jin zhong xin	公积金中心	299
+gong cheng chu	工程处	289
+gong ren wen hua gong	工人文化宫	286
+gong jiao fen ju	公交分局	281
+gong bei kou an	拱北口岸	271
+gong ye da	工业大	264
+gong ye da dao	工业大道	264
+gong yi shi	巩义市	261
+gong ye yuan qu guan wei hui	工业园区管委会	257
+gong yuan lu	公园路	253
+gong jiao ji tuan gong si	公交集团公司	247
+gong ren ti yu guan	工人体育馆	247
+gong ren su she	工人宿舍	246
+gong ren ti yu chang	工人体育场	244
+gong ye xue xiao	工业学校	242
+gong jiao er gong si	公交二公司	237
+gong zhu ling shi	公主岭市	236
+gong jiao san gong si	公交三公司	235
+gong lu fen ju	公路分局	233
+gong ren xin cun	工人新村	233
+gong chen qiao	拱宸桥	230
+gong shui zong gong si	供水总公司	229
+gong ye lu	工业路	228
+gong he xin lu	共和新路	227
+gong jiao wu gong si	公交五公司	227
+gong yuan bei jie	公园北街	219
+gong yuan xi men	公园西门	219
+gong jiao yi gong si	公交一公司	218
+gong jiao ting kao zhan	公交停靠站	217
+gong ren cun	工人村	217
+gong ren yi yuan	工人医院	217
+gong jiao si gong si	公交四公司	215
+gong shan xian	贡山县	212
+gong he	公和	209
+gong yuan qu	公园区	209
+gong ye xiao qu	工业小区	207
+gong yuan bei men	公园北门	206
+gong yuan bei lu	公园北路	205
+gong jiao liu gong si	公交六公司	204
+gong ren ju le bu	工人俱乐部	203
+gong hui da lou	工会大楼	199
+gong ye da xia	工业大厦	195
+gong ye pin shi chang	工业品市场	194
+gong jiao jia xiao	公交驾校	192
+gong ying chu	供应处	192
+gong ren liao yang yuan	工人疗养院	189
+gong ye da dao bei	工业大道北	189
+gong ping lu	公平路	186
+gong an yi yuan	公安医院	185
+gong he cun	共和村	184
+gong xiao gong si	供销公司	183
+gong nong guang chang	工农广场	181
+gong ju chang	工具厂	176
+gong ye ji shi xue yuan	工业技师学院	174
+gong nong cun	工农村	172
+gong ye yi lu	工业一路	171
+gong shui	贡水	166
+gong nong qiao	工农桥	164
+gong fu xin cun	共富新村	163
+gong jiao ba gong si	公交八公司	162
+gong ye da dao zhong	工业大道中	162
+gong bei xiao qu	拱北小区	161
+gong ming zhen	公明镇	161
+gong qiao shang	拱桥上	161
+gong li yi yuan	公利医院	159
+gong jiao guang gao gong si	公交广告公司	158
+gong nong xin cun	工农新村	158
+gong ye gao deng zhuan ke xue xiao	工业高等专科学校	158
+gong hui da xia	工会大厦	157
+gong shan	公山	157
+gong jiang lu	共江路	155
+gong yuan xi lu	公园西路	155
+gong ye qu lu kou	工业区路口	154
+gong xiao da xia	供销大厦	152
+gong jian fang	弓箭坊	151
+gong chen qiao xi	拱宸桥西	148
+gong jiao yi cun	公教一村	146
+gong mao zhong xin	工贸中心	145
+gong bu jiang da	工布江达	144
+gong ye yuan de	工业园地	144
+gong lian cun	共联村	143
+gong xiao xue xiao	供销学校	143
+gong xing dun jie dao	拱星墩街道	142
+gong yi dong qiao	公益东桥	140
+gong zhu fen cun	公主坟村	140
+gong an da lou	公安大楼	139
+gong jia zhuang	宫家庄	139
+gong kang zhong xue	共康中学	139
+gong xiao	工校	139
+gong chen qiao dong	拱宸桥东	137
+gong ye dong lu	工业东路	137
+gong cheng ji xie chang	工程机械厂	135
+gong fu lu	共富路	133
+gong gou	公沟	133
+gong xing	共星	133
+gong an gan xiao	公安干校	130
+gong jiao liu gong si xi qu	公交六公司西区	130
+gong dao zhen	公道镇	128
+gong tong cun	共同村	127
+gong yuan nan lu bei kou	公园南路北口	127
+gong ren ti yu chang nan men	工人体育场南门	126
+gong yun	龚云	126
+gong zhu fen dong	公主坟东	125
+gong dang xiang	贡当乡	123
+gong jiao dong zhan	公交东站	123
+gong jiao su she	公交宿舍	123
+gong yuan xin cun	公园新村	122
+gong an yi zu xiang	共安彝族乡	120
+gong ba xiang	拱坝乡	119
+gong jiao xiu li chang	公交修理厂	119
+gong bei yi yuan	拱北医院	117
+gong he xin cun	共和新村	117
+gong jiao da xiu chang	公交大修厂	117
+gong liu zhen	巩留镇	117
+gong an cun	公安村	115
+gong jiao xin cun	公交新村	115
+gong li cun	公立村	115
+gong ye ke xue yan jiu suo	工业科学研究所	115
+gong yuan nan jie	公园南街	115
+gong cheng jie dao	工程街道	113
+gong cun	工村	113
+gong guan suo	公管所	113
+gong jiao nan zhan	公交南站	113
+gong kang xin cun	共康新村	113
+gong yuan xiao qu	拱苑小区	113
+gong yuan zhong lu	公园中路	113
+gong jiao zong gong si dong	公交总公司东	110
+gong jiao zong gong si nan	公交总公司南	110
+gong xing da xia	工行大厦	110
+gong zhu fen xi	公主坟西	110
+gong he	公合	108
+gong kang si cun	共康四村	108
+gong ye qu jie dao	工业区街道	108
+gong bei bin guan	拱北宾馆	105
+gong chen bei jie	拱辰北街	105
+gong he hang	共和巷	105
+gong he xin lu chang zhong lu	共和新路场中路	105
+gong he xin lu zhi jiang xi lu	共和新路芷江西路	105
+gong jian fa da lou	公检法大楼	105
+gong jiao liu gong si dong qu	公交六公司东区	105
+gong kang ba cun	共康八村	105
+gong qu jie dao	工区街道	105
+gong sheng cun	共升村	105
+gong yu cun	共裕村	105
+gong yuan nan lu zhong duan	公园南路中段	105
+gong zhuang	宫庄	105
+gong jian hu tong	恭俭胡同	102
+gong ping shui ku	公平水库	102
+gong si tuan	工四团	102
+gong yi shi	工一师	102
+gong da qiao	工大桥	98
+gong he zhuang	公和庄	98
+gong kang qi cun	共康七村	98
+gong mao cheng	工贸城	98
+gong mao lu	工贸路	98
+gong shui da xia	供水大厦	98
+gong xiao ji xiao	供销技校	98
+gong an hang	公安巷	93
+gong jiao hua yuan	公交花园	93
+gong jiao wu gong si jia shu yuan	公交五公司家属院	93
+gong jiu tuan	工九团	93
+gong la hu dong xiang	公腊胡洞乡	93
+gong liao xiang	贡寮乡	93
+gong xian hu tong	弓弦胡同	93
+gong ye qu ban gong shi	工业区办公室	93
+gong yi zhuang	公议庄	93
+gong bei qi che zong zhan	拱北汽车总站	87
+gong bu jiang da zhen	工布江达镇	87
+gong chen nan jie	拱辰南街	87
+gong dian xiang	公店乡	87
+gong ji si zhen	公吉寺镇	87
+gong ji tang xiang	供济堂乡	87
+gong jiao hua feng ting che chang	公交华丰停车场	87
+gong kang liu cun	共康六村	87
+gong kou cun	宫口村	87
+gong long	贡隆	87
+gong lu zhen	龚路镇	87
+gong men kou she qu	宫门口社区	87
+gong nai si gou xiang	巩乃斯沟乡	87
+gong nong lu nan kou	工农路南口	87
+gong qian dao	宫前道	87
+gong wan lu	龚湾路	87
+gong xing cun	共兴村	87
+gong ya xiang	龚垭乡	87
+gong ye qu ban gong lou	工业区办公楼	87
+gong yi qiao bei	公益桥北	87
+gong yi xi qiao bei	公益西桥北	87
+gong an nong chang	公安农场	77
+gong bo xiang	贡波乡	77
+gong bu xue xiang	工布学乡	77
+gong de tun	公德屯	77
+gong hang kou	宫巷口	77
+gong le jie dao	共乐街道	77
+gong lu xiao qu	公路小区	77
+gong nong lu bei kou	工农路北口	77
+gong qing kai fang kai fa qu	共青开放开发区	77
+gong ren da xia	工人大厦	77
+gong tang xiang	公塘乡	77
+gong wu da xia	公务大厦	77
+gong xing jie	工兴街	77
+gong yi dong qiao bei	公益东桥北	77
+gong yuan lv tao wan	公园绿涛湾	77
+gong zi hu tong	弓字胡同	77

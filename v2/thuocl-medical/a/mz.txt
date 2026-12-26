@@ -1,0 +1,11 @@
+mzym	麻疹疫苗	443
+mzbd	麻疹病毒	292
+mz	咪唑	175
+mz	毛痣	109
+mzl	迈之灵	82
+mzjn	明泽胶囊	69
+mzmh	木贼麻黄	69
+mzlp	迈之灵片	61
+mzlbp	咪唑立宾片	48
+mzsgw	秘制舒肝丸	48
+mzxgl	蔓状血管瘤	48

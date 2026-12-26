@@ -1,0 +1,11 @@
+fdjzs	发动机转速	309
+fdqc	飞碟汽车	132
+fdjxhb	发动机下护板	127
+fdjly	发动机漏油	118
+fdjsjy	发动机烧机油	100
+fdl	菲德拉	80
+fdkzdy	防盗控制单元	63
+fdjqg	发动机缺缸	62
+fdjtj	发动机托架	59
+fdgsq	风档刮水器	51
+fdjxdb	发动机下挡板	23

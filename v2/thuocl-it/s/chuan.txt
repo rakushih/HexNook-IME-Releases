@@ -1,0 +1,38 @@
+chuan di can shu	传递参数	504
+chuan di shu ju	传递数据	449
+chuan can shu	传参数	321
+chuan shu kong zhi xie yi	传输控制协议	316
+chuan di dui xiang	传递对象	292
+chuan di han shu	传递函数	258
+chuan xing dui lie	串行队列	258
+chuan kou tong xin	串口通信	247
+chuan yin yong	传引用	238
+chuan pi pei	串匹配	224
+chuan xing tong xin	串行通信	208
+chuan xing duan kou	串行端口	202
+chuan di bi bao	传递闭包	196
+chuan kou tong xun	串口通讯	194
+chuan shu mei ti	传输媒体	184
+chuan shu cuo wu	传输错误	179
+chuan bing	串并	168
+chuan kou bian cheng	串口编程	165
+chuan tong wang luo	传统网络	165
+chuan chu li	串处理	155
+chuan di han shu yi lai	传递函数依赖	150
+chuan shu yan chi	传输延迟	144
+chuan tong lan ya	传统蓝牙	130
+chuan xing diao du	串行调度	114
+chuan xing pai xu	串行排序	113
+chuan kou ying pan	串口硬盘	106
+chuan tong bian cheng yu yan	传统编程语言	98
+chuan xing ren wu	串行任务	98
+chuan zhen fu wu	传真服务	97
+chuan shu sun hao	传输损耗	92
+chuan zhen fu wu qi	传真服务器	89
+chuan bo wu cha	传播误差	76
+chuan lian pi pei	串联匹配	73
+chuan tong yu fa	传统语法	73
+chuan zhen ruan jian	传真软件	71
+chuan xing jia fa qi	串行加法器	55
+chuan bing zhuan huan qi	串并转换器	53
+chuan xing ji suan ji	串行计算机	53

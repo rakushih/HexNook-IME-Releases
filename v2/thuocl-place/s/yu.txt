@@ -1,0 +1,378 @@
+yu lin shi	榆林市	353
+yu hang	余杭	326
+yu shu xian	玉树县	295
+yu yuan	豫园	291
+yu shu zhou	玉树州	290
+yu lin shi	玉林市	288
+yu hua lu	裕华路	269
+yu zhou shi	禹州市	266
+yu hu	雨湖	265
+yu yuan tan gong yuan	玉渊潭公园	254
+yu xi	渝西	250
+yu shu shi	榆树市	245
+yu ye gong si	渔业公司	241
+yu cai xiao xue	育才小学	232
+yu nan	郁南	223
+yu gan	余干	221
+yu shan	于山	217
+yu lan lu	玉兰路	215
+yu quan ying	玉泉营	215
+yu ao da qiao	渝澳大桥	214
+yu min cun	渔民村	214
+yu ye ji de	渔业基地	212
+yu fo si	玉佛寺	211
+yu long xian	玉龙县	211
+yu cheng shi	禹城市	210
+yu li	尉犁	210
+yu jia tou	余家头	208
+yu cheng	虞城	204
+yu ying xue xiao	育英学校	204
+yu ying zhong xue	育英中学	201
+yu quan ying qiao	玉泉营桥	198
+yu hua	育华	197
+yu hua lu	雨花路	193
+yu ye cun	渔业村	192
+yu dao jie	御道街	191
+yu shan	虞山	190
+yu dai qiao	玉带桥	189
+yu shuang lu	玉双路	189
+yu ting qiao	玉蜓桥	189
+yu huang ge	玉皇阁	187
+yu huang miao	玉皇庙	187
+yu hu	玉湖	186
+yu wen quan	御温泉	186
+yu min xin cun	渔民新村	184
+yu yao lu	余姚路	182
+yu xi cun	玉溪村	180
+yu zhi chang	预制场	180
+yu er hu tong	雨儿胡同	179
+yu yuan	玉园	179
+yu hua xi lu	裕华西路	173
+yu ping	余坪	173
+yu feng shan	玉峰山	172
+yu nong cun	渔农村	172
+yu xin	豫新	170
+yu feng	鱼峰	167
+yu jia hu	余家湖	164
+yu yuan tan nan lu	玉渊潭南路	164
+yu quan xi lu	玉泉西路	163
+yu zhou	玉州	163
+yu lin nan lu	玉林南路	162
+yu lin dong lu	玉林东路	161
+yu nan jie jie dao	裕南街街道	161
+yu nan jie	裕南街	160
+yu ai	育爱	159
+yu cheng	御城	159
+yu dong	余东	159
+yu long	余龙	159
+yu tang	玉塘	159
+yu chang ping	雨敞坪	158
+yu jia yuan	于家园	158
+yu lin xiao qu	玉林小区	158
+yu shu zhuang	榆树庄	156
+yu du he	于都河	155
+yu huang shan lu kou	玉皇山路口	154
+yu lin jie dao	玉林街道	154
+yu shu cun	榆树村	154
+yu shan cun	玉山村	153
+yu dong	渔洞	151
+yu shan	郁山	151
+yu chi	渔池	149
+yu hua cun	雨花村	149
+yu jia cun	余家村	149
+yu lin bei lu	玉林北路	149
+yu jin xiang hua yuan	郁金香花园	148
+yu mei	玉美	148
+yu hu wan	浴鹄湾	146
+yu qiao	于桥	146
+yu zhu jie	鱼珠街	146
+yu xia	玉霞	145
+yu chun shun	余纯顺	144
+yu gu lu kou	玉古路口	144
+yu huang ge bei jie jie dao	玉皇阁北街街道	144
+yu xian	禹县	143
+yu cheng	鱼城	139
+yu lin sheng huo guang chang	玉林生活广场	138
+yu lin xi lu	玉林西路	138
+yu long dao	玉龙岛	138
+yu he mao zhen	鱼河峁镇	137
+yu hua da dao	雨花大道	137
+yu lin jie	玉林街	137
+yu lu	宇路	137
+yu nong	鱼弄	137
+yu ye she	渔业社	137
+yu feng	豫丰	136
+yu tang cun	玉塘村	136
+yu wen zhong xue	毓文中学	136
+yu lin zhong lu	玉林中路	135
+yu qun hu tong	育群胡同	135
+yu san	玉三	135
+yu yao xian	余姚县	135
+yu ying	于营	134
+yu jia hang	俞家巷	133
+yu xi zhen	淯溪镇	133
+yu an yi lu	裕安一路	132
+yu hua yuan	郁花园	132
+yu nian	御辇	132
+yu ping nan lu	玉屏南路	132
+yu quan ying qiao bei	玉泉营桥北	132
+yu quan ying qiao xi	玉泉营桥西	132
+yu dai yuan	玉带园	131
+yu feng cun	裕丰村	131
+yu hui li	育慧里	131
+yu jia hu cun	余家湖村	130
+yu yao	余窑	130
+yu cheng cun	玉成村	128
+yu tian cun	玉田村	128
+yu jing hua ting	御景华庭	127
+yu lan li	玉兰里	126
+yu yuan	芋园	126
+yu ci xian	榆次县	125
+yu feng lu	裕丰路	125
+yu lan cun	玉兰村	125
+yu zhuang cun	余庄村	125
+yu min cun	裕民村	123
+yu qing lu	御青路	123
+yu tian jian yu	于田监狱	123
+yu an	玉安	122
+yu hang shi	余杭市	122
+yu hang xian	余杭县	122
+yu hu cun	玉湖村	122
+yu lin zhen	御临镇	122
+yu long jia yuan	育龙家园	122
+yu long shan zhuang	玉龙山庄	122
+yu tang cun	玉堂村	122
+yu tou	屿头	122
+yu xi zhen	育溪镇	122
+yu mo	玉磨	120
+yu xin xiao qu	育新小区	120
+yu cheng xian	禹城县	119
+yu lan zhen	毓兰镇	119
+yu nan	玉南	119
+yu qiao bei li	玉桥北里	119
+yu quan ying qiao dong	玉泉营桥东	119
+yu quan ying qiao nan	玉泉营桥南	119
+yu rong shi chang	羽绒市场	119
+yu shan cun	渔山村	119
+yu tian wen	于阗文	119
+yu yuan	喻园	119
+yu du	渔渡	117
+yu hang tang shang	余杭塘上	117
+yu ming gao zhong	育明高中	117
+yu pu	玉浦	117
+yu qiang jie dao	裕强街道	117
+yu quan dong lu	玉泉东路	117
+yu ren li she qu	育仁里社区	117
+yu shi cun	余石村	117
+yu yuan tan xi men	玉渊潭西门	117
+yu chong xiang	雨冲乡	115
+yu dou xian cheng	于都县城	115
+yu fa cun	榆垡村	115
+yu fa zhen zheng fu	榆垡镇政府	115
+yu hua gong si	裕华公司	115
+yu liao	鱼寮	115
+yu lin xian	榆林县	115
+yu long	玉隆	115
+yu nong jie	裕农街	115
+yu tang jie	鱼塘街	115
+yu xin zhuang	于辛庄	115
+yu ge hu tong	玉阁胡同	113
+yu jia chong	喻家冲	113
+yu lv lu	玉律路	113
+yu qing qiao	余庆桥	113
+yu yuan xiao qu	喻园小区	113
+yu ba	于坝	110
+yu dai ke li ke xiang	玉代克力克乡	110
+yu dao jia yuan	御道家园	110
+yu jia zhuang	于家庄	110
+yu li	峪里	110
+yu lin xi jie	玉林西街	110
+yu ping	榆坪	110
+yu yang fan dian	渔阳饭店	110
+yu er gun	玉尔滚	108
+yu er shan	鱼儿山	108
+yu jia da yuan	余家大院	108
+yu jia hang	余家巷	108
+yu jin xiang hua yuan nan men	郁金香花园南门	108
+yu long hua yuan	裕龙花园	108
+yu lou cun	余楼村	108
+yu qiao bei li she qu	玉桥北里社区	108
+yu qiao nan li	玉桥南里	108
+yu shu xian	榆树县	108
+yu tang zhen	虞塘镇	108
+yu tian xin cun	玉田新村	108
+yu xi	余西	108
+yu chi	愚池	105
+yu cun cun	余村村	105
+yu hu she qu	玉湖社区	105
+yu jia zhai	余家寨	105
+yu ping xiang	玉坪乡	105
+yu pu cun	玉浦村	105
+yu shui wan hua yuan	御水湾花园	105
+yu tian zhi lu	玉田支路	105
+yu xia kou	渔峡口	105
+yu yuan tan dong men	玉渊潭东门	105
+yu zheng	郁正	105
+yu dai hu tong	玉带胡同	102
+yu dang	余荡	102
+yu gu lu tian mu shan lu kou	玉古路天目山路口	102
+yu hua lu	玉华路	102
+yu hua xiang	鱼化乡	102
+yu jia qiao	余家桥	102
+yu jing cun	玉井村	102
+yu long qiao	玉龙桥	102
+yu qiao nan li she qu	玉桥南里社区	102
+yu qiao zhong lu bei kou	玉桥中路北口	102
+yu xi	玉西	102
+yu xiang hua yuan	裕祥花园	102
+yu ban cun	玉坂村	98
+yu cai jia xiao	育才驾校	98
+yu chang ping	雨厂坪	98
+yu hang xiao qu	宇航小区	98
+yu hua cun	玉华村	98
+yu hua yuan yi li	郁花园一里	98
+yu huang ping	玉皇坪	98
+yu hui bei li	育慧北里	98
+yu jia zhuang	郁家庄	98
+yu ke zhen	榆科镇	98
+yu lin jie	榆林街	98
+yu lin li she qu	玉林里社区	98
+yu lin xi li she qu	玉林西里社区	98
+yu mei cun	玉梅村	98
+yu min da jie	裕民大街	98
+yu min xiang	育民乡	98
+yu qiao xiao qu	玉桥小区	98
+yu shan cun	余山村	98
+yu tiao cun	迂迢村	98
+yu xin xiao qu bei kou	育新小区北口	98
+yu yin yuan	余荫院	98
+yu yuan tan nan men	玉渊潭南门	98
+yu zhi bo zuo zhu	宇智波佐助	98
+yu dao dong qu	御道东区	93
+yu dong jie dao	昱东街道	93
+yu du zhen	渔度镇	93
+yu hai yuan san li	玉海园三里	93
+yu hou nan li	屿后南里	93
+yu hu zhai xiang	渔户寨乡	93
+yu hua yuan er li	郁花园二里	93
+yu huang lu	玉皇路	93
+yu huang xiang	玉皇乡	93
+yu jia ba	于家坝	93
+yu jia lin	余家林	93
+yu jia shan	俞家山	93
+yu jia tan	俞家潭	93
+yu li cun	峪里村	93
+yu lin jun	郁林郡	93
+yu long hu tong	雨笼胡同	93
+yu long si qu	裕龙四区	93
+yu lou bai zu xiang	雨露白族乡	93
+yu min lu she qu	裕民路社区	93
+yu ping xiao xue	玉屏小学	93
+yu quan yuan	玉泉园	93
+yu shi qiao	御史桥	93
+yu shu lin zi	榆树林子	93
+yu tai xiang	玉太乡	93
+yu tian	屿田	93
+yu tou cun	屿头村	93
+yu xi cun	玉西村	93
+yu yuan tan nan lu xi kou	玉渊潭南路西口	93
+yu zha xiang	鱼鲊乡	93
+yu zhi lu nan kou	育知路南口	93
+yu zhong jie dao	昱中街道	93
+yu bei cun	于北村	87
+yu dou quan cun	鱼斗泉村	87
+yu hai yuan nan kou	玉海园南口	87
+yu hu guo ji	御湖国际	87
+yu hua yuan er li she qu	郁花园二里社区	87
+yu hua yuan she qu	郁花园社区	87
+yu huang ge da jie	玉皇阁大街	87
+yu hui xi li	育慧西里	87
+yu jia ba	余家坝	87
+yu jia gong xiang	御驾宫乡	87
+yu jia he	于家河	87
+yu jia tun	于家屯	87
+yu jia wa cun	于家洼村	87
+yu jiang xi dao	郁江西道	87
+yu lin dong li er qu she qu	玉林东里二区社区	87
+yu lin jie dao	羽林街道	87
+yu long lu	遇龙路	87
+yu long yi qu	裕龙一区	87
+yu ma jiao lian chang	玉马教练场	87
+yu min da xia	裕民大厦	87
+yu qiao hua yuan	御桥花园	87
+yu qiu hu jie dao	鱼邱湖街道	87
+yu shi hu tong	玉石胡同	87
+yu tai zhen	玉台镇	87
+yu wa xiang	玉瓦乡	87
+yu xi xian	玉溪县	87
+yu xi xiang	渔溪乡	87
+yu yang xiao qu	裕阳小区	87
+yu yao lu yan ping lu	余姚路延平路	87
+yu ye cun	玉叶村	87
+yu bei lou	御碑楼	77
+yu dai lu xi kou	玉带路西口	77
+yu dou cun	玉斗村	77
+yu duan xiang	余塅乡	77
+yu dun cun	余墩村	77
+yu er hong mu chang	鱼儿红牧场	77
+yu fa zhen zheng fu lu kou	榆垡镇政府路口	77
+yu fang hu tong	育芳胡同	77
+yu feng lu	鱼峰路	77
+yu fu hu tong	玉芙胡同	77
+yu fu shang ying	玉甫上营	77
+yu gan zhen	余干镇	77
+yu gua keng	玉瓜坑	77
+yu hai yuan dong men	玉海园东门	77
+yu he xiang	裕河乡	77
+yu he yuan	玉和园	77
+yu jia cun cun wei hui	于家村村委会	77
+yu jia dai cun	俞家埭村	77
+yu jia guan zhuang	于家官庄	77
+yu jia he	余家河	77
+yu jia yang she qu	余家漾社区	77
+yu jiang qiao	郁江桥	77
+yu jing yuan	玉璟园	77
+yu lin bei lu	榆林北路	77
+yu lin shang heng hang	玉林上横巷	77
+yu lin xi lu dong	玉林西路东	77
+yu lin xian	玉林县	77
+yu long hua yuan	玉隆花园	77
+yu long hua yuan she qu	裕龙花园社区	77
+yu long hui zu xiang	裕隆回族乡	77
+yu long jia yuan she qu	育龙家园社区	77
+yu long liu qu	裕龙六区	77
+yu long san qu	裕龙三区	77
+yu long wu qu	裕龙五区	77
+yu long xi qu	裕龙西区	77
+yu lou cun wei hui	于楼村委会	77
+yu min cun san zu	裕民村三组	77
+yu nan cun	毓南村	77
+yu nian cun	御辇村	77
+yu ping	渔坪	77
+yu qian cun	玉前村	77
+yu qian hu tong	榆钱胡同	77
+yu qin yuan	宇秦园	77
+yu qing jie	余庆街	77
+yu quan lu bei kou	玉泉路北口	77
+yu shen ka la su xiang	玉什喀拉苏乡	77
+yu shu gou xiang	榆树沟乡	77
+yu shu hao	榆树壕	77
+yu shu hu tong	育树胡同	77
+yu shu tun zhen	榆树屯镇	77
+yu tian xiang	玉田乡	77
+yu wan xiang	余湾乡	77
+yu wang xiang	雨汪乡	77
+yu wei lu	宇纬路	77
+yu xi jie dao	昱西街道	77
+yu xia she qu	玉霞社区	77
+yu xian miao pu	盂县苗圃	77
+yu xiang lu	裕湘路	77
+yu xie xin cun	渔械新村	77
+yu xin jie dao	玉新街道	77
+yu xin ju wei hui	峪新居委会	77
+yu yao	玉窑	77
+yu yuan cun	玉园村	77
+yu yuan she qu	峪园社区	77
+yu zhen zhen	圉镇镇	77
+yu zhong chang	渔种场	77
+yu zhu cun	玉柱村	77

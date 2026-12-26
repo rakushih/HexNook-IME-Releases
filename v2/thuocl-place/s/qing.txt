@@ -1,0 +1,334 @@
+qing dao shi	青岛市	452
+qing yuan shi	清远市	382
+qing nian lu	青年路	320
+qing shao nian gong	青少年宫	301
+qing shao nian huo dong zhong xin	青少年活动中心	299
+qing yang	青羊	289
+qing yang shi	庆阳市	271
+qing xin xian	清新县	262
+qing shui tang	清水塘	261
+qing yi fu yuan	青医附院	258
+qing liang shan	清凉山	247
+qing cheng	清城	244
+qing hu	清湖	241
+qing hua fu zhong	清华附中	239
+qing zhou shi	青州市	238
+qing long hu	青龙湖	233
+qing liang men	清凉门	230
+qing hua xue tang	清华学堂	225
+qing fang cheng	轻纺城	224
+qing tong xia shi	青铜峡市	224
+qing yuan	青园	222
+qing nian gong yu	青年公寓	221
+qing yuan jie	青园街	221
+qing hua ke ji yuan	清华科技园	218
+qing long qiao	青龙桥	216
+qing shan lu	青山路	215
+qing mu guan	青木关	210
+qing shan cun	青山村	208
+qing long chang	青龙场	207
+qing shui cun	清水村	206
+qing yun pu	青云谱	204
+qing hua da xue yan jiu yuan	清华大学研究院	203
+qing long cun	青龙村	203
+qing long si	青龙寺	201
+qing shi qiao	青石桥	201
+qing hua fu xiao	清华附小	196
+qing chun dong lu	庆春东路	194
+qing long xia	青龙峡	192
+qing hui yuan	清晖园	191
+qing nian lu kou	青年路口	189
+qing nian lu xiao xue	青年路小学	187
+qing hai lu	青海路	186
+qing long lu	青龙路	186
+qing long xian	青龙县	186
+qing shui tang jie dao	清水塘街道	186
+qing shan	清山	185
+qing yun lu	青云路	183
+qing gong shi chang	轻工市场	182
+qing yuan lu	清源路	179
+qing feng	清丰	178
+qing quan cun	清泉村	178
+qing sheng	庆盛	178
+qing hua dong lu	清华东路	175
+qing feng cun	庆丰村	174
+qing lin	青林	174
+qing he xiao ying	清河小营	173
+qing hu	青湖	173
+qing dao da xue yi xue yuan	青岛大学医学院	172
+qing hua	青华	172
+qing qing shi jie	青青世界	171
+qing fang shi chang	轻纺市场	170
+qing long jie	青龙街	170
+qing yun shan	青云山	170
+qing song lu	青松路	169
+qing gong xue yuan	轻工学院	166
+qing shi cun	青石村	164
+qing lv nan lu	情侣南路	162
+qing tai li jiao qiao	清泰立交桥	162
+qing yuan xian	清远县	160
+qing nian shui ku	青年水库	158
+qing shui gou	清水沟	158
+qing guo xiang	青果巷	157
+qing hua xi men	清华西门	157
+qing nian nong chang	青年农场	157
+qing hua da xue xi men	清华大学西门	155
+qing shan ci	青山祠	155
+qing jiang cun	清江村	154
+qing jiao	青礁	154
+qing nei	清内	154
+qing hu cun	清湖村	153
+qing yang de qu	庆阳地区	153
+qing yun	清云	153
+qing hai you tian gong si	青海油田公司	151
+qing yi	青医	151
+qing yun nan jie	庆云南街	151
+qing jiang hua yuan	清江花苑	150
+qing yuan	青源	150
+qing lang xiang	清浪乡	149
+qing qing jia yuan	青青家园	149
+qing tai	青台	149
+qing yuan	轻院	149
+qing xi xi lu	清溪西路	148
+qing bai shi jie dao	青白石街道	147
+qing yun cun	青云村	147
+qing jiang qiao xiang	清江桥乡	146
+qing ping zhen	青坪镇	146
+qing yuan lu	青园路	146
+qing yuan lu	清远路	145
+qing ni wa qiao	青泥洼桥	144
+qing yun jie	青云街	144
+qing jing si	清净寺	143
+qing song ling	青松岭	143
+qing hua dong men	清华东门	142
+qing long hu tong	青龙胡同	141
+qing hua yang guang	清华阳光	140
+qing shan hu pan	青山湖畔	140
+qing lv zhong lu	情侣中路	139
+qing lin cun	青林村	138
+qing shui qiao zhen	清水桥镇	138
+qing feng cun	青峰村	136
+qing nian lu xiao qu	青年路小区	136
+qing xi cun	青西村	136
+qing yun xi jie	庆云西街	135
+qing ya yuan	清雅苑	134
+qing yang xiao qu	青羊小区	133
+qing yuan xi li	清源西里	132
+qing chun li jiao qiao	庆春立交桥	130
+qing he yuan	清和园	130
+qing ji chang	轻机厂	130
+qing tang cun	清塘村	130
+qing tian cun	青田村	130
+qing zhi	青峙	130
+qing fang lu	轻纺路	128
+qing he xiao qu	清河小区	128
+qing meng	清濛	128
+qing pu xian	青浦县	128
+qing tan xin cun	清潭新村	128
+qing yun gong yuan	青云公园	128
+qing nian nan jie	青年南街	127
+qing he nan zhen	清河南镇	126
+qing jiang lu qian jiang lu kou	清江路钱江路口	126
+qing ta xiao qu	青塔小区	126
+qing nian lu nan kou	青年路南口	125
+qing xiang	青乡	125
+qing yu lu	清峪路	125
+qing jiao ci ji gong	青礁慈济宫	123
+qing long shan lin chang	青龙山林场	123
+qing shu zui zhen	青树嘴镇	123
+qing song cun	青松村	123
+qing dong	清东	122
+qing ping	清坪	122
+qing qi	青岐	122
+qing shui zhen zheng fu	清水镇政府	122
+qing tong zhen	青同镇	122
+qing yuan xi lu	清源西路	122
+qing jiang xi yuan	清江西苑	120
+qing jiang xian	清江县	120
+qing liang xin cun	清凉新村	120
+qing long ju	青龙咀	120
+qing pu zhen	青浦镇	120
+qing shui he nong chang	清水河农场	120
+qing yuan shan feng jing qu	清源山风景区	120
+qing dai yang cheng ba jing	清代羊城八景	119
+qing feng xin cun	庆丰新村	119
+qing gong jie	轻工街	119
+qing he ban shi chu	清河办事处	119
+qing long yuan	青龙苑	119
+qing shui he yi lu	清水河一路	119
+qing xi cun	青溪村	119
+qing shan xi	青山溪	117
+qing sheng	庆升	117
+qing shui he san lu	清水河三路	117
+qing shui jiang xiang	清水江乡	117
+qing tan si	青檀寺	117
+qing wan	青湾	117
+qing ya	青雅	117
+qing an ping xiang	青安坪乡	115
+qing dong cun	青东村	115
+qing liang xiang	清凉乡	115
+qing ming cun	清明村	115
+qing tai nan yuan	清泰南苑	115
+qing bai kou	青白口	113
+qing chang zhen	青场镇	113
+qing chun fang	青春坊	113
+qing dao jia yuan	青岛家园	113
+qing gu ji zhen	青堌集镇	113
+qing hai sheng nang qian xian	青海省囊谦县	113
+qing jiao	清郊	113
+qing lian cun	青莲村	113
+qing nian lu bei kou	青年路北口	113
+qing xi qiao	清溪桥	113
+qing he xiao ying qiao bei	清河小营桥北	110
+qing hua she qu	清华社区	110
+qing hua she qu	青华社区	110
+qing jiang jie dao	清姜街道	110
+qing lian cun	青联村	110
+qing long cun	庆隆村	110
+qing ta xiu yuan	青塔秀园	110
+qing yang	青洋	110
+qing yao shan	青要山	110
+qing chi jie dao	清池街道	108
+qing ci yao xiang	青磁窑乡	108
+qing hua dong lu xi kou	清华东路西口	108
+qing liang lu	清凉路	108
+qing long yuan	庆隆苑	108
+qing sheng xiang	青胜乡	108
+qing yang jie dao	清洋街道	108
+qing yang xin cun	清扬新村	108
+qing yi yuan	清逸园	108
+qing yun fang	青云坊	108
+qing chong	青冲	105
+qing he nong chang	青河农场	105
+qing ning xiang	庆宁乡	105
+qing po wa	青泊洼	105
+qing san ying xiang	清三营乡	105
+qing shui he er lu	清水河二路	105
+qing xiang liu	清香留	105
+qing yuan bei lu	清源北路	105
+qing dian hu	青甸湖	102
+qing gang lin	青冈林	102
+qing guan du	清官渡	102
+qing hou zhuang	青后庄	102
+qing lang dong zu miao zu xiang	青朗侗族苗族乡	102
+qing liang si xiang	青凉寺乡	102
+qing niu xiang	青牛乡	102
+qing shan yuan cun	青山园村	102
+qing sheng	清升	102
+qing tai xiao qu	清泰小区	102
+qing tan	清坛	102
+qing xiang zhen	勍香镇	102
+qing yang da dao bei	青羊大道北	102
+qing yuan she qu	清源社区	102
+qing yun dong	青云洞	102
+qing zhao	晴照	102
+qing zhen feng wei can ting	清真风味餐厅	102
+qing zhen xiang	青珍乡	102
+qing dao shan gong yuan	青岛山公园	98
+qing de xiang	青德乡	98
+qing di xiang	青堤乡	98
+qing dun cun	青墩村	98
+qing fu	庆符	98
+qing he xiao ying dong lu	清河小营东路	98
+qing hua nan lu	清华南路	98
+qing hua yuan bin guan	清华园宾馆	98
+qing jiang men	清江门	98
+qing nian gou xi kou	青年沟西口	98
+qing ning si	庆宁寺	98
+qing shi zhen	青狮镇	98
+qing shui wan bie shu	清水湾别墅	98
+qing si tang	青司塘	98
+qing tan ju hu tong	青炭局胡同	98
+qing tuan zhen	青疃镇	98
+qing yang xian	庆阳县	98
+qing yuan li xiao qu	清缘里小区	98
+qing yun shi chang	青云市场	98
+qing chun gong yuan	青春公园	93
+qing dao jia yuan bei men	青岛嘉园北门	93
+qing de	青德	93
+qing dong yuan she qu	晴冬园社区	93
+qing duo zhen	倾多镇	93
+qing gong lu kou	轻工路口	93
+qing jiang jie dao	青江街道	93
+qing lan shan xiang	青岚山乡	93
+qing long xiang	庆隆乡	93
+qing ni dong xiang	青泥洞乡	93
+qing ping hu tong	庆平胡同	93
+qing tai lu	清泰路	93
+qing tai shan	青台山	93
+qing tan	青坛	93
+qing tan xiang	青潭乡	93
+qing xiang ping jie dao	清香坪街道	93
+qing yuan xiang	清塬乡	93
+qing yun cun	庆云村	93
+qing yun shan jie dao	庆云山街道	93
+qing chun lu bei kou	青春路北口	87
+qing chun lu xiao qu	青春路小区	87
+qing chun xiao qu	青春小区	87
+qing chun yuan	庆春苑	87
+qing gong lu jie dao	轻工路街道	87
+qing he da lou	清河大楼	87
+qing he li su zu xiang	箐河傈僳族乡	87
+qing he xiao ying qiao nan	清河小营桥南	87
+qing he xiao ying qiao xi	清河小营桥西	87
+qing he yan da jie	清河沿大街	87
+qing lang xiang	晴朗乡	87
+qing lv nan lu bei	情侣南路北	87
+qing shan dong	青山洞	87
+qing shui he si lu	清水河四路	87
+qing shui he wu lu	清水河五路	87
+qing si xiang	青丝乡	87
+qing ta fang yuan	青塔芳园	87
+qing tang xiao qu	青塘小区	87
+qing tang zhuang zu xiang	清塘壮族乡	87
+qing yang cun	青洋村	87
+qing yang da dao nan	青羊大道南	87
+qing yu xiang	青浴乡	87
+qing yuan li she qu	清缘里社区	87
+qing yuan shi chang	清源市场	87
+qing yuan xi li she qu	清源西里社区	87
+qing yun shan cun	青云山村	87
+qing cao wu cun	青草坞村	77
+qing cheng jia yuan	青城家园	77
+qing cheng she qu	清城社区	77
+qing cui yuan xiao qu	青翠园小区	77
+qing dou xiang	青都乡	77
+qing fang cheng dong shi chang	轻纺城东市场	77
+qing fang cheng xi shi chang	轻纺城西市场	77
+qing feng yuan	庆丰园	77
+qing gong xiao qu	轻工小区	77
+qing he cun	青和村	77
+qing he guo	清河国	77
+qing he jia yuan	清合嘉园	77
+qing he kou jie dao	清河口街道	77
+qing heng xiang	庆恒乡	77
+qing jian xin cun	清涧新村	77
+qing lin dong lu	清林东路	77
+qing ling xiang	庆岭乡	77
+qing mai xiang	青麦乡	77
+qing meng cun	清濛村	77
+qing meng kai fa qu	清濛开发区	77
+qing ping xiang	青萍乡	77
+qing quan cun	青全村	77
+qing shan ci	青山词	77
+qing shan lan cheng	晴山蓝城	77
+qing shan xie ye	青山鞋业	77
+qing shi ju zhen	青石咀镇	77
+qing shi shan jie dao	青石山街道	77
+qing shui tai jie dao	清水台街道	77
+qing tai ci	清泰祠	77
+qing tai guan lin chang	青苔关林场	77
+qing tang lu	青塘路	77
+qing tu jian cun	青土涧村	77
+qing wan lu	清湾路	77
+qing yang cun	庆阳村	77
+qing yang tun cun	青杨屯村	77
+qing yi hua yuan	清怡花园	77
+qing yu lu	庆余路	77
+qing yu lu	清裕路	77
+qing yuan cun	卿园村	77
+qing yuan cun	青苑村	77
+qing yuan lu dong kou	清源路东口	77
+qing yun dian si cun	青云店四村	77
+qing yun hu tong	青云胡同	77
+qing zhen hang jie dao	清真巷街道	77

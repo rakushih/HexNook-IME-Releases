@@ -1,0 +1,39 @@
+xiong gu gu zhe	胸骨骨折	227
+xiong qu yang dan suan	熊去氧胆酸	205
+xiong zhu dong mai	胸主动脉	204
+xiong dan jiao nang	熊胆胶囊	185
+xiong qiang bi shi yin liu	胸腔闭式引流	180
+xiong suo ru tu ji	胸锁乳突肌	176
+xiong xian liu	胸腺瘤	171
+xiong mo jian pi liu	胸膜间皮瘤	149
+xiong qiang bi shi yin liu shu	胸腔闭式引流术	142
+xiong xian tai	胸腺肽	142
+xiong dan yan yao shui	熊胆眼药水	117
+xiong guo suan	熊果酸	117
+xiong kuo nei dong mai	胸廓内动脉	109
+xiong qu yang dan suan jiao nang	熊去氧胆酸胶囊	106
+xiong dan zhi ling gao	熊胆痔灵膏	95
+xiong dan huang qin di yan ye	熊胆黄芩滴眼液	91
+xiong xian su	胸腺素	91
+xiong xian tai zhu she ye	胸腺肽注射液	91
+xiong hou	胸厚	87
+xiong kuo chu kou zong he zheng	胸廓出口综合征	82
+xiong dan chuan bei kou fu ye	熊胆川贝口服液	76
+xiong dan jiu xin wan	熊胆救心丸	76
+xiong dan jiu xin dan	熊胆救心丹	69
+xiong gu lie	胸骨裂	69
+xiong xian qie chu shu	胸腺切除术	69
+xiong dan di yan ye	熊胆滴眼液	61
+xiong dan yin chen kou fu ye	熊胆茵陈口服液	61
+xiong dan zhi ling shuan	熊胆痔灵栓	61
+xiong xian fa yu bu quan	胸腺发育不全	61
+xiong xian tai chang rong pian	胸腺肽肠溶片	61
+xiong dan die da gao	熊胆跌打膏	48
+xiong dan wan jiao nang	熊胆丸胶囊	48
+xiong dan zhi chuang gao	熊胆痔疮膏	48
+xiong gu she gu ji	胸骨舌骨肌	48
+xiong ju shang qing pian	芎菊上清片	48
+xiong mo qiang nei ya	胸膜腔内压	48
+xiong qu yang dan suan pian	熊去氧胆酸片	48
+xiong xian dan bai kou fu rong ye	胸腺蛋白口服溶液	48
+xiong xian mi ding er ju ti	胸腺嘧啶二聚体	48

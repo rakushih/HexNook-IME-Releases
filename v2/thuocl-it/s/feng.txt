@@ -1,0 +1,6 @@
+feng zhuang xing	封装性	348
+feng zhuang lei	封装类	335
+feng zhuang qi	封装器	183
+feng zhuang ge shi	封装格式	130
+feng zhuang gong ju lei	封装工具类	126
+feng zhuang ji cheng duo tai	封装继承多态	101

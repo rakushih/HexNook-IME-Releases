@@ -1,0 +1,13 @@
+pei zhi huan jing bian liang	配置环境变量	430
+pei zhi huan jing	配置环境	306
+pei zhi an zhuang	配置安装	236
+pei zhi wen dang	配置文档	230
+pei zhi xiang jie	配置详解	220
+pei zhi guan li gong ju	配置管理工具	163
+pei zhi kong zhi	配置控制	163
+pei zhi zhuang tai	配置状态	150
+pei xun cai liao	培训材料	116
+pei zhi wen jian shu xing	配置文件属性	114
+pei xun ji lu	培训记录	78
+pei zhi shen he	配置审核	68
+pei zhi zhuang tai bao gao	配置状态报告	66

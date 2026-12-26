@@ -1,0 +1,12 @@
+lwl	楼外楼	283
+lw	连雾	157
+lwhz	腊味合蒸	156
+lwbzf	腊味煲仔饭	132
+lwzjr	六味斋酱肉	120
+lw	梨丸	112
+lwrpd	辣味肉皮冻	62
+lwytg	腊味芋头糕	62
+lwzdtj	罗望子多糖胶	56
+lwc	鹿宛茶	44
+lwgjj	辣味过江鸡	44
+lwzjc	辣味炸鸡翅	44

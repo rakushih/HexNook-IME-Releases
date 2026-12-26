@@ -1,0 +1,41 @@
+ye sheng dong wu yuan	野生动物园	329
+ye hua qi zhan	液化气站	240
+ye yi ke xiang	叶亦克乡	175
+ye jin chang	冶金厂	161
+ye er qiang	叶尔羌	155
+ye ya jian chang	液压件厂	147
+ye po	野坡	141
+ye yun gou	野云沟	134
+ye shan dao yuan	冶山道院	131
+ye cun	叶村	130
+ye wu	叶屋	128
+ye zhuang	叶庄	127
+ye tao	冶陶	120
+ye xing	叶兴	120
+ye jia wan	叶家湾	119
+ye yang	叶洋	119
+ye zhai	叶宅	119
+ye cuo	叶厝	117
+ye bu qiao	叶埠桥	115
+ye jia nong	叶家弄	115
+ye ke xian bai ba zha xiang	也克先拜巴扎乡	110
+ye mu le mu chang	也木勒牧场	110
+ye cheng zhen	叶城镇	105
+ye jia zhai	叶家宅	105
+ye yuan	冶源	105
+ye jiao xiang	野角乡	102
+ye niu gou xiang	野牛沟乡	102
+ye zhen	叶镇	102
+ye bai shou zhen	叶柏寿镇	98
+ye ma dian	叶麻店	98
+ye niu ping xiang	野牛坪乡	98
+ye tian	业田	98
+ye dong he xiang	野洞河乡	93
+ye mo gu tang fan	野蘑菇汤饭	93
+ye le cun	野乐村	87
+ye ge xiang	叶格乡	77
+ye hu guai xiang	野胡拐乡	77
+ye jia ping	叶家坪	77
+ye ma xiang	野马乡	77
+ye ya cun	野鸭村	77
+ye zu xiang	野租乡	77

@@ -1,0 +1,70 @@
+ta he shi	漯河市	313
+ta li mu pen di	塔里木盆地	262
+ta gao	塔高	245
+ta ji ke zu	塔吉克族	226
+ta zi shan gong yuan	塔子山公园	212
+ta ke la ma gan da sha mo	塔克拉玛干大沙漠	208
+ta shen ku er gan xian	塔什库尔干县	208
+ta ke la ma gan	塔克拉玛干	199
+ta li mu da xue	塔里木大学	193
+ta shen ku er gan	塔什库尔干	187
+ta ta er zu	塔塔尔族	182
+ta ta er	塔塔尔	178
+ta yuan	塔院	175
+ta gong	塔公	171
+ta wan jie	塔湾街	161
+ta shi	塔石	159
+ta la wa	塔拉瓦	153
+ta shan cun	塔山村	151
+ta wa ku le xiang	塔瓦库勒乡	142
+ta sha xiang	他砂乡	137
+ta zhi	塔指	137
+ta ti rang xiang	塔提让乡	132
+ta shan gong yuan	塔山公园	131
+ta shen ku er gan xiang	塔什库尔干乡	127
+ta dou cun	塔兜村	125
+ta pu	塔铺	122
+ta dou	塔兜	117
+ta ga er qi xiang	塔尕尔其乡	117
+ta yuan xiao qu nan men	塔院小区南门	117
+ta shang cun	塔上村	113
+ta ya yi xiang	塔崖驿乡	113
+ta ge la ke mu chang	塔格拉克牧场	110
+ta yuan cun	塔园村	110
+ta guan ju	塔管局	108
+ta bu sai xiang	塔布赛乡	105
+ta ni xiang	塔泥乡	105
+ta ying	塔营	105
+ta pu	塔埔	102
+ta wan zhen	塔湾镇	102
+ta wen ao bao zhen	塔温敖宝镇	102
+ta ying cun	塔营村	102
+ta dong cun	塔东村	98
+ta er cun xiang	塔儿村乡	98
+ta ka	踏卡	98
+ta qian cun	塔前村	98
+ta shan xi lu	塔山西路	98
+ta ying yuan	塔影苑	98
+ta zi ba	塔子坝	98
+ta shan xiang	塌山乡	93
+ta shi cun	塔石村	93
+ta xing	塔兴	93
+ta ying xin cun	塔影新村	93
+ta er gen zhen	塔尔根镇	87
+ta he xiang	塔河乡	87
+ta jiao cun	他窖村	87
+ta la gou	塔拉沟	87
+ta shan	獭山	87
+ta shen ku er gan zhen	塔什库尔干镇	87
+ta shen mi li ke xiang	塔什米里克乡	87
+ta ji xiang	塔吉乡	77
+ta peng xiang	塔棚乡	77
+ta ran gao le xiang	塔然高勒乡	77
+ta shan cun wei	塔山村委	77
+ta shan shi chang	塔山市场	77
+ta shi yao zu shui zu xiang	塔石瑶族水族乡	77
+ta shui qiao	塌水桥	77
+ta xia jie she qu	塔下街社区	77
+ta yuan gan xiu suo she qu	塔院干休所社区	77
+ta zhao cun	塔照村	77
+ta zi cheng zhen	塔子城镇	77

@@ -1,0 +1,11 @@
+deng dai zhuang tai	等待状态	400
+deng dai dui lie	等待队列	377
+deng liu jie mian	登陆界面	286
+deng lu yan zheng	登录验证	250
+deng liu yan zheng	登陆验证	203
+deng dai huan xing ji zhi	等待唤醒机制	180
+deng liu zhu ce	登陆注册	151
+deng jia zhuan huan	等价转换	131
+deng bai shi bian ma	邓白氏编码	127
+deng dai biao	等待表	99
+deng jia yun suan	等价运算	67

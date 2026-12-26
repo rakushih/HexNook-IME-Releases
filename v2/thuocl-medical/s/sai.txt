@@ -1,0 +1,14 @@
+sai xian yan	腮腺炎	373
+sai xian yan bing du	腮腺炎病毒	170
+sai xian yan jian du huo yi miao	腮腺炎减毒活疫苗	157
+sai xian yan yi miao	腮腺炎疫苗	142
+sai geng ding	赛庚啶	140
+sai luo zuo lin	塞洛唑啉	82
+sai long feng shi jiao nang	塞隆风湿胶囊	69
+sai qin lei li niao yao	噻嗪类利尿药	69
+sai long gu	塞隆骨	61
+sai qu si te pian	塞曲司特片	61
+sai xian e xing zhong liu	腮腺恶性肿瘤	61
+sai xian nang zhong	腮腺囊肿	61
+sai xue feng shi jiao nang	塞雪风湿胶囊	61
+sai wei an jiao nang	赛胃安胶囊	48

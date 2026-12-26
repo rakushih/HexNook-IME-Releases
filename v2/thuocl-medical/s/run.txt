@@ -1,0 +1,9 @@
+run fei zhi ke	润肺止咳	341
+run chang jiao nang	润肠胶囊	161
+run zao hua tan	润燥化痰	153
+run tong jiao nang	润通胶囊	152
+run fei zhi sou wan	润肺止嗽丸	99
+run chang wan	润肠丸	91
+run yi rong jiao nang	润伊容胶囊	61
+run fei gao	润肺膏	48
+run zao zhi yang jiao nang	润燥止痒胶囊	48

@@ -1,0 +1,107 @@
+yun ji	云集	465
+yun cheng shi	运城市	322
+yun fu shi	云浮市	302
+yun guan chu	运管处	300
+yun nan sheng kun ming shi	云南省昆明市	290
+yun nan lu	云南路	227
+yun tai hua yuan	云台花园	224
+yun ju si	云居寺	208
+yun meng shan	云蒙山	202
+yun he wen hua guang chang	运河文化广场	182
+yun cheng de qu	运城地区	172
+yun qi zhu jing	云栖竹径	168
+yun shan cun	云山村	164
+yun long shan	云龙山	163
+yun pu gong ye qu	云埔工业区	159
+yun feng cun	云峰村	155
+yun yi	云一	155
+yun dang	筼筜	154
+yun dang hu	筼筜湖	153
+yun gui xiang	云贵乡	152
+yun men shan	云门山	144
+yun shan die cui	云山叠翠	144
+yun pan cun	云盘村	142
+yun jing li	云景里	141
+yun qu yuan	云趣园	137
+yun long cun	云龙村	135
+yun guang xin cun	运光新村	133
+yun ling dong lu	云岭东路	133
+yun tai cun	云台村	133
+yun xi cun	云溪村	133
+yun xi gong ye yuan	云溪工业园	133
+yun feng si	云峰寺	130
+yun qiao jian cai cheng	运乔建材城	125
+yun shui yuan	云水苑	123
+yun wu cun	云雾村	123
+yun qu yuan yi qu	云趣园一区	122
+yun shan she qu	云山社区	122
+yun xiang si	云翔寺	122
+yun lao	云老	120
+yun an zhen	云安镇	119
+yun er	云二	119
+yun fu xian	云浮县	119
+yun ti she zu xiang	云梯畲族乡	119
+yun cun	运村	117
+yun ying lu	云影路	117
+yun gang bei qu	云岗北区	115
+yun mei	云美	115
+yun shan jie	云山街	115
+yun xi lu	云西路	115
+yun guang lu	运光路	113
+yun lian lu	云莲路	113
+yun liang hu guan li qu	运粮湖管理区	113
+yun jia ling	云驾岭	110
+yun tai shan cun	云台山村	110
+yun qu yuan san qu	云趣园三区	108
+yun shui cun	云水村	108
+yun yuan xue sheng gong yu	韵苑学生公寓	108
+yun ding cun	云顶村	105
+yun gu she qu	云谷社区	105
+yun ji sui dao	云集隧道	105
+yun qu yuan she qu	云趣园社区	105
+yun xian yi zu xiang	云仙彝族乡	105
+yun cheng xian	运城县	102
+yun ping xiang	云屏乡	102
+yun qiao jia yuan	运乔嘉园	102
+yun sheng mei zhi guo	运盛美之国	102
+yun yan cun	云岩村	102
+yun fo shan du jia cun	云佛山度假村	98
+yun gu gong ye qu	云谷工业区	98
+yun gu xiao qu	云谷小区	98
+yun huo cun	运伙村	98
+yun ji cun	云集村	98
+yun ju hu tong	云居胡同	98
+yun lin cun	云林村	98
+yun yang	运洋	98
+yun zai	云仔	98
+yun gan xiang	云干乡	93
+yun he fan dian	运河饭店	93
+yun hu xiang	云湖乡	93
+yun long shan sui dao	云龙山隧道	93
+yun lou jie	云露街	93
+yun lu cun	云路村	93
+yun lu shi chang	云路市场	93
+yun ma lin chang	云马林场	93
+yun xi lu she qu	云西路社区	93
+yun yong lin chang	云勇林场	93
+yun feng bin guan	云峰宾馆	87
+yun guang huan dao	云光环岛	87
+yun long shan dong men	云龙山东门	87
+yun qi cun	云栖村	87
+yun shan si	云山寺	87
+yun wu tu jia zu xiang	云雾土家族乡	87
+yun xi ban shi chu	云溪办事处	87
+yun zhuang	云庄	87
+yun zhuang cun	云庄村	87
+yun bo tun cun	运卜屯村	77
+yun chi jie dao	云池街道	77
+yun cu zhen	云簇镇	77
+yun er cun	云二村	77
+yun guang shang chang	云光商场	77
+yun ling cun	云灵村	77
+yun lu gong yuan	云路公园	77
+yun mei cun	芸美村	77
+yun nan da li shi xia guan zhen	云南大理市下关镇	77
+yun tan xiang	云昙乡	77
+yun xiu hua yuan she qu	云秀花园社区	77
+yun yang dao	云阳道	77

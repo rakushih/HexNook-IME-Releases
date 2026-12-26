@@ -1,0 +1,49 @@
+tang jing na	糖精钠	239
+tang bing	糖饼	206
+tang gui hua	糖桂花	206
+tang cu xiao pai	糖醋小排	172
+tang yang	汤羊	163
+tang cu bai cai	糖醋白菜	133
+tang you ba	糖油粑	130
+tang xin dan	糖心蛋	124
+tang na zi	唐纳滋	115
+tang shui li zhi guan tou	糖水荔枝罐头	114
+tang cu cui pi yu	糖醋脆皮鱼	110
+tang ou pian	糖藕片	110
+tang wan wang	汤丸王	108
+tang cu gu lu rou	糖醋咕噜肉	102
+tang cu wa kuai yu	糖醋瓦块鱼	89
+tang tui po su bao zi	糖腿破酥包子	88
+tang bi ji	糖荸荠	87
+tang chang dou fu ru	唐场豆腐乳	84
+tang cu yu juan	糖醋鱼卷	84
+tang shui huang tao guan tou	糖水黄桃罐头	83
+tang jian niu zai gu	堂煎牛仔骨	79
+tang cu ruan liu li yu bei mian	糖醋软熘鲤鱼焙面	76
+tang fo shou	糖佛手	76
+tang shui pu tao guan tou	糖水葡萄罐头	74
+tang ma yuan	糖麻圆	73
+tang gang zi kuang quan shui	汤岗子矿泉水	71
+tang shui xing guan tou	糖水杏罐头	68
+tang cu mian jin	糖醋面筋	66
+tang cu xiao luo bo	糖醋小萝卜	66
+tang jiao shu jiao	糖胶树胶	64
+tang cu ji yuan	糖醋鸡圆	62
+tang cu su pai gu	糖醋素排骨	62
+tang hua mei zhi ji	糖化酶制剂	62
+tang cu bao cai	糖醋包菜	59
+tang cu ruan liu huang he li yu	糖醋软熘黄河鲤鱼	59
+tang cu wo sun	糖醋莴笋	56
+tang cu zhu yao	糖醋猪腰	56
+tang hua tu rui	棠花吐蕊	56
+tang mian you bing	烫面油饼	56
+tang cu mi rou	糖醋蜜肉	51
+tang cu nen ou	糖醋嫩藕	51
+tang jiang yu	糖酱鱼	51
+tang liu li yu	糖熘鲤鱼	51
+tang shui yang li guan tou	糖水洋梨罐头	51
+tang ban cai xin	糖拌菜心	44
+tang cu hong shi jiao	糖醋红柿椒	44
+tang gan bing	糖柑饼	44
+tang jiang qi	糖江脐	44
+tang tuan gang ya gou	汤团缸鸭狗	44

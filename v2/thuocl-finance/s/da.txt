@@ -1,0 +1,24 @@
+da lian gang	大连港	1866
+da zhong xing qi ye	大中型企业	1451
+da dong hai	大东海	1005
+da hua	大化	769
+da biao zhe	达标者	613
+da jiang	大降	610
+da tong yin hang	大通银行	555
+da hua yin hang	大华银行	436
+da bei nong	大北农	406
+da you qi huo	大有期货	342
+da hua gu fen	大华股份	325
+da hua nong	大华农	320
+da er man	达尔曼	254
+da ye te gang	大冶特钢	246
+da sheng	达声	208
+da yin dan	打印单	191
+da zhong li cai gu wen	大众理财顾问	184
+da zhong hua ji tuan	大中华集团	170
+da chuang	达创	143
+da qin tie lu	大秦铁路	102
+da zhong jiao tong	大众交通	102
+da qing hua ke	大庆华科	79
+da tong man ha dun yin xing	大通曼哈顿银行	79
+da zhong tou zi	大众投资	79

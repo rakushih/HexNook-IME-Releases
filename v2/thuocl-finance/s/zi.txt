@@ -1,0 +1,11 @@
+zi chan fu zhai biao	资产负债表	1406
+zi chan fu zhai lv	资产负债率	1104
+zi zhu jin	资助金	863
+zi ben mi ji xing	资本密集型	824
+zi ben li de shui	资本利得税	434
+zi chan ping gu bao gao	资产评估报告	269
+zi yi	自仪	233
+zi ran ren gu	自然人股	229
+zi xun bao gao	咨询报告	131
+zi ben yu suan	资本预算	79
+zi liu e	自留额	79

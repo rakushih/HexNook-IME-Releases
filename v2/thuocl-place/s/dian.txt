@@ -1,0 +1,70 @@
+dian zi ke ji da xue	电子科技大学	317
+dian ye ju	电业局	283
+dian bai	电白	278
+dian li ju	电力局	270
+dian jian	电建	260
+dian ye	电业	252
+dian zi shang cheng	电子商城	246
+dian bai xian	电白县	245
+dian shi da xue	电视大学	229
+dian ji chang	电机厂	222
+dian lan chang	电缆厂	216
+dian xin da lou	电信大楼	208
+dian zi zheng jie	电子正街	206
+dian shi zhong xin	电视中心	203
+dian li yi yuan	电力医院	194
+dian zi er lu	电子二路	194
+dian li da	电力大	191
+dian bao ju	电报局	180
+dian ti chang	电梯厂	174
+dian li bin guan	电力宾馆	167
+dian wang	店王	167
+dian zhang	店张	167
+dian zi si lu	电子四路	164
+dian xia	店下	163
+dian bao da lou	电报大楼	161
+dian zi cun	店子村	160
+dian zi gong ye yuan	电子工业园	160
+dian li da xia	电力大厦	159
+dian jian er gong si	电建二公司	158
+dian li suo	电力所	156
+dian cai	电材	154
+dian chang dong lu	电厂东路	153
+dian xiao	电校	142
+dian chang xin cun	靛厂新村	141
+dian xin zhong xin	电信中心	138
+dian xian bing yi yuan	癫痫病医院	134
+dian qi cun	佃起村	131
+dian zi ke ji xue yuan	电子科技学院	130
+dian li ji xie chang	电力机械厂	128
+dian chang	靛厂	127
+dian zi yi qi chang	电子仪器厂	127
+dian liu jie dao	甸柳街道	126
+dian gong qi cai chang	电工器材厂	125
+dian zi er lu xi kou	电子二路西口	120
+dian jun qu zheng fu	点军区政府	119
+dian chang lu kou	电厂路口	113
+dian shi zhen	电市镇	110
+dian xin bin guan	电信宾馆	110
+dian zi cheng xiao qu	电子城小区	110
+dian jiang tai jie	点将台街	105
+dian da lu kou	电大路口	102
+dian ci xin cun	电瓷新村	98
+dian pao	电泡	98
+dian zhang jie dao	店张街道	98
+dian mu chang	电木厂	93
+dian qi zhong xin cun	佃起中心村	93
+dian shang cun wei hui	店上村委会	93
+dian xin shu niu zhong xin	电信枢纽中心	93
+dian xun zhan	电讯站	93
+dian an xiang	奠安乡	87
+dian bai yan chang	电白盐场	87
+dian ga xiang	电尕乡	87
+dian ji fen chang	电机分厂	87
+dian ping xiang	佃坪乡	87
+dian yuan lu	滇源路	87
+dian zi er lu xiao qu	电子二路小区	87
+dian zi xiao qu	电子小区	87
+dian bu xiang	典补乡	77
+dian gong xin cun	电工新村	77
+dian xin lu bei	电信路北	77

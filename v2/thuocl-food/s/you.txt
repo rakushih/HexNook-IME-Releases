@@ -1,0 +1,59 @@
+you zha chou dou fu	油炸臭豆腐	195
+you mian jin	油面筋	182
+you yu juan	鱿鱼卷	179
+you zha gao	油炸糕	179
+you su bing	油酥饼	171
+you zha gui	油炸鬼	168
+you huo hong	诱惑红	152
+you pao shui	悠泡水	136
+you ting ji yu	邮亭鲫鱼	132
+you zha qing tai	油炸青苔	129
+you mian kao lao lao	莜面栲栳栳	126
+you luan	油卵	122
+you cui	油脆	116
+you chao fen	油炒粉	112
+you jian mao dou fu	油煎毛豆腐	108
+you zha chou dou fu gan	油炸臭豆腐干	107
+you ran mian	油燃面	105
+you chu pian	油锄片	101
+you dou fu xian fen tang	油豆腐线粉汤	101
+you zha niu pi	油炸牛皮	101
+you zi feng mi	柚子蜂蜜	101
+you cong guo	油葱果	100
+you su mi hua tang	油酥米花糖	100
+you ji zong	油鸡纵	99
+you mo mo	油馍馍	98
+you guo kui	油锅盔	96
+you zha tang gao	油炸糖糕	91
+you ji zong	油鸡棕	88
+you zha hun tun	油炸馄饨	88
+you zha luo si gao	油炸螺丝糕	86
+you men chun sun	油闷春笋	81
+you dou pao	油豆泡	76
+you zha fei	油炸肺	75
+you jin ji	油浸鸡	73
+you po qing yu	油泼青鱼	71
+you xuan zi guo kui	油旋子锅魁	71
+you yu xiang	鱿鱼鲞	71
+you cha chao mian	油茶炒面	64
+you jian ji dan zhan feng mi	油煎鸡蛋蘸蜂蜜	64
+you dou fu xiang rou	油豆腐镶肉	62
+you hu jiao	油糊角	62
+you pao yu qing wan	油泡鱼青丸	62
+you tiao hui shan yu	油条烩鳝鱼	62
+you zhi chang	油脂肠	62
+you bao you yu juan	油爆鱿鱼卷	59
+you cuan pai gu nian gao	油汆排骨年糕	56
+you jin chang yu	油浸鲳鱼	51
+you lin ge zi	油淋鸽子	51
+you su xiao shui guo	油酥小水果	51
+you yu suan tou jiang	鱿鱼蒜头酱	51
+you zha lu zhi hua gan	油炸卤制花干	51
+you bao ya she	油爆鸭舌	44
+you bao yu qin	油爆鱼芹	44
+you huo hong lv se dian	诱惑红铝色淀	44
+you jian nan gua bing	油煎南瓜饼	44
+you lin sun ji	油淋笋鸡	44
+you mian lao lao	莜面栳栳	44
+you su dan juan	油酥蛋卷	44
+you su huo bei yu	油酥火焙鱼	44

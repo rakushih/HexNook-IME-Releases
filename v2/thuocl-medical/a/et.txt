@@ -1,0 +1,9 @@
+ethl	儿童护理	281
+etbdy	儿童鼻窦炎	109
+etbjx	儿童保健学	109
+etkqyx	儿童口腔医学	109
+etkwp	恩替卡韦片	103
+etnxth	儿童脑性瘫痪	82
+etqfw	儿童清肺丸	82
+etggp	儿童高钙片	61
+etgrqw	儿童感热清丸	61

@@ -1,0 +1,4 @@
+lshmj	立式珩磨机	72
+lstd	卤素头灯	71
+lsjtc	立式精镗床	61
+lstgs	李斯特公司	60

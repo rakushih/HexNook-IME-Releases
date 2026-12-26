@@ -1,0 +1,16 @@
+pgng	排骨年糕	167
+pgp	苹果脯	144
+pgdg	苹果蛋糕	113
+pght	培根火腿	107
+pggr	沛公狗肉	104
+pgpj	苹果啤酒	101
+pgrt	苹果软糖	100
+pgmb	培根面包	93
+pgd	苹果冻	85
+pgmtn	苹果马提尼	76
+pgscj	培根蔬菜卷	74
+pgdy	苹果炖鱼	73
+pglsj	培根芦笋卷	71
+pgnydz	培根奶油蛋汁	62
+pgyj	蒲公英节	62
+pgssgt	苹果沙司罐头	44

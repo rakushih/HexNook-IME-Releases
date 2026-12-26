@@ -1,0 +1,24 @@
+guo min xing xiu ke	过敏性休克	451
+guo min xing ji bing	过敏性疾病	413
+guo du dai	过渡带	382
+guo yang hua ben jia xian	过氧化苯甲酰	360
+guo min xing xiao chuan	过敏性哮喘	319
+guo min xing zi dian	过敏性紫癜	263
+guo min xing jie mo yan	过敏性结膜炎	237
+guo yang yi suan	过氧乙酸	218
+guo min xing pi zhen	过敏性皮疹	195
+guo min xing hai sou	过敏性咳嗽	188
+guo ji kou qiang zhong zhi xue hui	国际口腔种植学会	160
+guo jia qi	郭家麒	138
+guo min xing fei yan	过敏性肺炎	135
+guo yang hua wu mei	过氧化物酶	122
+guo min ke	过敏科	117
+guo min xing jie chang yan	过敏性结肠炎	117
+guo yang yi suan rong ye	过氧乙酸溶液	112
+guo min xing xue guan yan	过敏性血管炎	91
+guo tang zhu she ye	果糖注射液	91
+guo yang ben jia xian	过氧苯甲酰	82
+guo min xing fu xie	过敏性腹泻	69
+guo yang hua ben xian	过氧化苯酰	69
+guo ji yi yao mao yi	国际医药贸易	48
+guo peng suan na	过硼酸钠	48

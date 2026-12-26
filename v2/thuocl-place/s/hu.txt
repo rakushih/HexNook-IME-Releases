@@ -1,0 +1,249 @@
+hu he hao te shi	呼和浩特市	386
+hu nan da xue	湖南大学	343
+hu nan shi fan da xue	湖南师范大学	315
+hu lun bei er shi	呼伦贝尔市	309
+hu zhou shi	湖州市	295
+hu nan lu	湖南路	271
+hu lu dao shi	葫芦岛市	252
+hu bei lu	湖北路	240
+hu tai lu	沪太路	240
+hu bin lu	湖滨路	231
+hu shan	湖山	225
+hu shan	虎山	225
+hu nan lie shi gong yuan	湖南烈士公园	220
+hu guo si	护国寺	219
+hu lan	呼兰	216
+hu min lu	沪闵路	208
+hu qing ping gong lu	沪青平公路	203
+hu nan she wai jing ji xue yuan	湖南涉外经济学院	202
+hu jie	湖街	199
+hu yi	湖一	199
+hu bei sheng zao yang shi	湖北省枣阳市	196
+hu nan di yi shi fan	湖南第一师范	195
+hu quan	虎泉	195
+hu bei sheng huang mei xian	湖北省黄梅县	192
+hu nan sheng bao jing xian	湖南省保靖县	192
+hu ning tie lu	沪宁铁路	191
+hu dong lu	湖东路	187
+hu fang qiao	虎坊桥	187
+hu tou shan	虎头山	187
+hu bei sheng yi cheng shi	湖北省宜城市	186
+hu ju bei lu	虎踞北路	186
+hu hang gong lu	沪杭公路	178
+hu bin gong yuan	湖滨公园	177
+hu san	湖三	176
+hu fang lu	虎坊路	172
+hu lu he	葫芦河	172
+hu lun bei er meng	呼伦贝尔盟	171
+hu bin hua yuan	湖滨花园	169
+hu xue yan gu ju	胡雪岩故居	169
+hu bin nan lu	湖滨南路	166
+hu men gang guan wei hui	虎门港管委会	166
+hu zhou shi fan xue yuan	湖州师范学院	166
+hu bei sheng yun meng xian	湖北省云梦县	163
+hu die quan	蝴蝶泉	163
+hu qiao	护桥	163
+hu qing	胡清	163
+hu bin bei lu	湖滨北路	162
+hu jian xin	胡建新	161
+hu li shan pao tai	胡里山炮台	157
+hu pan hua yuan	湖畔花园	157
+hu qian	湖前	156
+hu bin she qu	湖滨社区	154
+hu zhu cun	互助村	154
+hu lin xian	虎林县	152
+hu nan cun	湖南村	152
+hu tang cun	湖塘村	152
+hu lu gao su gong lu	沪芦高速公路	150
+hu nan da xue bei xiao qu	湖南大学北校区	150
+hu xin lu kou	湖心路口	150
+hu guo si jie	护国寺街	149
+hu dong she qu	湖东社区	148
+hu shan cun	湖山村	148
+hu xi cun	湖西村	148
+hu xin	湖新	148
+hu zhu lu li jiao	互助路立交	148
+hu cun	胡村	147
+hu ling	湖岭	147
+hu an zhen	护安镇	145
+hu shan cun	虎山村	145
+hu qiu lu	虎丘路	144
+hu de	虎地	143
+hu ge zhuang	胡各庄	143
+hu xi	湖溪	143
+hu jia zhuang	胡家庄	142
+hu bian cun	湖边村	137
+hu guang zhong jie	湖光中街	137
+hu dian	胡店	135
+hu dong cun	湖东村	135
+hu jing hua yuan	湖景花园	135
+hu bin gong yu	湖滨公寓	134
+hu xiu li	胡秀丽	134
+hu yang lin chang	胡杨林场	134
+hu qiao lu	虎桥路	133
+hu wei	湖尾	133
+hu er	湖二	132
+hu lu fa	葫芦垡	132
+hu zhou lu	湖州路	132
+hu bei cun	湖北村	131
+hu lin jia xiang	胡林家乡	131
+hu ku cun	虎窟村	130
+hu de	湖地	128
+hu shu xin cun	湖墅新村	128
+hu zhou zhong xue	湖州中学	128
+hu lu su	葫芦素	127
+hu pan jia yuan	湖畔家园	127
+hu tou cun	湖头村	127
+hu yang	湖洋	127
+hu bin jie dao ban shi chu	湖滨街道办事处	126
+hu guang xiao qu	湖光小区	126
+hu si	湖四	126
+hu zhou	胡舟	126
+hu bin cun	湖滨村	125
+hu long	护龙	125
+hu shan	岵山	125
+hu bin lu kou	湖滨路口	123
+hu di xiang	胡底乡	123
+hu dong zhong yang chang	湖东种羊场	123
+hu bin xiao xue	湖滨小学	122
+hu lan xian	呼兰县	122
+hu li da dao	湖里大道	122
+hu teng wu	胡腾舞	120
+hu nei cun	湖内村	119
+hu ping	湖坪	119
+hu yuan	湖源	119
+hu zhou zhi ye ji shu xue yuan	湖州职业技术学院	119
+hu dong xin cun	沪东新村	117
+hu qiu	虎邱	117
+hu xing cun	虎形村	117
+hu liao	湖寮	115
+hu wang cun	胡王村	115
+hu zhong cun	湖中村	115
+hu dong lu kou	湖东路口	113
+hu shui dao	湖水道	113
+hu wei cun	湖尾村	113
+hu yuan	胡瑗	113
+hu bin xin cun	湖滨新村	110
+hu fu zhen	湖滏镇	110
+hu guo bin	胡国彬	110
+hu keng	湖坑	110
+hu qian he	湖前河	110
+hu zhou shi yuan	湖州师院	110
+hu cheng xiang	虎城乡	108
+hu die biao chang	蝴蝶表厂	108
+hu er le zhen	胡尔勒镇	108
+hu shan xiang	斛山乡	108
+hu zhou cheng	湖州城	108
+hu ji	湖际	105
+hu ji hua yuan	胡姬花园	105
+hu liu	湖刘	105
+hu nan zhang sha xian jiang bei zhen	湖南长沙县江背镇	105
+hu shang	壶觞	105
+hu shang cun	湖上村	105
+hu bi wen hua jie	湖笔文化节	102
+hu bian she qu	湖边社区	102
+hu gang cun	胡岗村	102
+hu gou cun	胡沟村	102
+hu guang bei jie dong kou	湖光北街东口	102
+hu ji tu mo	胡吉吐莫	102
+hu jia yuan zi	胡家院子	102
+hu re tu nao er su mu	呼热图淖尔苏木	102
+hu wei xiang	虎圩乡	102
+hu ying	胡营	102
+hu yu	胡峪	102
+hu zhou da ju yuan	湖州大剧院	102
+hu zong xiang	胡总乡	102
+hu bin yuan	湖滨苑	98
+hu chuan xiang	胡川乡	98
+hu ding	湖顶	98
+hu dong xiang	虎洞乡	98
+hu hui xiang	胡会乡	98
+hu jing lu zhong	湖景路中	98
+hu ling	湖陵	98
+hu lu wan	葫芦湾	98
+hu ma xin cun	呼玛新村	98
+hu shu jia yuan	湖墅嘉园	98
+hu ting	虎亭	98
+hu tun	湖屯	98
+hu wan li	胡湾里	98
+hu zhu lu kou	互助路口	98
+hu fang lu she qu	虎坊路社区	93
+hu jia chang	胡家场	93
+hu jia chi zhen	护驾迟镇	93
+hu jia zhuang	呼家庄	93
+hu keng	虎坑	93
+hu li tu meng gu zu xiang	胡力吐蒙古族乡	93
+hu ling cun	胡岭村	93
+hu ming	护名	93
+hu sha ba	湖沙坝	93
+hu ta	湖塔	93
+hu tian cai	胡天才	93
+hu tou qiao	虎头桥	93
+hu ya tan	虎牙滩	93
+hu yao	虎腰	93
+hu zhu dao	互助道	93
+hu an ding	胡安定	87
+hu bei zhuang	湖北庄	87
+hu cang hu tong	护仓胡同	87
+hu cuo cun	胡厝村	87
+hu dong xin cun	湖东新村	87
+hu dong zhong lu	湖东中路	87
+hu ge she qu	湖格社区	87
+hu guo si xi hang	护国寺西巷	87
+hu hu zhen	扈胡镇	87
+hu jian xiang	护建乡	87
+hu ku	虎窟	87
+hu long zhen	护龙镇	87
+hu lu tao xiang	葫芦套乡	87
+hu po shu	琥珀树	87
+hu qiao xi lu	虎桥西路	87
+hu san cun	湖三村	87
+hu shi yuan	湖师院	87
+hu song gong lu	沪淞公路	87
+hu tan gang	虎滩港	87
+hu wai lu	湖外路	87
+hu xin bin guan	湖心宾馆	87
+hu zai	湖仔	87
+hu zhu	虎竹	87
+hu zhuang cun cun wei hui	胡庄村村委会	87
+hu an	湖安	77
+hu bei da ye shi chen gui zhen	湖北大冶市陈贵镇	77
+hu bin er xiao	湖滨二小	77
+hu bin hua yuan	湖滨花苑	77
+hu bin lu jie dao	湖滨路街道	77
+hu bin nong ken ji tuan gong si	湖滨农垦集团公司	77
+hu bin shi chang	湖滨市场	77
+hu bin yi hao	湖滨一号	77
+hu cheng	湖塍	77
+hu er cun	湖二村	77
+hu feng	葫峰	77
+hu gang	胡港	77
+hu guang guan jie	湖广馆街	77
+hu guang hang	湖光巷	77
+hu guang zhong jie xi kou	湖光中街西口	77
+hu ji gou xiang	忽鸡沟乡	77
+hu ji tu xiang	忽鸡图乡	77
+hu jia miao xin cun	胡家庙新村	77
+hu jing dao	湖镜道	77
+hu keng shui ku	虎坑水库	77
+hu ling cun	湖岭村	77
+hu ma yi cun	呼玛一村	77
+hu nan ning xiang xian yu tan zhen	湖南宁乡县玉潭镇	77
+hu niu gou	虎牛沟	77
+hu pan	湖盘	77
+hu qing lu	湖青路	77
+hu qiu lu feng le li	虎丘路丰乐里	77
+hu tan jie dao	虎滩街道	77
+hu tang zhong xue	湖塘中学	77
+hu xin jie kou	湖心街口	77
+hu xing cun	沪星村	77
+hu yang jiao	湖洋角	77
+hu ying dao	湖影道	77
+hu yu xiang	胡峪乡	77
+hu zai shan	虎仔山	77
+hu zhong cun	壶中村	77
+hu zhou ba zhong	湖州八中	77
+hu zhou er zhong	湖州二中	77
+hu zhou xin cun	湖州新村	77
+hu zhou yi zhong	湖州一中	77
+hu zhu nan dao	互助南道	77

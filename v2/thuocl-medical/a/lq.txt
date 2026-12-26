@@ -1,0 +1,15 @@
+lqzd	氯气中毒	214
+lqz	林巧稚	213
+lqjgr	链球菌感染	201
+lqsd	冷却速度	152
+lqkfy	蓝芩口服液	145
+lqjdw	羚翘解毒丸	103
+lqsxp	理气舒心片	99
+lqy	李清云	99
+lqbdw	连翘败毒丸	87
+lqdbxz	冷球蛋白血症	76
+lqtqw	连翘提取物	69
+lqx	梁丘穴	61
+lqbdp	连翘败毒片	48
+lqjdp	羚翘解毒片	48
+lqjxfy	链球菌性肺炎	48

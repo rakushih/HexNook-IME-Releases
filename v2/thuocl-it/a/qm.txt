@@ -1,0 +1,11 @@
+qmwj	签名文件	256
+qmys	取模运算	253
+qmzs	签名证书	249
+qmsf	签名算法	226
+qmyz	签名验证	216
+qmbc	切面编程	164
+qmms	签名模式	86
+qmfg	曲面分割	79
+qmmx	曲面模型	78
+qmzx	曲面造型	69
+qmpj	曲面拼接	62

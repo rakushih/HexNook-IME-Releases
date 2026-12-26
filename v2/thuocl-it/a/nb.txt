@@ -1,0 +1,14 @@
+nbl	内部类	540
+nbhs	内部函数	330
+nbj	内边距	311
+nbcc	内部存储	304
+nbcw	内部错误	280
+nbdx	内部对象	275
+nbjcq	内部寄存器	192
+nbsp	内部碎片	166
+nbysb	内部样式表	166
+nblbds	逆波兰表达式	159
+nbys	内部样式	151
+nbwgxy	内部网关协议	150
+nbj	内部级	76
+nbwx	内部威胁	74

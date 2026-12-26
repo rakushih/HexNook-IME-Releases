@@ -1,0 +1,67 @@
+bing yuan xue	病原学	530
+bing du xing gan yan	病毒性肝炎	499
+bing lei chuan ran bing	丙类传染病	440
+bing du bing	病毒病	434
+bing mei sheng wu	病媒生物	386
+bing du xie dai zhe	病毒携带者	358
+bing du xing gan mao	病毒性感冒	349
+bing du xing fei yan	病毒性肺炎	285
+bing du xing xin ji yan	病毒性心肌炎	282
+bing yuan xie dai zhe	病原携带者	278
+bing du xing ji bing	病毒性疾病	277
+bing gan kang ti	丙肝抗体	277
+bing du kang ti	病毒抗体	262
+bing xing gan yan bing du	丙型肝炎病毒	251
+bing du ji yin zu	病毒基因组	237
+bing zhong qiu dan bai	丙种球蛋白	219
+bing li sheng li xue	病理生理学	210
+bing du xing nao mo yan	病毒性脑膜炎	207
+bing an suan an ji zhuan yi mei	丙氨酸氨基转移酶	204
+bing du xing jiao mo yan	病毒性角膜炎	197
+bing du xing chu xue re	病毒性出血热	191
+bing li xing gu zhe	病理性骨折	186
+bing du zuo	病毒唑	182
+bing yuan sheng wu xue	病原生物学	164
+bing xing bing du xing gan yan	丙型病毒性肝炎	161
+bing tang yan wo	冰糖燕窝	160
+bing du xue zheng	病毒血症	157
+bing yang pi lin pian	丙氧匹林片	144
+bing yang an fen pian	丙氧氨酚片	142
+bing du xing chang yan	病毒性肠炎	140
+bing du xing jie mo yan	病毒性结膜炎	135
+bing fa xing bai nei zhang	并发性白内障	131
+bing li dui zhao yan jiu	病例对照研究	131
+bing liu yang mi ding	丙硫氧嘧啶	131
+bing du xing wei chang yan	病毒性胃肠炎	122
+bing li jie pou xue	病理解剖学	120
+bing po fen zhu she ye	丙泊酚注射液	112
+bing li xing tai xue	病理形态学	106
+bing li xing tou qie	病理性偷窃	106
+bing li xing du bo	病理性赌博	103
+bing an suan zhuan an mei	丙氨酸转氨酶	91
+bing liu yang mi ding pian	丙硫氧嘧啶片	82
+bing cu suan rong ye	冰醋酸溶液	76
+bing suan lv bei ta suo ru gao	丙酸氯倍他索乳膏	76
+bing tong suan ji mei que fa zheng	丙酮酸激酶缺乏症	76
+bing wu suan na huan shi pian	丙戊酸钠缓释片	76
+bing an ka yin	丙胺卡因	69
+bing wu suan na pian	丙戊酸钠片	69
+bing du xing pi zhen	病毒性皮疹	61
+bing du xing yan yan	病毒性咽炎	61
+bing gu an	丙谷胺	61
+bing li jian yan ji shu	病理检验技术	61
+bing suan fu ti ka song	丙酸氟替卡松	61
+bing suan lv bei ta suo	丙酸氯倍他索	61
+bing wu xian an pian	丙戊酰胺片	61
+bing dian jiang di fa	冰点降低法	48
+bing du yi chuan xue	病毒遗传学	48
+bing huang fu le ruan gao	冰黄肤乐软膏	48
+bing li xue ji chu	病理学基础	48
+bing liu yi yan an	丙硫异烟胺	48
+bing peng han pian	冰硼含片	48
+bing suan bei lv mi song	丙酸倍氯米松	48
+bing suan gao wan su	丙酸睾丸素	48
+bing wu suan mei huan shi pian	丙戊酸镁缓释片	48
+bing wu suan na kou fu ye	丙戊酸钠口服液	48
+bing yang an fen fu fang pian	丙氧氨酚复方片	48
+bing zhi shang tong qi wu ji	冰栀伤痛气雾剂	48

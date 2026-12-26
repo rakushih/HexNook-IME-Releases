@@ -1,0 +1,23 @@
+fo shan shi	佛山市	429
+fo luo li da zhou	佛罗里达州	391
+fo jiao xie hui	佛教协会	311
+fo gang	佛冈	273
+fo meng te zhou	佛蒙特州	247
+fo ping	佛坪	228
+fo shan huo che zhan	佛山火车站	212
+fo shan zhong yi yuan	佛山中医院	188
+fo tu guan	佛图关	171
+fo xin qiao	佛心桥	148
+fo zi zhuang	佛子庄	146
+fo shan le yuan	佛山乐园	144
+fo lan	佛兰	137
+fo ling	佛岭	131
+fo shan ao yuan	佛山奥园	117
+fo zi zhuang xiang zheng fu	佛子庄乡政府	110
+fo ling cun	佛岭村	105
+fo lou zhen	佛楼镇	98
+fo ning men	佛宁门	93
+fo xing zhen	佛星镇	93
+fo guang xiang	佛光乡	77
+fo shan ke ji xue yuan bei men	佛山科技学院北门	77
+fo tang cun	佛堂村	77

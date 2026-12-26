@@ -1,0 +1,10 @@
+gen he shi	根河市	207
+gen shan men	艮山门	174
+gen yuan	艮园	143
+gen shan liu shui yuan	艮山流水苑	138
+gen song	根松	110
+gen shan fu ju	艮山福居	102
+gen de ying zi xiang	根德营子乡	77
+gen shan jie dao	艮山街道	77
+gen shan lu hang hai lu kou	艮山路杭海路口	77
+gen shan xi lu kou	艮山西路口	77

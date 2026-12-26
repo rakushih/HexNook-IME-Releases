@@ -1,0 +1,14 @@
+rxbdb	人血白蛋白	314
+rxxpx	溶血性贫血	302
+rxkdb	热休克蛋白	198
+rxqbdb	人血清白蛋白	157
+rxg	软下疳	153
+rxxhd	溶血性黄疸	152
+rxxwxl	乳腺纤维腺瘤	142
+rxagzs	乳腺癌根治术	133
+rxdgkz	乳腺导管扩张	91
+rxmb	蠕形螨病	61
+rxbny	茸血补脑液	48
+rxf	冉雪峰	48
+rxkzsy	乳腺康注射液	48
+rxwdby	人纤维蛋白原	48

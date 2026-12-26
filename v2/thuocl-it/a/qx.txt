@@ -1,0 +1,16 @@
+qxwt	权限问题	337
+qxbl	前序遍历	318
+qxxsf	权限修饰符	226
+qxfp	权限分配	212
+qxxt	权限系统	208
+qxgl	缺陷管理	177
+qxsj	权限设计	156
+qxkj	权限框架	150
+qxsf	前向算法	146
+qxl	权限类	127
+qxdx	权限对象	118
+qxdd	抢先调度	109
+qxdym	全限定域名	91
+qxfx	全选反选	87
+qxlys	全相联映射	86
+qx	前像	69

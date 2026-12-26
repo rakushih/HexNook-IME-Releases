@@ -1,0 +1,98 @@
+chao yang yi yuan	朝阳医院	309
+chao zhou shi	潮州市	304
+chao tian men	朝天门	301
+chao hu shi	巢湖市	296
+chao yang gong yuan	朝阳公园	279
+chao yang lu	朝阳路	277
+chao yang shi	朝阳市	261
+chao tian gong	朝天宫	258
+chao yang jie	朝阳街	241
+chao an xian	潮安县	222
+chao an	潮安	221
+chao yang she qu	朝阳社区	208
+chao yang gou	朝阳沟	202
+chao yang men wai	朝阳门外	199
+chao yang da jie	朝阳大街	190
+chao hu de qu	巢湖地区	189
+chao hui wu qu	朝晖五区	189
+chao wai da jie	朝外大街	189
+chao yang xin cheng	朝阳新城	183
+chao yang men nei	朝阳门内	181
+chao yang xiao xue	朝阳小学	179
+chao yang men nan	朝阳门南	169
+chao le	潮乐	165
+chao yang shi chang	朝阳市场	165
+chao yang shi shuang ta qu	朝阳市双塔区	162
+chao yang zhong xue	朝阳中学	158
+chao hui liu qu	朝晖六区	152
+chao yue dian nao	超越电脑	152
+chao yang lu kou	朝阳路口	151
+chao yang si	朝阳寺	149
+chao nei nan xiao jie	朝内南小街	148
+chao hui er qu	朝晖二区	146
+chao yang gong yuan xi men	朝阳公园西门	145
+chao yang xin cun	朝阳新村	144
+chao hui jiu qu	朝晖九区	141
+chao hui qi qu	朝晖七区	141
+chao hui yi qu	朝晖一区	141
+chao yang hang	朝阳巷	141
+chao yang ti yu guan	朝阳体育馆	141
+chao yang gong yuan dong men	朝阳公园东门	138
+chao xin jia yuan	朝新嘉园	137
+chao hui san qu	朝晖三区	134
+chao bai ling yuan	潮白陵园	132
+chao yang xian	潮阳县	132
+chao yang you er yuan	朝阳幼儿园	131
+chao yang nong chang	朝阳农场	127
+chao yang qu da liu shu	朝阳区大柳树	127
+chao dou hu tong	炒豆胡同	125
+chao nei xiao jie	朝内小街	122
+chao liang zi cun	超梁子村	120
+chao yang jie jie dao	朝阳街街道	120
+chao dai cun	钞岱村	119
+chao yang gang	朝阳港	119
+chao yang kai fa qu	朝阳开发区	117
+chao hui si qu	朝晖四区	115
+chao lai jia yuan	朝来家园	115
+chao shan cun	朝山村	115
+chao yang men bei	朝阳门北	115
+chao gang	潮港	110
+chao wai bei jie	朝外北街	110
+chao yin she qu	潮音社区	110
+chao yang lu gao jing	朝阳路高井	108
+chao yang si zhen	朝阳寺镇	108
+chao hui ba qu	朝晖八区	105
+chao ming yuan	潮鸣苑	105
+chao yang gong yuan qiao bei	朝阳公园桥北	105
+chao yang gong yuan qiao dong	朝阳公园桥东	105
+chao yang gong yuan qiao xi	朝阳公园桥西	105
+chao hui yuan	朝晖苑	102
+chao shou hu tong	抄手胡同	102
+chao yang chang	朝阳厂	102
+chao yang hu tong	朝阳胡同	102
+chao yang qu ban shi chu	朝阳区办事处	102
+chao yi dong zu xiang	朝仪侗族乡	102
+chao dun	潮墩	98
+chao jiang xiang	潮江乡	98
+chao keng cun	钞坑村	98
+chao yang fen she	朝阳分社	98
+chao yang gong yuan bei men	朝阳公园北门	98
+chao hui xian dai cheng	朝晖现代城	93
+chao lai nong yi yuan	朝来农艺园	93
+chao le cun	潮乐村	93
+chao qian lu	超前路	93
+chao yang ban bi dian	朝阳半壁店	93
+chao yang gong yuan qiao nan	朝阳公园桥南	93
+chao yang qu sha wo	朝阳区沙窝	93
+chao you chang	炒油厂	93
+chao bi cun	潮碧村	87
+chao keng	钞坑	87
+chao ming xiao qu	潮鸣小区	87
+chao yang yi yuan fen yuan	朝阳医院分院	87
+chao dong she qu	朝东社区	77
+chao hai jie dao	潮海街道	77
+chao li yao zu xiang	朝里瑶族乡	77
+chao qiao jie	潮桥街	77
+chao tian si	朝天寺	77
+chao yang qu li jia fen	朝阳区李家坟	77
+chao yi dian zi chang	超毅电子厂	77

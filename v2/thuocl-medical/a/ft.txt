@@ -1,0 +1,6 @@
+ftq	肺通气	201
+ftj	肺炭疽	189
+ftyxmy	非特异性免疫	137
+ftap	氟他胺片	61
+ftnp	风痛宁片	48
+ftzzsy	矾藤痔注射液	48

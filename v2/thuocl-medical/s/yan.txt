@@ -1,0 +1,229 @@
+yan shi zi	咽拭子	506
+yan yao	眼药	338
+yan wai shang	眼外伤	327
+yan hou tong	咽喉痛	323
+yan jie mo	眼结膜	314
+yan qiu po lie	眼球破裂	287
+yan suan ke lun te luo	盐酸克仑特罗	282
+yan suan wei ma huang jian	盐酸伪麻黄碱	256
+yan li xiao jiao nang	炎立消胶囊	217
+yan he tu jia zu zi zhi xian	沿河土家族自治县	214
+yan suan ma lin gua pian	盐酸吗啉胍片	206
+yan hu suo	延胡索	203
+yan suan xi bu qu ming	盐酸西布曲明	186
+yan suan jin gang wan an	盐酸金刚烷胺	179
+yan wu liao fa	厌恶疗法	179
+yan qiu dun cuo shang	眼球钝挫伤	178
+yan wu bing	烟雾病	173
+yan suan ma huang jian	盐酸麻黄碱	171
+yan suan er jia shuang gua	盐酸二甲双胍	169
+yan suan qu ma duo pian	盐酸曲马多片	169
+yan suan yi bing qin	盐酸异丙嗪	159
+yan suan lin ke mei su	盐酸林可霉素	157
+yan ya jian cha	眼压检查	157
+yan jian jing luan	眼睑痉挛	149
+yan hu ning	炎琥宁	147
+yan suan lv bing na lin	盐酸氯丙那林	145
+yan suan ben yi shuang gua	盐酸苯乙双胍	144
+yan di dong mai ying hua	眼底动脉硬化	137
+yan qiu chuan tong shang	眼球穿通伤	137
+yan suan shen shang xian su	盐酸肾上腺素	137
+yan jian bi he bu quan	眼睑闭合不全	133
+yan suan nai fu pan zhu she ye	盐酸奈福泮注射液	133
+yan suan xiao bo jian	盐酸小檗碱	131
+yan gu guan yan kou	咽鼓管咽口	129
+yan suan si huan su	盐酸四环素	124
+yan suan zuo yang fu sha xing pian	盐酸左氧氟沙星片	124
+yan suan zuo yang fu sha xing	盐酸左氧氟沙星	122
+yan suan duo ba an	盐酸多巴胺	120
+yan suan an xiu suo	盐酸氨溴索	114
+yan suan jin mei su yan gao	盐酸金霉素眼膏	112
+yan pi zhi ji su	盐皮质激素	109
+yan suan er qing ai tuo fei	盐酸二氢埃托啡	109
+yan suan ke le ding	盐酸可乐定	109
+yan suan lei ni ti ding jiao nang	盐酸雷尼替丁胶囊	109
+yan ban	烟斑	106
+yan mian zai fa xing pi yan	颜面再发性皮炎	106
+yan suan er jia shuang gua pian	盐酸二甲双胍片	106
+yan suan qu mei ta qin	盐酸曲美他嗪	106
+yan qu mei	烟曲霉	103
+yan zhen	眼震	103
+yan cao hua ye bing du	烟草花叶病毒	99
+yan suan bei na pu li pian	盐酸贝那普利片	99
+yan jian cheng xing shu	眼睑成形术	95
+yan suan bi ge lie tong	盐酸吡格列酮	95
+yan suan ke lin mei su	盐酸克林霉素	95
+yan suan ke lun te luo pian	盐酸克仑特罗片	95
+yan suan mei li qu xin	盐酸美利曲辛	95
+yan suan xiao bo jian pian	盐酸小檗碱片	95
+yan zheng hou se su chen zhe	炎症后色素沉着	95
+yan hu	延胡	91
+yan suan a ding huang	盐酸吖啶黄	91
+yan suan duo ba an zhu she ye	盐酸多巴胺注射液	91
+yan suan xi bu qu ming jiao nang	盐酸西布曲明胶囊	91
+yan di	严迪	87
+yan suan ben hai la ming	盐酸苯海拉明	87
+yan suan ben huan ren zhi pian	盐酸苯环壬酯片	87
+yan suan ma huang jian di bi ye	盐酸麻黄碱滴鼻液	87
+yan suan pai jia zhi	盐酸哌甲酯	87
+yan suan pu lu ka yin	盐酸普鲁卡因	87
+yan suan qu mei ta qin pian	盐酸曲美他嗪片	87
+yan chong bing	眼虫病	82
+yan hu ning zhu she ye	炎琥宁注射液	82
+yan suan an xiu suo pian	盐酸氨溴索片	82
+yan suan duo xi huan su	盐酸多西环素	82
+yan suan fen fu la ming	盐酸芬氟拉明	82
+yan suan fu pai sai dun	盐酸氟哌噻吨	82
+yan suan jin mei su	盐酸金霉素	82
+yan suan ma fei pian	盐酸吗啡片	82
+yan suan nai fu pan pian	盐酸奈福泮片	82
+yan suan qu ma duo zhu she ye	盐酸曲马多注射液	82
+yan suan xiu ji xin	盐酸溴己新	82
+yan suan zuo xuan mi zuo	盐酸左旋咪唑	82
+yan dai zheng xing shu	眼袋整形术	76
+yan dian tu	眼电图	76
+yan hou bi nong zhong	咽后壁脓肿	76
+yan huang lian	岩黄连	76
+yan suan an dian tong	盐酸胺碘酮	76
+yan suan an fei ta tong	盐酸安非他酮	76
+yan suan an xiu suo zhu she ye	盐酸氨溴索注射液	76
+yan suan duo nai pai qi	盐酸多奈哌齐	76
+yan suan duo nai pai qi pian	盐酸多奈哌齐片	76
+yan suan fu gui li qin jiao nang	盐酸氟桂利嗪胶囊	76
+yan suan fu xi ting	盐酸氟西汀	76
+yan suan huang lian su pian	盐酸黄连素片	76
+yan suan ke lin mei su jiao nang	盐酸克林霉素胶囊	76
+yan suan na luo tong	盐酸纳洛酮	76
+yan suan na qu tong	盐酸纳曲酮	76
+yan suan pa luo xi ting pian	盐酸帕罗西汀片	76
+yan suan qu yang shen shang xian su	盐酸去氧肾上腺素	76
+yan suan yi bing qin zhu she ye	盐酸异丙嗪注射液	76
+yan dan yi xin jiao nang	延丹益心胶囊	69
+yan qiu chuan kong shang	眼球穿孔伤	69
+yan sheng hu bao ye	延生护宝液	69
+yan suan ben hai suo pian	盐酸苯海索片	69
+yan suan du luo xi ting	盐酸度洛西汀	69
+yan suan luo bei lin zhu she ye	盐酸洛贝林注射液	69
+yan suan mei jin gang	盐酸美金刚	69
+yan suan pai ti ding	盐酸哌替啶	69
+yan suan pu nai luo er pian	盐酸普萘洛尔片	69
+yan suan ti luo fei ban	盐酸替罗非班	69
+yan suan yi an ding chun	盐酸乙胺丁醇	69
+yan bu yi gan zheng	咽部异感症	61
+yan jing xue	眼镜学	61
+yan ning jiao nang	炎宁胶囊	61
+yan suan an ji pu tao tang	盐酸氨基葡萄糖	61
+yan suan ben hai suo	盐酸苯海索	61
+yan suan chuan xiong qin	盐酸川芎嗪	61
+yan suan da ke luo ning jiao jiang	盐酸达克罗宁胶浆	61
+yan suan de fen ni duo pian	盐酸地芬尼多片	61
+yan suan ding bing nuo fei	盐酸丁丙诺啡	61
+yan suan duo sai ping	盐酸多塞平	61
+yan suan duo sai ping pian	盐酸多塞平片	61
+yan suan fa de na fei	盐酸伐地那非	61
+yan suan jia yang lv pu an	盐酸甲氧氯普胺	61
+yan suan ke lun te luo shuan	盐酸克仑特罗栓	61
+yan suan lai an suan	盐酸赖氨酸	61
+yan suan li tuo jun pian	盐酸利托君片	61
+yan suan luo mei sha xing jiao nang	盐酸洛美沙星胶囊	61
+yan suan luo mei sha xing pian	盐酸洛美沙星片	61
+yan suan lv an tong zhu she ye	盐酸氯胺酮注射液	61
+yan suan lv bing qin	盐酸氯丙嗪	61
+yan suan ma fei zhu she ye	盐酸吗啡注射液	61
+yan suan mei ta huan su pian	盐酸美他环素片	61
+yan suan mi nuo huan su jiao nang	盐酸米诺环素胶囊	61
+yan suan tou bao jia wo	盐酸头孢甲肟	61
+yan suan xi ti li qin	盐酸西替利嗪	61
+yan suan xiu ji xin pian	盐酸溴己新片	61
+yan suan xiu ji xin zhu she ye	盐酸溴己新注射液	61
+yan suan yi tuo bi li	盐酸伊托必利	61
+yan suan zuo xuan mi zuo pian	盐酸左旋咪唑片	61
+yan sui bei wai ce zong he zheng	延髓背外侧综合征	61
+yan yong he	严用和	61
+yan bai cai su	岩白菜素	48
+yan bing xue	眼病学	48
+yan bu dai zhuang pao zhen	眼部带状疱疹	48
+yan hu suo yi su	延胡索乙素	48
+yan jian ning pian	炎见宁片	48
+yan jian wai fan jiao zheng shu	眼睑外翻矫正术	48
+yan jian zheng xing shu	眼睑整形术	48
+yan ke ning	炎可宁	48
+yan ke xue ji chu	眼科学基础	48
+yan li xiao	炎立消	48
+yan li xiao pian	炎立消片	48
+yan lu ru kang jiao nang	岩鹿乳康胶囊	48
+yan que xue zong he zheng	眼缺血综合征	48
+yan shao shang	眼烧伤	48
+yan suan a bi duo er	盐酸阿比朵尔	48
+yan suan a bi duo er jiao nang	盐酸阿比朵尔胶囊	48
+yan suan a mei su	盐酸阿霉素	48
+yan suan a mi ti lin	盐酸阿米替林	48
+yan suan a mo de kui pian	盐酸阿莫地喹片	48
+yan suan a mo luo fen cha ji	盐酸阿莫罗芬搽剂	48
+yan suan an dian tong jiao nang	盐酸胺碘酮胶囊	48
+yan suan an dian tong zhu she ye	盐酸胺碘酮注射液	48
+yan suan an ji pu tao tang pian	盐酸氨基葡萄糖片	48
+yan suan an xiu suo tang jiang	盐酸氨溴索糖浆	48
+yan suan ba ma ting	盐酸巴马汀	48
+yan suan bei na pu li	盐酸贝那普利	48
+yan suan bei ni de ping	盐酸贝尼地平	48
+yan suan ben hai la ming pian	盐酸苯海拉明片	48
+yan suan bi ge lie tong pian	盐酸吡格列酮片	48
+yan suan bi liu chun zhu she ye	盐酸吡硫醇注射液	48
+yan suan biao rou bi xing	盐酸表柔比星	48
+yan suan bu gui qin	盐酸布桂嗪	48
+yan suan ding lo de er	盐酸丁咯地尔	48
+yan suan duo sai ping ru gao	盐酸多塞平乳膏	48
+yan suan er qing ai tuo fei pian	盐酸二氢埃托啡片	48
+yan suan er yang bing qin	盐酸二氧丙嗪	48
+yan suan fa shu de er	盐酸法舒地尔	48
+yan suan huan bing sha xing	盐酸环丙沙星	48
+yan suan huan bing sha xing jiao nang	盐酸环丙沙星胶囊	48
+yan suan huan bing sha xing pian	盐酸环丙沙星片	48
+yan suan huan shi pian	烟酸缓释片	48
+yan suan jin gang wan an pian	盐酸金刚烷胺片	48
+yan suan jin mei su ruan gao	盐酸金霉素软膏	48
+yan suan lei ni ti ding	盐酸雷尼替丁	48
+yan suan lei ni ti ding pian	盐酸雷尼替丁片	48
+yan suan luo mei sha xing	盐酸洛美沙星	48
+yan suan lv an tong	盐酸氯胺酮	48
+yan suan mei ta huan su	盐酸美他环素	48
+yan suan na luo tong she xia pian	盐酸纳洛酮舌下片	48
+yan suan nai jia zuo lin	盐酸萘甲唑啉	48
+yan suan nai jia zuo lin	盐酸萘甲唑林	48
+yan suan nai ti fen rong ye	盐酸萘替芬溶液	48
+yan suan nai ti fen ru gao	盐酸萘替芬乳膏	48
+yan suan pai ti ding pian	盐酸哌替啶片	48
+yan suan pu luo pa tong pian	盐酸普罗帕酮片	48
+yan suan qing teng jian	盐酸青藤碱	48
+yan suan qu jia wan gu mei su	盐酸去甲万古霉素	48
+yan suan qu ma duo huan shi pian	盐酸曲马多缓释片	48
+yan suan rou hong mei su	盐酸柔红霉素	48
+yan suan sai geng ding	盐酸赛庚啶	48
+yan suan sai lv pi ding	盐酸噻氯匹定	48
+yan suan sha ge lei zhi	盐酸沙格雷酯	48
+yan suan sha ge lei zhi pian	盐酸沙格雷酯片	48
+yan suan shan lang dang jian	盐酸山莨菪碱	48
+yan suan si huan su jiao nang	盐酸四环素胶囊	48
+yan suan si mi zuo	盐酸四咪唑	48
+yan suan te bi nai fen ru gao	盐酸特比萘芬乳膏	48
+yan suan te la zuo qin	盐酸特拉唑嗪	48
+yan suan te la zuo qin pian	盐酸特拉唑嗪片	48
+yan suan tou bao ta mei	盐酸头孢他美	48
+yan suan tou bao ta mei zhi	盐酸头孢他美酯	48
+yan suan tuo pai tong	盐酸托哌酮	48
+yan suan tuo pu ti kang	盐酸拓扑替康	48
+yan suan tuo wan si qiong	盐酸托烷司琼	48
+yan suan wan gu mei su	盐酸万古霉素	48
+yan suan wei la pa mi pian	盐酸维拉帕米片	48
+yan suan xi bu qu ming pian	盐酸西布曲明片	48
+yan suan xi ti li qin di ji	盐酸西替利嗪滴剂	48
+yan suan xi ti li qin pian	盐酸西替利嗪片	48
+yan suan yi bing qin pian	盐酸异丙嗪片	48
+yan suan yi li ti kang	盐酸伊立替康	48
+yan suan ying su jian	盐酸罂粟碱	48
+yan suan ying su jian zhu she ye	盐酸罂粟碱注射液	48
+yan suan zu an suan	盐酸组氨酸	48
+yan suan zuo xi ti li qin pian	盐酸左西替利嗪片	48
+yan yan qing pian	咽炎清片	48
+yan zhen chan	眼震颤	48

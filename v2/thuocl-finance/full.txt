@@ -1,0 +1,1439 @@
+# hexnook-scale: system
+a bi yin xing	阿比银行	79
+ai di xi	艾迪西	371
+ai jian	爱建	461
+ai lve te bo lang li lun	艾略特波浪理论	102
+an cai	安彩	318
+an da xin	安达信	340
+an gang	鞍钢	1203
+an kai ke che	安凯客车	153
+an lian	安联	768
+an na da	安纳达	289
+an ri	按日	1356
+an tai ji tuan	安泰集团	349
+an tai ke ji	安泰科技	102
+ao fei dong man	奥飞动漫	184
+ao ke gu fen	奥克股份	203
+ao pu guang dian	奥普光电	229
+ba ke lai yin xing	巴克莱银行	516
+ba yi gang tie	八一钢铁	184
+bai hua cun	百花村	586
+bai ye	白页	233
+bai yun ji chang	白云机场	1866
+bai yun shan	白云山	1798
+ban nian qi	半年期	340
+ban shui ting	办税厅	775
+bao cha	报查	184
+bao cheng	宝诚	375
+bao gang	包钢	1042
+bao gang	宝钢	1719
+bao gao qi	报告期	250
+bao guang	宝光	440
+bao hu jia	保护价	1007
+bao jian zhi	保荐制	184
+bao jie	宝洁	1241
+bao lai te	宝莱特	335
+bao li da zi chan	保利达资产	102
+bao li de chan	保利地产	79
+bao li hua	宝丽华	335
+bao li shang	保理商	250
+bao rui tong dian dang xing	宝瑞通典当行	375
+bao shui	保税	1866
+bao tou lv ye	包头铝业	177
+bao wang	保网	434
+bao xi niao	报喜鸟	328
+bao xiao	包销	1035
+bao ying	宝盈	491
+bao zeng zhang	保增长	436
+bao zi	宝姿	412
+bei bo gu fen	北玻股份	238
+bei chen shi ye	北辰实业	238
+bei da huang	北大荒	1002
+bei hai ji tuan	北海集团	102
+bei hai yin xing	北海银行	79
+bei jing fen xing	北京分行	177
+bei jing guo tou	北京国投	214
+bei jing hua lian	北京华联	102
+bei jing tian qiao	北京天桥	170
+bei lv	北旅	208
+bei man te gang	北满特钢	102
+bei xin lu qiao	北新路桥	491
+bei yin mei	贝因美	383
+bei yong fei	备用费	272
+ben piao	本票	843
+ben shi	本实	79
+bi sheng yuan	碧生源	315
+bi suo	比索	1539
+bi ya di gu fen	比亚迪股份	79
+bi zhi	币值	1288
+biao sheng	飚升	501
+biao shou	表首	79
+bing xiong	冰熊	325
+bo duan xing	波段性	470
+bo fu	拨付	1866
+bo fu	波幅	959
+bo hua	渤化	279
+bo ruan	博软	118
+bo xin	博信	333
+bo xun	博讯	358
+bu cheng wen fa	不成文法	79
+bu gao	布告	1021
+bu jia	补价	423
+bu zhu jin	补助金	1866
+cai fu shi bao	财富时报	131
+cai jing lun tan	财经论坛	118
+cai jing shi bao	财经时报	265
+cai jing wang	财经网	702
+cai jing zhou kan	财经周刊	229
+cai piao wang	彩票网	242
+cai wu zhuang kuang biao	财务状况表	79
+cai xin tong	财信通	79
+cai zhang	财长	1866
+cai zhi	财智	864
+can yu jia zhi	残余价值	418
+cang zhou da hua	沧州大化	229
+cha huo	查获	1866
+chan cheng pin	产成品	905
+chan quan dao kan	产权导刊	102
+chang cheng ka	长城卡	238
+chang fu	偿付	1634
+chang ling	长岭	1026
+chang sheng ji jin	长盛基金	170
+chang sheng wang	常胜网	143
+chang yang	长阳	1348
+chang yuan	昌源	410
+chang yun	长运	910
+chang zhai	偿债	1789
+chao biao zhe	超标者	530
+chao die gu	超跌股	418
+chao hong ji	潮宏基	445
+chao ji da le tou	超级大乐透	177
+chao sheng dian zi	超声电子	208
+cheng dou lu qiao	成都路桥	469
+cheng gong ying xiao	成功营销	203
+cheng xiao e	承销额	224
+cheng xiao tuan	承销团	569
+cheng xin wang	诚信网	325
+cheng zhang xian feng	成长先锋	79
+chi ben dan	持本单	79
+chi ka	持卡	1866
+chong gu	重估	912
+chong xiao	冲销	750
+chu bei tou cun	储备头寸	265
+chu chao	出超	724
+chu kou shang	出口商	1498
+chu kou ye	出口业	647
+chu qian	出千	401
+chuan da zhi sheng	川大智胜	469
+chuan hua gu fen you xian gong si	川化股份有限公司	102
+chuan jin lu	川金路	79
+chuang tou gong si	创投公司	756
+chuang xing yin hang	创兴银行	177
+chuang ye ji hua shu	创业计划书	250
+chuang ye wang	创业网	433
+chuang zhi	创智	870
+chun lan	春兰	757
+ci ka	磁卡	983
+cun dai kuan	存贷款	1515
+cun fang chu	存放处	405
+cun kuan bao xian zhi du	存款保险制度	118
+da bei nong	大北农	406
+da biao zhe	达标者	613
+da chuang	达创	143
+da dong hai	大东海	1005
+da er man	达尔曼	254
+da hua	大化	769
+da hua gu fen	大华股份	325
+da hua nong	大华农	320
+da hua yin hang	大华银行	436
+da jiang	大降	610
+da lian gang	大连港	1866
+da qin tie lu	大秦铁路	102
+da qing hua ke	大庆华科	79
+da sheng	达声	208
+da tong man ha dun yin xing	大通曼哈顿银行	79
+da tong yin hang	大通银行	555
+da ye te gang	大冶特钢	246
+da yin dan	打印单	191
+da you qi huo	大有期货	342
+da zhong hua ji tuan	大中华集团	170
+da zhong jiao tong	大众交通	102
+da zhong li cai gu wen	大众理财顾问	184
+da zhong tou zi	大众投资	79
+da zhong xing qi ye	大中型企业	1451
+dai er dian nao	戴尔电脑	79
+dai li zhi	代理制	825
+dai ping	待评	170
+dai xiao	代销	1412
+dan bao fei	担保费	895
+dan bao jin	担保金	698
+dan bi	单币	325
+dan bi ka	单币卡	208
+dang dai jin rong jia	当代金融家	153
+dang dai jing li ren	当代经理人	153
+de guo an lian	德国安联	102
+de lei si dun yin xing	德累斯顿银行	118
+de mian	德棉	298
+di dian	低点	1636
+di yi cai jing ri bao	第一财经日报	1866
+dian li gu	电力股	301
+dian xun	电讯	1701
+die shi	跌势	1382
+ding li	鼎立	1139
+ding shui	定税	559
+dong bei cai jing da xue	东北财经大学	79
+dong e e jiao	东阿阿胶	764
+dong fang bao ben	东方保本	102
+dong fang bao ye ji tuan	东方报业集团	79
+dong fang guo xin	东方国信	356
+dong fang hui li yin xing	东方汇理银行	79
+dong fang jin yu	东方金钰	143
+dong fang long	东方龙	362
+dong fang ming zhu	东方明珠	143
+dong fang tong xin	东方通信	102
+dong fang yin xing	东方银行	102
+dong feng ji tuan	东风集团	238
+dong fu long	东富龙	295
+dong guang ji tuan	东光集团	177
+dong guo	东锅	208
+dong hua ruan jian	东华软件	340
+dong kong	东控	153
+dong ruan ji tuan	东软集团	604
+dong tan	东碳	79
+du bi	毒笔	79
+du cai	赌彩	233
+du liang	度量	1220
+du ma	赌马	527
+du yue han	杜约翰	118
+duan cang	短仓	143
+duan rong quan	短融券	269
+duo jia	多佳	143
+duo lun gu fen	多伦股份	459
+e er duo si	鄂尔多斯	1866
+e rong	鄂绒	170
+er fang	二纺	153
+er fang ji	二纺机	238
+fa kuan lv	罚款率	79
+fa la dian zi	法拉电子	79
+fa piao guan li ban fa	发票管理办法	480
+fa piao ling gou ben	发票领购本	79
+fa piao ling gou bu	发票领购簿	170
+fa ren gu	法人股	626
+fa ren yin xing	法人银行	214
+fa xing e	发行额	700
+fa xing qi	发行期	635
+fan hai jiu dian	泛海酒店	102
+fan liang fan	翻两番	1010
+fan xi qian fa	反洗钱法	369
+fang da ji tuan	方大集团	413
+fang da te gang	方大特钢	430
+fang de chan ping gu	房地产评估	295
+fang gai fang	房改房	191
+fang kuan	房款	1866
+fang yuan	方源	392
+fei gong jing ji	非公经济	1789
+fei ma guo ji	飞马国际	79
+fen li chu	分理处	1101
+feng hua	丰华	723
+feng huang gu	凤凰股	79
+feng huo	烽火	1630
+feng huo tong xin	烽火通信	191
+feng pan	封盘	569
+feng xian ti shi han	风险提示函	131
+feng xian tou zi shang	风险投资商	79
+fu cai zhong xin	福彩中心	292
+fu dan	附单	472
+fu dong hui lv zhi	浮动汇率制	454
+fu hao jiu dian	富豪酒店	184
+fu jia fei	附加费	1866
+fu jian gong shang shi bao	福建工商时报	79
+fu kong	腹空	79
+fu quan	复权	643
+fu shi yin hang	富士银行	219
+fu shun te gang	抚顺特钢	79
+fu te sai	福特赛	79
+fu xi ri	付息日	269
+gai piao	改票	298
+gang beng er	钢镚儿	307
+gang yan gao na	钢研高纳	242
+gao te li	高特利	79
+gao xi lan cun	高息揽存	476
+gao xin xing	高新兴	352
+gao yin de chan	高银地产	131
+ge zhou ba	葛州坝	233
+gong ji jin lv	公积金率	79
+gong ji qu	供给区	203
+gong xin	工新	79
+gong yin bao ben	工银保本	79
+gong yin tian li	工银添利	203
+gong yin ya zhou	工银亚洲	229
+gong ying hua	公营化	102
+gong yong shi ye	公用事业	1866
+gong zhai	公债	1225
+gong zuo fang an	工作方案	679
+gou hui	购回	1057
+gou jin	购进	1866
+gou mai qu	购买区	162
+gou piao yuan	购票员	177
+gou zhu	构筑	1866
+gu bi	古币	673
+gu cheng wang	股城网	102
+gu ding hui lv zhi	固定汇率制	323
+gu ding zi ben	固定资本	518
+gu dong da hui jue yi	股东大会决议	79
+gu e	固额	79
+gu fen	股分	396
+gu fen you xian gong si	股份有限公司	1108
+gu ge	股歌	153
+gu quan fen zhi gai ge fang an	股权分置改革方案	79
+gu quan zhuan rang xie yi	股权转让协议	521
+gu shi dong tai fen xi	股市动态分析	254
+gu wan	古玩	1845
+gu xi	股息	1302
+gu yue long shan	古越龙山	512
+gua jia	挂价	365
+gua zhang	挂帐	265
+guan cheng da tong	冠城大通	238
+guan li xue jia	管理学家	593
+guan li you xian gong si	管理有限公司	143
+guan yin bi	观音币	79
+guang bai gu fen	广百股份	131
+guang da bao de xin	光大保德信	143
+guang dian yun tong	广电运通	229
+guang dong bai ling xin	广东百灵信	118
+guang dong guang xin	广东广信	79
+guang dong ke de	广东科德	79
+guang dong xing hu	广东星湖	143
+guang fa hua fu	广发华福	79
+guang ming ru ye	光明乳业	513
+guang sha	广厦	1312
+guang shen tie lu	广深铁路	964
+guang yu ji tuan	广宇集团	286
+guang zhou fen xing	广州分行	233
+guang zhou guo guang	广州国光	153
+guang zhou lang qi	广州浪奇	347
+guang zhou leng ji	广州冷机	143
+guang zhou wan long	广州万隆	102
+guang zhou zhu jiang	广州珠江	118
+gui bao ke ji	硅宝科技	143
+gui bin ting	贵宾厅	947
+gui dong dian li	桂东电力	208
+gui hua wei	规划委	1170
+gui lin lv you	桂林旅游	79
+gui sheng	贵绳	219
+gui yan bo ye	贵研铂业	304
+gui zhou bai ling	贵州百灵	203
+guo ci	国瓷	558
+guo dian	国电	1490
+guo dian nan rui	国电南瑞	250
+guo fu qiang zhai	国富强债	79
+guo hai fu lan ke lin	国海富兰克林	362
+guo hua	国华	1044
+guo ji da xia	国际大厦	1163
+guo ji jin rong bao	国际金融报	647
+guo ji jin rong shi chang	国际金融市场	143
+guo ji rong zi	国际融资	143
+guo ji shang bao	国际商报	323
+guo ji yin hang	国际银行	732
+guo jia tong ji ju	国家统计局	423
+guo jia wai hui guan li ju	国家外汇管理局	1531
+guo lian an	国联安	455
+guo lian an shuang xi	国联安双禧	102
+guo lian xin tuo	国联信托	131
+guo mei dian qi	国美电器	553
+guo min yin hang	国民银行	682
+guo tai jin long	国泰金龙	214
+guo tai jin ma	国泰金马	131
+guo tai jin niu	国泰金牛	208
+guo tai jin peng	国泰金鹏	79
+guo tai jin ying	国泰金鹰	214
+guo tai na zhi	国泰纳指	184
+guo tai shang zheng	国泰上证	208
+guo tai shuang li	国泰双利	102
+guo tong	国通	621
+guo tou	国投	1131
+guo yan wang	国研网	153
+guo yao	国药	1437
+guo you gu	国有股	487
+guo you hua	国有化	1866
+guo zi ju	国资局	632
+ha ci	哈慈	184
+ha dong li	哈动力	102
+ha er si	哈尔斯	362
+ha fei hang kong	哈飞航空	131
+ha gao ke	哈高科	203
+ha li bo dun	哈里伯顿	330
+ha te fo	哈特佛	79
+ha yao gu fen	哈药股份	352
+ha yao ji tuan	哈药集团	371
+hai da ji tuan	海大集团	295
+hai de gu fen	海德股份	229
+hai fu tong	海富通	558
+hai ge tong xin	海格通信	162
+hai lan xin	海兰信	352
+hai li	海立	362
+hai long	海龙	1181
+hai luo xing cai	海螺型材	131
+hai na	海纳	769
+hai nan hai yao	海南海药	79
+hai nan hang kong	海南航空	79
+hai ning pi cheng	海宁皮城	224
+hai pu rui	海普瑞	554
+hai tong ji tuan	海通集团	262
+hai wai tou zi fa	海外投资法	143
+hai wang ji tuan	海王集团	298
+hai wang ying te long	海王英特龙	208
+hai xin	海欣	490
+hai xin dian qi	海信电器	143
+hai zheng yao ye	海正药业	143
+hang min	航民	325
+hang tian chang feng	航天长峰	330
+hang zhang	行长	1866
+hao sheng	豪盛	379
+he bei gang tie	河北钢铁	79
+he bing zi chan fu zhai biao	合并资产负债表	79
+he chen	合臣	229
+he fei bai huo	合肥百货	102
+he fei san yang	合肥三洋	418
+he gu	合股	942
+he hua	河化	177
+he hui	合会	373
+he jia	禾嘉	272
+he lan wan bei yin xing	荷兰万贝银行	79
+he xing ji tuan	合兴集团	143
+hei long gu fen	黑龙股份	143
+hei qian	黑钱	1498
+hei se xing qi wu	黑色星期五	143
+heng tai da tong	恒泰大通	170
+heng tong guang dian	亨通光电	143
+hong du hang kong	洪都航空	330
+hong fei yu	红鲱鱼	265
+hong feng	宏峰	279
+hong guan jing ji xue	宏观经济学	721
+hong li tong zhi shu	红利通知书	118
+hong qiao ji chang	虹桥机场	824
+hong sheng	宏盛	573
+hou che	后撤	1192
+hou shi	后市	1866
+hu bei hua xin	湖北华新	79
+hu bei mai ya	湖北迈亚	153
+hu jian	沪建	203
+hu ke	沪科	79
+hu lian wang zhou kan	互联网周刊	431
+hu nan hai li	湖南海利	143
+hu nan you se jin shu	湖南有色金属	79
+hu shan	湖山	689
+hu zhi	沪指	1625
+hua an	华安	1251
+hua an hong li	华安宏利	191
+hua bei yin xing	华北银行	79
+hua bei zhi yao	华北制药	143
+hua chang da	华昌达	383
+hua ding	华鼎	724
+hua duan	划断	422
+hua er jie ri bao	华尔街日报	1866
+hua fu se fang	华孚色纺	208
+hua gong gu	化工股	295
+hua guang	华光	812
+hua hai yao ye	华海药业	312
+hua jing	华靖	184
+hua lian shang xia	华联商厦	420
+hua lian zong chao	华联综超	79
+hua ling gang tie	华菱钢铁	269
+hua nan cheng	华南城	575
+hua rong zi chan guan li gong si	华融资产管理公司	118
+hua run ji tuan	华润集团	470
+hua shang chan ye	华商产业	102
+hua tao	华陶	292
+hua tian jiu dian	华天酒店	472
+hua wei dian zi	华微电子	203
+hua xi cun	华西村	1074
+hua xia tong	华夏通	79
+hua xun	华讯	743
+hua yuan	华源	906
+hua yuan de chan	华远地产	102
+huan ben	还本	1007
+huan dao	寰岛	365
+huan qiu cai jing	环球财经	338
+huan qiu ji tuan	环球集团	315
+huan qiu qi ye jia	环球企业家	377
+huan qiu shi bao	环球时报	1866
+huang chao jia si	皇朝家俬	131
+huang chao jia si	皇朝家私	170
+huang jin bao	黄金宝	542
+hui bao ji tuan	汇宝集团	102
+hui ci	回次	312
+hui duo li	汇多利	177
+hui feng ji tuan	汇丰集团	501
+hui feng jin xin	汇丰晋信	468
+hui feng jin xin ji jin	汇丰晋信基金	79
+hui feng jin xin long teng	汇丰晋信龙腾	118
+hui kuan ren	汇款人	755
+hui li	汇丽	415
+hui shi	汇市	1318
+hui shou qi	回收期	819
+hui tian	惠天	561
+hui tong tian xia	汇通天下	170
+hui yuan	汇源	1038
+hun ye	混业	816
+huo bi yin xing xue	货币银行学	118
+ji cha	绩差	491
+ji cha gong si	绩差公司	153
+ji cha gu	绩差股	283
+ji chai	济柴	371
+ji en nie ye	吉恩镍业	333
+ji gou tou zi zhe	机构投资者	162
+ji hua ji tuan	际华集团	197
+ji jia	基价	825
+ji jin wei yuan hui	基金委员会	153
+ji liang jing ji xue	计量经济学	425
+ji lin hua gong	吉林化工	79
+ji lin hua xian	吉林化纤	143
+ji lin sen gong	吉林森工	219
+ji lin tan su	吉林炭素	79
+ji nian zhang	纪念章	1478
+ji nuo er	吉诺尔	131
+ji qi	集琦	229
+ji sheng	急升	920
+ji shu gai zao	技术改造	1866
+ji wei niao	几维鸟	143
+ji zhang yuan	记账员	455
+ji zhi	吉纸	191
+ji zhi xing	机制性	1161
+ji zi e	集资额	596
+ji zi kuan	集资款	706
+jia na da yuan	加拿大元	583
+jia run duo	家润多	143
+jia zhao ye ji tuan	佳兆业集团	246
+jia zhi	佳纸	153
+jian shi zhang	监事长	1214
+jian tong	建通	512
+jian ying	兼营	1212
+jiang hai gu fen	江海股份	79
+jiang li	江力	272
+jiang li fei	奖励费	379
+jiang su fang zhi	江苏纺织	102
+jiang su hong bao	江苏宏宝	233
+jiang su kuang da	江苏旷达	79
+jiang su shun tian	江苏舜天	466
+jiang su wu zhong	江苏吴中	102
+jiang zhong yao ye	江中药业	214
+jiang zuan	江钻	520
+jiao huo jia	交货价	301
+jiao yi chang	交易场	301
+jiao yi qu	交易区	1261
+jiao yi shui	交易税	684
+jiao yi ting	交易厅	554
+jiao yi zhi nan	交易指南	79
+jiao yin shi luo de	交银施罗德	79
+jiao zu	缴足	755
+jiao zuo wan fang	焦作万方	177
+jie bao	借报	143
+jie suan ping zheng	结算凭证	118
+jie zhi ri	截止日	1099
+jin bang ji tuan	金榜集团	184
+jin cha ji bian qu yin xing	晋察冀边区银行	79
+jin chao yang ji tuan	金朝阳集团	102
+jin cheng	金城	1515
+jin di	金帝	629
+jin di ji tuan	金地集团	490
+jin ding	金鼎	938
+jin fei da	金飞达	250
+jin feng jiu ye	金枫酒业	170
+jin gang	锦港	184
+jin guo	金果	645
+jin hua	锦化	153
+jin hui ji tuan	金辉集团	184
+jin jian mi ye	金健米业	465
+jin jiang	锦江	1866
+jin jiang jiu dian	锦江酒店	197
+jin kui hua	金葵花	335
+jin li lai ji tuan	金利来集团	224
+jin ling	金岭	583
+jin ling fan dian	金陵饭店	768
+jin lu ji tuan	金路集团	307
+jin ma tou piao	金马投票	102
+jin niu	金牛	1866
+jin pu	金普	455
+jin pu ka	金普卡	162
+jin qiao	金桥	1706
+jin rong ban	金融办	1718
+jin rong bu	金融部	688
+jin rong cheng	金融城	1304
+jin rong da jie	金融大街	102
+jin rong gu	金融股	1190
+jin rong jie	金融界	1765
+jin rong shi	金融市	197
+jin rong shi jie	金融世界	191
+jin rong tou zi bao	金融投资报	208
+jin rong xu ke zheng	金融许可证	307
+jin rui	金瑞	684
+jin shan gong ye	金山工业	79
+jin tong ling	金通灵	272
+jin ye gong si	金业公司	131
+jin ying	金鹰	1532
+jin yuan bao	金元宝	392
+jin zhi ling	禁止令	524
+jin zhou gang	锦州港	491
+jin zhou shi hua	锦州石化	79
+jing gong gang gou	精工钢构	131
+jing ji can kao bao	经济参考报	1820
+jing ji guan cha wang	经济观察网	162
+jing ji ji ben mian	经济基本面	1116
+jing ji ji shu kai fa qu	经济技术开发区	1737
+jing ji quan	经济圈	1866
+jing ji ri bao	经济日报	1636
+jing ji tong ji	经济统计	79
+jing ji xue shu	经济学术	118
+jing ji za zhi	经济杂志	102
+jing li fei	经理费	246
+jing lun	精伦	430
+jing mao da xue	经贸大学	418
+jing nei wai	境内外	1866
+jing shou fei	经手费	513
+jing xi	京西	1471
+jing xian	颈线	258
+jing yun tong	京运通	262
+jiu jiu jiu	九九久	184
+jiu long cang ji tuan	九龙仓集团	420
+jiu long shan	九龙山	795
+jiu yang gu fen you xian gong si	九阳股份有限公司	323
+jiu zhou tong	九州通	523
+ju chao	巨潮	396
+ju e jiao yi	巨额交易	279
+ju jie	具结	715
+ju li	炬力	170
+ka fei er	卡菲尔	131
+ka yang	卡样	272
+kai de	凯地	229
+kai fa qu	开发区	1866
+kai fang jing ji	开放经济	162
+kai hu fei	开户费	682
+kai mei te qi	凯美特气	214
+kai tuo jin qu	开拓进取	1554
+kan die zhe	看跌者	79
+kang da er	康达尔	422
+kang fei shi you	康菲石油	219
+kang jia	康佳	1274
+kang ka si te	康卡斯特	377
+kang sai	康赛	224
+ke da	科达	716
+ke hua heng sheng	科华恒盛	340
+ke lun yao ye	科伦药业	177
+ke ni ka	柯尼卡	330
+ke si wu de	科斯伍德	242
+ke xue cheng	科学城	1304
+ke yong zi chan	可用资产	118
+ke zai sheng neng yuan	可再生能源	102
+kong gu you xian gong si	控股有限公司	843
+kong huan	空换	79
+kou ling ka	口令卡	406
+ku cang gu	库藏股	197
+kua guo yin xing	跨国银行	527
+kua nian du	跨年度	1012
+kuai gong si	快公司	390
+kuan xian qi	宽限期	949
+kui sun mian	亏损面	827
+kuo cang	扩仓	197
+la gao jun jia	拉高均价	79
+lan cun	揽存	522
+lan guang	兰光	233
+lan lv	兰铝	170
+lang sha	浪莎	446
+lao ai de yin xing	劳埃德银行	352
+lao feng xiang	老凤祥	986
+lao qian	老千	844
+le dian	乐电	203
+lei jin shui	累进税	418
+lei yi	雷伊	690
+leng guang	棱光	224
+leng que qi	冷却期	385
+li cai jin	理财金	398
+li cai zhou bao	理财周报	512
+li he gu fen you xian gong si	力合股份有限公司	79
+li ji	利记	333
+li pin shui	礼品税	131
+li yue jiu dian	丽悦酒店	170
+li zhu ji tuan	丽珠集团	265
+lian bang cun kuan bao xian gong si	联邦存款保险公司	365
+lian bang po chan fa	联邦破产法	102
+lian ci	联次	323
+lian hua	联华	1365
+lian hua chao shi	联华超市	102
+lian you	联油	170
+lian yun gang	连云港	1866
+liang yun	良运	229
+lin zhou zhong ji	林州重机	118
+ling die	领跌	1046
+ling piao	领票	1347
+ling shou	零手	79
+ling shou fu	零首付	506
+ling xi	零息	338
+ling xing tong zhi	另行通知	1345
+liu dong dian xun	流动电讯	162
+liu dong zi jin liang	流动资金量	102
+liu du qiao	六渡桥	543
+liu fu ji tuan	六福集团	79
+liu he cai	六合彩	1148
+long da	陇达	79
+long jian	龙建	383
+long ka	龙卡	762
+long ke	龙科	340
+long shuang	龙双	143
+long xing hua gong	龙星化工	153
+lu jia zui	陆家嘴	1866
+lu run	鲁润	238
+lu shi hua	鲁石化	102
+lu tai	鲁泰	468
+lu zheng	鲁证	276
+lu zhi ye	鲁置业	79
+lu zhou lao jiao	泸州老窖	203
+lun huan zhi	轮换制	398
+luo bi	裸币	191
+luo bo	洛玻	219
+luo ke wei er	罗克韦尔	440
+luo lai jia fang	罗莱家纺	534
+luo pu si jin	罗普斯金	208
+luo xia	落下	1866
+luo yang bo li	洛阳玻璃	131
+lv jing	绿景	764
+lv jing de chan	绿景地产	79
+lv shi shi wu suo	律师事务所	611
+mai chao	卖超	102
+mai da si	麦达斯	238
+mai kao lin	麦考林	520
+mai ke te	麦科特	203
+mai zhu	卖主	1056
+man tang hong	满堂红	1132
+mang mu xing	盲目性	1272
+mei hua san	梅花伞	162
+mei li hua jiu dian	美丽华酒店	352
+mei lian chu	美联储	1866
+mei lian ji tuan	美联集团	170
+mei lian yin xing	美联银行	162
+mei luo yao ye	美罗药业	79
+mei qi hua	煤气化	633
+mei ri jing ji xin wen	每日经济新闻	1370
+mei tan gu	煤炭股	511
+mei yuan wei ji	美元危机	79
+meng niu ru ye	蒙牛乳业	499
+mian zhi	免职	1866
+min dian	岷电	79
+min hua	民化	298
+min sheng zheng quan	民生证券	265
+mo gao gu fen	莫高股份	335
+mo gen cai tuan	摩根财团	79
+mo gen si tan li	摩根斯坦利	635
+mo zhi hua	茉织华	170
+nan bai	南百	184
+nan bo wang	南博网	79
+nan fang gong si	南方公司	539
+nan hua	南化	682
+nan hua ji tuan	南华集团	224
+nan jing gang	南京港	579
+nan jing xin bai	南京新百	102
+nan jing xin gang	南京新港	292
+nan kong	南控	521
+nan ning tang ye	南宁糖业	102
+nan shun	南顺	476
+nan tong ke ji	南通科技	79
+nan wang	南网	949
+nan you wu ye	南油物业	143
+nan zheng	南证	184
+nei meng hong feng	内蒙宏峰	79
+nei meng jun zheng	内蒙君正	269
+ni cha	逆差	1790
+ning bo fu bang	宁波富邦	79
+ning bo gang	宁波港	738
+ning bo yin xing	宁波银行	79
+ning bo yun sheng	宁波韵升	118
+ning tian long	宁天龙	79
+ning xia heng li	宁夏恒力	102
+nong hang ka	农行卡	640
+nong hua	农化	508
+nong lin mu yu	农林牧渔	1079
+nong shang she	农商社	102
+nuo an ping heng	诺安平衡	79
+ou bi te	欧比特	340
+ou ya ji tuan	欧亚集团	295
+ou zhou huo bi	欧洲货币	371
+pai jia	牌价	1348
+pan gan	盘感	315
+pan huo zi chan	盘活资产	79
+pei e zhi	配额制	309
+ping gu ban fa	评估办法	246
+ping gu fang an	评估方案	118
+ping gu fei	评估费	818
+ping jia zhong xin	评价中心	102
+ping quan	平券	118
+ping you	平邮	466
+pu die	普跌	733
+pu dong jian she	浦东建设	79
+pu dong jin qiao	浦东金桥	258
+pu li te	普利特	286
+pu luo gu fen	普洛股份	131
+pu luo kang yu	普洛康裕	131
+pu min	普民	286
+pu tian	普天	613
+pu tian zhai	普天债	79
+pu yin	浦银	473
+pu yin an sheng	浦银安盛	512
+pu yin an sheng ji jin	浦银安盛基金	143
+pu zhang	普涨	1305
+qi bin ji tuan	旗滨集团	269
+qi huo jiao yi guan li tiao li	期货交易管理条例	459
+qi lu shi hua	齐鲁石化	102
+qi ming xin xi	启明信息	208
+qi xiang teng da	齐翔腾达	224
+qi xing dian zi	七星电子	229
+qi xing tie ta	齐星铁塔	143
+qi ye suo de shui fa	企业所得税法	433
+qian bi	前笔	323
+qian chuan zi	钱串子	208
+qian dai wang	钱袋网	102
+qian jiang mo tuo	钱江摩托	170
+qian jing	钱经	356
+qian kai di	黔凯涤	79
+qian zhong tian	黔中天	79
+qiao hui	侨汇	661
+qin feng	秦丰	292
+qing dao hai er	青岛海尔	79
+qing dao hai xin	青岛海信	333
+qing dao jian ye	青岛碱业	79
+qing fang cheng	轻纺城	312
+qing hua zi guang	清华紫光	465
+qing niao hua guang	青鸟华光	153
+qing suan xie yi	清算协议	143
+qiu lin	秋林	645
+quan mian fa li	全面发力	1142
+quan qiu shang ye jing dian	全球商业经典	246
+quan qiu zi ben shi chang	全球资本市场	307
+quan zhi	权智	153
+qun ju	群聚	891
+ren gou xie yi	认购协议	246
+ren he	仁和	969
+ri dai	日贷	79
+ri jing zhi shu	日经指数	953
+ri zhao gang	日照港	722
+rong tong	融通	1810
+rong tong ling xian	融通领先	233
+rong zi kuan	融资款	436
+rong zi xie yi	融资协议	118
+rong zi xing	融资性	578
+rong zi zu lin he tong	融资租赁合同	170
+ru gu xie yi	入股协议	79
+rui shi fa lang	瑞士法郎	790
+rui shi yin xing gong si	瑞士银行公司	102
+rui yin ji tuan	瑞银集团	562
+sai di	赛迪	744
+sai ge gu fen	赛格股份	79
+sai ge san xing	赛格三星	102
+san fang xiang	三房巷	269
+san jing yin xing	三井银行	118
+san li	三力	671
+san li shi	三力士	262
+san ling yin xing	三菱银行	102
+san mu ji tuan	三木集团	208
+san quan shi pin	三全食品	250
+san te suo dao	三特索道	197
+san wu hu lian	三五互联	102
+san yuan da	三元达	233
+sha la li	莎拉李	79
+shan dong kuang ji	山东矿机	131
+shan dong lu yang	山东鲁阳	102
+shan dong lv ye	山东铝业	214
+shan dong mo long	山东墨龙	79
+shan dong ru yi	山东如意	79
+shan dong wei da	山东威达	143
+shan hang	山航	778
+shan xi zhang an	陕西长安	79
+shang gang ji tuan	上港集团	295
+shang hai bei ling	上海贝岭	292
+shang hai cai jing da xue	上海财经大学	1204
+shang hai de chan	上海地产	246
+shang hai dian li	上海电力	143
+shang hai dian qi	上海电气	102
+shang hai fen xing	上海分行	289
+shang hai feng huang	上海凤凰	153
+shang hai gang ji	上海港机	102
+shang hai gang lian	上海钢联	229
+shang hai ji chang	上海机场	561
+shang hai jian gong	上海建工	131
+shang hai jin ling	上海金陵	162
+shang hai jin rong xue yuan	上海金融学院	470
+shang hai jiu bai	上海九百	79
+shang hai ke ji	上海科技	131
+shang hai lai shi	上海莱士	356
+shang hai mei lin	上海梅林	162
+shang hai shi hua	上海石化	170
+shang hai wu mao	上海物贸	143
+shang hai xin mei	上海新梅	118
+shang hai yi yao	上海医药	131
+shang hai you se jin shu wang	上海有色金属网	79
+shang hai zheng da	上海证大	286
+shang hai zheng quan	上海证券	79
+shang hai zheng quan bao	上海证券报	848
+shang hai zheng quan jiao yi suo	上海证券交易所	162
+shang jie ping lun	商界评论	214
+shang pin shi chang	商品市场	1431
+shang she	商社	1002
+shang tong ka	商通卡	375
+shang ye cheng	商业城	975
+shang ye yin xing fa	商业银行法	660
+she hui tuan ti	社会团体	1866
+shen an da	深安达	224
+shen bao an	深宝安	197
+shen bao heng	深宝恒	102
+shen chi wan	深赤湾	279
+shen da tong	深大通	191
+shen fa	深发	219
+shen gou kuan	申购款	431
+shen ji jie guo	审计结果	203
+shen nan guang	深南光	79
+shen tai	深泰	143
+shen te li	深特力	102
+shen wu ye	深物业	162
+shen yuan ye	深原野	197
+shen zhen bi ke	深圳比克	153
+shen zhen fang da	深圳方大	118
+shen zhen guo ji	深圳国际	102
+shen zhen hai wang xing chen	深圳海王星辰	102
+shen zhen ji chang	深圳机场	131
+shen zhen mai rui	深圳迈瑞	79
+shen zhen neng yuan	深圳能源	79
+shen zhen zhi duo ying	深圳智多盈	233
+shen zheng zong zhi	深证综指	197
+shen zhi	深值	102
+sheng jing shan he	胜景山河	143
+sheng lai da	圣莱达	262
+sheng run	盛润	338
+sheng yi bao	生意宝	381
+shi bo	世博	1866
+shi chang ti xi	市场体系	1866
+shi chang zhan you lv	市场占有率	1866
+shi de	实得	849
+shi dian ban fa	试点办法	292
+shi dian fang an	试点方案	430
+shi hua zhai	石化债	79
+shi ji kong zhi ren	实际控制人	162
+shi lian	石炼	242
+shi lian hua	石炼化	177
+shi mi sen xie ding	史密森协定	79
+shi qi	仕奇	233
+shi tai	势态	926
+shi tou	狮头	725
+shi xian	石岘	238
+shi xing biao zhun	试行标准	184
+shou chu	收储	1866
+shou fei shou ju	收费收据	118
+shou gong piao	手工票	162
+shou gou ren	收购人	457
+shou gou zhe	收购者	420
+shou guan ri	收官日	170
+shou hai	收还	79
+shou hui	受惠	1866
+shou hui	售汇	753
+shou hui	收汇	702
+shou jin	售尽	219
+shou lou bu	售楼部	940
+shou pan bao	收盘报	269
+shou xi cai wu guan	首席财务官	184
+shou xi zhi xing guan	首席执行官	1866
+shou yi bao	收益宝	153
+shuang bi	双币	515
+shuang hui	双汇	1427
+shuang pei	双赔	143
+shuang zhang hu	双账户	153
+shui ji	税基	1185
+shui shou jiao kuan shu	税收缴款书	102
+shui shou wan shui zheng	税收完税证	79
+shui xian	水仙	1027
+shun cheng	顺诚	191
+si chuan dian qi	四川电器	102
+si chuan hu shan	四川湖山	118
+si chuan jing ji ri bao	四川经济日报	118
+si chuan sheng da	四川圣达	118
+si chuan shuang ma	四川双马	360
+si chuang	四创	118
+si da kang	斯达康	449
+si gu	死股	79
+si jie huan qiu	思捷环球	102
+si lun bei xie	斯伦贝榭	102
+si pu lin te	斯普林特	265
+si tong	四通	830
+song pei	送配	279
+sou yu te	搜于特	143
+su chang chai	苏常柴	197
+su chang yuan dong	苏常远东	79
+su dai tong	速贷通	323
+su fu ma	苏福马	79
+su liao chao	塑料钞	79
+su ning huan qiu	苏宁环球	446
+su san shan	苏三山	131
+su wei fu	苏威孚	131
+su wu	苏物	170
+su wu mao	苏物贸	79
+su zhou heng jiu	苏州恒久	118
+suo you quan zheng	所有权证	1099
+tai da hong li	泰达宏利	358
+tai da hong li ji jin	泰达宏利基金	398
+tai fu	泰复	143
+tai jin ka	钛金卡	153
+tan di	探底	1631
+tan mu jiang	谭木匠	214
+tang chen ji tuan	汤臣集团	102
+tang mu xun lu tou	汤姆逊路透	118
+tang shan gang	唐山港	543
+te bian dian gong	特变电工	191
+te bie cuo shi	特别措施	118
+te kun hu	特困户	1658
+te qu jing ji	特区经济	102
+ti huo dan	提货单	448
+tian an	天安	1600
+tian bao	天保	934
+tian fang	天方	627
+tian fu	天富	524
+tian hong	天宏	464
+tian hong	天弘	923
+tian hong	天鸿	671
+tian hong shang chang	天虹商场	79
+tian hong yong ding	天弘永定	102
+tian jin gang	天津港	1852
+tian jin hai yun	天津海运	362
+tian jin pu lin	天津普林	162
+tian jin song jiang	天津松江	229
+tian li gao xin	天利高新	153
+tian long guang dian	天龙光电	131
+tian long ji tuan	天龙集团	283
+tian mu yao	天目药	102
+tian mu yao ye	天目药业	170
+tian qiao bai huo	天桥百货	131
+tian quan	填权	342
+tian ran jian	天然碱	170
+tian run qu zhou	天润曲轴	153
+tian shi li	天士力	765
+tian xiang	天香	635
+tian yi	天仪	203
+tian yuan di ke	天源迪科	269
+tiao dong dian	跳动点	79
+tie xi	贴息	1866
+ting ye tong zhi shu	停业通知书	153
+ting zhi	停职	1866
+tong cheng	铜城	485
+tong dao zhi	通道制	162
+tong jin	通金	170
+tong pan	通盘	1761
+tong qing	同庆	536
+tong xing quan	通行权	219
+tong zhi qi	通知期	162
+tou biao zhe	投标者	835
+tou piao men	投票门	153
+tou zi liang	投资量	551
+tou zi qi	投资期	358
+tou zi xing	投资型	935
+tou zi xing	投资性	1324
+tou zi yu he zuo	投资与合作	143
+tou zi zhe guan xi	投资者关系	131
+tou zi zhe jiao yu	投资者教育	79
+tou zi zhi nan	投资指南	102
+tuan ban	团办	269
+tui jie hui	推介会	1866
+tun ji	屯积	381
+wa zhou	瓦轴	197
+wai gao	外高	79
+wai gao qiao	外高桥	1351
+wai guo tou zi fa	外国投资法	301
+wai guo zhi jie tou zi	外国直接投资	184
+wai hui guan li	外汇管理	1219
+wai hui zi chan	外汇资产	677
+wai hui zi jin	外汇资金	805
+wan jia le	万家乐	810
+wan li da	万利达	418
+wan li da	万力达	238
+wan mei shi jie	完美世界	262
+wan shui zheng	完税证	430
+wan shun chang	万顺昌	162
+wan tong de chan	万通地产	546
+wan wei guo ji	万威国际	131
+wan xiang de nong	万向德农	143
+wan ze gu fen	万泽股份	177
+wang shang	网商	1245
+wang tong	网通	873
+wang xia	网下	1866
+wei chao	伪钞	679
+wei da	威达	542
+wei er tai	威尔泰	203
+wei guan jing ji xue	微观经济学	562
+wei jia	维加	457
+wei qiao fang zhi	魏桥纺织	170
+wei tuo shu	委托书	1866
+wei yi da ji tuan	伟易达集团	102
+wen feng	文峰	1010
+wen shang wang	温商网	102
+wen yin shi	文印室	153
+wo long de chan	卧龙地产	79
+wu chang yu	武昌鱼	707
+wu gang	武钢	1577
+wu han fan gu	武汉凡谷	224
+wu hu gang	芜湖港	394
+wu jia zhi shu	物价指数	1514
+wu kuang jian she	五矿建设	286
+wu kuang qi huo	五矿期货	79
+wu kuang zheng quan	五矿证券	367
+wu liang	五粮	258
+wu mao zhong xin	物贸中心	162
+wu nian qi yi shang	五年期以上	79
+wu wu jiao huan	物物交换	605
+wu xi dai kuan	无息贷款	1186
+wu xi shang de	无锡尚德	214
+xi an lv you	西安旅游	102
+xi cang lv you	西藏旅游	177
+xi cang tian lu	西藏天路	177
+xi chang dian	西昌电	79
+xi ci hu tong	西祠胡同	118
+xi dan shang chang	西单商场	203
+xi nan cai jing da xue	西南财经大学	170
+xi nan he cheng	西南合成	162
+xia gong gu fen	厦工股份	79
+xia hua	厦华	634
+xia men guo ji yin xing	厦门国际银行	292
+xia men guo mao	厦门国贸	102
+xia men lu qiao	厦门路桥	79
+xia men wu ye	厦门钨业	229
+xia men xia gong	厦门厦工	143
+xia men xin da	厦门信达	191
+xia xin	厦新	184
+xia xin	夏新	325
+xian dai chuan bo	现代传播	315
+xian dai shang ye yin xing	现代商业银行	102
+xian jin liu liang biao	现金流量表	262
+xian sheng yao ye	先声药业	233
+xian shi	先施	373
+xian shou gu	限售股	538
+xian shou qi	限售期	170
+xiang gang jiao yi suo	香港交易所	385
+xiang li	香梨	990
+xiang long	祥龙	745
+xiao shou dai li xie yi	销售代理协议	79
+xiao shou yi kong	销售一空	1531
+xie cheng wang	携程网	674
+xie hui zhang cheng	协会章程	191
+xie tiao bu	协调部	527
+xie yi shu	协议书	1866
+xin ao ran qi	新奥燃气	162
+xin cai	新材	758
+xin cai jing	新财经	269
+xin cheng shi	新城市	1023
+xin cheng si ji hong	信诚四季红	118
+xin da de chan	信达地产	102
+xin da qi huo	信达期货	131
+xin da zheng quan	信达证券	279
+xin da zhou	新大洲	601
+xin da zi chan	信达资产	398
+xin da zi chan guan li gong si	信达资产管理公司	219
+xin dai yuan	信贷员	1009
+xin dai zi jin	信贷资金	1664
+xin dou jiu dian	新都酒店	309
+xin gao dian	新高点	661
+xin guang	鑫光	289
+xin han yin hang	新韩银行	373
+xin hong ji	新鸿基	900
+xin hong ji de chan	新鸿基地产	521
+xin hong ji gong si	新鸿基公司	170
+xin hong xin	新宏信	79
+xin hua bai huo	新华百货	354
+xin hua cai jing	新华财经	118
+xin hua yin xing	新华银行	170
+xin huang pu	新黄浦	546
+xin jiang tian hong	新疆天宏	233
+xin jiang tian ye	新疆天业	131
+xin jiang tun he	新疆屯河	102
+xin jin hua	新锦华	153
+xin kai pu	新开普	224
+xin li tai	信立泰	420
+xin lian	信联	406
+xin long guo ji	新龙国际	143
+xin nuo	信诺	567
+xin tai	新太	153
+xin tai jie	新台阶	1866
+xin tian	新天	646
+xin tuo he tong	信托合同	102
+xin wei guo ji	新威国际	131
+xin xi pi lou zhi du	信息披露制度	131
+xin xi zao bao	信息早报	254
+xin xin	鑫新	170
+xin ye	锌业	410
+xin ying xiao	新营销	191
+xin yong du	信用度	914
+xin zhong ji	新中基	345
+xing da guo ji	兴达国际	153
+xing fa	兴发	797
+xing mei	星美	724
+xiong zhen	雄震	177
+xu gong ke ji	徐工科技	79
+xu guang	旭光	484
+xu ji dian qi	许继电气	224
+xu jia hui	徐家汇	1866
+xu shi	蓄势	1334
+xue jia	削价	603
+xue lai te	雪莱特	440
+ya ge er	雅戈尔	892
+ya hu cai jing	雅虎财经	170
+ya hu gong si	雅虎公司	572
+ya hui	押汇	358
+ya ju le de chan	雅居乐地产	131
+ya xin	亚信	1332
+ya xing	亚星	645
+ya xing hua xue	亚星化学	170
+ya zhou huo bi	亚洲货币	219
+ya zhou jin rong	亚洲金融	254
+yan chao ji	验钞机	968
+yan jiu jian bao	研究简报	170
+yan shen	验审	390
+yan sheng quan zheng	衍生权证	102
+yang cheng tong	羊城通	272
+yang gu hua tai	阳谷华泰	254
+yang hong ge	杨红革	79
+yao hua	耀华	762
+yao hui	邀会	118
+yi an	亿安	214
+yi bao	易宝	722
+yi chuan mei	壹传媒	162
+yi da	奕达	131
+yi dong gu	异动股	250
+yi fang da ji jin	易方达基金	118
+yi hua	仪化	381
+yi hua	宜华	555
+yi hua di chan	宜华地产	170
+yi huo mao yi	易货贸易	352
+yi ji	易基	131
+yi li pu	伊立浦	292
+yi lian zhong	易联众	162
+yi shu pin tou zi	艺术品投资	246
+yi tai	伊泰	561
+yi xiang shu	意向书	1825
+yi yang xin tong	亿阳信通	292
+yin guang sha	银广厦	170
+yin guang xia	银广夏	385
+yin hang bu	银行部	731
+yin hang xue	银行学	408
+yin he yin tai	银河银泰	118
+yin jian	银建	495
+yin jian ju	银监局	1136
+yin qi	银期	298
+yin tai bai huo	银泰百货	611
+yin xing cheng dui hui piao	银行承兑汇票	79
+yin zhai	银债	208
+yin zheng tong	银证通	143
+yin zhi	银质	927
+yin zhi jie	银之杰	330
+ying da	英达	700
+ying guo jin rong shi bao	英国金融时报	184
+ying kou gang	营口港	579
+ying mei	鹰美	102
+ying te ji tuan	英特集团	191
+ying wei teng	英威腾	229
+ying xiao bu	营销部	1185
+ying ye ri	营业日	315
+yong da	永大	472
+yong heng yin hang	永亨银行	208
+yong jia ji tuan	永嘉集团	131
+you a gu fen	友阿股份	143
+you bang hua tai	友邦华泰	118
+you bi ka	邮币卡	646
+you chang zhuan rang	有偿转让	820
+you luo ka	尤洛卡	238
+you xiao shi chang jia shuo	有效市场假说	118
+you zheng chu xu	邮政储蓄	1471
+yu neng	豫能	162
+yu tai bai	渝钛白	79
+yu yuan	玉源	208
+yuan dong jing ji ping lun	远东经济评论	254
+yuan gong chi gu ji hua	员工持股计划	102
+yue li zhu	粤丽珠	79
+yue shui dian	粤水电	229
+yue xiu tou zi	越秀投资	79
+yun nan cheng tou	云南城投	79
+yun nan ma long	云南马龙	162
+yun nan yan hua	云南盐化	118
+yun nan zhe ye	云南锗业	79
+yun tian hua	云天化	563
+yun tong gong si	运通公司	286
+zan xing ban fa	暂行办法	1102
+zeng zhi shui pu tong fa piao	增值税普通发票	177
+zha da ji tuan	渣打集团	102
+zhai pai	摘牌	1411
+zhai quan guo	债权国	1093
+zhan mu si bang de	詹姆斯邦德	276
+zhan xun	展讯	570
+zhang cheng ji tuan	长城集团	118
+zhang cheng te gang	长城特钢	79
+zhang dian	长电	229
+zhang hu biao	账户表	102
+zhang jiang gao ke	张江高科	527
+zhang kong	长控	118
+zhang tong	张铜	79
+zhang yu	张裕	1342
+zhao mu shuo ming shu	招募说明书	102
+zhao shang ju	招商局	1592
+zhao shang ju guo ji	招商局国际	162
+zhao shang ju zhong guo ji jin	招商局中国基金	102
+zhe jiang fu yang	浙江富阳	177
+zhe jiang guang xia	浙江广厦	191
+zhe jiang hai liang	浙江海亮	250
+zhe jiang hai na	浙江海纳	118
+zhe jiang yong qiang	浙江永强	118
+zhe zi qian	折子钱	79
+zhen hua gang ji	振华港机	229
+zhen xin	振新	153
+zhen ye ji tuan	振业集团	283
+zheng chang xing	正常性	663
+zheng fu cai gou	政府采购	1662
+zheng guan chu	征管处	143
+zheng quan dao bao	证券导报	102
+zheng quan ri bao	证券日报	852
+zheng quan shi bao	证券时报	764
+zheng quan shi chang hong zhou kan	证券市场红周刊	162
+zheng quan shi chang zhou kan	证券市场周刊	509
+zheng quan tou zi fen xi	证券投资分析	170
+zheng quan tou zi ji jin	证券投资基金	177
+zheng quan zhou kan	证券周刊	131
+zheng tai dian qi	正泰电器	358
+zheng xing	正兴	562
+zheng yong quan	征用权	258
+zheng zhou ran qi	郑州燃气	79
+zhi jia ge shang pin jiao yi suo	芝加哥商品交易所	480
+zhi ling bu	指令部	131
+zhi ming yin xing	知名银行	79
+zhi qing ren	知情人	1866
+zhi qing zhe	知情者	1866
+zhi qu ping zheng	支取凭证	118
+zhi ya pin	质押品	434
+zhi ya wu	质押物	747
+zhong bei	中北	975
+zhong biao zhe	中标者	864
+zhong cai gui ze	仲裁规则	276
+zhong chuan guo ji	中川国际	79
+zhong dan	重单	153
+zhong dian tou	中电投	269
+zhong fu	中服	390
+zhong guan cun	中关村	1866
+zhong guo bao an	中国宝安	439
+zhong guo bao gao da ting	中国报告大厅	79
+zhong guo bo li	中国玻璃	79
+zhong guo cai fu	中国财富	269
+zhong guo cai jing bao	中国财经报	254
+zhong guo feng huang	中国凤凰	131
+zhong guo gong shang yin xing	中国工商银行	396
+zhong guo guan li chuan bo wang	中国管理传播网	79
+zhong guo guo hang	中国国航	1005
+zhong guo guo ji zhao biao wang	中国国际招标网	170
+zhong guo guo mao	中国国贸	153
+zhong guo jian she yin xing	中国建设银行	512
+zhong guo jing ji bao gao	中国经济报告	102
+zhong guo jing ji shi bao	中国经济时报	621
+zhong guo jing ji wang	中国经济网	269
+zhong guo jing ji zhou kan	中国经济周刊	1515
+zhong guo jing ying bao	中国经营报	1133
+zhong guo kuang ye	中国矿业	309
+zhong guo lian he shang bao	中国联合商报	162
+zhong guo min ying jing ji zhou kan	中国民营经济周刊	79
+zhong guo nan che	中国南车	246
+zhong guo nong ye yin hang	中国农业银行	170
+zhong guo qi ye jia	中国企业家	606
+zhong guo ren min bao xian gong si	中国人民保险公司	469
+zhong guo ren min jian she yin xing	中国人民建设银行	292
+zhong guo ren min yin xing	中国人民银行	1542
+zhong guo shang bao	中国商报	485
+zhong guo shui ye ji tuan	中国水业集团	79
+zhong guo tai bao	中国太保	659
+zhong guo tai ping	中国太平	262
+zhong guo wang tong	中国网通	422
+zhong guo xiao fang	中国消防	79
+zhong guo xing ji tuan	中国星集团	118
+zhong guo yin jian hui	中国银监会	1665
+zhong guo you se jin shu	中国有色金属	118
+zhong guo you se jin shu bao	中国有色金属报	79
+zhong guo zheng quan bao	中国证券报	922
+zhong guo zhong qi	中国重汽	153
+zhong guo zi ben shi chang	中国资本市场	79
+zhong hai da	中海达	162
+zhong hang guang dian	中航光电	153
+zhong he tai bai	中核钛白	153
+zhong heng ji tuan	中恒集团	605
+zhong hua	中化	950
+zhong hua gong shang shi bao	中华工商时报	590
+zhong hua guo ji	中化国际	162
+zhong hua wang	中华网	1270
+zhong ji	中集	901
+zhong ji an rui ke	中集安瑞科	184
+zhong jiang de chan	中江地产	102
+zhong ke chuang ye	中科创业	79
+zhong ke ruan	中科软	246
+zhong ke san huan	中科三环	342
+zhong lian zhong ke	中联重科	606
+zhong liang tun he	中粮屯河	333
+zhong liao	中辽	143
+zhong nan cai jing zheng fa da xue	中南财经政法大学	1684
+zhong qiao	中侨	541
+zhong qing bao	中青宝	575
+zhong qing chuan yi	重庆川仪	170
+zhong qing gang jiu	重庆港九	292
+zhong qing hua ya	重庆华亚	102
+zhong qing ji dian	重庆机电	246
+zhong qing yin xing	重庆银行	524
+zhong qing zhong yao	重庆中药	102
+zhong rui si chuang	中瑞思创	143
+zhong tie er ju	中铁二局	906
+zhong tou gong si	中投公司	823
+zhong wu	中钨	102
+zhong xi yao ye	中西药业	79
+zhong xiao ban	中小板	1824
+zhong xiao ban zhi	中小板指	367
+zhong xiao pan gu	中小盘股	825
+zhong xiao san hu	中小散户	582
+zhong xin ji tuan	中信集团	884
+zhong xin shi ye yin xing	中信实业银行	177
+zhong xin tai fu	中信泰富	208
+zhong yan	中燕	131
+zhong yang jie suan gong si	中央结算公司	118
+zhong ye da	众业达	197
+zhong yi	重仪	153
+zhong yin rong ye	中银绒业	233
+zhong yuan	中远	1716
+zhong yuan te gang	中原特钢	131
+zhong yuan xin tuo	中原信托	219
+zhong zi yin hang	中资银行	502
+zhu ce hui ji shi	注册会计师	79
+zhu xiao hu	注销户	131
+zhu xin	筑信	276
+zhu ye ji tuan	株冶集团	238
+zhu yi li jing ji	注意力经济	79
+zhuan huan jia ge	转换价格	102
+zhuan huan jia zhi	转换价值	131
+zhuan kuan	专款	1866
+zhuan ya	转押	492
+zhui jia bao zheng jin	追加保证金	79
+zhui shou	追收	645
+zhuo er fa zhan	卓尔发展	79
+zhuo yue li cai	卓越理财	102
+zi ben li de shui	资本利得税	434
+zi ben mi ji xing	资本密集型	824
+zi ben yu suan	资本预算	79
+zi chan fu zhai biao	资产负债表	1406
+zi chan fu zhai lv	资产负债率	1104
+zi chan ping gu bao gao	资产评估报告	269
+zi liu e	自留额	79
+zi ran ren gu	自然人股	229
+zi xun bao gao	咨询报告	131
+zi yi	自仪	233
+zi zhu jin	资助金	863
+zong cheng jiao liang	总成交量	641
+zong fang jia	总房价	269
+zong he shui	综合税	292
+zong shui ping	总水平	377
+zu fang	租方	367
+zu qi	租契	170
+zu xuan	组选	1017
+zu zhi ji gou dai ma zheng	组织机构代码证	491
+zu zhi tu	组织图	269

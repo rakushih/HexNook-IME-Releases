@@ -1,0 +1,11 @@
+zi dong bian su xiang	自动变速箱	405
+zi dong hao hua	自动豪华	247
+zi dong bian su xiang you	自动变速箱油	128
+zi xie fan dou che	自卸翻斗车	111
+zi dong gan ying da deng	自动感应大灯	88
+zi dong kong diao kong zhi xi tong	自动空调控制系统	81
+zi dong bu tai ye	自动补胎液	61
+zi dong zhi dong cha su qi	自动制动差速器	53
+zi dong cao zong shi bian su qi	自动操纵式变速器	51
+zi dong che wei suo	自动车位锁	49
+zi dong pai dang bian su xiang	自动排档变速箱	23

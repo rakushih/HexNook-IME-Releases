@@ -1,0 +1,84 @@
+ya an shi	雅安市	369
+ya li sang na zhou	亚利桑那州	300
+ya ou da liu qiao	亚欧大陆桥	281
+ya la ba ma zhou	亚拉巴马州	254
+ya an de qu	雅安地区	226
+ya ke shi shi	牙克石市	222
+ya bao lu	雅宝路	208
+ya ju le hua yuan	雅居乐花园	200
+ya men kou	衙门口	198
+ya tang cun	雅塘村	168
+ya tun bao zhen	牙屯堡镇	166
+ya bu li hua xue chang	亚布力滑雪场	164
+ya men kou cun	衙门口村	157
+ya lv jiang bei jie	鸭绿江北街	150
+ya zi	崖子	146
+ya zhou yi shu gong yuan	亚洲艺术公园	138
+ya he hua yuan	雅荷花园	137
+ya er hu tong	鸦儿胡同	136
+ya tang	鸭塘	136
+ya que hu	雅雀湖	134
+ya mei da xia	亚美大厦	133
+ya an xian	雅安县	132
+ya jia zhen	迓驾镇	132
+ya kou	衙口	131
+ya ba	牙巴	130
+ya xian	崖县	127
+ya zhong ji dian shi chang	亚中机电市场	126
+ya ba nong	哑巴弄	123
+ya long xiang	亚龙乡	123
+ya dong guo ji gong yu	亚东国际公寓	122
+ya fan	雅畈	122
+ya zi qiao bei li	鸭子桥北里	120
+ya long xiang	雅龙乡	117
+ya ji	雅吉	115
+ya shi yuan	雅仕苑	115
+ya you zhen	雅酉镇	115
+ya he cheng shi hua yuan	雅荷城市花园	110
+ya chi kou cun	鸭池口村	108
+ya ke rui ke xiang	亚科瑞克乡	108
+ya re xiang	亚热乡	108
+ya ma xun bu luo	亚马逊部落	105
+ya men kou zhan	衙门口站	105
+ya qu xiang	雅曲乡	105
+ya ke shi nong chang	牙克石农场	102
+ya men kou nan she qu	衙门口南社区	102
+ya shen ga zhen	牙什尕镇	102
+ya wa ge jie dao	亚瓦格街道	102
+ya xi ya guang chang	亚细亚广场	102
+ya zhou	雅周	102
+ya zu xiang	芽祖乡	102
+ya de xiang	雅德乡	98
+ya gan	雅干	98
+ya tai ying hua yuan	亚泰樱花苑	98
+ya an gong yu	雅安公寓	93
+ya dou xiang	雅都乡	93
+ya lai xiang	亚来乡	93
+ya que hu xiang	鸦鹊湖乡	93
+ya ta zhen	丫他镇	93
+ya xia zhen	衙下镇	93
+ya yuan li	雅园里	93
+ya cheng xiang	崖城乡	87
+ya ding xiang	亚丁乡	87
+ya er hu tong	鸭儿胡同	87
+ya er tang xiang	亚尔堂乡	87
+ya he	丫河	87
+ya he du jia shan zhuang	雅荷度假山庄	87
+ya hong	雅洪	87
+ya man su zhen	雅满苏镇	87
+ya men kou dong she qu	衙门口东社区	87
+ya yi gong yuan nan men	亚艺公园南门	87
+ya yuan jiu dian	雅园酒店	87
+ya er gen chu zhen	雅尔根楚镇	77
+ya feng nong mao shi chang	亚峰农贸市场	77
+ya ka ai ri ke xiang	亚喀艾日克乡	77
+ya ke la zhen	雅克拉镇	77
+ya kou cun	衙口村	77
+ya la zhen	亚拉镇	77
+ya lang xiang	牙浪乡	77
+ya men kou xi she qu	衙门口西社区	77
+ya ming jie dao	亚明街道	77
+ya ri gong xiang	亚日贡乡	77
+ya rong xiang	鸭绒乡	77
+ya xing cun	雅兴村	77
+ya zhang xiang	雅长乡	77

@@ -1,0 +1,27 @@
+dan huang pai	蛋黄派	252
+dan bai hun he yin liao	蛋白混合饮料	191
+dan san	蛋散	188
+dan xian yang rou tang	单县羊肉汤	139
+dan ying zhi suan gan you zhi	单硬脂酸甘油酯	125
+dan gai hua chun	胆钙化醇	122
+dan huang lian rong yue bing	蛋黄莲蓉月饼	114
+dan zao xiang luo pian	淡糟香螺片	112
+dan huang bing gan	蛋黄饼干	92
+dan huang ma hua	蛋黄麻花	78
+dan huang mian bao	蛋黄面包	77
+dan xiang niu bao	蛋香牛堡	75
+dan xin suan gan you zhi	单辛酸甘油酯	75
+dan song guo	蛋松果	74
+dan zao ci gu	丹灶慈菇	73
+dan huang qian ceng gao	蛋黄千层糕	68
+dan juan bing gan	蛋卷饼干	68
+dan xing qiao ke li	蛋形巧克力	66
+dan xian si jun zi jiu	单县四君子酒	64
+dan su chao mian	蛋酥炒面	59
+dan bai guo zhi yin liao	蛋白果汁饮料	56
+dan cai zi cai shou rou tang	淡菜紫菜瘦肉汤	56
+dan huang feng wei bai yu juan	蛋黄凤尾白玉卷	56
+dan dan ji	担担鸡	51
+dan dan you cha	担担油茶	51
+dan huang gan lou su	蛋黄甘露酥	51
+dan can huang dou tang	丹参黄豆汤	44

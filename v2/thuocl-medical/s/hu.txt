@@ -1,0 +1,42 @@
+hu li ji shu	护理技术	311
+hu lu ba	葫芦巴	207
+hu li yan jiu	护理研究	161
+hu po dan jian	琥珀胆碱	152
+hu lian	胡连	145
+hu huang lian	胡黄连	129
+hu li guan li xue	护理管理学	117
+hu li lun li xue	护理伦理学	114
+hu lu ba jian	葫芦巴碱	112
+hu yi hong mei su	琥乙红霉素	106
+hu ye	槲叶	103
+hu biao wan jin you	虎标万金油	91
+hu li xue ji chu	护理学基础	91
+hu po xian ming jiao zhu she ye	琥珀酰明胶注射液	91
+hu bei bei mu	湖北贝母	76
+hu li xin li xue	护理心理学	76
+hu lu cha	葫芦茶	76
+hu gu mu gua wan	虎骨木瓜丸	69
+hu qian wan	虎潜丸	69
+hu zhang gan	虎杖苷	69
+hu bao zhen	胡宝珍	61
+hu chuan kui	胡传揆	61
+hu gu jiao nang	护骨胶囊	61
+hu gu zhui feng jiu	虎骨追风酒	61
+hu li zhuan ye ying yu	护理专业英语	61
+hu pi gan	槲皮苷	61
+hu xin jiao nang	护心胶囊	61
+hu yi hong mei su pian	琥乙红霉素片	61
+hu gan ning pian	护肝宁片	48
+hu hai ya	胡海牙	48
+hu ju yi gan jiao nang	虎驹乙肝胶囊	48
+hu li gai lun	护理概论	48
+hu li jiao yu xue	护理教育学	48
+hu li san	虎力散	48
+hu li san jiao nang	虎力散胶囊	48
+hu lu su pian	葫芦素片	48
+hu po hai jing wan	琥珀还睛丸	48
+hu po lv mei su	琥珀氯霉素	48
+hu po suan mei tuo luo er	琥珀酸美托洛尔	48
+hu po suan ya tie	琥珀酸亚铁	48
+hu po suan yang hua mei	琥珀酸氧化酶	48
+hu yi hong mei su jiao nang	琥乙红霉素胶囊	48

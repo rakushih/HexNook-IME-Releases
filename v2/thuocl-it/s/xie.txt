@@ -1,0 +1,30 @@
+xie ru wen jian	写入文件	474
+xie shu ju	写数据	468
+xie fang cha ju zhen	协方差矩阵	275
+xie shi fu zhi	写时复制	221
+xie tong kai fa	协同开发	221
+xie nei cun	写内存	220
+xie yi fen xi	协议分析	216
+xie yi gui fan	协议规范	216
+xie tong guo lv suan fa	协同过滤算法	196
+xie yi jie xi	协议解析	195
+xie lv you hua	斜率优化	194
+xie shi kao bei	写时拷贝	192
+xie yi shu ju dan yuan	协议数据单元	192
+xie yi zhuan huan	协议转换	183
+xie dao nei cun	写到内存	180
+xie tong cheng xu	协同程序	171
+xie zuo dui xiang	协作对象	166
+xie hou du	写后读	149
+xie yi xiang jie	协议详解	146
+xie zi duan	写字段	146
+xie diao cheng xu	协调程序	132
+xie tong chu li	协同处理	132
+xie diao kong zhi	协调控制	113
+xie tong ji suan	协同计算	93
+xie yi shi ti	协议实体	85
+xie yi ying she	协议映射	82
+xie diao shi jie shi jian	协调世界时间	74
+xie huan jing bian liang	写环境变量	66
+xie bo xin hao	谐波信号	63
+xie yi shi bai	协议失败	60

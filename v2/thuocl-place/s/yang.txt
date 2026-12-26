@@ -1,0 +1,353 @@
+yang zhou shi	扬州市	330
+yang jia ping	杨家坪	317
+yang quan shi	阳泉市	307
+yang jiang shi	阳江市	302
+yang liu qing	杨柳青	262
+yang cheng wan bao she	羊城晚报社	259
+yang chun shi	阳春市	257
+yang zhong shi	扬中市	233
+yang jia ling	杨家岭	232
+yang guang xiao qu	阳光小区	231
+yang qu	阳曲	230
+yang jia shan	杨家山	228
+yang pu da qiao	杨浦大桥	220
+yang gao nan lu	杨高南路	218
+yang jia wan	杨家湾	217
+yang shi jie	羊市街	217
+yang cheng ba jing	羊城八景	212
+yang zhuang	杨庄	212
+yang zhen	杨镇	209
+yang guang hua yuan	阳光花园	206
+yang mei keng	杨梅坑	205
+yang yuan	杨园	203
+yang tian hu	仰天湖	200
+yang cha hu	杨汊湖	199
+yang qiao	洋桥	199
+yang qiao	杨桥	197
+yang yi	仰义	196
+yang liu cun	杨柳村	195
+yang guang jiu dian	阳光酒店	194
+yang zhong	洋中	194
+yang guang guang chang	阳光广场	192
+yang jia hang	杨家巷	189
+yang fu shan	杨府山	188
+yang shu pu lu	杨树浦路	187
+yang jia bu	杨家埠	184
+yang lu duan	养路段	183
+yang bi xian	漾濞县	180
+yang si	杨思	180
+yang dong qu	阳东区	179
+yang guang you er yuan	阳光幼儿园	179
+yang jia qiao	杨家桥	178
+yang shan	杨山	178
+yang zong	杨宗	178
+yang ling qu	杨凌区	176
+yang jia zhuang	杨家庄	175
+yang an	杨安	173
+yang jiao cun	羊角村	173
+yang jia	扬家	171
+yang chuan	杨川	168
+yang guang hua yuan xiao qu	阳光花园小区	168
+yang zhou	杨洲	168
+yang ling	杨陵	167
+yang zha	杨闸	163
+yang zhou lu	扬州路	163
+yang he jiu chang	洋河酒厂	162
+yang jia yuan	杨家园	162
+yang mei cun	杨梅村	162
+yang jia wan cun	杨家湾村	161
+yang ling cun	杨岭村	161
+yang wu cun	杨屋村	161
+yang jing jing	杨晶晶	160
+yang guang cun	阳光村	159
+yang ji	杨集	159
+yang mei	扬美	158
+yang guang jia yuan	阳光嘉园	157
+yang xia	阳夏	156
+yang lou	杨楼	155
+yang shan gong yuan	羊山公园	155
+yang si miao	杨泗庙	155
+yang lin cun	杨林村	154
+yang rou xian	羊肉馅	153
+yang qian he xiang	杨千河乡	152
+yang tao shu	杨桃树	151
+yang yu ping	杨玉萍	151
+yang guang yuan	阳光园	149
+yang lou cun	杨楼村	149
+yang guang li jing	阳光丽景	148
+yang jia yu jie dao	杨家峪街道	147
+yang en	仰恩	146
+yang hai lin	杨海林	146
+yang ming dong lu	阳明东路	146
+yang ping	杨坪	146
+yang jia pai lou	杨家牌楼	145
+yang guang ya ju	阳光雅居	144
+yang jia du	杨家渡	144
+yang shan cun	杨山村	144
+yang tang	洋塘	143
+yang tian	洋田	143
+yang tong	杨同	143
+yang liu hang	杨柳巷	142
+yang dian cun	杨店村	141
+yang gu tang jie dao	羊牯塘街道	141
+yang tou	洋头	141
+yang zhai	杨宅	141
+yang jia shan cun	杨家山村	140
+yang tian cun	洋田村	139
+yang tuo	杨坨	139
+yang li	洋里	138
+yang zhuang she qu	杨庄社区	138
+yang gui fei mu	杨贵妃墓	137
+yang ping	阳坪	137
+yang er lu	垟儿路	136
+yang gang	洋港	136
+yang e	羊额	135
+yang gong cun	杨公村	135
+yang quan hu tong	羊圈胡同	135
+yang zi jiang lu jie dao	扬子江路街道	135
+yang lin zhai xiang	杨林寨乡	134
+yang tai	杨台	134
+yang jia ba	杨家坝	133
+yang rou hu tong	羊肉胡同	133
+yang tai lu	杨泰路	133
+yang guang cheng shi hua yuan	阳光城市花园	132
+yang qun gou xiang	羊群沟乡	132
+yang jia dun	杨家墩	131
+yang xia	洋下	131
+yang guang ju bao shan zhuang	阳光聚宝山庄	130
+yang xia	阳霞	130
+yang xiao dong	杨晓冬	130
+yang ben xiao qu	样本小区	128
+yang tun	杨屯	128
+yang zhuang xiao qu	杨庄小区	128
+yang cheng cun	杨城村	127
+yang jiang xian	阳江县	127
+yang mei tang	杨梅塘	127
+yang shu zhuang	杨树庄	127
+yang wan cun	杨湾村	127
+yang gu zhen	阳堌镇	126
+yang jia wa	杨家洼	126
+yang shan cun	阳山村	126
+yang chun xian	阳春县	125
+yang jia tai	杨家台	125
+yang qiao pan zhen	杨桥畔镇	125
+yang shang	洋上	125
+yang cha hu xiao qu	杨汊湖小区	123
+yang cuo cun	杨厝村	123
+yang dai cun	洋埭村	123
+yang lin lu	杨林路	123
+yang xin	杨辛	123
+yang cao gou cun	羊草沟村	122
+yang chang hai	杨昌海	122
+yang gao xiang	阳高乡	122
+yang gou cun	杨沟村	122
+yang jia hang cun	杨家巷村	122
+yang jia pai fang	杨家牌坊	122
+yang jia ying	杨家营	122
+yang qi	阳岐	122
+yang shi qiao	杨世桥	122
+yang tai cun	杨台村	122
+yang jia lin	杨家林	120
+yang jia wen	杨家文	120
+yang jia yuan zi	杨家院子	120
+yang long xiang	央隆乡	120
+yang shan	杨善	120
+yang shang cun	洋上村	120
+yang zuan xu	杨缵绪	120
+yang dai	洋埭	119
+yang keng cun	洋坑村	119
+yang qia	洋洽	119
+yang quan tou cun	羊圈头村	119
+yang xia cun	洋下村	119
+yang xia xin cun	洋下新村	119
+yang xing	阳星	119
+yang zhen yi zhong	杨镇一中	119
+yang chang cun	羊场村	117
+yang fang hu tong	羊房胡同	117
+yang guang quan	杨广泉	117
+yang nei	洋内	117
+yang qiao xi	洋桥西	117
+yang zhuang dong	杨庄东	117
+yang ge zhuang	杨各庄	115
+yang jia bu cun	杨家埠村	115
+yang jia dian cun	杨家店村	115
+yang jia fen	杨家坟	115
+yang shan cun	洋山村	115
+yang jia ba cun	杨家坝村	113
+yang keng	洋坑	113
+yang lu fei zheng ji chu	养路费征稽处	113
+yang shu he cun	杨树河村	113
+yang song zhuang cun	杨宋庄村	113
+yang tou cun	洋头村	113
+yang xu	阳旭	113
+yang ying jun	杨应君	113
+yang zhuang cun wei hui	杨庄村委会	113
+yang bian	洋边	110
+yang mao hu	羊毛湖	110
+yang ming zhong xin xiao xue	扬名中心小学	110
+yang ping cun	洋坪村	110
+yang xin lu	杨鑫路	110
+yang zi hua	杨子华	110
+yang cun dian xiang	杨村甸乡	108
+yang dian	洋店	108
+yang jia zhou	杨家洲	108
+yang mei	洋美	108
+yang mu lin zhen	杨木林镇	108
+yang pao man zu xiang	杨泡满族乡	108
+yang shu ling	杨树岭	108
+yang zhen de qu	杨镇地区	108
+yang zhou xi lu	扬州西路	108
+yang bian cun	洋边村	105
+yang cuo	杨厝	105
+yang guang shang xia	阳光商厦	105
+yang jia fen dong kou	杨家坟东口	105
+yang jia tang	杨家塘	105
+yang jia yuan	杨家院	105
+yang jian cun	杨建村	105
+yang jiao	杨滘	105
+yang lin gou zhen	杨林沟镇	105
+yang ping	洋坪	105
+yang quan tou	羊圈头	105
+yang zhong jie dao	洋中街道	105
+yang er zhuang	杨二庄	102
+yang fang	洋坊	102
+yang gong xin cun	杨公新村	102
+yang hu cheng jiang jun ling yuan	杨虎城将军陵园	102
+yang jia jie	杨家街	102
+yang jia lai	杨家来	102
+yang jiao keng	羊角坑	102
+yang lin ao	杨林坳	102
+yang liu cun	杨六村	102
+yang qiao dian zhen	杨桥殿镇	102
+yang tian xiang	样田乡	102
+yang tou jie dao	阳头街道	102
+yang wei hu tong	扬威胡同	102
+yang fang lin xiang	杨芳林乡	98
+yang feng cun	仰峰村	98
+yang feng xiang	阳峰乡	98
+yang ge	杨各	98
+yang ge xiang	杨各乡	98
+yang ge zhuang	羊各庄	98
+yang gu zhen	阳固镇	98
+yang guang jia yuan er qi	阳光家园二期	98
+yang guang zhan xiang	阳光占乡	98
+yang jia an	杨家庵	98
+yang jia ba xiang	杨家坝乡	98
+yang jia ge tai zhen	杨家圪台镇	98
+yang jiao	洋角	98
+yang mao cun	洋茂村	98
+yang mei cun	扬美村	98
+yang mei cun	洋美村	98
+yang ming xian	杨明宪	98
+yang nan xin cun	杨南新村	98
+yang pu	洋埔	98
+yang san mu xiang	羊三木乡	98
+yang shu xiang	杨舒乡	98
+yang tou ya xiang	羊头崖乡	98
+yang xiu dian	杨秀店	98
+yang zha huan dao dong	杨闸环岛东	98
+yang zhen er zhong	杨镇二中	98
+yang zhou dong lu	扬州东路	98
+yang zhuang xi	杨庄西	98
+yang dong	洋洞	93
+yang dun cun	杨墩村	93
+yang e cun	羊额村	93
+yang er feng	羊儿疯	93
+yang er zhuang hui zu zhen	羊二庄回族镇	93
+yang fu dian	杨府殿	93
+yang fu shan ma tou	杨府山码头	93
+yang gang	杨港	93
+yang gang cun	杨港村	93
+yang ge zhuang cun	羊各庄村	93
+yang guang shan cheng	阳光山城	93
+yang he	扬合	93
+yang liu gou	杨柳沟	93
+yang mao shan er chang	羊毛衫二厂	93
+yang mi jian xiang	杨米涧乡	93
+yang ming cun	扬名村	93
+yang pu ti yu chang	杨浦体育场	93
+yang shan	垟山	93
+yang shu ling xiang	杨树岭乡	93
+yang tai zi	羊台子	93
+yang wen cun	杨文村	93
+yang yong xiang	羊永乡	93
+yang yuan jie dao	杨园街道	93
+yang zha huan dao xi	杨闸环岛西	93
+yang zha lu kou dong	杨闸路口东	93
+yang zha lu kou nan	杨闸路口南	93
+yang zhai cun wei hui	杨寨村委会	93
+yang zhen san jie	杨镇三街	93
+yang zi zhou nong chang	扬子洲农场	93
+yang cen xiang	羊岑乡	87
+yang cun cun wei hui	杨村村委会	87
+yang fang bei zhan	阳坊北站	87
+yang gong qiao	阳公桥	87
+yang gu ling	羊古岭	87
+yang hu ming cheng	阳湖名城	87
+yang jia he xiang	杨家河乡	87
+yang jia nian	杨家碾	87
+yang ling zhen	羊岭镇	87
+yang liu qing zhen liu kou lu	杨柳青镇柳口路	87
+yang ma dian zi xiang	养马甸子乡	87
+yang mao tan	羊毛滩	87
+yang mei ping	杨梅坪	87
+yang ming hua yuan	扬名花园	87
+yang mu zha zi xiang	杨木栅子乡	87
+yang sha xiang	羊沙乡	87
+yang shi ta	羊市塔	87
+yang tan xiang	杨谈乡	87
+yang tong xiang	杨通乡	87
+yang wei cun	洋尾村	87
+yang yi hu tong	洋溢胡同	87
+yang zha lu kou xi	杨闸路口西	87
+yang zha zhong xue	杨闸中学	87
+yang zhai	洋宅	87
+yang zhong cun	洋中村	87
+yang zhong xian	扬中县	87
+yang zhuang cun cun wei hui	杨庄村村委会	87
+yang zhuang zi	杨庄子	87
+yang an xiang	杨安乡	77
+yang bu xiang	杨埠乡	77
+yang chang miao zu yi zu xiang	羊场苗族彝族乡	77
+yang chun xiang	阳春乡	77
+yang e shi chang	羊额市场	77
+yang feng nong chang	洋峰农场	77
+yang guan lin zhen	杨官林镇	77
+yang guang xiao qu dong men	阳光小区东门	77
+yang he jie dao	杨和街道	77
+yang jian hu tong	扬俭胡同	77
+yang jiao deng hu tong	羊角灯胡同	77
+yang liu yuan	杨柳园	77
+yang lou cun wei hui	杨楼村委会	77
+yang lou zi zhen	杨楼孜镇	77
+yang man he	洋蛮河	77
+yang mao hu tong	羊毛胡同	77
+yang ming xin cun	扬名新村	77
+yang mu ping	杨木坪	77
+yang mu qiao	杨木桥	77
+yang nei cun	洋内村	77
+yang pi shi	羊皮市	77
+yang qiao da jie	杨桥大街	77
+yang qiao tu jia zu xiang	羊桥土家族乡	77
+yang qin chang	养禽厂	77
+yang quan hu tong	阳泉胡同	77
+yang quan ping	阳泉坪	77
+yang san jie dao	阳三街道	77
+yang shan zhen	洋山镇	77
+yang shi jie dao	杨士街道	77
+yang shi jie dao	杨市街道	77
+yang shu wa cun	杨树洼村	77
+yang tai xin cun	杨泰新村	77
+yang tian xiang	秧田乡	77
+yang tou sheng xiang	阳头升乡	77
+yang wei ba hu tong	羊尾巴胡同	77
+yang wu cun	杨吴村	77
+yang xia	阳厦	77
+yang yi xi jie	阳邑西街	77
+yang yun zhen	杨运镇	77
+yang zhai cun	洋宅村	77
+yang zhai cun	秧宅村	77
+yang zhao hu tong	阳照胡同	77
+yang zhu cun	杨竹村	77
+yang zhuang bei qu she qu	杨庄北区社区	77
+yang zhuang lu dong kou	杨庄路东口	77

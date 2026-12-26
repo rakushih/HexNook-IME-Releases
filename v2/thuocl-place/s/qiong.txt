@@ -1,0 +1,13 @@
+qiong hai shi	琼海市	299
+qiong lai shi	邛崃市	290
+qiong shan	琼山	276
+qiong zhong	琼中	275
+qiong shan shi	琼山市	160
+qiong shan xian	琼山县	152
+qiong lin	琼林	151
+qiong jie	琼结	144
+qiong lai xian	邛崃县	125
+qiong hu jie dao	琼湖街道	108
+qiong hai xian	琼海县	105
+qiong hu jie dao ban shi chu	琼湖街道办事处	93
+qiong zi xiang	琼孜乡	93

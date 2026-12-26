@@ -1,0 +1,69 @@
+hang zhou shi	杭州市	461
+hang kong hang tian da xue	航空航天大学	290
+hang kong lu	航空路	247
+hang zhou lu	杭州路	234
+hang zhou shi shang cheng qu	杭州市上城区	230
+hang zhou da xia	杭州大厦	217
+hang kong bo wu guan	航空博物馆	211
+hang tian qiao	航天桥	205
+hang tian yi yuan	航天医院	194
+hang zhou gao ji zhong xue	杭州高级中学	191
+hang hai xue yuan	航海学院	187
+hang zhou le yuan	杭州乐园	182
+hang zhou ye sheng dong wu shi jie	杭州野生动物世界	168
+hang mu shi jie	航母世界	167
+hang zhou hua pu	杭州花圃	164
+hang kong da jiu dian	航空大酒店	158
+hang yun ma tou	航运码头	158
+hang zhou jie bai	杭州解百	157
+hang yang	杭氧	156
+hang zhou tao ci pin shi chang	杭州陶瓷品市场	144
+hang zhou qi che cheng	杭州汽车城	141
+hang tian qiao xi	航天桥西	137
+hang tian qiao nan	航天桥南	135
+hang bo	杭玻	133
+hang bei lu	航北路	126
+hang hua xin cun	航华新村	126
+hang tian heng xing	航天恒星	126
+hang tian nan lu	航天南路	126
+hang zhou lu jie dao	杭州路街道	126
+hang biao lu	航标路	125
+hang gang sheng huo qu	杭钢生活区	123
+hang hua er cun	航华二村	123
+hang tian dong lu	航天东路	119
+hang tian xi lu	航天西路	119
+hang hua yi cun	航华一村	117
+hang da lu kou	杭大路口	115
+hang tian qiao dong	航天桥东	113
+hang tian zhong lu	航天中路	110
+hang kou cun	巷口村	105
+hang tian qiao bei	航天桥北	105
+hang biao lu kou	航标路口	102
+hang kong hu tong	航空胡同	102
+hang tian bu yi yuan	航天部医院	102
+hang zhang qiao	杭长桥	102
+hang hua si cun	航华四村	98
+hang tian cheng bei zhan	航天城北站	93
+hang tian dao	航天道	93
+hang yang she qu	杭氧社区	93
+hang zhou lv yuan	杭州绿园	93
+hang fu lu kou	杭富路口	87
+hang gai ban shi chu	杭盖办事处	87
+hang zhang qiao nan lu	杭长桥南路	87
+hang zhou wan gong yu	杭州湾公寓	87
+hang zhou wan wei hai dong ce di	杭州湾围海东侧堤	87
+hang zhou wan wei ken hai di	杭州湾围垦海堤	87
+hang zhou wan xi ce di	杭州湾西侧堤	87
+hang bian cun	杭边村	77
+hang cai yuan she qu	航材院社区	77
+hang da xin cun	杭大新村	77
+hang kan she qu	航勘社区	77
+hang keng cun	杭坑村	77
+hang kong lv you cheng	航空旅游城	77
+hang kou shui ku	巷口水库	77
+hang nei cun	巷内村	77
+hang sha zhen	夯沙镇	77
+hang tian cheng nan zhan	航天城南站	77
+hang tian xi lu bei kou	航天西路北口	77
+hang xing dao	航星道	77
+hang zhou dian hua chang	杭州电化厂	77

@@ -1,0 +1,12 @@
+hc	河虫	99
+hc	灰插	97
+hce	褐刺蛾	94
+hcc	灰刺参	91
+hcgbdk	呼肠孤病毒科	90
+hcyo	褐翅燕鸥	84
+hcstl	河川沙塘鳢	78
+hcye	灰翅夜蛾	73
+hcc	黄刺参	62
+hco	灰翅鸥	62
+hcyyq	褐翅缘鸦雀	62
+hczm	灰翅噪鹛	62

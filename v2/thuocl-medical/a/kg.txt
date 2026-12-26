@@ -1,0 +1,16 @@
+kgjtw	髋关节脱位	229
+kgzzsw	抗骨质增生丸	155
+kgzsp	抗骨增生片	133
+kgcj	苦甘冲剂	99
+kggz	眶骨骨折	95
+kgjdkl	抗感解毒颗粒	76
+kgkl	抗感颗粒	69
+kglp	抗感灵片	69
+kgyp	抗宫炎片	69
+kgkl	苦甘颗粒	61
+kgjn	抗感胶囊	48
+kglykl	克感利咽颗粒	48
+kgptp	抗感泡腾片	48
+kgyjn	抗宫炎胶囊	48
+kgzsjn	抗骨增生胶囊	48
+kgzsw	抗骨增生丸	48

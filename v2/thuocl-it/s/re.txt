@@ -1,0 +1,5 @@
+re bu shu	热部署	250
+re bei fen	热备份	221
+re xiu fu	热修复	175
+re jia zai	热加载	163
+re bu ding	热补丁	149

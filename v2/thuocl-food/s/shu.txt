@@ -1,0 +1,15 @@
+shu cai bing gan	蔬菜饼干	160
+shu guo da pei	蔬果搭配	118
+shu cai bi sa	蔬菜比萨	106
+shu gen dan gao	树根蛋糕	97
+shu feng yuan	蜀风园	93
+shu hua dun tu ji	树花炖土鸡	89
+shu zi bai ye	梳子百页	89
+shu ye bing	树叶饼	76
+shu fen gao	薯粉糕	73
+shu qu guo	鼠曲果	68
+shu li gao	熟栗糕	64
+shu yu mian	熟鱼面	56
+shu fen guo	薯粉果	51
+shu de shan yao zhou	熟地山药粥	44
+shu se la mi chang	熟色拉米肠	44

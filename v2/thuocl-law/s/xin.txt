@@ -1,0 +1,97 @@
+xin xi chan ye bu	信息产业部	819
+xin wen ban gong shi	新闻办公室	484
+xin hua tong xun she	新华通讯社	429
+xin kai gong xiang mu	新开工项目	365
+xin yong bao xian	信用保险	345
+xin wen chu ban shu	新闻出版署	302
+xin wen gong zuo zhe xie hui	新闻工作者协会	242
+xin wen fa bu zhi du	新闻发布制度	193
+xin xi gong kai zhi du	信息公开制度	181
+xin yong ka zha pian zui	信用卡诈骗罪	180
+xin wen jian du	新闻监督	170
+xin xi jie gou	信息结构	159
+xin jing ji zeng zhang dian	新经济增长点	157
+xin xi pi lou gui ze	信息披露规则	145
+xin hao shi zhen	信号失真	143
+xin tai zhou lv shi shi wu suo	新台州律师事务所	135
+xin tuo gong si guan li ban fa	信托公司管理办法	119
+xin xi gong xiang xi tong	信息共享系统	116
+xin yong ka gua shi	信用卡挂失	109
+xin dai xie ding	信贷协定	106
+xin xi an quan fa	信息安全法	96
+xin dai he tong	信贷合同	94
+xin chu kou shang fu shen	新出口商复审	92
+xin jing ji ti zhi	新经济体制	90
+xin xi chan quan	信息产权	90
+xin xi zhi qing quan	信息知情权	90
+xin yong ka e yi tou zhi	信用卡恶意透支	89
+xin he huo ren ru huo	新合伙人入伙	80
+xin fang dai li zhi	信访代理制	75
+xin tuo dan bao	信托担保	71
+xin feng xian gong an ju	新丰县公安局	66
+xin he huo qi ye fa	新合伙企业法	61
+xin yong bao xian he tong	信用保险合同	60
+xin bian jing ji fa	新编经济法	58
+xin wen bao dao shi shi	新闻报道失实	58
+xin jia po zui gao fa yuan	新加坡最高法院	55
+xin tuo cai chan deng ji	信托财产登记	55
+xin xi an quan tiao li	信息安全条例	54
+xin tuo gong si zhi li zhi yin	信托公司治理指引	51
+xin xi ji shu chan pin xie yi	信息技术产品协议	49
+xin fen xi fa xue	新分析法学	47
+xin chai qian tiao li	新拆迁条例	46
+xin men jian yu	新门监狱	45
+xin yong bao zhang zhi du	信用保障制度	44
+xin bian zhong guo xing fa xue	新编中国刑法学	42
+xin wen yu lun jian du quan	新闻舆论监督权	42
+xin yi ri ben fa gui da quan	新译日本法规大全	42
+xin yong dai ma	信用代码	42
+xin jia po xing fa	新加坡刑法	40
+xin mang qian	新莽钱	39
+xin chang xian si fa ju	新昌县司法局	38
+xin yuan gong zhi dao ren zhi du	新员工指导人制度	38
+xin wen dao de yu fa gui	新闻道德与法规	37
+xin kang de zhu yi fa xue	新康德主义法学	34
+xin xi wu zhang ai fa gui	信息无障碍法规	34
+xin an xian fa yuan	新安县法院	32
+xin an xian jian cha yuan	新安县检察院	32
+xin wen chu ban bao mi gui ding	新闻出版保密规定	32
+xin xi lan tan qin qian zheng	新西兰探亲签证	32
+xin zhi fa yu chi huan	心智发育迟缓	32
+xin han ying fa xue ci dian	新汉英法学词典	31
+xin jia po lv zheng bu	新加坡律政部	30
+xin gu jia fa gui	新估价法规	29
+xin jia po gong zuo zhun zheng	新加坡工作准证	29
+xin chou deng ji zhi du	薪酬等级制度	28
+xin hua qu ren min jian cha yuan	新华区人民检察院	28
+xin hei ge er zhu yi fa xue	新黑格尔主义法学	27
+xin ba sai er xie yi	新巴赛尔协议	26
+xin bian guo ji jing ji fa	新编国际经济法	26
+xin gu dian qi yue	新古典契约	26
+xin wen chu ban zi you fa	新闻出版自由法	26
+xin xing fa yan jiu yu shi yong	新刑法研究与适用	25
+xin bian fa lv wen shu xie zuo	新编法律文书写作	23
+xin bian si fa wen shu fan ben	新编司法文书范本	23
+xin dai gui mo kao he	信贷规模考核	23
+xin fen xi fa xue pai	新分析法学派	23
+xin tuo dai li guan xi	信托代理关系	23
+xin wen ji zhe fa	新闻记者法	23
+xin yong ka mao yong	信用卡冒用	23
+xin mei ti bai ke quan shu	新媒体百科全书	22
+xin zheng shi cai zheng ju	新郑市财政局	22
+xin bian he tong fa	新编合同法	20
+xin zheng quan fa tiao wen jie xi	新证券法条文解析	20
+xin zhi fa yu bu wan quan	心智发育不完全	20
+xin bian jing ji fa gai lun	新编经济法概论	18
+xin fang yu su song	信访与诉讼	18
+xin bian si fa wen shu jiao cheng	新编司法文书教程	16
+xin bian xin wen bian ji xue	新编新闻编辑学	16
+xin kang de zhu yi fa xue pai	新康德主义法学派	16
+xin wen ji zhe deng ji fa	新闻记者登记法	16
+xin bian fang de chan fa xue	新编房地产法学	12
+xin bian wu quan fa xiao quan shu	新编物权法小全书	12
+xin fa gui yue kan	新法规月刊	12
+xin fang tiao li shi yi	信访条例释义	12
+xin jiang chan quan jiao yi suo	新疆产权交易所	12
+xin jie xun tiao kuan	新杰逊条款	12
+xin yong jia cha qi quan	信用价差期权	12

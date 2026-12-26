@@ -1,0 +1,11 @@
+hfmbm	哈夫曼编码	216
+hfcx	恢复程序	198
+hfccsz	恢复出厂设置	196
+hfsc	恢复删除	166
+hfsf	划分算法	152
+hfmbm	霍夫曼编码	150
+hfjg	哈佛结构	136
+hfmbm	哈弗曼编码	133
+hfmbm	赫夫曼编码	121
+hfk	恢复块	91
+hfrcw	合肥人才网	84

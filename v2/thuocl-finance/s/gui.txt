@@ -1,0 +1,8 @@
+gui hua wei	规划委	1170
+gui bin ting	贵宾厅	947
+gui yan bo ye	贵研铂业	304
+gui sheng	贵绳	219
+gui dong dian li	桂东电力	208
+gui zhou bai ling	贵州百灵	203
+gui bao ke ji	硅宝科技	143
+gui lin lv you	桂林旅游	79

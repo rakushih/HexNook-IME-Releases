@@ -1,0 +1,6 @@
+csjl	城市精灵	118
+csxzsb	车身校正设备	54
+csbjyt	车速表检验台	49
+cssm	初生石墨	31
+csqxcl	差速器小齿轮	27
+csqxsb	车身清洗设备	23

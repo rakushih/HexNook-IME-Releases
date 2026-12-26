@@ -1,0 +1,20 @@
+zhuang shi mo shi	装饰模式	311
+zhuang tai mo shi	状态模式	295
+zhuang tai bao cun	状态保存	277
+zhuang tai tu	状态图	270
+zhuang tai ya suo	状态压缩	264
+zhuang shi qi mo shi	装饰器模式	249
+zhuang shi zhe mo shi	装饰者模式	227
+zhuang ya	状压	218
+zhuang tai lan gao du	状态栏高度	200
+zhuang shi she ji mo shi	装饰设计模式	195
+zhuang tai lan yan se	状态栏颜色	183
+zhuang ru cheng xu	装入程序	156
+zhuang tai zhuan yi tu	状态转移图	155
+zhuang xiang chai xiang	装箱拆箱	147
+zhuang xiang wen ti	装箱问题	144
+zhuang ru mo kuai	装入模块	114
+zhuang tai dui lie	状态队列	108
+zhuang tai kong jian sou suo	状态空间搜索	95
+zhuang tai bao zha	状态爆炸	63
+zhuang tai kong jian biao shi	状态空间表示	61

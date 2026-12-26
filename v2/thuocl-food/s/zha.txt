@@ -1,0 +1,36 @@
+zha zi ji	炸子鸡	235
+zha liang	炸两	176
+zha chun juan	炸春卷	171
+zha tu dou pian	炸土豆片	167
+zha xiang ling	炸响铃	155
+zha yu wan	炸鱼丸	110
+zha ba kuai	炸八块	102
+zha fei chang	炸肥肠	95
+zha shi ji	炸石鸡	94
+zha ou he	炸藕合	92
+zha zhi gai	炸脂盖	92
+zha mu er	炸木耳	84
+zha dou fu wan zi	炸豆腐丸子	83
+zha zi xie	炸子蟹	77
+zha hua jian er	炸花件儿	74
+zha peng er	炸烹儿	74
+zha xiu qiu	炸绣球	74
+zha ruan jin	炸软巾	73
+zha yu juan	炸鱼卷	71
+zha dan bao	炸蛋包	70
+zha huang xia	炸晃虾	70
+zha guang jiao	榨广椒	68
+zha ji rou chuan	炸鸡肉串	68
+zha shan duan	炸鳝段	64
+zha da bian	炸大扁	62
+zha gan	札干	62
+zha liu huang yu	炸熘黄鱼	59
+zha dou nai	炸豆奶	56
+zha fo shou tong ji	炸佛手通脊	56
+zha ji li pai gu	炸吉利排骨	56
+zha zheng rou	炸蒸肉	56
+zha can yong ji	炸蚕蛹鸡	51
+zha ji dan bao	炸鸡蛋包	51
+zha yuan cong	炸元葱	51
+zha yuan yang ga zha	炸鸳鸯嘎渣	51
+zha dong gua wan zi	炸冬瓜丸子	44

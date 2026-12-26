@@ -1,0 +1,136 @@
+jiu long po	九龙坡	330
+jiu zhi	久治	312
+jiu jiang shi	九江市	309
+jiu quan shi	酒泉市	295
+jiu huo shi chang	旧货市场	271
+jiu long cheng	九龙城	240
+jiu ye zhong xin	就业中心	239
+jiu long shan	九龙山	230
+jiu tai shi	九台市	225
+jiu he	九和	209
+jiu qu qiao	九曲桥	209
+jiu nan	就南	200
+jiu ji dong che jiao yi shi chang	旧机动车交易市场	199
+jiu jiang lu	九江路	198
+jiu long cun	九龙村	193
+jiu zhou gang	九洲港	193
+jiu hua shan lu	九华山路	191
+jiu hua shan zhuang	九华山庄	191
+jiu dou	九都	190
+jiu che jiao yi shi chang	旧车交易市场	186
+jiu cai yuan	韭菜园	185
+jiu feng sen lin dong wu yuan	九峰森林动物园	177
+jiu dao wan	九道湾	176
+jiu guan	旧关	176
+jiu li di gong jiao zhan	九里堤公交站	176
+jiu li di bei lu	九里堤北路	171
+jiu long lu	九龙路	169
+jiu feng	九丰	168
+jiu shi yi tuan	九十一团	168
+jiu xian shan	九仙山	166
+jiu jing zhuang	久敬庄	165
+jiu li shan	九里山	164
+jiu ling	九岭	161
+jiu long cheng qu	九龙城区	161
+jiu li di nan lu	九里堤南路	160
+jiu long kou	九龙口	158
+jiu li song	九里松	157
+jiu lian xin cun	九莲新村	157
+jiu mo luo shen	鸠摩罗什	156
+jiu shi lu	酒十路	156
+jiu long shan zhuang	九龙山庄	154
+jiu huo jiao yi shi chang	旧货交易市场	153
+jiu jiang	鸠江	152
+jiu wan fang	九万方	150
+jiu shui lu jie dao	九水路街道	147
+jiu zhai gou feng jing ming sheng qu	九寨沟风景名胜区	147
+jiu ru cun	九茹村	144
+jiu jiang yi yuan	九江医院	143
+jiu san fen ju	九三分局	143
+jiu gong de qu	旧宫地区	140
+jiu zhai	旧寨	139
+jiu qu cun	九曲村	137
+jiu xi mei gui yuan	九溪玫瑰园	136
+jiu du xiang	九渡乡	135
+jiu qi yi yuan	九七医院	131
+jiu zong	九总	130
+jiu cheng jian yu guan li fen ju	九成监狱管理分局	127
+jiu hao ma tou	九号码头	127
+jiu xi cun	九溪村	127
+jiu jiang	九降	126
+jiu long you le yuan	九龙游乐园	126
+jiu long jia yuan	九龙家园	125
+jiu ru cun	九如村	125
+jiu feng gong yuan	九峰公园	123
+jiu cuo	旧厝	122
+jiu zhai cun	旧寨村	122
+jiu hua	九画	120
+jiu zhou da xia	九洲大厦	119
+jiu sheng lu	久盛路	117
+jiu cai zhuang xiang	韭菜庄乡	115
+jiu tai jie dao	九台街道	115
+jiu xian qiao shang chang	酒仙桥商场	115
+jiu ba yi yuan	九八医院	113
+jiu long miao	九龙庙	113
+jiu tai xian	九台县	113
+jiu xiang	旧乡	113
+jiu zhou hua yuan	九洲花园	113
+jiu tiao ling	九条岭	110
+jiu dong	久东	108
+jiu er lu	九二路	108
+jiu hua cun	九华村	108
+jiu li xiang di	九里香堤	108
+jiu long ya yuan	九龙雅苑	108
+jiu shu gong yu	九树公寓	108
+jiu zhong jin xiang	九中金乡	108
+jiu zhou cun	九洲村	108
+jiu gang	九岗	105
+jiu hao ba	九号坝	105
+jiu mu cun	九亩村	105
+jiu zhen zheng fu	旧镇政府	102
+jiu cai xiang	九彩乡	98
+jiu fu lu	久福路	98
+jiu gong er cun	旧宫二村	98
+jiu jiao jie dao	九郊街道	98
+jiu kou xiang	九口乡	98
+jiu li bu	九里步	98
+jiu ling	九令	98
+jiu quan xian	酒泉县	98
+jiu yuan gong lu	九园公路	98
+jiu fen chang	九分场	93
+jiu gong dong kou	旧宫东口	93
+jiu long yi hao	九龙一号	93
+jiu nan	久南	93
+jiu qiao lu	九樵路	93
+jiu qu wan nong chang	九曲湾农场	93
+jiu xian qiao zhong xin xiao xue	酒仙桥中心小学	93
+jiu xian zhen she qu	旧县镇社区	93
+jiu bao nong mao shi chang	九堡农贸市场	87
+jiu cheng qu jie dao	旧城区街道	87
+jiu feng cun	九丰村	87
+jiu gang ling	九岗岭	87
+jiu gong san cun	旧宫三村	87
+jiu gong yi cun	旧宫一村	87
+jiu guan cun	旧馆村	87
+jiu jia zhuang	九家庄	87
+jiu lian cun	桕联村	87
+jiu lin cun	鸠林村	87
+jiu long nan lu	九龙南路	87
+jiu xing da dao chuang ye lu kou	九兴大道创业路口	87
+jiu yi li	九仪里	87
+jiu yuan gou xiang	韭园沟乡	87
+jiu ca cun	九礤村	77
+jiu dian keng	酒店坑	77
+jiu gang chang qu	酒钢厂区	77
+jiu gong shan feng jing ming sheng qu	九宫山风景名胜区	77
+jiu gu quan	九股泉	77
+jiu jing zhuang she qu	久敬庄社区	77
+jiu kuang guang chang jie dao	九矿广场街道	77
+jiu li song hua yuan	九里松花苑	77
+jiu long hang	九龙巷	77
+jiu nan cun	就南村	77
+jiu nong chang	九农场	77
+jiu pu cun	旧埔村	77
+jiu tun man zu xiang	旧屯满族乡	77
+jiu wu qiao	酒务桥	77
+jiu xi shan zhuang	九溪山庄	77

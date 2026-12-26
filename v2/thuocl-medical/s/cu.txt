@@ -1,0 +1,39 @@
+cu xing xian ji su	促性腺激素	208
+cu hong xi bao sheng cheng su	促红细胞生成素	173
+cu jia zhuang xian ji su	促甲状腺激素	171
+cu suan po ni song	醋酸泼尼松	157
+cu shen shang xian pi zhi ji su	促肾上腺皮质激素	131
+cu suan xian wei su	醋酸纤维素	129
+cu suan de sai mi song	醋酸地塞米松	122
+cu suan jia qiang yun tong	醋酸甲羟孕酮	109
+cu suan po ni song pian	醋酸泼尼松片	103
+cu huang ti sheng cheng ji su	促黄体生成激素	99
+cu suan qian	醋酸铅	99
+cu huang ti sheng cheng su	促黄体生成素	91
+cu pi zhi ji su	促皮质激素	87
+cu pi zhi su	促皮质素	87
+cu suan po ni song long	醋酸泼尼松龙	82
+cu suan qing hua ke de song	醋酸氢化可的松	82
+cu luan pao sheng cheng su	促卵泡生成素	76
+cu suan liang bing rui lin	醋酸亮丙瑞林	69
+cu dian ben suan na	醋碘苯酸钠	61
+cu jia zuo an	醋甲唑胺	61
+cu suan qu an nai de	醋酸曲安奈德	61
+cu dan xian an	醋氮酰胺	48
+cu gan xi bao sheng zhang su	促肝细胞生长素	48
+cu hei su xi bao ji su	促黑素细胞激素	48
+cu jia zuo an pian	醋甲唑胺片	48
+cu lv fen suan chang rong pian	醋氯芬酸肠溶片	48
+cu suan bai shi yan	醋酸白试验	48
+cu suan bei ta mi song cha ji	醋酸倍他米松搽剂	48
+cu suan de sai mi song ruan gao	醋酸地塞米松软膏	48
+cu suan fu qing song	醋酸氟轻松	48
+cu suan fu qing song ru gao	醋酸氟轻松乳膏	48
+cu suan gai ke li	醋酸钙颗粒	48
+cu suan jia qiang yun tong pian	醋酸甲羟孕酮片	48
+cu suan ke de song	醋酸可的松	48
+cu suan ke de song di yan ye	醋酸可的松滴眼液	48
+cu suan lv de yun tong	醋酸氯地孕酮	48
+cu suan qu pu rui lin	醋酸曲普瑞林	48
+cu xiao xiang dou su	醋硝香豆素	48
+cu yi ye su	促胰液素	48

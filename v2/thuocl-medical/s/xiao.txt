@@ -1,0 +1,189 @@
+xiao hua dao chu xue	消化道出血	408
+xiao er wai ke	小儿外科	395
+xiao hua xing kui yang	消化性溃疡	343
+xiao chuan guo	肖传国	327
+xiao nao wei suo	小脑萎缩	321
+xiao bian bu li	小便不利	257
+xiao pao ji	消泡剂	250
+xiao chang jie chang yan	小肠结肠炎	245
+xiao hua dao chuan ran bing	消化道传染病	240
+xiao er gan mao	小儿感冒	229
+xiao yan tong	消炎痛	229
+xiao jia	效价	226
+xiao ji ben	硝基苯	225
+xiao er qi xing cha	小儿七星茶	216
+xiao hao xing ji bing	消耗性疾病	212
+xiao ben di ping	硝苯地平	211
+xiao bian duan chi	小便短赤	207
+xiao suan gan you pian	硝酸甘油片	200
+xiao shi hua zhi	消食化滞	192
+xiao ke wan	消渴丸	191
+xiao chang po lie	小肠破裂	182
+xiao ming yin	哮鸣音	179
+xiao chai hu ke li	小柴胡颗粒	177
+xiao yan li dan pian	消炎利胆片	173
+xiao xi bao ai	小细胞癌	169
+xiao er an fen wan an ke li	小儿氨酚烷胺颗粒	167
+xiao xin tong	消心痛	164
+xiao yu tai ling er	小于胎龄儿	161
+xiao jia shu	小家鼠	157
+xiao ji	小蓟	149
+xiao fei zhe xing wei yan jiu	消费者行为研究	147
+xiao yan pian	消炎片	144
+xiao er ji xing	小耳畸形	142
+xiao er hai chuan ling ke li	小儿咳喘灵颗粒	140
+xiao er gan mao ke li	小儿感冒颗粒	137
+xiao yao san	逍遥散	137
+xiao ben de ping huan shi pian	硝苯地平缓释片	131
+xiao nao bian tao ti	小脑扁桃体	131
+xiao zhen dao zhi liao	小针刀治疗	129
+xiao ke jiang tang jiao nang	消渴降糖胶囊	124
+xiao dao ying	萧道应	122
+xiao shuan tong luo pian	消栓通络片	120
+xiao er zhi hai tang jiang	小儿止咳糖浆	117
+xiao hai chuan tang jiang	消咳喘糖浆	117
+xiao chuan chi xu zhuang tai	哮喘持续状态	114
+xiao ben de ping kong shi pian	硝苯地平控释片	112
+xiao tong tie gao	消痛贴膏	112
+xiao zhen dao liao fa	小针刀疗法	112
+xiao er bao tai kang ke li	小儿宝泰康颗粒	106
+xiao nao xing gong ji shi diao	小脑性共济失调	103
+xiao nuo mei su	小诺霉素	103
+xiao tang ling jiao nang	消糖灵胶囊	103
+xiao ben de ping pian	硝苯地平片	99
+xiao chai hu chong ji	小柴胡冲剂	99
+xiao er wai ke xue	小儿外科学	99
+xiao hai ning pian	消咳宁片	99
+xiao ai ping kou fu ye	消癌平口服液	95
+xiao er qi xing cha ke li	小儿七星茶颗粒	95
+xiao er yao zheng zhi jue	小儿药证直诀	95
+xiao ke an jiao nang	消渴安胶囊	95
+xiao tong cao	小通草	95
+xiao yin jiao nang	消银胶囊	95
+xiao er ma bi tang wan	小儿麻痹糖丸	91
+xiao jiao mo	小角膜	91
+xiao liang qie chu shu	小梁切除术	91
+xiao pi he wei jiao nang	消痞和胃胶囊	91
+xiao qing long kou fu ye	小青龙口服液	91
+xiao suan mi kang zuo	硝酸咪康唑	91
+xiao xuan ka duo qu ke li	消旋卡多曲颗粒	91
+xiao bing	哮病	87
+xiao er gan mao pian	小儿感冒片	87
+xiao er hua tan zhi hai ke li	小儿化痰止咳颗粒	87
+xiao er tui re kou fu ye	小儿退热口服液	87
+xiao er yan bian ke li	小儿咽扁颗粒	87
+xiao er zhi bao wan	小儿至宝丸	87
+xiao jiao zhi xi bao	小胶质细胞	87
+xiao xuan shan lang dang jian	消旋山莨菪碱	87
+xiao yan zhen tong gao	消炎镇痛膏	87
+xiao yan zhi hai pian	消炎止咳片	87
+xiao ai ping pian	消癌平片	82
+xiao chuan xing zhi qi guan yan	哮喘性支气管炎	82
+xiao er chi qiao qing re ke li	小儿豉翘清热颗粒	82
+xiao er hu lu san	小儿葫芦散	82
+xiao er xiao shi pian	小儿消食片	82
+xiao qing long he ji	小青龙合剂	82
+xiao tui san tou ji	小腿三头肌	82
+xiao xuan ka duo qu	消旋卡多曲	82
+xiao yan jie du wan	消炎解毒丸	82
+xiao er an fen wan an	小儿氨酚烷胺	76
+xiao er chang wei kang ke li	小儿肠胃康颗粒	76
+xiao er nei ke xue	小儿内科学	76
+xiao er qing fei hua tan ke li	小儿清肺化痰颗粒	76
+xiao er re su qing ke li	小儿热速清颗粒	76
+xiao er xuan fei zhi hai ke li	小儿宣肺止咳颗粒	76
+xiao ke jiang tang pian	消渴降糖片	76
+xiao luo wan	消瘰丸	76
+xiao suan mi kang zuo ru gao	硝酸咪康唑乳膏	76
+xiao xuan shan lang dang jian pian	消旋山莨菪碱片	76
+xiao yan xuan shi yao gao	消炎癣湿药膏	76
+xiao ai ping ke li	消癌平颗粒	69
+xiao ben bi ding	硝苯吡啶	69
+xiao chai hu tang wan	小柴胡汤丸	69
+xiao chang e xing zhong liu	小肠恶性肿瘤	69
+xiao dun pian	小盾片	69
+xiao er fu xie tie	小儿腹泻贴	69
+xiao er hai sou tang jiang	小儿咳嗽糖浆	69
+xiao er hua shi wan	小儿化食丸	69
+xiao er qi xing cha tang jiang	小儿七星茶糖浆	69
+xiao jin wan	小金丸	69
+xiao shi er kang	小施尔康	69
+xiao suan gan you zhu she ye	硝酸甘油注射液	69
+xiao suan yi shan li zhi	硝酸异山梨酯	69
+xiao yan zhi hai jiao nang	消炎止咳胶囊	69
+xiao ai ping jiao nang	消癌平胶囊	61
+xiao cheng qi tang	小承气汤	61
+xiao er an ji suan zhu she ye	小儿氨基酸注射液	61
+xiao er chai gui tui re ke li	小儿柴桂退热颗粒	61
+xiao er fu qi zhi xie san	小儿敷脐止泻散	61
+xiao er fu xie ning tang jiang	小儿腹泻宁糖浆	61
+xiao er gan mao ning tang jiang	小儿感冒宁糖浆	61
+xiao er hai chuan ling kou fu ye	小儿咳喘灵口服液	61
+xiao er jin dan pian	小儿金丹片	61
+xiao er ling yang san	小儿羚羊散	61
+xiao er qing gan ling pian	小儿清感灵片	61
+xiao er qing jie ke li	小儿清解颗粒	61
+xiao er re su qing kou fu ye	小儿热速清口服液	61
+xiao huo luo wan	小活络丸	61
+xiao jian zhong tang	小建中汤	61
+xiao qing long ke li	小青龙颗粒	61
+xiao qing long tang jiang	小青龙糖浆	61
+xiao shuan kou fu ye	消栓口服液	61
+xiao suan gan you pen wu ji	硝酸甘油喷雾剂	61
+xiao yan zhi tong gao	消炎止痛膏	61
+xiao zhu fu ren liang fang	校注妇人良方	61
+xiao bai ruan gao	消白软膏	48
+xiao chang shan	小肠疝	48
+xiao chuan jiao nang	哮喘胶囊	48
+xiao er ding feng wan	小儿定风丸	48
+xiao er fei re hai chuan ke li	小儿肺热咳喘颗粒	48
+xiao er fu xie san	小儿腹泻散	48
+xiao er gan mao kou fu ye	小儿感冒口服液	48
+xiao er gong lao zhi xie ke li	小儿功劳止泻颗粒	48
+xiao er hai chuan ke li	小儿咳喘颗粒	48
+xiao er hai chuan ling	小儿咳喘灵	48
+xiao er hai chuan ling chong ji	小儿咳喘灵冲剂	48
+xiao er hua shi kou fu ye	小儿化食口服液	48
+xiao er hui chun dan	小儿回春丹	48
+xiao er jian pi san	小儿健脾散	48
+xiao er liu suan ya tie tang jiang	小儿硫酸亚铁糖浆	48
+xiao er qi xing cha kou fu ye	小儿七星茶口服液	48
+xiao er qing fei zhi hai pian	小儿清肺止咳片	48
+xiao er qing re pian	小儿清热片	48
+xiao er qing re zhi hai ke li	小儿清热止咳颗粒	48
+xiao er qing re zhi hai tang jiang	小儿清热止咳糖浆	48
+xiao er re hai kou fu ye	小儿热咳口服液	48
+xiao er re su qing tang jiang	小儿热速清糖浆	48
+xiao er si wei pu gai ke li	小儿四维葡钙颗粒	48
+xiao er tui na xue	小儿推拿学	48
+xiao er tui re ke li	小儿退热颗粒	48
+xiao er wei sheng su ju jue pian	小儿维生素咀嚼片	48
+xiao er xiao shi ke li	小儿消食颗粒	48
+xiao er zhi sou jin dan	小儿止嗽金丹	48
+xiao hou	哮吼	48
+xiao hua dao qi shi	消化道憩室	48
+xiao ji yin zi	小蓟饮子	48
+xiao jie an jiao nang	消结安胶囊	48
+xiao jin jiao nang	小金胶囊	48
+xiao ke kang ke li	消渴康颗粒	48
+xiao ke ling jiao nang	消渴灵胶囊	48
+xiao ke ling pian	消渴灵片	48
+xiao ke ping pian	消渴平片	48
+xiao lin ji shu	小林姬鼠	48
+xiao meng jiao nang	消朦胶囊	48
+xiao niu xue qing qu dan bai	小牛血清去蛋白	48
+xiao qing long tang	小青龙汤	48
+xiao shi jian wei pian	消食健胃片	48
+xiao shi ke li	消食颗粒	48
+xiao shuan zai zao wan	消栓再造丸	48
+xiao suan gan you qi wu ji	硝酸甘油气雾剂	48
+xiao suan gan you tie pian	硝酸甘油贴片	48
+xiao suan mi kang zuo shuan	硝酸咪康唑栓	48
+xiao suan she ta kang zuo ru gao	硝酸舍他康唑乳膏	48
+xiao xian xiong tang	小陷胸汤	48
+xiao yan tui re ke li	消炎退热颗粒	48
+xiao yan zhi li ling pian	消炎止痢灵片	48
+xiao yao wan nong suo wan	逍遥丸浓缩丸	48
+xiao zhi ling zhu she ye	消痔灵注射液	48
+xiao zhi ruan gao	消痔软膏	48
+xiao zhong zhi tong ding	消肿止痛酊	48

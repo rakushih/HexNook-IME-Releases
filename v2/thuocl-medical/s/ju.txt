@@ -1,0 +1,51 @@
+ju da er	巨大儿	328
+ju bu gan ran	局部感染	243
+ju xi bao bing du	巨细胞病毒	242
+ju yan	巨眼	225
+ju tang	聚糖	220
+ju kou	巨口	177
+ju he mei lian shi fan ying	聚合酶链式反应	170
+ju he mei lian fan ying	聚合酶链反应	160
+ju bing xi xian an	聚丙烯酰胺	159
+ju bu ma zui yao	局部麻醉药	140
+ju bu fei pang	局部肥胖	133
+ju she	巨舌	129
+ju geng tang	桔梗汤	122
+ju jia ji bing xi suan jia zhi	聚甲基丙烯酸甲酯	114
+ju gu gu zhe	距骨骨折	112
+ju quan	聚泉	109
+ju ru suo xiao shu	巨乳缩小术	109
+ju bu jie pou xue	局部解剖学	103
+ju bu jin run ma zui	局部浸润麻醉	99
+ju wei tong dian rong ye	聚维酮碘溶液	99
+ju you hong xi bao xing pin xue	巨幼红细胞性贫血	91
+ju zhi	巨指	87
+ju hong ke li	橘红颗粒	82
+ju ming jiang ya wan	菊明降压丸	82
+ju ji bao zhu she ye	聚肌胞注射液	76
+ju ming jiao tai zhu she ye	聚明胶肽注射液	76
+ju shan li zhi	聚山梨酯	76
+ju shi xi bao xi tong	巨噬细胞系统	76
+ju gan you zhi fang suan zhi	聚甘油脂肪酸酯	69
+ju gu an suan	聚谷氨酸	69
+ju hong tan hai jian gao	橘红痰咳煎膏	69
+ju lan kang liu gan pian	菊蓝抗流感片	69
+ju bing xi xian an ning jiao	聚丙烯酰胺凝胶	61
+ju er jia gui yang wan	聚二甲硅氧烷	61
+ju fang zhi bao wan	局方至宝丸	61
+ju he xing cuo chuang	聚合性痤疮	61
+ju hong tan hai ye	橘红痰咳液	61
+ju ji bao	聚肌胞	61
+ju xi bao dong mai yan	巨细胞动脉炎	61
+ju xian xing duo han zheng	局限性多汗症	61
+ju yi chun suan	聚乙醇酸	61
+ju he wan	橘核丸	48
+ju hong hua tan wan	橘红化痰丸	48
+ju hong jiao nang	橘红胶囊	48
+ju hong tan hai pao teng pian	橘红痰咳泡腾片	48
+ju lan kang liu gan jiao nang	菊蓝抗流感胶囊	48
+ju ming jiao tai	聚明胶肽	48
+ju shi lei	菊石类	48
+ju ti yun suan jie duan	具体运算阶段	48
+ju xi bao bing du xing fei yan	巨细胞病毒性肺炎	48
+ju yi xi chun di yan ye	聚乙烯醇滴眼液	48

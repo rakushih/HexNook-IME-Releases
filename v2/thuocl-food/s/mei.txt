@@ -1,0 +1,34 @@
+mei gui guo	玫瑰果	242
+mei gui tang	玫瑰糖	180
+mei gui lou jiu	玫瑰露酒	161
+mei gui bing	玫瑰饼	152
+mei wei niu rou	美味牛肉	138
+mei gan cai shao rou	霉干菜烧肉	136
+mei gan cai shao rou	梅干菜烧肉	120
+mei gui da tou cai	玫瑰大头菜	120
+mei guo she guo	美国蛇果	119
+mei gui mei li	玫瑰魅力	106
+mei shi zi suan bing zhi	没食子酸丙酯	105
+mei gui mi jian	玫瑰蜜饯	91
+mei gui su bing	玫瑰酥饼	85
+mei gui mi liang xia	玫瑰米凉虾	82
+mei gui qie hong	玫瑰茄红	80
+mei hua dan gao	梅花蛋糕	77
+mei gui guo zha	玫瑰锅炸	75
+mei gui dou sha yue bing	玫瑰豆沙月饼	71
+mei gui yang mei	玫瑰杨梅	70
+mei gui zhu you da fang gao	玫瑰猪油大方糕	66
+mei hua qing dou san	梅花青豆糁	64
+mei guo xiang gua	美国香瓜	59
+mei lan xi ka fei	梅兰锡咖啡	59
+mei wei cong you bing	美味葱油饼	59
+mei wei dan bao fan	美味蛋包饭	59
+mei zhu shan shi	梅竹山石	59
+mei gui bao he cha	玫瑰薄荷茶	56
+mei gui liang ci ba	玫瑰凉糍粑	56
+mei shi tan kao pai gu	美式炭烤排骨	56
+mei shi yang cong quan	美式洋葱圈	56
+mei shi zhu yu	美式煮鱼	51
+mei de qing chun cha	美的青春茶	44
+mei gui bai guo mi gao	玫瑰百果蜜糕	44
+mei ji ji wei xia	美极基围虾	44

@@ -1,0 +1,97 @@
+er ji yi yuan	二级医院	713
+er bi yan hou	耳鼻咽喉	435
+er bi yan hou tou jing wai ke	耳鼻咽喉头颈外科	341
+er ming er long	耳鸣耳聋	281
+er tong hu li	儿童护理	281
+er ci jie gou	二次结构	225
+er lv yi wan zhong du	二氯乙烷中毒	216
+er chong gan ran	二重感染	185
+er yang hua tan zhong du	二氧化碳中毒	168
+er lv ben yang yi suan	二氯苯氧乙酸	164
+er jian ban xia zhai	二尖瓣狭窄	161
+er bei ti xi bao	二倍体细胞	159
+er jia ji jia xian an	二甲基甲酰胺	152
+er yang hua tan ji guang qi	二氧化碳激光器	140
+er xiao ji jia ben	二硝基甲苯	133
+er jian ban guan bi bu quan	二尖瓣关闭不全	131
+er ben yi xi	二苯乙烯	127
+er jian ban zhi huan shu	二尖瓣置换术	122
+er yang hua tan fen ya	二氧化碳分压	122
+er zhi wan	二至丸	117
+er jian ban tuo chui	二尖瓣脱垂	112
+er lv yi qing niao suan na	二氯异氰尿酸钠	112
+er tong bao jian xue	儿童保健学	109
+er tong bi dou yan	儿童鼻窦炎	109
+er tong kou qiang yi xue	儿童口腔医学	109
+er jia shuang gua huan shi pian	二甲双胍缓释片	106
+er long tong qiao wan	耳聋通窍丸	106
+er shi wu wei zhen zhu wan	二十五味珍珠丸	106
+er shi tan si xi suan	二十碳四烯酸	99
+er qiang ji bing tong	二羟基丙酮	95
+er xiao ji ben	二硝基苯	95
+er jian ban cheng xing shu	二尖瓣成形术	91
+er kuo ruan gu mo yan	耳廓软骨膜炎	91
+er xiu yi wan	二溴乙烷	91
+er jian ban fan liu	二尖瓣返流	87
+er tong qing fei kou fu ye	儿童清肺口服液	87
+er yang hua liu zhong du	二氧化硫中毒	87
+er yang hua tan ma zui	二氧化碳麻醉	87
+er dan qin zhu she ye	二氮嗪注射液	82
+er jia ji ben an	二甲基苯胺	82
+er kuo jia xing nang zhong	耳廓假性囊肿	82
+er lin suan guo tang	二磷酸果糖	82
+er lou	二漏	82
+er shi wei rou dou kou wan	二十味肉豆蔻丸	82
+er shi wu wei song shi wan	二十五味松石丸	82
+er shi wu wei yu gan zi wan	二十五味余甘子丸	82
+er tong nao xing tan huan	儿童脑性瘫痪	82
+er tong qing fei wan	儿童清肺丸	82
+er xie kang tie mo	儿泻康贴膜	82
+er xiu lv bing wan	二溴氯丙烷	82
+er cha suan	儿茶酸	76
+er gan qing kou fu ye	儿感清口服液	76
+er long zuo ci wan	耳聋左慈丸	76
+er mu ning sou wan	二母宁嗽丸	76
+er shi wu wei er cha wan	二十五味儿茶丸	76
+er yang hua tan ji guang zhi liao	二氧化碳激光治疗	76
+er jia ji yi xian an	二甲基乙酰胺	69
+er kang ning tang jiang	儿康宁糖浆	69
+er kuo zai zao shu	耳廓再造术	69
+er mu ning sou pian	二母宁嗽片	69
+er qiang ben jia suan	二羟苯甲酸	69
+er qiu ji bing huang suan na	二巯基丙磺酸钠	69
+er tong shao nian wei sheng xue	儿童少年卫生学	69
+er xian tang	二仙汤	69
+er jia gui you pian	二甲硅油片	61
+er jia gui you ru ji	二甲硅油乳剂	61
+er jian ban qiu nang kuo zhang shu	二尖瓣球囊扩张术	61
+er long hou gong yuan	二龙喉公园	61
+er lv er fu jia wan	二氯二氟甲烷	61
+er qiu ding er suan	二巯丁二酸	61
+er shi wu wei gui jiu wan	二十五味鬼臼丸	61
+er shi wu wei lv xue wan	二十五味驴血丸	61
+er tong gan re qing wan	儿童感热清丸	61
+er tong gao gai pian	儿童高钙片	61
+er yang bing qin	二氧丙嗪	61
+er yi qing suan jia ben zhi	二异氰酸甲苯酯	61
+er bu dai zhuang pao zhen	耳部带状疱疹	48
+er dai zhuang pao zhen	耳带状疱疹	48
+er jia ben zhong du	二甲苯中毒	48
+er jia gui you qi wu ji	二甲硅油气雾剂	48
+er jia huang suan a mi san qin	二甲磺酸阿米三嗪	48
+er jie he	耳结核	48
+er ka fei xian kui ni suan	二咖啡酰奎尼酸	48
+er ke hu li xue	儿科护理学	48
+er ke qi li san	儿科七厘散	48
+er liu su tang chun	二硫苏糖醇	48
+er mu qing fei wan	二母清肺丸	48
+er qing ai tuo fei	二氢埃托啡	48
+er qiu bing huang na zhu she ye	二巯丙磺钠注射液	48
+er shi ba wan chun	二十八烷醇	48
+er shi wu wei a wei jiao nang	二十五味阿魏胶囊	48
+er shi wu wei da tang wan	二十五味大汤丸	48
+er shi wu wei fei bing wan	二十五味肺病丸	48
+er shi wu wei shan hu wan	二十五味珊瑚丸	48
+er yi an ji yi chun	二乙氨基乙醇	48
+er yi bing an	二异丙胺	48
+er yuan xing nao nong zhong	耳源性脑脓肿	48

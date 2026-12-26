@@ -1,0 +1,8 @@
+qu zhou wei zhi chuan gan qi	曲轴位置传感器	124
+qu zhou qian	曲轴前	80
+qu zhou zhi tui pian	曲轴止推片	52
+qu dong xiao chi lun	驱动小齿轮	43
+qu zhou qian you feng	曲轴前油封	43
+qu zhou wei zhi gan ying qi	曲轴位置感应器	31
+qu qian you feng	曲前油封	27
+qu zhou wei zhi gan zhi qi	曲轴位置感知器	27

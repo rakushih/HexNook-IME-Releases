@@ -1,0 +1,24 @@
+lv cheng	绿橙	189
+lv yang cun	绿杨村	145
+lv cha dan gao	绿茶蛋糕	133
+lv lan sha	绿兰莎	109
+lv cao niu	绿草牛	94
+lv liu ju cai guan	绿柳居菜馆	94
+lv dou wan zi	绿豆丸子	91
+lv yin bai tu jiao	绿茵白兔饺	89
+lv dou dou	绿豆兜	81
+lv qin yuan	绿沁园	76
+lv yuan ju	绿园居	74
+lv cha mu si	绿茶慕斯	66
+lv dou dong gua tang	绿豆冬瓜汤	59
+lv dou ru yin liao	绿豆乳饮料	59
+lv dou xiao mi xi fan	绿豆小米稀饭	59
+lv cha nuo mi juan	绿茶糯米卷	56
+lv dou tuan	绿豆团	56
+lv cha ruan tang	绿茶软糖	51
+lv dou xiao jian bing	绿豆小煎饼	51
+lv lu sun guan tou	绿芦笋罐头	51
+lv bo lang chuan dian	绿波廊船点	44
+lv cha gao dian	绿茶糕点	44
+lv dou dou sha bao	绿豆豆沙包	44
+lv sheng yuan	绿盛源	44

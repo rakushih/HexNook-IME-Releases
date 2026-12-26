@@ -1,0 +1,44 @@
+le shan shi	乐山市	317
+le qing shi	乐清市	286
+le shan da fo	乐山大佛	253
+le dong xian	乐东县	245
+le ping shi	乐平市	233
+le zhi	乐至	228
+le feng	乐峰	197
+le dou xian	乐都县	187
+le qun xiao xue	乐群小学	155
+le zhu zhen	簕竹镇	152
+le yu lu	乐育路	146
+le xi	乐西	144
+le yuan cun	乐园村	143
+le ling xian	乐陵县	136
+le qing xian	乐清县	136
+le chang xian	乐昌县	133
+le an cun	乐安村	127
+le ying xiang	乐英乡	127
+le yu bei lu	乐育北路	127
+le fu tang xiang	乐福堂乡	126
+le cai	乐才	125
+le yu nan lu	乐育南路	125
+le tao	乐陶	122
+le qun cun	乐群村	119
+le feng cun	乐丰村	113
+le xiu xiang	勒秀乡	113
+le zhu	勒竹	113
+le an pu miao zu dong zu xiang	乐安铺苗族侗族乡	110
+le yue xiang	乐约乡	110
+le xing cun	乐兴村	108
+le gu dao hang	乐古道巷	98
+le hua jie dao	乐华街道	98
+le ting	乐庭	98
+le yuan xin cun	乐苑新村	98
+le yue zhen	乐跃镇	98
+le ping xian	乐平县	93
+le hua cun	乐华村	87
+le qiao cun	乐桥村	77
+le qing de xiang	乐青地乡	77
+le qun man zu xiang	乐群满族乡	77
+le su he zhen	乐素河镇	77
+le tang bao xiang	乐堂堡乡	77
+le yuan dong she qu	乐园东社区	77
+le yuan zhen	乐元镇	77

@@ -1,0 +1,96 @@
+min an	民安	281
+min su cun	民俗村	262
+min zhu lu	民主路	256
+min sheng lu	民生路	254
+min zu wen hua gong	民族文化宫	242
+min zu xue yuan	民族学院	242
+min zu lu	民族路	230
+min su wen hua cun	民俗文化村	227
+min hang guan li ju	民航管理局	221
+min zu zi zhi xian	民族自治县	209
+min hang lu	民航路	208
+min zu yi yuan	民族医院	203
+min he xian	民和县	202
+min jiang gong yuan	闽江公园	183
+min zhu jie	民主街	178
+min hang xue yuan	民航学院	177
+min hou shang jie	闽侯上街	177
+min hang yi yuan	民航医院	171
+min le cun	民乐村	171
+min zu yuan	民族园	171
+min ying jing ji kai fa qu	民营经济开发区	170
+min zhu gang guo	民主刚果	163
+min hang da xia	民航大厦	162
+min zhu she qu	民主社区	162
+min zheng xue yuan	民政学院	160
+min zhuang	闵庄	160
+min xin	民新	158
+min yuan lu	民院路	158
+min jiang lu	岷江路	153
+min zheng da xia	民政大厦	153
+min hou xian wei	闽侯县委	151
+min hang ban che	民航班车	145
+min hang zhan	民航站	142
+min zhu xin cun	民主新村	141
+min zhu guang chang	民主广场	140
+min feng cun	民丰村	138
+min zu le qi chang	民族乐器厂	135
+min hang lu kou	民航路口	134
+min zhu lu xiao xue	民主路小学	134
+min an cun	民安村	130
+min zhu dong jie	民主东街	128
+min xing zhong xin yi yuan	闵行中心医院	127
+min an yuan	民安苑	125
+min hou	闽候	125
+min jiang da xue	闽江大学	125
+min ping	民平	125
+min qiao	民桥	123
+min qing lu	民庆路	122
+min sheng jie dao	民胜街道	120
+min shui yuan	闽水园	120
+min sheng da lou	民生大楼	119
+min zhu nan lu	民主南路	119
+min jia cun	闵家村	117
+min kang hu tong	民康胡同	117
+min le xin cun	民乐新村	117
+min shi	民实	117
+min yun qi che bei zhan	闽运汽车北站	117
+min zhi cun	民治村	113
+min fu lu	民府路	110
+min hang bin guan	民航宾馆	110
+min jing lu	民京路	110
+min feng li	民丰里	108
+min zhi cun wei	民治村委	108
+min he cun	民和村	105
+min jia zhen	闵家镇	102
+min jiang jie	闽江街	102
+min jin cun	民进村	102
+min jing yi lu	民经一路	102
+min wang she qu	民旺社区	102
+min an yuan	民安园	98
+min feng hu tong	民丰胡同	98
+min feng ni ya	民丰尼雅	98
+min zhu bei jie she qu	民主北街社区	98
+min zu jie dao	民族街道	98
+min an ju	民安居	93
+min gai	敏盖	93
+min hang da yuan	民航大院	93
+min jiang shi ji guang chang	闽江世纪广场	93
+min sheng lu jie dao	民生路街道	93
+min kang yao ye	民康药业	87
+min xiang yuan	民祥园	87
+min yan lu	民晏路	87
+min yun jie	民运街	87
+min zhi xiang	民治乡	87
+min zhu cun wei hui	民主村委会	87
+min zhu jie ju wei hui	民主街居委会	87
+min zu shang wu jiu dian	民族商务酒店	87
+min an hu tong	民安胡同	77
+min fu yuan xi men	民富园西门	77
+min hou fu zhou shi	闽侯福州市	77
+min quan men li jiao qiao	民权门立交桥	77
+min sheng hang	闽省巷	77
+min yi jie dao	民意街道	77
+min zhu ju wei hui	民主居委会	77
+min zhuang nan li	闵庄南里	77
+min zu da xue she qu	民族大学社区	77

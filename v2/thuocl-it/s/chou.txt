@@ -1,0 +1,9 @@
+chou xiang fang fa	抽象方法	493
+chou xiang gong chang	抽象工厂	328
+chou xiang gong chang mo shi	抽象工厂模式	315
+chou xiang ji lei	抽象基类	310
+chou xiang shu ju lei xing	抽象数据类型	248
+chou xiang ceng ci	抽象层次	232
+chou xiang han shu	抽象函数	218
+chou shu	丑数	193
+chou ti yuan li	抽屉原理	184

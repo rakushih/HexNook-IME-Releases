@@ -1,0 +1,39 @@
+lai bin shi	来宾市	282
+lai feng	来凤	262
+lai zhou shi	莱州市	244
+lai zhou wan	莱州湾	244
+lai ma	来马	225
+lai guang ying	来广营	219
+lai yang shi	莱阳市	217
+lai nan	来南	189
+lai tai hua hui	莱太花卉	172
+lai yuan	来远	165
+lai guang ying dong lu	来广营东路	153
+lai feng jie	来凤街	149
+lai xi xian	莱西县	147
+lai wu xian	莱芜县	142
+lai yin da	莱茵达	142
+lai yin dong jun	莱茵东郡	137
+lai bin xian	来宾县	133
+lai yang xian	莱阳县	133
+lai long cun	来龙村	130
+lai an lu	来安路	126
+lai long men jie dao	来龙门街道	126
+lai meng dou hui	莱蒙都会	126
+lai li shui cun	涞沥水村	117
+lai yuan bin guan	徕远宾馆	110
+lai wu	赖屋	105
+lai yang	来阳	105
+lai fu men	来福门	102
+lai guang ying bei	来广营北	102
+lai guang ying xi qiao dong	来广营西桥东	102
+lai ma xiang	来马乡	102
+lai guang ying hua hui shi chang	来广营花卉市场	98
+lai duo xiang	来多乡	93
+lai ma zhuang	赖马庄	93
+lai tuan zhen	濑湍镇	93
+lai an li	来安里	87
+lai cuo she qu	赖厝社区	87
+lai jia xin qiao	赖家新桥	87
+lai jia xin qiao lu kou	赖家新桥路口	87
+lai guang ying xi qiao	来广营西桥	77

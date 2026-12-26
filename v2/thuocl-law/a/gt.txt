@@ -1,0 +1,11 @@
+gtzyb	国土资源部	707
+gtgsh	个体工商户	625
+gtjy	个体经营	460
+gtcyfz	钢铁产业发展	213
+gtzw	共同债务	210
+gtjjzz	个体经济组织	204
+gtwxxw	共同危险行为	147
+gtjzr	共同居住人	106
+gtwfwj	共同违法违纪	71
+gtjjf	个体经济法	18
+gtjzq	共同居住权	16

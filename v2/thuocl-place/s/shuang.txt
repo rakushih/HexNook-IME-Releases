@@ -1,0 +1,196 @@
+shuang liu ji chang	双流机场	292
+shuang qiao	双桥	281
+shuang yu xue xiao	双语学校	257
+shuang xin	双新	254
+shuang jing	双井	251
+shuang nan	双楠	245
+shuang ya shan shi	双鸭山市	226
+shuang yu shu	双榆树	224
+shuang qiao zi	双桥子	221
+shuang qiao men	双桥门	210
+shuang dun	双墩	208
+shuang qiao lu	双桥路	207
+shuang qiao cun	双桥村	203
+shuang he cun	双河村	202
+shuang long cun	双龙村	196
+shuang he	双和	194
+shuang he cun	双合村	194
+shuang ta si	双塔寺	188
+shuang jin	双金	184
+shuang qing lu	双清路	182
+shuang bu	双埠	181
+shuang xi cun	双溪村	181
+shuang miao	双庙	178
+shuang jiang kou	双江口	177
+shuang zha	双闸	176
+shuang jiang xian	双江县	175
+shuang lin bei zhi lu	双林北支路	174
+shuang long qiao	双龙桥	174
+shuang nan	双南	170
+shuang lin zhong heng lu	双林中横路	169
+shuang nan lu	双楠路	169
+shuang hua yuan	双花园	167
+shuang shang	双上	167
+shuang jiang cun	双江村	163
+shuang qing nan lu	双清南路	163
+shuang quan cun	双泉村	162
+shuang qiao dong lu	双桥东路	161
+shuang tang cun	双塘村	161
+shuang dou	双都	160
+shuang lian cun	双联村	160
+shuang zha zi jie	双栅子街	159
+shuang nan jie dao	双楠街道	157
+shuang jing cun	双井村	156
+shuang lin cun	双林村	156
+shuang long xiang	双龙巷	156
+shuang quan bao	双泉堡	156
+shuang tang jie dao	双塘街道	156
+shuang xiu gong yuan	双秀公园	154
+shuang ge	双鸽	153
+shuang jing qiao bei	双井桥北	153
+shuang ge	双格	152
+shuang jian lu	双建路	152
+shuang nan xiao qu	双楠小区	152
+shuang ying	双营	151
+shuang jiao zhen	双滘镇	149
+shuang shui nian jie dao	双水碾街道	149
+shuang ao cun	双坳村	146
+shuang feng cun	双丰村	146
+shuang he lu	双河路	146
+shuang qiao zi jie dao	双桥子街道	146
+shuang chen she qu	双晨社区	144
+shuang lou	双楼	144
+shuang zi xing da xia	双子星大厦	144
+shuang yang	双羊	141
+shuang shui cun	双水村	140
+shuang ta nan lu	双塔南路	140
+shuang bei cun	双碑村	139
+shuang bai cun	双柏村	137
+shuang liu suo xiang	双溜索乡	135
+shuang long nan li	双龙南里	135
+shuang qiao yi yuan	双桥医院	135
+shuang qing zhong lu	双清中路	135
+shuang lou cun	双楼村	134
+shuang qiao nong chang	双桥农场	134
+shuang sheng cun	双胜村	133
+shuang jiao zhen	双窖镇	130
+shuang jing qiao nan	双井桥南	130
+shuang ling cun	双岭村	130
+shuang long shui ku	双龙水库	130
+shuang qiao zhong lu	双桥中路	130
+shuang qiao zhong xue	双桥中学	130
+shuang long xiao qu	双龙小区	128
+shuang shu cun	双树村	128
+shuang jia	双家	127
+shuang ling lu kou	双菱路口	127
+shuang qiao xin cun	双桥新村	126
+shuang shui mo	双水磨	126
+shuang tang jian ling shan jing qu	双塘涧灵山景区	126
+shuang yu	双峪	126
+shuang jing qiao dong	双井桥东	125
+shuang long da qiao	双龙大桥	125
+shuang qing lu kou	双庆路口	125
+shuang tian	双田	125
+shuang shui xiang	双水乡	123
+shuang jiang kou cun	双江口村	122
+shuang jing qiao xi	双井桥西	122
+shuang nian xiang	双碾乡	122
+shuang di hua qiao nong chang	双第华侨农场	120
+shuang long dong lu	双龙东路	120
+shuang dong jie dao	双东街道	119
+shuang tu cun	双土村	119
+shuang yi	双义	119
+shuang liu jie dao	双柳街道	117
+shuang si	双寺	117
+shuang xi kou cun	双溪口村	117
+shuang yan tang	双堰塘	117
+shuang yang cun	双洋村	117
+shuang cheng xian	双城县	115
+shuang gong zhen	双拱镇	115
+shuang ling xiao qu	双菱小区	115
+shuang bao xiang	双堡乡	113
+shuang dong fang	双东坊	113
+shuang ji jie dao	双吉街道	113
+shuang ling xin cun	双菱新村	113
+shuang bai shu	双柏树	110
+shuang du	双渡	110
+shuang lu xiang	双路乡	110
+shuang quan bao dong	双泉堡东	110
+shuang che tou	双车头	108
+shuang jing hang	双井巷	108
+shuang lin nan lu	双林南路	105
+shuang liu xiang	双流乡	105
+shuang quan si	双泉寺	105
+shuang tu xiang	双土乡	105
+shuang yu gong ye qu	双屿工业区	105
+shuang cha xiang	双岔乡	102
+shuang gou she qu	双沟社区	102
+shuang hua cun	双花村	102
+shuang jing tou	双井头	102
+shuang le xiang	双乐乡	102
+shuang ling lu bei kou	双菱路北口	102
+shuang men qian	双门前	102
+shuang mo cun	双磨村	102
+shuang yu huan dao xi	双峪环岛西	102
+shuang yu shu xiao qu	双榆树小区	102
+shuang ban	双坂	98
+shuang gang kou	双港口	98
+shuang jian lu zhong	双建路中	98
+shuang long jie xiang	双龙街乡	98
+shuang si hu tong	双寺胡同	98
+shuang tang xiang	双堂乡	98
+shuang tu de	双土地	98
+shuang xian	双仙	98
+shuang xie cun	双协村	98
+shuang xing xiao qu	双兴小区	98
+shuang xing xiao xue	双兴小学	98
+shuang xing yuan	双兴苑	98
+shuang yang xian	双阳县	98
+shuang bu tou cun	双埠头村	93
+shuang liao xian	双辽县	93
+shuang qiao lu zhong	双桥路中	93
+shuang qin	双芹	93
+shuang qiu lu she qu	爽秋路社区	93
+shuang shan liang	双山梁	93
+shuang ta she qu	双塔社区	93
+shuang yan cun	双燕村	93
+shuang yi cun	双一村	93
+shuang bai lu	双百路	87
+shuang fu qiao cun	双福桥村	87
+shuang huai li she qu	双槐里社区	87
+shuang hui shan	双灰山	87
+shuang ji si	双吉寺	87
+shuang liu hang she qu	双柳巷社区	87
+shuang mei cun	双美村	87
+shuang nan lu nan	双楠路南	87
+shuang xian xiang	双岘乡	87
+shuang xing xiao qu	双星小区	87
+shuang yuan cun	双园村	87
+shuang yuan qiao dong	双源桥东	87
+shuang zha lan hu tong	双栅栏胡同	87
+shuang zhu lin chang	双竹林场	87
+shuang feng shan lv you du jia qu	双峰山旅游渡假区	77
+shuang fo zhen	双佛镇	77
+shuang gang kai fa qu	双港开发区	77
+shuang ge cun	双格村	77
+shuang gui qiao	双桂桥	77
+shuang gui si	双桂寺	77
+shuang han lu	双涵路	77
+shuang hong ju wei hui	双红居委会	77
+shuang hua chang	双华场	77
+shuang ji hu tong	双吉胡同	77
+shuang jian lu nan	双建路南	77
+shuang liang ting	双凉亭	77
+shuang lin lu yi huan lu kou dong	双林路一环路口东	77
+shuang lin lu yi huan lu kou xi	双林路一环路口西	77
+shuang lin xiang	双林乡	77
+shuang long da qiao bei	双龙大桥北	77
+shuang lou zhen	双楼镇	77
+shuang luo xiang	双洛乡	77
+shuang qiao bei er jie kou	双桥北二街口	77
+shuang qin cun	双芹村	77
+shuang si she qu	双寺社区	77
+shuang xing qiao	双兴桥	77
+shuang yu nan jie she qu	双玉南街社区	77
+shuang yuan xiang	双芫乡	77
+shuang zi yuan she qu	双紫园社区	77

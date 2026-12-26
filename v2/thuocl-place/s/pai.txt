@@ -1,0 +1,19 @@
+pai sha	排沙	192
+pai li	排里	168
+pai lou	排楼	162
+pai shan	排山	161
+pai lou lu	牌楼路	153
+pai men	排门	139
+pai kou	牌口	122
+pai zhou wan zhen	簰洲湾镇	122
+pai ling	排岭	117
+pai fang wan	牌坊湾	113
+pai zi hu tong	排子胡同	108
+pai fang hui zu man zu xiang	牌坊回族满族乡	105
+pai ke qi xiang	拍克其乡	105
+pai keng	排坑	105
+pai ta	派塔	102
+pai xia pu	排下铺	102
+pai bang cun	排榜村	98
+pai hang	排巷	77
+pai zi ping xiang	排子坪乡	77

@@ -1,0 +1,5 @@
+chu mei zhuan huan qi	触媒转换器	80
+chu ye ping	储液瓶	67
+chu lu kou	出炉口	62
+chu lu wen du	出炉温度	59
+chu sheng shi mo	初生石墨	31

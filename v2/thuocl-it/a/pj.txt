@@ -1,0 +1,9 @@
+pjzfc	拼接字符串	272
+pjddsj	平均等待时间	173
+pjhs	评价函数	168
+pjl	谱聚类	159
+pjxdsj	平均寻道时间	127
+pjfwsj	平均访问时间	99
+pjxfsj	平均修复时间	86
+pjcqsj	平均存取时间	80
+pjfx	破解分析	78

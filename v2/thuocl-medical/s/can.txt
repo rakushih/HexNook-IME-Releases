@@ -1,0 +1,56 @@
+can dou bing	蚕豆病	240
+can mai zhu she ye	参麦注射液	191
+can ling bai shu san	参苓白术散	153
+can song yang xin jiao nang	参松养心胶囊	144
+can sha	蚕砂	140
+can fu zhu she ye	参附注射液	138
+can ling bai shu wan	参苓白术丸	122
+can rong da bu gao	参茸大补膏	122
+can lu fu zheng jiao nang	参鹿扶正胶囊	106
+can ha ping chuan jiao nang	参蛤平喘胶囊	103
+can qi xin shu jiao nang	参七心疏胶囊	103
+can qi jiao nang	参芪胶囊	99
+can fu tang	参附汤	91
+can rong bai feng wan	参茸白凤丸	91
+can de yi shen kou fu ye	参地益肾口服液	87
+can gui lu rong wan	参桂鹿茸丸	87
+can rong san shen jiao nang	参茸三肾胶囊	87
+can nan xing kou fu ye	参南星口服液	76
+can qi jiang tang jiao nang	参芪降糖胶囊	76
+can su wan	参苏丸	76
+can chan xiao jie jiao nang	参蟾消解胶囊	69
+can e wen shen kou fu ye	参蛾温肾口服液	69
+can qi fu zheng zhu she ye	参芪扶正注射液	69
+can rong qiang shen pian	参茸强肾片	69
+can gui run zao cha ji	参归润燥搽剂	61
+can ling bai shu ke li	参苓白术颗粒	61
+can qi nao kang jiao nang	参七脑康胶囊	61
+can shu jiao nang	参术胶囊	61
+can yang jiao nang	参阳胶囊	61
+can gui li zhong wan	参桂理中丸	48
+can lian jiao nang	参莲胶囊	48
+can ling bai shu jiao nang	参苓白术胶囊	48
+can ling gan kang jiao nang	参灵肝康胶囊	48
+can ling lan jiao nang	参灵蓝胶囊	48
+can long ning xin jiao nang	参龙宁心胶囊	48
+can mei yang wei ke li	参梅养胃颗粒	48
+can qi jian wei ke li	参芪健胃颗粒	48
+can qi jiang tang ke li	参芪降糖颗粒	48
+can qi ke li	参杞颗粒	48
+can qi ke li	参芪颗粒	48
+can qi shi yi wei ke li	参芪十一味颗粒	48
+can rong bian wan	参茸鞭丸	48
+can rong bu xue jiu	参茸补血酒	48
+can rong lu tai wan	参茸鹿胎丸	48
+can rong wei sheng wan	参茸卫生丸	48
+can rong zhen bao pian	参茸珍宝片	48
+can rong zhuang gu wan	参茸壮骨丸	48
+can shao pian	参芍片	48
+can su gan mao pian	参苏感冒片	48
+can sui yan	残髓炎	48
+can suo ba ji kou fu ye	参锁巴戟口服液	48
+can wei yan	残胃炎	48
+can xian sheng mai kou fu ye	参仙升脉口服液	48
+can xiong pu tao tang zhu she ye	参芎葡萄糖注射液	48
+can zhi jiao nang	参志胶囊	48
+can zhu jing ke li	参竹精颗粒	48

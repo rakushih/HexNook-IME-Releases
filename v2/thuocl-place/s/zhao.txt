@@ -1,0 +1,114 @@
+zhao qing shi	肇庆市	350
+zhao mu shan	照母山	222
+zhao hu zhan	招呼站	214
+zhao shang zhong xin	招商中心	213
+zhao ji	招集	201
+zhao zhuang	赵庄	197
+zhao jia cun	赵家村	181
+zhao tong de qu	昭通地区	180
+zhao quan ying	赵全营	176
+zhao jia ba	赵家坝	175
+zhao jia tiao	赵家条	168
+zhao jue si gong jiao zhan	昭觉寺公交站	166
+zhao jue si heng lu	昭觉寺横路	162
+zhao yuan	赵园	160
+zhao meng	赵梦	159
+zhao lian	招联	157
+zhao zhan	赵站	154
+zhao shang guan yuan	招商观园	149
+zhao xiang gong yuan	兆祥公园	147
+zhao shang da xia	招商大厦	145
+zhao shang cheng	招商城	144
+zhao zhong ci jie	昭忠祠街	144
+zhao xiao hong	赵晓红	142
+zhao ge zhuang	赵各庄	138
+zhao gong kou qiao xi	赵公口桥西	138
+zhao wang he	赵王河	135
+zhao dian	赵店	133
+zhao wan cun	赵湾村	133
+zhao yuan	兆园	133
+zhao jia yuan zi	赵家院子	132
+zhao qiao	赵桥	130
+zhao feng hua yuan	兆丰花园	127
+zhao shang ju zhang zhou kai fa qu	招商局漳州开发区	127
+zhao dong xian	肇东县	125
+zhao jia po	赵家坡	125
+zhao xi cun	赵西村	125
+zhao gou cun	赵沟村	123
+zhao lian cheng	赵连城	123
+zhao wen liang	赵文亮	123
+zhao bao cheng	赵宝成	122
+zhao gong kou zhang tu zhan	赵公口长途站	122
+zhao po	赵坡	122
+zhao jia ying	赵家营	120
+zhao jun	赵郡	120
+zhao jia lou she qu	赵家楼社区	119
+zhao jia wan	赵家湾	119
+zhao tong xian	昭通县	119
+zhao yuan xian	招远县	119
+zhao jia ping	赵家坪	117
+zhao shang chang	招商场	117
+zhao ying	赵营	117
+zhao cun cun	赵村村	115
+zhao ge zhuang	赵戈庄	115
+zhao jia lou hu tong	赵家楼胡同	115
+zhao miao	赵庙	115
+zhao chen	赵陈	110
+zhao tang zi hu tong	赵堂子胡同	110
+zhao yu	赵峪	110
+zhao gong kou qiao nan	赵公口桥南	108
+zhao guo chen	赵国臣	108
+zhao jia ping	肇家坪	108
+zhao jia yuan	赵家园	108
+zhao ling xiang	昭陵乡	108
+zhao shi pan zhen	赵石畔镇	108
+zhao jia yu	赵家峪	105
+zhao shan xiao qu	赵山小区	105
+zhao jia pu	赵家铺	102
+zhao keng	招坑	102
+zhao tuan	赵疃	102
+zhao xian she qu	招贤社区	102
+zhao yao li	照耀里	102
+zhao zhong lu	昭忠路	102
+zhao zhuang zi	赵庄子	102
+zhao de	召地	98
+zhao gu li	赵沽里	98
+zhao jia gang tu jia zu xiang	赵家岗土家族乡	98
+zhao li	召里	98
+zhao li cun	召里村	98
+zhao tang xiang	赵塘乡	98
+zhao yu cun	赵峪村	98
+zhao bi xia	照壁下	93
+zhao jia bang	赵家浜	93
+zhao jia chang	赵家场	93
+zhao jia cun cun	赵家村村	93
+zhao jia hang	赵家巷	93
+zhao jia ping xiang	赵家坪乡	93
+zhao jing zhen	照镜镇	93
+zhao liang	召梁	93
+zhao nan cun	赵南村	93
+zhao xing fu	赵幸福	93
+zhao zhuang nan	赵庄南	93
+zhao gu li da jie	赵沽里大街	87
+zhao jia bu	赵家埠	87
+zhao jia tun jie dao	赵家屯街道	87
+zhao jia zhuang cun wei hui	赵家庄村委会	87
+zhao ping tai ku qu xiang	昭平台库区乡	87
+zhao yao	赵窑	87
+zhao zhuang cun wei hui	赵庄村委会	87
+zhao cun	晁村	77
+zhao fang	赵坊	77
+zhao feng she qu	招丰社区	77
+zhao gang	赵港	77
+zhao guan zhuang	赵官庄	77
+zhao ji she qu	招集社区	77
+zhao jia cun wei hui	赵家村委会	77
+zhao jia ping	肇嘉坪	77
+zhao jia xiang	兆嘉乡	77
+zhao lai he	招来河	77
+zhao lian she qu	招联社区	77
+zhao lou cun cun wei hui	赵楼村村委会	77
+zhao wu jia wan xiang	赵五家湾乡	77
+zhao yang he zhen	照阳河镇	77
+zhao yuan nong chang	肇源农场	77
+zhao zhuang cun	晁庄村	77

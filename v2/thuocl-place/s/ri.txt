@@ -1,0 +1,26 @@
+ri zhao shi	日照市	308
+ri ka ze shi	日喀则市	250
+ri bao da xia	日报大厦	195
+ri tan gong yuan	日坛公园	181
+ri tu	日土	169
+ri bai	日白	154
+ri yue xing guang hua yuan	日月星光花园	131
+ri hui xin cun	日晖新村	128
+ri zhao xian	日照县	117
+ri guang qing cheng	日光清城	110
+ri lang xiang	日朗乡	105
+ri hao	日豪	98
+ri zhao jie	日照街	98
+ri guai	日怪	93
+ri hua lu	日华路	93
+ri er xiang	日尔乡	87
+ri wu zhen	日屋镇	87
+ri yue lu	日月路	87
+ri hua er chang	日化二厂	77
+ri hua hua yuan	日华花园	77
+ri long xiang	日龙乡	77
+ri shang pi fa shi chang	日上批发市场	77
+ri song xiang	日松乡	77
+ri tong xiang	日通乡	77
+ri tu zhen	日土镇	77
+ri xing xiang	日星乡	77

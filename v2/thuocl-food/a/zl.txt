@@ -1,0 +1,16 @@
+zlm	杂粮面	202
+zl	藻蓝	183
+zl	炸两	176
+zl	珍露	172
+zl	锥栗	172
+zllt	紫罗兰酮	127
+zlzgg	芝兰斋糕干	109
+zlcpy	糟辣脆皮鱼	103
+zlhyb	自来红月饼	96
+zlheb	庄里合儿饼	92
+zlbyb	自来白月饼	91
+zldhb	猪柳蛋汉堡	85
+zlmmf	猪柳麦满分	76
+zlhy	炸熘黄鱼	59
+zlnr	紫萝牛肉	56
+zlgt	锥栗罐头	51

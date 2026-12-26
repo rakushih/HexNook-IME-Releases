@@ -1,0 +1,113 @@
+zhu dong mai jia ceng	主动脉夹层	336
+zhu xing qi	助行器	325
+zhu wang mo xia qiang	蛛网膜下腔	253
+zhu she yong xue shuan tong	注射用血栓通	249
+zhu wang mo	蛛网膜	231
+zhu yi zeng qiang	注意增强	223
+zhu dong mai liu	主动脉瘤	221
+zhu xia	疰夏	197
+zhu dong mai jia ceng dong mai liu	主动脉夹层动脉瘤	192
+zhu dong mian yi	主动免疫	183
+zhu lian qiu jun	猪链球菌	173
+zhu dong mai suo zhai	主动脉缩窄	170
+zhu she yong cu pi zhi su	注射用促皮质素	170
+zhu wang mo nang zhong	蛛网膜囊肿	161
+zhu dong mai ban xia zhai	主动脉瓣狭窄	159
+zhu she yong fu xi de suan na	注射用夫西地酸钠	159
+zhu she gei yao	注射给药	155
+zhu lian qiu jun bing	猪链球菌病	153
+zhu she yong tou bao qu song na	注射用头孢曲松钠	147
+zhu dan xi	朱丹溪	145
+zhu she yong shui	注射用水	144
+zhu bing yuan hou lun	诸病源候论	133
+zhu dong mai xia zhai	主动脉狭窄	133
+zhu wang mo xia chu xue	蛛网膜下出血	124
+zhu dong mai ban zhi huan shu	主动脉瓣置换术	120
+zhu she yong tou bao liu mi	注射用头孢硫脒	120
+zhu dong mai ying hua	主动脉硬化	114
+zhu she yong qing mei su na	注射用青霉素钠	114
+zhu she yong pan tuo la zuo na	注射用泮托拉唑钠	112
+zhu she yong niao ji mei	注射用尿激酶	109
+zhu she yong tou bao mei zuo na	注射用头孢美唑钠	109
+zhu yuan	竹原	109
+zhu she yong a mo xi lin na	注射用阿莫西林钠	106
+zhu she yong ao mei la zuo na	注射用奥美拉唑钠	106
+zhu she yong bo li suan mei	注射用玻璃酸酶	106
+zhu she yong xiong xian tai	注射用胸腺肽	106
+zhu sha an shen wan	朱砂安神丸	103
+zhu she yong xi xin nao	注射用细辛脑	99
+zhu she yong yan hu ning	注射用炎琥宁	99
+zhu she yong tou bao zuo lin na	注射用头孢唑林钠	95
+zhu sha lian	朱砂莲	91
+zhu she yong fu he fu mei	注射用复合辅酶	91
+zhu she yong xiong xian wu tai	注射用胸腺五肽	91
+zhu ye shi gao tang	竹叶石膏汤	91
+zhu fei lin zhi zhu she ye	猪肺磷脂注射液	87
+zhu she yong an qu nan	注射用氨曲南	87
+zhu she yong tou bao ta ding	注射用头孢他啶	87
+zhu ge xing jun san	诸葛行军散	82
+zhu she yong bian xing qing mei su	注射用苄星青霉素	82
+zhu she yong huang bian xi lin na	注射用磺苄西林钠	82
+zhu she yong qing hao hu zhi	注射用青蒿琥酯	82
+zhu she yong rong cu xing su	注射用绒促性素	82
+zhu she yong tou bao mi nuo na	注射用头孢米诺钠	82
+zhu she yong tou bao sai wo na	注射用头孢噻肟钠	82
+zhu dong mai dong mai liu	主动脉动脉瘤	76
+zhu she yong guo tang	注射用果糖	76
+zhu she yong tou bao pai tong na	注射用头孢哌酮钠	76
+zhu she yong zhang chun xi ting	注射用长春西汀	76
+zhu she yong chuan hu ning	注射用穿琥宁	69
+zhu she yong geng xi luo wei	注射用更昔洛韦	69
+zhu she yong jia ti sha xing	注射用加替沙星	69
+zhu she yong mei luo xi lin na	注射用美洛西林钠	69
+zhu she yong tou bao fu xin na	注射用头孢呋辛钠	69
+zhu she yong zhuan hua tang	注射用转化糖	69
+zhu sha gen	朱砂根	61
+zhu she yong a qi mei su	注射用阿奇霉素	61
+zhu she yong fu li kang zuo	注射用伏立康唑	61
+zhu she yong gan shui jie tai	注射用肝水解肽	61
+zhu she yong jia an die ling	注射用甲氨蝶呤	61
+zhu she yong liu suan lian mei su	注射用硫酸链霉素	61
+zhu she yong tou bao la ding	注射用头孢拉定	61
+zhu she yong tou bao ni xi na	注射用头孢尼西钠	61
+zhu she yong tou bao xi ding na	注射用头孢西丁钠	61
+zhu tao mei su	竹桃霉素	61
+zhu wang mo ke li	蛛网膜颗粒	61
+zhu ye chai hu	竹叶柴胡	61
+zhu zhen heng	朱震亨	61
+zhu dong mai ban fan liu	主动脉瓣返流	48
+zhu dong mai ban zhui sheng wu	主动脉瓣赘生物	48
+zhu gong	朱肱	48
+zhu ling duo tang zhu she ye	猪苓多糖注射液	48
+zhu she yong a luo xi lin na	注射用阿洛西林钠	48
+zhu she yong a tang xian gan	注射用阿糖腺苷	48
+zhu she yong a xi luo wei	注射用阿昔洛韦	48
+zhu she yong cu suan ao qu tai	注射用醋酸奥曲肽	48
+zhu she yong deng zhan hua su	注射用灯盏花素	48
+zhu she yong duo suo cha jian	注射用多索茶碱	48
+zhu she yong fa mo ti ding	注射用法莫替丁	48
+zhu she yong gan an shuang zuo na	注射用甘氨双唑钠	48
+zhu she yong gan lou ju tang tai	注射用甘露聚糖肽	48
+zhu she yong ge gen su	注射用葛根素	48
+zhu she yong gu gua ti qu wu	注射用骨瓜提取物	48
+zhu she yong gu tai	注射用骨肽	48
+zhu she yong huan lin xian an	注射用环磷酰胺	48
+zhu she yong huan lin xian gan	注射用环磷腺苷	48
+zhu she yong lin mei su na	注射用磷霉素钠	48
+zhu she yong liu dai liu suan na	注射用硫代硫酸钠	48
+zhu she yong luo bo	注射用洛铂	48
+zhu she yong mei luo pei nan	注射用美罗培南	48
+zhu she yong nai da bo	注射用奈达铂	48
+zhu she yong ni mo de ping	注射用尼莫地平	48
+zhu she yong pai la xi lin na	注射用哌拉西林钠	48
+zhu she yong qing mei su jia	注射用青霉素钾	48
+zhu she yong sheng zhang yi su	注射用生长抑素	48
+zhu she yong shuang huang lian	注射用双黄连	48
+zhu she yong shun bo	注射用顺铂	48
+zhu she yong tou bao de qin na	注射用头孢地嗪钠	48
+zhu she yong tou bao pi an na	注射用头孢匹胺钠	48
+zhu she yong tou bao ti zuo na	注射用头孢替唑钠	48
+zhu she yong xiao pu na	注射用硝普钠	48
+zhu she yong xin ji tai	注射用心肌肽	48
+zhu she yong xue ning mei	注射用血凝酶	48
+zhu she yong yan suan an xiu suo	注射用盐酸氨溴索	48

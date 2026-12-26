@@ -1,0 +1,6 @@
+wcnzn	未成年子女	322
+wcnzf	未成年罪犯	146
+wcypj	维持原判决	110
+wcpj	维持判决	80
+wckjf	外层空间法	67
+wckjwq	外层空间武器	45

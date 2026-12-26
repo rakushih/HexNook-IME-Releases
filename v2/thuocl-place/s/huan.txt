@@ -1,0 +1,55 @@
+huan wei ju	环卫局	293
+huan cheng lu	环城路	283
+huan cheng xi lu	环城西路	265
+huan cheng bei lu	环城北路	259
+huan cheng nan lu	环城南路	256
+huan cheng dong lu	环城东路	249
+huan shi dong lu	环市东路	223
+huan shi xi lu	环市西路	220
+huan cui	环翠	198
+huan qiao	环桥	189
+huan hu dong lu	环湖东路	188
+huan jiang xian	环江县	178
+huan bei shi chang	环北市场	172
+huan dao dong lu	环岛东路	162
+huan hu xi lu	环湖西路	155
+huan ke yuan	环科园	153
+huan dao xi lu	环岛西路	141
+huan cui lu	环翠路	137
+huan sha lu kou	浣纱路口	137
+huan cheng xi lu bei duan	环城西路北段	135
+huan feng	环峰	135
+huan lin	环林	134
+huan qiu le yuan	环球乐园	128
+huan cheng xiao xue	环城小学	127
+huan shan cun	环山村	126
+huan qiu da jiu dian	环球大酒店	122
+huan chi	环池	119
+huan xi xin cun	环西新村	117
+huan sha lu	浣沙路	110
+huan di	环堤	105
+huan shan she qu	环山社区	105
+huan shui dao	环水道	105
+huan shi tong zhuang jiao yi zhong xin	环市童装交易中心	102
+huan cheng xi er lu	环城西二路	98
+huan cheng xi yi lu	环城西一路	98
+huan qing	环清	98
+huan tan zhen	澴潭镇	98
+huan hu li	环湖里	93
+huan nan yi da dao	环南一大道	93
+huan sheng xiang	欢胜乡	93
+huan bei jie dao	洹北街道	87
+huan jing nan lu	环景南路	87
+huan ling xiang	环岭乡	87
+huan lou cun	幻溇村	87
+huan xin hu tong	焕新胡同	87
+huan zhou xiang	环州乡	87
+huan bei jie dao	环北街道	77
+huan ben nong chang	环本农场	77
+huan jing bei lu	环景北路	77
+huan qing she qu	环清社区	77
+huan shi dong lu tian qiao	环市东路天桥	77
+huan tie she qu	环铁社区	77
+huan tong xiang jiang nan cun	环通乡江南村	77
+huan xi yuan	环西苑	77
+huan zhu xiang	环诸乡	77

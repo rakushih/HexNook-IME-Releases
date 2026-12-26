@@ -1,0 +1,52 @@
+xu ni de zhi	虚拟地址	386
+xu lie tu	序列图	362
+xu han shu biao	虚函数表	303
+xu ni mu lu	虚拟目录	280
+xu fang fa	虚方法	276
+xu ni wen jian xi tong	虚拟文件系统	271
+xu ni she bei	虚拟设备	265
+xu ni hua ji shu	虚拟化技术	263
+xu ji cheng	虚继承	228
+xu ni zhong duan	虚拟终端	227
+xu ni ji an zhuang	虚拟机安装	226
+xu xi gou han shu	虚析构函数	225
+xu ni ci pan	虚拟磁盘	218
+xu ni xi tong	虚拟系统	217
+xu ni cun chu	虚拟存储	212
+xu ni cun chu qi	虚拟存储器	209
+xu ni guang qu	虚拟光驱	202
+xu huan yin qing	虚幻引擎	186
+xu ni kong zhi tai	虚拟控制台	179
+xu ni ju yu wang	虚拟局域网	168
+xu zhi zhen	虚指针	168
+xu ni zhuan yong wang luo	虚拟专用网络	162
+xu qiu jie duan	需求阶段	161
+xu ni chu li qi	虚拟处理器	152
+xu ni chuan kou	虚拟串口	152
+xu ni xian shi ji shu	虚拟现实技术	150
+xu ni zhuan yong wang	虚拟专用网	144
+xu ni ji suan ji	虚拟计算机	143
+xu shu	虚树	137
+xu ni cheng yuan	虚拟成员	135
+xu ni guang pan	虚拟光盘	120
+xu ni cao zuo xi tong	虚拟操作系统	119
+xu ni cun chu guan li	虚拟存储管理	117
+xu ou	序偶	114
+xu lie biao da shi	序列表达式	112
+xu qiu gong cheng	需求工程	112
+xu qiu yan zheng	需求验证	109
+xu lie mi ma	序列密码	102
+xu ni yao gan	虚拟摇杆	101
+xu ni ruan pan	虚拟软盘	96
+xu qiu gui yue	需求规约	96
+xu ni fang shi	虚拟方式	78
+xu can shu	虚参数	72
+xu qiu han shu	需求函数	64
+xu ni ku	虚拟库	63
+xu ni qi ye	虚拟企业	63
+xu tong dao	虚通道	61
+xu ye hao	虚页号	61
+xu ni tu shu guan	虚拟图书馆	58
+xu ni zhuang pei	虚拟装配	56
+xu qiu shen cha	需求审查	55
+xu ni zhi zao	虚拟制造	53

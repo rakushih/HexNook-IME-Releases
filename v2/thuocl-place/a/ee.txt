@@ -1,0 +1,4 @@
+eedss	鄂尔多斯市	323
+eegns	额尔古纳市	188
+eegnyq	额尔古纳右旗	102
+eegnzq	额尔古纳左旗	98

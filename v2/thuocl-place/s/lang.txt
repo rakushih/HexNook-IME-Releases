@@ -1,0 +1,38 @@
+lang fang shi	廊坊市	290
+lang zhong shi	阆中市	232
+lang xi	郎溪	211
+lang ya lu xiao xue	琅琊路小学	210
+lang jia yuan	郎家园	163
+lang fa	狼垡	157
+lang ka zi	浪卡子	140
+lang shi guo ji jie qu	朗诗国际街区	140
+lang qiao shui an	廊桥水岸	137
+lang xin zhuang	郎辛庄	128
+lang shan	琅山	126
+lang xi	朗溪	126
+lang fa er cun	狼垡二村	115
+lang qie	浪茄	108
+lang jia hu tong	郎家胡同	105
+lang nan	朗南	105
+lang shan jie dao	狼山街道	105
+lang zhuang	郎庄	105
+lang zhong xian	阆中县	102
+lang jia qiao	郎家桥	98
+lang nan zhen	埌南镇	98
+lang shan cun	琅山村	98
+lang ya shan zhen	狼牙山镇	98
+lang zi	朗子	98
+lang cun cun	郎村村	93
+lang hu shao cun	狼虎哨村	93
+lang qin cui yuan	浪琴翠园	93
+lang shan lu	郎山路	93
+lang duo xiang	浪多乡	87
+lang jia yuan	朗家园	87
+lang ping xiang	浪坪乡	87
+lang qing ming ju	朗晴名居	87
+lang bo xiang	浪波乡	77
+lang fang di jiu zhong xue	廊坊第九中学	77
+lang fang hui zhan zhong xin	廊坊会展中心	77
+lang huan xiang	琅环乡	77
+lang jie xue xiang	朗杰学乡	77
+lang xi cun	郎西村	77

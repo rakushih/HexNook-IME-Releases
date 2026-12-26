@@ -1,0 +1,76 @@
+ge yue shan	歌乐山	264
+ge er mu shi	格尔木市	237
+ge sa er	格萨尔	227
+ge jiu shi	个旧市	221
+ge ming gong yuan	革命公园	188
+ge sa er wang chuan	格萨尔王传	178
+ge li de chan	格力地产	171
+ge tang	格塘	166
+ge jia zhuang	葛家庄	147
+ge zhou ba dian chang	葛洲坝电厂	141
+ge xin da dao	革新大道	139
+ge zhuang	葛庄	135
+ge jing	各井	133
+ge zhou ba zhong xin yi yuan	葛洲坝中心医院	132
+ge an cun	葛岸村	127
+ge zhen bao	革镇堡	127
+ge fang yuan	舸舫园	126
+ge tian	格田	125
+ge xin dao	革新到	123
+ge xi xiang	格西乡	122
+ge lao zi	格老子	117
+ge an	葛岸	115
+ge bu dian	葛布店	115
+ge hou	格后	113
+ge kui xiang	戈奎乡	113
+ge rui ya ju	格瑞雅居	113
+ge zhu ping zhen	葛竹坪镇	113
+ge gou	葛沟	110
+ge ri le ao dou su mu	格日勒敖都苏木	110
+ge ta cun	圪塔村	110
+ge ta tou cun	圪塔头村	110
+ge tou	格头	110
+ge zhou	葛洲	110
+ge tang	隔塘	108
+ge zong	格宗	108
+ge dang dian xiang	圪垱店乡	105
+ge lin mei de	格林美地	105
+ge shan cun	葛山村	102
+ge ji zhen	革吉镇	98
+ge wei	割尾	98
+ge xiu	葛秀	98
+ge jia	戈家	93
+ge keng	葛坑	93
+ge lan shi chang	格兰仕厂	93
+ge lou zhen	阁楼镇	93
+ge mo xiang	各莫乡	93
+ge ta bu jie dao	各塔埠街道	93
+ge zhai	葛寨	93
+ge an yang xin cun	隔岸垟新村	87
+ge hua jie dao	葛化街道	87
+ge jia cha zhen	葛家岔镇	87
+ge ka xiang	各卡乡	87
+ge lan jie mo si	格兰杰默斯	87
+ge le tuo xiang	歌乐沱乡	87
+ge rui ya ju xiao qu	格瑞雅居小区	87
+ge shan cun	割山村	87
+ge shan xiang	阁山乡	87
+ge xin dao tong da xin yuan	革新道通达新苑	87
+ge yao xian xiang	葛崾岘乡	87
+ge da shang xiang	圪达上乡	77
+ge fan yi qu	格畈一区	77
+ge jia qiao	葛家桥	77
+ge le shan jie dao	歌乐山街道	77
+ge nei cun	格内村	77
+ge qun xiang	鸽群乡	77
+ge shan	割山	77
+ge shan ken zhi chang	阁山垦殖场	77
+ge shen zha xiang	革什扎乡	77
+ge tian xiang	葛田乡	77
+ge ting cun	戈亭村	77
+ge tou cun	格头村	77
+ge xin dao hui guang li	革新道汇光里	77
+ge ying cun wei hui	葛营村委会	77
+ge zhen bao guang chang	革镇堡广场	77
+ge zhong cun	格中村	77
+ge zong xiang	格宗乡	77

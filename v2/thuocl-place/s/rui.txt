@@ -1,0 +1,35 @@
+rui an shi	瑞安市	295
+rui jin yi yuan	瑞金医院	291
+rui li shi	瑞丽市	246
+rui jin lu	瑞金路	235
+rui cheng	芮城	221
+rui cheng	瑞城	190
+rui jin er lu	瑞金二路	176
+rui jin nan lu	瑞金南路	175
+rui jin xin cun	瑞金新村	164
+rui yuan	瑞苑	164
+rui jin bei cun	瑞金北村	161
+rui jin xian	瑞金县	153
+rui li	瑞立	151
+rui jin bei lu	瑞金北路	143
+rui an xian	瑞安县	141
+rui jin yi lu	瑞金一路	138
+rui chang xian	瑞昌县	133
+rui jin zhong lu	瑞金中路	126
+rui jing yuan	瑞景苑	126
+rui feng xiang	汭丰乡	122
+rui ci yi yuan	瑞慈医院	120
+rui hao guo ji jiu dian	瑞豪国际酒店	120
+rui nan lu	瑞南路	117
+rui jing wen hua	瑞景文华	115
+rui qing	瑞青	113
+rui an jing ji kai fa qu	瑞安经济开发区	108
+rui ying xiao xue	瑞英小学	108
+rui zhou jie dao	瑞州街道	108
+rui li xian	瑞丽县	105
+rui da dian zi	瑞达电子	98
+rui fang zhen	瑞芳镇	93
+rui feng ge lin yuan	瑞丰格林苑	93
+rui jing xin cun	瑞景新村	93
+rui ban cun	瑞坂村	77
+rui feng nong zhuang	瑞丰农庄	77

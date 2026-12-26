@@ -1,0 +1,15 @@
+fbss	腹部损伤	218
+fbx	法半夏	185
+fbz	防保站	168
+fbfjn	芬布芬胶囊	127
+fbxajs	非必需氨基酸	122
+fbxdm	腹壁下动脉	95
+fbcxs	腹壁成形术	87
+fbzxs	腹壁整形术	82
+fbf	芬布芬	76
+fbx	费伯雄	76
+fbs	翻瓣术	69
+fbzhhy	斧标正红花油	69
+fbm	酚苄明	61
+fbqfy	斧标驱风油	61
+fbmdp	氟胞嘧啶片	48

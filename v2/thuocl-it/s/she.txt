@@ -1,0 +1,44 @@
+she bei qu dong	设备驱动	376
+she bei qu dong cheng xu	设备驱动程序	341
+she bei hao	设备号	329
+she bei xin xi	设备信息	317
+she bei ming	设备名	301
+she bei jie dian	设备节点	286
+she bei miao shu	设备描述	238
+she bei mo xing	设备模型	220
+she ji mo xing	设计模型	220
+she zhi bie ming	设置别名	204
+she ji jia gou	设计架构	202
+she ji xu qiu	设计需求	202
+she zhi zhong xin	设置中心	198
+she hui hua fen xiang	社会化分享	180
+she bei gong neng	设备功能	177
+she bei ding yi	设备定义	176
+she bei zuo biao	设备坐标	173
+she zhi xiang dao	设置向导	166
+she ru wu cha	舍入误差	157
+she hui hua mei ti	社会化媒体	151
+she xiang ji biao ding	摄像机标定	151
+she ji fen xi	设计分析	148
+she xiang tou qu dong	摄像头驱动	145
+she hui gong cheng xue	社会工程学	143
+she hui hua zu jian	社会化组件	141
+she ji ping shen	设计评审	130
+she hui xin li xue	社会心理学	128
+she bei zuo biao xi	设备坐标系	127
+she xing ju zhen	蛇形矩阵	124
+she ji yue shu	设计约束	121
+she pin mo kuai	射频模块	112
+she xiang tou biao ding	摄像头标定	111
+she ji mo shi yuan ze	设计模式原则	106
+she ji yan zheng	设计验证	105
+she ji zhi mei	设计之美	103
+she ji zi dong hua	设计自动化	101
+she bei cun chu qi	设备存储器	94
+she bei shi pei qi	设备适配器	80
+she ji shen cha	设计审查	79
+she ji fang fa xue	设计方法学	74
+she zhi tu an	设置图案	73
+she bei shai xuan qi	设备筛选器	62
+she ji bian ji qi	设计编辑器	62
+she ji gui yue	设计规约	62

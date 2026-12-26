@@ -1,0 +1,135 @@
+chen zhou shi	郴州市	360
+chen xi	辰溪	320
+chen guo	陈国	276
+chen cun	陈村	275
+chen jia ci	陈家祠	268
+chen jia ping	陈家坪	256
+chen jian min	陈建民	231
+chen zhuang	陈庄	224
+chen jia wan	陈家湾	220
+chen jia qiao	陈家桥	213
+chen yang	晨阳	202
+chen shan	陈山	199
+chen jia gou	陈家沟	197
+chen cun hua hui shi jie	陈村花卉世界	195
+chen jia cun	陈家村	186
+chen hai gong lu	陈海公路	184
+chen dai	陈埭	180
+chen nan	陈南	180
+chen dian	陈店	178
+chen jia lin	陈家林	178
+chen fen	陈芬	171
+chen qiao	陈桥	171
+chen ya lin	陈亚林	171
+chen yan	陈严	169
+chen fang an sheng	陈方安生	167
+chen gang	陈港	167
+chen tian cun	陈田村	166
+chen jia zhuang	陈家庄	165
+chen hui juan	陈惠娟	162
+chen yong	陈涌	161
+chen yang zhai	陈杨寨	159
+chen xing hua	陈兴华	156
+chen jia hu	陈家湖	154
+chen cun zhen zheng fu	陈村镇政府	153
+chen qiao cun	陈桥村	152
+chen wu	陈屋	152
+chen ping jie dao	陈坪街道	151
+chen chang hui	陈昌辉	149
+chen shi jie	陈世杰	149
+chen xiao lou	陈晓露	149
+chen guang cun	晨光村	146
+chen gao	陈高	145
+chen jia lou	陈家楼	144
+chen tang zhuang	陈塘庄	143
+chen hai xia	陈海霞	141
+chen tai lu	陈太路	141
+chen dian cun	陈店村	135
+chen qiao zhen	陈桥镇	135
+chen ji	陈基	133
+chen xi	陈溪	133
+chen lin cun	陈林村	130
+chen wan	陈湾	130
+chen xiao rong	陈小蓉	128
+chen cun yi yuan	陈村医院	127
+chen hai yin	陈海银	126
+chen cun she qu	陈村社区	125
+chen wan cun	陈湾村	125
+chen bai hua	陈柏华	123
+chen jia ling	陈家岭	123
+chen tang cun	陈塘村	123
+chen ge zhuang	陈各庄	122
+chen long guang chang	辰龙广场	122
+chen jia shan cun	陈家山村	120
+chen ba cun	陈坝村	119
+chen he	陈合	119
+chen shan cun	陈山村	119
+chen yuan tan xiang	陈袁滩乡	119
+chen liang yu	陈良玉	117
+chen qin	陈芹	117
+chen wu	陈吴	117
+chen yang zhai jie dao	陈杨寨街道	117
+chen du	陈渡	115
+chen jia jing	陈家井	113
+chen jia zhai	陈家宅	113
+chen nan cun	陈南村	113
+chen wei lin	陈伟林	113
+chen cuo	陈厝	110
+chen dun	陈墩	110
+chen liu jun	陈留郡	110
+chen tun cun	陈屯村	108
+chen wu xiang	陈吴乡	108
+chen xing ke	陈兴科	108
+chen gong cun	陈公村	105
+chen jia tai	陈家台	102
+chen jia wan xiang	陈家湾乡	102
+chen gu zhen	陈古镇	98
+chen guan zhuang xiang	陈官庄乡	98
+chen jia wu zi	陈家屋子	98
+chen shan cun	辰山村	98
+chen shao kuan gu ju	陈绍宽故居	98
+chen yang dao	晨阳道	98
+chen zhou	沉洲	98
+chen cun cun wei hui	陈村村委会	93
+chen guang dao	晨光到	93
+chen hao wei	陈浩伟	93
+chen jia fang	陈家房	93
+chen jia liang cun	陈家梁村	93
+chen jia wei jie	陈家桅街	93
+chen jin xiang	陈靳乡	93
+chen liu cun	陈留村	93
+chen xi cun	陈溪村	93
+chen xing qiang	陈兴强	93
+chen cun gong ye yuan	陈村工业园	87
+chen cun jiu wei	陈村旧圩	87
+chen jia cun cun	陈家村村	87
+chen jia hu tong	陈家胡同	87
+chen jia ji xiang	陈家集乡	87
+chen jia miao	陈家庙	87
+chen jia ying xiang	陈家营乡	87
+chen jiang xiang	陈江乡	87
+chen qi xiang	陈旗乡	87
+chen sheng xiang	陈胜乡	87
+chen si qiao	陈思桥	87
+chen ta cun	陈塔村	87
+chen xin zhuang	陈辛庄	87
+chen ba	陈坝	77
+chen cun da	陈村大	77
+chen cun lan hua shi chang	陈村兰花市场	77
+chen cun xin wei	陈村新圩	77
+chen da bei lu	辰达北路	77
+chen du qiao	陈渡桥	77
+chen du xin yuan	陈渡新苑	77
+chen er zhen	陈耳镇	77
+chen guang dao	晨光道	77
+chen jia cai yuan	陈家菜园	77
+chen jia da po	陈家大坡	77
+chen jia wan jie dao	陈家湾街道	77
+chen ju zhen yu ba kou cun	陈咀镇渔坝口村	77
+chen liu cun nan kou	陈留村南口	77
+chen tai qiao	辰泰桥	77
+chen wang lu	辰旺路	77
+chen xing lu	辰兴路	77
+chen yuan	晨苑	77
+chen zhou she qu	沉洲社区	77
+chen zhuang cun cun wei hui	陈庄村村委会	77

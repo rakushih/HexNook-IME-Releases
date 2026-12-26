@@ -1,0 +1,36 @@
+fei ke yi yuan	肺科医院	216
+fei xi lu	肥西路	207
+fei cui cheng	翡翠城	204
+fei xia nan lu	飞霞南路	176
+fei ji qun dao	斐济群岛	173
+fei ya	飞亚	173
+fei hong lu	飞虹路	169
+fei da	菲达	168
+fei xin	飞新	152
+fei sha tan	飞沙滩	145
+fei cui cheng xiao qu	翡翠城小区	143
+fei yun jiang lu kou	飞云江路口	128
+fei cheng xian	肥城县	120
+fei jiu jin shu shi chang	废旧金属市场	117
+fei ma gong si	飞马公司	117
+fei long qiao hu tong	飞龙桥胡同	113
+fei nan xiang	淝南乡	108
+fei sha cun	飞沙村	105
+fei tian xiang	肥田乡	105
+fei cui shan zhuang	翡翠山庄	102
+fei ni ke si	费尼克斯	102
+fei hong xin cun	飞虹新村	98
+fei long miao	飞龙庙	98
+fei ma lu kou	飞马路口	98
+fei yun jiang nong chang	飞云江农场	98
+fei zi	肥子	98
+fei tou	朏头	93
+fei xia qiao	飞霞桥	93
+fei cui cheng xi qu	翡翠城西区	87
+fei qiao	费桥	87
+fei ya cun	飞亚村	87
+fei da she qu	飞达社区	77
+fei feng zhen	飞凤镇	77
+fei he lu	飞鹤路	77
+fei xin cun	飞新村	77
+fei yun cun	飞云村	77

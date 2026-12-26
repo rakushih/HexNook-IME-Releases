@@ -1,0 +1,179 @@
+mei zhou shi	梅州市	343
+mei qi gong si	煤气公司	255
+mei li jian he zhong guo	美利坚合众国	254
+mei yuan xin cun	梅园新村	222
+mei shu	梅树	218
+mei he kou shi	梅河口市	213
+mei qi zhan	煤气站	208
+mei lin yi cun	梅林一村	206
+mei long	梅陇	204
+mei jia wu	梅家坞	202
+mei li xin shi jie	美丽新世界	199
+mei yuan	梅苑	194
+mei yuan lu	梅园路	185
+mei jia	梅家	182
+mei lin jian cha zhan	梅林检查站	182
+mei shan lu	梅山路	180
+mei shu guan zhan	美术馆站	179
+mei chuan lu	梅川路	177
+mei shu sa mo ya	美属萨摩亚	177
+mei xin	梅新	177
+mei ju wu liu yuan	美居物流园	172
+mei li wan	美丽湾	172
+mei shu wei er jing qun dao	美属维尔京群岛	170
+mei long	梅龙	163
+mei gui zhuang yuan	玫瑰庄园	162
+mei lie	梅列	161
+mei li yuan	美丽园	160
+mei qi chang	煤气厂	160
+mei tu shi	美涂士	160
+mei yuan	美园	160
+mei hua shan zhuang	梅花山庄	158
+mei qing	梅清	157
+mei tan zhong xin yi yuan	煤炭中心医院	157
+mei xing	美星	154
+mei qing	梅青	152
+mei xi cun	梅溪村	152
+mei jing tian cheng	美景天城	151
+mei lin cun	梅林村	149
+mei zhou hua yuan	美洲花园	149
+mei kuang cun	煤矿村	148
+mei shan cun	梅山村	148
+mei gang nan jie	梅岗南街	146
+mei tang cun	梅塘村	144
+mei bin	美滨	143
+mei yuan xiao qu	梅园小区	143
+mei shan zhong xue	梅山中学	141
+mei ting	美亭	141
+mei yuan lu	梅苑路	139
+mei ao	梅岙	138
+mei cun lu	梅村路	137
+mei qi hua zong gong si	煤气化总公司	136
+mei shan de qu	眉山地区	136
+mei zheng lu	美政路	136
+mei ling cun	梅岭村	135
+mei lin yi yuan	梅林医院	134
+mei li hu jie dao	美里湖街道	133
+mei jiao	眉蕉	132
+mei jing yuan	美景园	132
+mei qing	美卿	132
+mei xiao	煤校	132
+mei xian	梅仙	131
+mei yu	梅屿	131
+mei lin shui chang	梅林水厂	130
+mei wan jie dao	梅湾街道	130
+mei nei	美内	128
+mei shi kou	梅市口	128
+mei wo	煤窝	128
+mei li lu	梅丽路	127
+mei xi pai fang	梅溪牌坊	127
+mei xin	梅欣	126
+mei ding	美顶	125
+mei lin lian jian zhan	梅林联检站	125
+mei zheng qiao	美政桥	123
+mei dong cun	梅东村	122
+mei gui da lou	玫瑰大楼	122
+mei kuang shi chang	煤矿市场	122
+mei shan xian	眉山县	122
+mei zhuang cun	梅庄村	122
+mei ren	美仁	120
+mei yang	美洋	120
+mei zi shan	妹子山	120
+mei dong cun	梅洞村	119
+mei shan cun	美山村	119
+mei xi cun	美西村	119
+mei xu	梅墟	119
+mei yuan cun	梅园村	119
+mei zha hu tong	煤渣胡同	117
+mei feng bin guan	梅峰宾馆	115
+mei ping xiang	梅坪乡	115
+mei kui	梅魁	113
+mei lai tou	没来头	113
+mei ling	美岭	113
+mei shan lu kou	梅山路口	113
+mei xian shi	梅县市	113
+mei qi xiang	梅岐乡	110
+mei tian hu zhen	梅田湖镇	108
+mei zheng hua yuan	美政花苑	108
+mei zi ya	梅子垭	108
+mei long shi yi cun	梅陇十一村	105
+mei qi guan dao gong si	煤气管道公司	105
+mei shi	梅市	105
+mei suo tun cun	梅所屯村	105
+mei hao hua yuan	美好花园	102
+mei jia wan	梅家湾	102
+mei kuang lu kou	煤矿路口	102
+mei li jia yuan	美丽嘉园	102
+mei lin she qu	美林社区	102
+mei lin zhen	美林镇	102
+mei ling cun	美岭村	102
+mei shan she qu	梅山社区	102
+mei sheng	美升	102
+mei tan jiao yi suo	煤炭交易所	102
+mei xing cun	梅星村	102
+mei yao cun	煤窑村	102
+mei yu zhen	梅雨镇	102
+mei zi keng	梅子坑	102
+mei cun	眉村	98
+mei gui yuan dong lu	玫瑰园东路	98
+mei lin ma tou	梅林码头	98
+mei shan jie dao	煤山街道	98
+mei shu xiang	梅树乡	98
+mei tan	美潭	98
+mei di ke	美迪克	93
+mei feng cun	梅峰村	93
+mei gou ying	梅沟营	93
+mei gui ying zhen	玫瑰营镇	93
+mei hang	煤航	93
+mei lin bei lu	梅林北路	93
+mei long nong chang	梅陇农场	93
+mei pu lu	湄浦路	93
+mei qing cun	美卿村	93
+mei shi cheng lu kou	美食城路口	93
+mei tan po	煤炭坡	93
+mei wu kou	梅坞口	93
+mei xi lu	梅西路	93
+mei zhou xiang	梅洲乡	93
+mei zhuang	美庄	93
+mei dou guang chang	美都广场	87
+mei lian cun	美莲村	87
+mei long ba cun	梅陇八村	87
+mei long si cun	梅陇四村	87
+mei lu jie dao	梅菉街道	87
+mei nei cun	美内村	87
+mei shi jie nan kou	煤市街南口	87
+mei ting cun	梅亭村	87
+mei xin jia yuan	美欣家园	87
+mei xing	梅星	87
+mei yang cun	美洋村	87
+mei yu kou jie dao	煤峪口街道	87
+mei zhuang cun	美庄村	87
+mei bu jie dao	梅埠街道	77
+mei chi zhen	湄池镇	77
+mei chuan xin cun	梅川新村	77
+mei cun cun	梅村村	77
+mei ding cun	美顶村	77
+mei dou xin cun	美都新村	77
+mei feng she qu	梅峰社区	77
+mei gan xiang	美甘乡	77
+mei jian dong da dao	煤建东大道	77
+mei jian san chu	煤建三处	77
+mei liang dian	没梁殿	77
+mei lin dong yuan	美林东苑	77
+mei ling da dao	美菱大道	77
+mei long gong lu	梅龙公路	77
+mei lun cun	美仑村	77
+mei ren cun	美仁村	77
+mei san lu	梅三路	77
+mei shan cun	煤山村	77
+mei shan xiang zheng fu	梅山乡政府	77
+mei sheng cun	美升村	77
+mei shi cun	梅市村	77
+mei shi kou nan zhan	梅市口南站	77
+mei tang cun	美塘村	77
+mei wu nong ju	梅坞农居	77
+mei xi cun	美溪村	77
+mei yao xiang	煤窑乡	77
+mei yuan ge xiao qu	梅苑阁小区	77
+mei yuan zhuang jie dao	梅园庄街道	77
+mei zi ping xiang	梅子坪乡	77

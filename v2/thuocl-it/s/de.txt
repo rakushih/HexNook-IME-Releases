@@ -1,0 +1,22 @@
+de zhi kong jian	地址空间	492
+de zhi ying she	地址映射	297
+de zhi chuan di	地址传递	252
+de zhi jie xi xie yi	地址解析协议	237
+de zhi jie xi	地址解析	223
+de zhi ji cun qi	地址寄存器	203
+de tu ying yong	地图应用	202
+de li bian ma	地理编码	200
+de li ding wei	地理定位	187
+de tu ding wei	地图定位	179
+de zhi bian huan	地址变换	167
+de zhi zi duan	地址字段	163
+de tu kai fa	地图开发	152
+de tu gong ju	地图工具	142
+de zhi yan ma	地址掩码	142
+de zhi ge shi	地址格式	141
+de zhi guan li	地址管理	137
+de tu qie pian	地图切片	101
+de zhi yi ma qi	地址译码器	92
+de li chu li fu wu	地理处理服务	83
+de tu dai ma	地图代码	78
+de zhi lan sou suo	地址栏搜索	78

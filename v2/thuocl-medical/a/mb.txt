@@ -1,0 +1,15 @@
+mbss	面部烧伤	272
+mb	脉痹	122
+mbxxs	麻痹性斜视	120
+mbczs	面部除皱术	112
+mbxcgz	麻痹性肠梗阻	106
+mblh	面部老化	95
+mb	目病	91
+mbxcd	麻痹性痴呆	91
+mbscl	每搏输出量	82
+mbdgr	慢病毒感染	61
+mbmsp	麦白霉素片	61
+mbz	木鳖子	61
+mbd	美吡哒	48
+mbl	马槟榔	48
+mbryz	面部肉芽肿	48

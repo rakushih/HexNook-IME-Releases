@@ -1,0 +1,6 @@
+bwlms	备忘录模式	275
+bwjh	报文交换	164
+bwjbm	报文鉴别码	99
+bwqsj	不完全数据	98
+bwqxx	不完全信息	67
+bwhcs	包围盒测试	53

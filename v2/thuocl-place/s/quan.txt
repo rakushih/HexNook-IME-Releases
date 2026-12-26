@@ -1,0 +1,46 @@
+quan zhou shi	泉州市	324
+quan tang	泉塘	244
+quan nan	全南	223
+quan shan	泉山	202
+quan ye chang	劝业场	200
+quan zhou shi fan xue yuan	泉州师范学院	188
+quan tang cun	泉塘村	157
+quan jiang	泉江	137
+quan qiu tong da xia	全球通大厦	137
+quan shang	泉上	137
+quan sheng zong ji	全省总计	137
+quan zhou da qiao	泉州大桥	137
+quan shui wan	泉水湾	130
+quan dong	泉东	127
+quan zi gou	泉子沟	123
+quan zhou tie lu	泉州铁路	122
+quan tou	泉头	120
+quan shui tou	泉水头	115
+quan jiang zhen	泉江镇	110
+quan sheng cun	全胜村	110
+quan zhang zhen	泉掌镇	110
+quan an jie dao	全安街道	108
+quan xin cun	全心村	105
+quan shan jian cha yuan	泉山检察院	102
+quan shui dong	泉水洞	98
+quan xing lu zhong	全兴路中	98
+quan yan ling xiang	泉眼岭乡	98
+quan zhou jing mao xue yuan	泉州经贸学院	93
+quan fei mu	权妃墓	87
+quan huai she qu	泉淮社区	87
+quan shan mei shu	泉山美墅	87
+quan shan she qu	泉山社区	87
+quan shui kuai gui zhan	泉水快轨站	87
+quan zhuang jie dao	泉庄街道	87
+quan zi shu	棬子树	87
+quan jia chang cun	全家场村	77
+quan ju yong xiang	泉巨永乡	77
+quan liu cun	圈刘村	77
+quan min xiang	全民乡	77
+quan ping	泉坪	77
+quan qiao cun	畎桥村	77
+quan shan gong yuan	泉山公园	77
+quan shui keng	泉水坑	77
+quan si jing	泉嘶井	77
+quan tang xin cun	泉塘新村	77
+quan zi ya	泉子崖	77

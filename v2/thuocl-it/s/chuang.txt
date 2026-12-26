@@ -1,0 +1,28 @@
+chuang jian dui xiang	创建对象	605
+chuang jian shu ju ku	创建数据库	478
+chuang jian wen jian	创建文件	477
+chuang jian biao	创建表	464
+chuang jian xian cheng	创建线程	448
+chuang jian mu lu	创建目录	407
+chuang kou da xiao	窗口大小	404
+chuang jian yong hu	创建用户	401
+chuang jian xiang mu	创建项目	380
+chuang jian wen jian jia	创建文件夹	350
+chuang jian jin cheng	创建进程	322
+chuang jian gong cheng	创建工程	306
+chuang kou ju bing	窗口句柄	295
+chuang jian ri qi	创建日期	283
+chuang jian xing mo shi	创建型模式	276
+chuang kou biao ti	窗口标题	266
+chuang kou guan li qi	窗口管理器	266
+chuang jian xu ni ji	创建虚拟机	241
+chuang jian biao kong jian	创建表空间	226
+chuang jian xing	创建型	226
+chuang kou han shu	窗口函数	214
+chuang ti she ji qi	窗体设计器	156
+chuang jian zhe mo shi	创建者模式	137
+chuang jian tu pian dui xiang	创建图片对象	101
+chuang kou cheng xu ji	窗口程序集	85
+chuang ti qu yu	窗体区域	79
+chuang ti kai fa	窗体开发	76
+chuang jian yuan yu	创建原语	67

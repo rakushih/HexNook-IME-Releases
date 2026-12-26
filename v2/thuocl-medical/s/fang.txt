@@ -1,0 +1,46 @@
+fang she xing wu zhi	放射性物质	965
+fang she xing he su	放射性核素	527
+fang yi zhan	防疫站	517
+fang hu yong pin	防护用品	512
+fang wei biao zhi	防伪标志	412
+fang she xing tong wei su	放射性同位素	398
+fang hu kou zhao	防护口罩	373
+fang she xing huo du	放射性活度	360
+fang jian ge que sun	房间隔缺损	330
+fang feng lin	防风林	273
+fang hu shou tao	防护手套	270
+fang she yi xue	放射医学	269
+fang she bing	放射病	254
+fang she xing yao pin	放射性药品	240
+fang xiang zhi wu	芳香植物	233
+fang shi chuan dao zu zhi	房室传导阻滞	200
+fang bao zhan	防保站	168
+fang xiang hua zhuo	芳香化浊	160
+fang she xing sun shang	放射性损伤	145
+fang yao zhong	方药中	138
+fang feng tong sheng wan	防风通圣丸	124
+fang she xing zhong liu	放射性肿瘤	122
+fang she xing fei yan	放射性肺炎	114
+fang xing xin dong guo su	房性心动过速	114
+fang jian ge que sun xiu bu shu	房间隔缺损修补术	106
+fang she xing bai nei zhang	放射性白内障	95
+fang she xing jia zhuang xian ji bing	放射性甲状腺疾病	95
+fang jian ge que sun feng du shu	房间隔缺损封堵术	91
+fang she xing chang yan	放射性肠炎	91
+fang she xing pi fu ji bing	放射性皮肤疾病	87
+fang she xing pi yan	放射性皮炎	82
+fang she zhen duan xue	放射诊断学	76
+fang ji huang qi tang	防己黄芪汤	69
+fang she zhuang jiao mo qie kai shu	放射状角膜切开术	69
+fang shuai yi shou wan	防衰益寿丸	69
+fang xing guan	方形管	69
+fang you zhi	方有执	69
+fang feng tong sheng san	防风通圣散	61
+fang xin rang	方心让	61
+fang can zhi yang ke li	防参止痒颗粒	48
+fang ji liu suan zhi mei	芳基硫酸酯酶	48
+fang shao	方勺	48
+fang she fu he shang	放射复合伤	48
+fang she xing gu huai si	放射性骨坏死	48
+fang she xing zhi chang yan	放射性直肠炎	48
+fang zhi bi yan pian	防芷鼻炎片	48

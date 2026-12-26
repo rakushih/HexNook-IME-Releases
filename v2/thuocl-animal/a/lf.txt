@@ -1,0 +1,7 @@
+lfx	裸腹鲟	100
+lfgy	禄丰古猿	93
+lfyxy	裸腹叶须鱼	85
+lfzcy	裸腹重唇鱼	81
+lfdzl	禄丰滇中龙	62
+lflzmn	鳞腹绿啄木鸟	62
+lfzmn	鳞腹啄木鸟	62

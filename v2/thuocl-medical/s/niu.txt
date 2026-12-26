@@ -1,0 +1,30 @@
+niu chu ru	牛初乳	322
+niu huang jie du pian	牛黄解毒片	264
+niu huang qing xin wan	牛黄清心丸	179
+niu huang qing wei wan	牛黄清胃丸	135
+niu huang shang qing wan	牛黄上清丸	135
+niu huang xiong qu yang dan suan	牛磺熊去氧胆酸	112
+niu huang dan suan	牛磺胆酸	109
+niu huang jiang ya wan	牛黄降压丸	95
+niu huang xiao yan pian	牛黄消炎片	91
+niu huang jie du ruan jiao nang	牛黄解毒软胶囊	87
+niu huang she dan chuan bei jiao nang	牛黄蛇胆川贝胶囊	82
+niu huang qian jin san	牛黄千金散	76
+niu huang qing huo wan	牛黄清火丸	76
+niu huang she dan chuan bei ye	牛黄蛇胆川贝液	76
+niu pi xuan xing guan jie yan	牛皮癣性关节炎	76
+niu huang suan ke li	牛磺酸颗粒	69
+niu pi xuan guan jie yan	牛皮癣关节炎	69
+niu huang qing gan jiao nang	牛黄清感胶囊	61
+niu huang shang qing pian	牛黄上清片	61
+niu huang xiao yan wan	牛黄消炎丸	61
+niu hui sheng	牛惠生	61
+niu huang dan suan na	牛磺胆酸钠	48
+niu huang jiang ya jiao nang	牛黄降压胶囊	48
+niu huang jie du jiao nang	牛黄解毒胶囊	48
+niu huang qing fei pian	牛黄清肺片	48
+niu huang qing fei san	牛黄清肺散	48
+niu huang shang qing jiao nang	牛黄上清胶囊	48
+niu huang suan di yan ye	牛磺酸滴眼液	48
+niu huang xiao yan ling jiao nang	牛黄消炎灵胶囊	48
+niu yi	牛疫	48

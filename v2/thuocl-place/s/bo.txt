@@ -1,0 +1,54 @@
+bo zhou shi	亳州市	313
+bo ai yi yuan	博爱医院	257
+bo si teng hu	博斯腾湖	235
+bo ai lu	博爱路	224
+bo bai	博白	213
+bo ai jia yuan	博爱家园	196
+bo she	博社	185
+bo shan lu	博山路	157
+bo li	勃利	156
+bo shan dong lu	博山东路	149
+bo tou	博头	148
+bo yang	波阳	135
+bo zi da ke nong chang	博孜达克农场	135
+bo er ta la zhou	博尔塔拉州	127
+bo yang xian	波阳县	123
+bo li gang chang	玻璃钢厂	120
+bo jue shan zhuang	伯爵山庄	119
+bo xue hu tong	博学胡同	119
+bo er tong gu mu chang	博尔通古牧场	110
+bo li cheng zi zhen	玻璃城子镇	110
+bo si tan tie lie ke xiang	波斯坦铁列克乡	110
+bo cun	博村	108
+bo ge xi xiang	波戈溪乡	108
+bo ji jie	簸箕街	108
+bo ya yi yuan	博雅医院	108
+bo an	伯安	105
+bo ji shan	簸箕山	105
+bo si he xiang	波斯河乡	105
+bo zi dun mu chang	博孜墩牧场	105
+bo mi xiang	波密乡	102
+bo si tan shi chang	博斯坦市场	102
+bo le xian	博乐县	98
+bo si teng bin guan	博斯腾宾馆	98
+bo yi	卜弋	98
+bo yuan	伯元	98
+bo ai da xia	博爱大厦	93
+bo gu	檗谷	93
+bo pu jie dao	博铺街道	93
+bo qi	簸萁	93
+bo shi lu bei kou	博士路北口	93
+bo xing hu tong	博兴胡同	93
+bo yao xiang	播尧乡	93
+bo fang	伯方	87
+bo gu cun	檗谷村	87
+bo ji qiao jie dao	博济桥街道	87
+bo ji ying cun	簸箕营村	87
+bo ke xiang	博科乡	87
+bo luo xiang	波洛乡	87
+bo wo xiang	博窝乡	87
+bo bo xiang	波波乡	77
+bo da xiang	博大乡	77
+bo jia zhuang xiang	卜家庄乡	77
+bo mei xiang	博美乡	77
+bo si teng hu bin guan	博斯腾湖宾馆	77

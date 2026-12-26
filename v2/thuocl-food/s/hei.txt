@@ -1,0 +1,25 @@
+hei song	黑松	301
+hei sen lin dan gao	黑森林蛋糕	194
+hei jiao niu liu	黑椒牛柳	159
+hei song sha shi	黑松沙士	154
+hei jiao niu ba	黑椒牛扒	133
+hei chang	黑肠	129
+hei jiao niu zai gu	黑椒牛仔骨	126
+hei mi xi fan	黑米稀饭	121
+hei hu jiao niu liu	黑胡椒牛柳	112
+hei mu er hong zao yin	黑木耳红枣饮	91
+hei hu jiao jiang zhi	黑胡椒酱汁	82
+hei mei gui ka fei	黑玫瑰咖啡	77
+hei dou li yu tang	黑豆鲤鱼汤	73
+hei nuo mi ba bao fan	黑糯米八宝饭	73
+hei jun mo gu tang	黑菌蘑菇汤	70
+hei ma su	黑麻酥	66
+hei bai bing ka fei	黑白冰咖啡	64
+hei zhen zhu tang yuan	黑珍珠汤圆	64
+hei dou men zhu ti	黑豆焖猪蹄	62
+hei jing guo	黑京果	62
+hei dou ye cai	黑豆叶菜	59
+hei ying tao shao ya pu	黑樱桃烧鸭脯	51
+hei hu jiao liu rou	黑胡椒溜肉	44
+hei mai jin sun mian	黑麦金笋面	44
+hei yu mi yin liao	黑玉米饮料	44

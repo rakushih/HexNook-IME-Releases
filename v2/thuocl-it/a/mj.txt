@@ -1,0 +1,7 @@
+mjlx	枚举类型	435
+mjl	枚举类	294
+mjkfgc	敏捷开发过程	110
+mjkfyz	敏捷开发原则	109
+mjjc	枚举进程	107
+mjgj	敏捷工具	78
+mjkfgj	敏捷开发工具	65

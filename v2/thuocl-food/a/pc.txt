@@ -1,0 +1,8 @@
+pcnds	泡菜牛肚丝	111
+pcs	盘餐市	107
+pcctzm	蒲城椽头蒸馍	73
+pcxm	蓬菜小面	64
+pccrm	泡菜炒肉末	56
+pcrm	泡菜肉末	56
+pcec	泡菜鹅肠	51
+pcmm	铺层馍馍	44

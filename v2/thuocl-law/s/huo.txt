@@ -1,0 +1,12 @@
+huo wu yun shu bao xian	货物运输保险	187
+huo zai bao xian	火灾保险	154
+huo de bao chou quan	获得报酬权	150
+huo bi hua an zhi	货币化安置	119
+huo kuan tuo qian	货款拖欠	99
+huo wu yun shu bao xian he tong	货物运输保险合同	87
+huo fei er de	霍菲尔德	78
+huo wu suo you quan zhuan yi	货物所有权转移	50
+huo you yao qiu quan	或有要求权	36
+huo cai huo shen zhi du	或裁或审制度	34
+huo zai bao zha wei xian chang suo	火灾爆炸危险场所	26
+huo zai ze ren shi gu ren ding	火灾责任事故认定	18

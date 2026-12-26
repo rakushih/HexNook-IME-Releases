@@ -1,0 +1,34 @@
+bu ju wen jian	布局文件	605
+bu qu fen da xiao xie	不区分大小写	415
+bu huo yi chang	捕获异常	356
+bu qi yong	不启用	286
+bu ju guan li qi	布局管理器	278
+bu ke bian dui xiang	不可变对象	275
+bu ke zhong fu du	不可重复读	275
+bu shu xiang mu	部署项目	252
+bu er biao da shi	布尔表达式	250
+bu jian dong hua	补间动画	247
+bu ju shu xing	布局属性	231
+bu shu huan jing	部署环境	227
+bu ke bian lei	不可变类	217
+bu shu tu	部署图	206
+bu ju you hua	布局优化	199
+bu ju rong qi	布局容器	198
+bu ding fang cheng	不定方程	189
+bu long guo lv qi	布隆过滤器	170
+bu bian mo shi	不变模式	146
+bu ju gui ze	布局规则	146
+bu yu da ren	捕鱼达人	139
+bu fen han shu yi lai	部分函数依赖	137
+bu ke ni jia mi	不可逆加密	119
+bu jian duan dian yuan	不间断电源	114
+bu zhong fu sui ji shu	不重复随机数	106
+bu wan quan shu ju	不完全数据	98
+bu deng zhang bian ma	不等长编码	91
+bu que ding zhi shi	不确定知识	71
+bu yu you xi	捕鱼游戏	70
+bu wan quan xin xi	不完全信息	67
+bu que ding xing tui li	不确定性推理	66
+bu shu qing dan	部署清单	61
+bu liang zi chan chu zhi	不良资产处置	59
+bu que ding tui li	不确定推理	59

@@ -1,0 +1,15 @@
+gnl	功能类	349
+gnmx	概念模型	237
+gnkf	功能开发	230
+gnfj	功能分解	171
+gnbj	功能部件	161
+gnsjmx	概念数据模型	159
+gnjg	功能结构	149
+gnmx	功能模型	145
+gnms	概念模式	131
+gnxx	归纳学习	111
+gnxm	功能项目	97
+gnfx	概念分析	88
+gnyf	功能语法	79
+gngy	功能规约	75
+gnfl	概念分类	60

@@ -1,0 +1,45 @@
+luo xuan zao	螺旋藻	402
+luo xuan zao pian	螺旋藻片	209
+luo bu ma	罗布麻	200
+luo huo xi	络活喜	183
+luo fu shan bai cao you	罗浮山百草油	170
+luo ge lie tong	罗格列酮	167
+luo sai ke	洛赛克	161
+luo hong mei su jiao nang	罗红霉素胶囊	156
+luo xuan mei su	螺旋霉素	142
+luo hong mei su fen san pian	罗红霉素分散片	124
+luo bu ma ye	罗布麻叶	106
+luo jia rui	罗嘉瑞	106
+luo xuan zao jiao nang	螺旋藻胶囊	99
+luo hong mei su pian	罗红霉素片	95
+luo zhen jiao nang	罗珍胶囊	91
+luo ge lie tong pian	罗格列酮片	76
+luo hong mei su huan shi jiao nang	罗红霉素缓释胶囊	76
+luo suo luo fen na	洛索洛芬钠	76
+luo fei xi bu pian	罗非昔布片	69
+luo fen pu xin na min pian	洛芬葡锌那敏片	69
+luo han guo zhi hai jiao nang	罗汉果止咳胶囊	69
+luo hua zi zhu	裸花紫珠	69
+luo hua zi zhu pian	裸花紫珠片	69
+luo jun	螺菌	69
+luo xuan mei su pian	螺旋霉素片	69
+luo xue	络穴	69
+luo bu ma ye pian	罗布麻叶片	61
+luo ge lie tong na	罗格列酮钠	61
+luo ri zheng	落日征	61
+luo tong ding pian	罗通定片	61
+luo xuan zao ruan jiao nang	螺旋藻软胶囊	61
+luo ba xin	萝巴新	48
+luo bu fu ke bi ri wan	罗补甫克比日丸	48
+luo bu ma jiang ya pian	罗布麻降压片	48
+luo fen dai yin pian	洛芬待因片	48
+luo fu shan feng shi gao yao	罗浮山风湿膏药	48
+luo ge lie tong na pian	罗格列酮钠片	48
+luo hong mei su gan hun xuan ji	罗红霉素干混悬剂	48
+luo hong mei su ke li	罗红霉素颗粒	48
+luo hua sheng zhi ye	落花生枝叶	48
+luo hua zi zhu jiao nang	裸花紫珠胶囊	48
+luo nei zhi jiao nang	螺内酯胶囊	48
+luo suo luo fen na pian	洛索洛芬钠片	48
+luo ye xing tian pao chuang	落叶型天疱疮	48
+luo yu tong jiao nang	络瘀通胶囊	48

@@ -1,0 +1,69 @@
+kang nie di ge zhou	康涅狄格州	280
+kang ning yi yuan	康宁医院	233
+kang le yuan	康乐园	228
+kang le lu	康乐路	199
+kang le cun	康乐村	193
+kang ding lu	康定路	182
+kang ping lu	康平路	179
+kang an	康安	173
+kang si tan cha	康斯坦察	163
+kang sheng hua yuan	康盛花园	161
+kang xi cao yuan	康西草原	154
+kang le xin cun	康乐新村	152
+kang ju xiao qu	康居小区	149
+kang zhan diao su yuan	抗战雕塑园	136
+kang cang lu	康藏路	135
+kang ju li	康居里	134
+kang ma	康马	131
+kang qiao ban dao	康桥半岛	130
+kang yi hua yuan	康怡花园	130
+kang zhuang xiao qu	康庄小区	127
+kang dong	康东	125
+kang qiao sheng fei	康桥圣菲	125
+kang xi	康西	125
+kang fu lu bei kou	康复路北口	123
+kang jing li	康静里	123
+kang cheng zhen	康城镇	122
+kang ning xiang	康宁乡	122
+kang sheng yuan	康盛园	120
+kang xin yuan	康馨苑	120
+kang dian	康店	119
+kang da er hua yuan	康达尔花园	117
+kang ding dong lu	康定东路	117
+kang mei cun	康美村	117
+kang qiao zhen zheng fu	康桥镇政府	117
+kang su zhen	康苏镇	115
+kang ding li	康定里	113
+kang jian xin cun	康健新村	113
+kang sheng yuan xiao qu	康盛园小区	108
+kang xin jia yuan	康馨家园	108
+kang jia wan	康家湾	105
+kang jun	康郡	105
+kang zhuang zhen zheng fu	康庄镇政府	105
+kang fu hua yuan	康富花园	102
+kang ning jie dong kou	康宁街东口	102
+kang ning zhen	康宁镇	102
+kang ping	康坪	102
+kang shan cun	康山村	98
+kang an cun	康安村	93
+kang cheng nan zhan	康城南站	93
+kang jing li nan	康静里南	93
+kang le lu bei kou	康乐路北口	93
+kang le lu nan kou	康乐路南口	93
+kang shan she qu	亢山社区	93
+kang an she qu	康安社区	87
+kang dian cun	康店村	87
+kang jia tun	康家屯	87
+kang qiao li jing	康桥丽景	87
+kang xin hua yuan	康新花园	87
+kang yang zhen	康扬镇	87
+kang you wei mu	康有为墓	87
+kang bu xiang	康布乡	77
+kang du cun	康杜村	77
+kang jia gang xiang	康家港乡	77
+kang jia hui zhen	康家会镇	77
+kang le ju wei hui	康乐居委会	77
+kang le xiang	康勒乡	77
+kang le xiao qu she qu	康乐小区社区	77
+kang xiong xiang	康雄乡	77
+kang zhuang lu dong kou	康庄路东口	77

@@ -1,0 +1,97 @@
+ding xi shi	定西市	309
+ding zi lu kou	丁字路口	304
+ding zhou shi	定州市	233
+ding fu zhuang	定福庄	226
+ding wang tai	定王台	225
+ding jia zhuang	丁家庄	222
+ding zi qiao	丁字桥	218
+ding nan	定南	212
+ding xi lu	定西路	212
+ding zi kou	丁字口	204
+ding an lu	定安路	197
+ding shan	丁山	192
+ding qing	丁青	181
+ding jia qiao	丁家桥	177
+ding hui si	定慧寺	169
+ding hui qiao	定慧桥	168
+ding jia cun	丁家村	155
+ding xi de qu	定西地区	153
+ding nei	顶内	152
+ding zi jie	丁字街	152
+ding ji	丁集	151
+ding qiang	丁墙	150
+ding jia shan	丁家山	147
+ding zhuang	丁庄	147
+ding hai lu	定海路	141
+ding dian	丁店	140
+ding shi ban che	定时班车	139
+ding zi gu	丁字沽	133
+ding suo	丁所	130
+ding yang	丁杨	130
+ding bai cun	丁白村	127
+ding yan	丁堰	126
+ding fu huang zhuang cun	定福黄庄村	123
+ding hai cun	定海村	122
+ding lou	丁楼	122
+ding fang	定坊	120
+ding fu zhuang cun	定福庄村	119
+ding xian	丁贤	119
+ding dong xiang	定东乡	117
+ding ge zhuang	丁各庄	117
+ding hui si dong	定慧寺东	117
+ding jia gou xiang	丁家沟乡	117
+ding mao jie dao	丁卯街道	117
+ding hui qiao bei	定慧桥北	115
+ding fu huang zhuang	定福黄庄	113
+ding jia shan jing qu	丁家山景区	113
+ding xiang hu tong	丁香胡同	113
+ding jia ba	丁家坝	110
+ding jia tan	丁家滩	110
+ding yu	鼎屿	110
+ding zi gu yi hao lu	丁字沽一号路	110
+ding hai xian	定海县	108
+ding hui qiao nan	定慧桥南	108
+ding jia zhuang	丁甲庄	108
+ding si dang zhen	丁司垱镇	108
+ding tang zhen	丁塘镇	108
+ding bai lu xi kou	丁白路西口	105
+ding bo	定波	105
+ding hai xin cun	定海新村	105
+ding xin zhuang cun	定辛庄村	105
+ding an zhen	定安镇	102
+ding hui bei qiao	定慧北桥	102
+ding jia bao	丁家堡	102
+ding qiao zhen zheng fu	丁桥镇政府	102
+ding ju hu tong	定居胡同	98
+ding ling dao kou	定陵道口	98
+ding xiang gong yu	丁香公寓	98
+ding zhai	顶寨	98
+ding zi gu	丁字古	98
+ding zi gu san hao lu	丁字沽三号路	98
+ding fu zhuang xi cun	定福庄西村	93
+ding hui qiao dong	定慧桥东	93
+ding ning zhen	定宁镇	93
+ding xi	丁溪	93
+ding xin xiang	顶新乡	93
+ding ying cun	丁营村	93
+ding zi hu tong	丁字胡同	93
+ding zi lu kou	丁子路口	93
+ding zi suo	钉子所	93
+ding bo xiang	定波乡	87
+ding ren shan	丁仁山	87
+ding xi cun	丁溪村	87
+ding xian yan zhen	定仙墕镇	87
+ding yin hu tong	顶银胡同	87
+ding zhong men jie dao	定中门街道	87
+ding zi gu er hao lu	丁字沽二号路	87
+ding an qiao	定安桥	77
+ding an yuan	定安苑	77
+ding bei xiang	丁陂乡	77
+ding jia bao cun	丁家堡村	77
+ding jia qiao cun	丁家桥村	77
+ding jie xiang	定结乡	77
+ding li she qu	鼎力社区	77
+ding shan xiang	丁山乡	77
+ding xi nan li she qu	定西南里社区	77
+ding xiang	顶乡	77
+ding zhang hu tong	丁章胡同	77

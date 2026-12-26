@@ -1,0 +1,57 @@
+san leng	三棱	310
+san cha shen jing tong	三叉神经痛	309
+san ji yu fang	三级预防	307
+san ji	散剂	257
+san xiao ji jia ben	三硝基甲苯	231
+san yang hua er shen	三氧化二砷	227
+san huang pian	三黄片	206
+san jin pian	三金片	190
+san dai hui ku wen	三带喙库蚊	182
+san yin jiao xue	三阴交穴	181
+san lin suan xian gan	三磷酸腺苷	171
+san jiu wei tai	三九胃泰	167
+san qi shang yao pian	三七伤药片	129
+san jian ban fan liu	三尖瓣返流	124
+san bao jiao nang	三宝胶囊	120
+san lv yi xi zhong du	三氯乙烯中毒	109
+san lv shu ding chun	三氯叔丁醇	103
+san qi jiao nang	三七胶囊	103
+san jiu wei tai ke li	三九胃泰颗粒	99
+san qi zong zao gan	三七总皂苷	99
+san suo suan xun huan	三羧酸循环	95
+san jie ling jiao nang	散结灵胶囊	91
+san liang ban yao jiu	三两半药酒	87
+san dian jia zhuang xian yuan an suan	三碘甲状腺原氨酸	76
+san qi tong shu jiao nang	三七通舒胶囊	76
+san shi liu wei xiao ke jiao nang	三十六味消渴胶囊	76
+san xiang bi yun pian	三相避孕片	76
+san gui suan mei	三硅酸镁	69
+san lin suan xian gan er na	三磷酸腺苷二钠	69
+san lin suan xian gan er na pian	三磷酸腺苷二钠片	69
+san wei ji li san	三味蒺藜散	69
+san ye chong lei	三叶虫类	69
+san fu la qin	三氟拉嗪	61
+san jian ban xia zhai	三尖瓣狭窄	61
+san jiu wei tai jiao nang	三九胃泰胶囊	61
+san qi yao jiu	三七药酒	61
+san shen wan	三肾丸	61
+san shi wan chun	三十烷醇	61
+san xian dan	三仙丹	61
+san zi yang qin tang	三子养亲汤	61
+san ben shuang mi chang rong pian	三苯双脒肠溶片	48
+san dian jia xian yuan an suan	三碘甲腺原氨酸	48
+san fa xing nao yan	散发性脑炎	48
+san feng huo luo wan	散风活络丸	48
+san jia fu mai tang	三甲复脉汤	48
+san jian ban bi suo bu quan	三尖瓣闭锁不全	48
+san jian shan zhi jian	三尖杉酯碱	48
+san lian ti mi ma	三联体密码	48
+san lin suan ji chun	三磷酸肌醇	48
+san lin suan niao gan	三磷酸鸟苷	48
+san miao wan	三妙丸	48
+san qi xue shang ning jiao nang	三七血伤宁胶囊	48
+san qi yang xue jiao nang	三七养血胶囊	48
+san qiang er nang guan	三腔二囊管	48
+san tong shu pian	散痛舒片	48
+san wu bei ji wan	三物备急丸	48
+san yin ji yi bing zheng fang lun	三因极一病证方论	48

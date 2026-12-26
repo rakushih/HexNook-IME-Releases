@@ -1,0 +1,31 @@
+liu suan xin	硫酸锌	240
+liu bao cha	六堡茶	203
+liu pian lin suan na	六偏磷酸钠	177
+liu quan ju	柳泉居	165
+liu bi ju jiang cai	六必居酱菜	138
+liu bi ju jiang yuan	六必居酱园	137
+liu wei zhai jiang rou	六味斋酱肉	120
+liu an gua pian cha	六安瓜片茶	119
+liu suan lv an	硫酸铝铵	101
+liu yu pu	熘鱼脯	93
+liu an lan cha	六安篮茶	91
+liu yao hua	溜腰花	89
+liu yu pian	馏鱼片	87
+liu ji tang mian zha gao	陆记烫面炸糕	82
+liu ou pian	溜藕片	82
+liu qi dan	流蜞蛋	82
+liu ji sui	熘脊髓	79
+liu gao jian lu rou	陆稿荐卤肉	78
+liu yang hui bing	浏阳茴饼	77
+liu lin zhi ma bing	柳林芝麻饼	76
+liu xie huang	熘蟹黄	76
+liu zhou suan	柳州酸	76
+liu yu bei mian	熘鱼焙面	74
+liu an jiang ya	六安酱鸭	71
+liu dai er bing suan er yue gui	硫代二丙酸二月桂	71
+liu huang cai	溜黄菜	70
+liu li ou	琉璃藕	68
+liu dou ya	熘豆芽	59
+liu guo ban	溜锅板	56
+liu cheng yun pian gao	柳城云片糕	51
+liu jia bang tang zao	陆家浜糖枣	51

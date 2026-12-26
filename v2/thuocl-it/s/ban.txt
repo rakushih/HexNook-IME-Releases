@@ -1,0 +1,20 @@
+ban ben xin xi	版本信息	473
+ban ben ku	版本库	385
+ban ben kong zhi xi tong	版本控制系统	329
+ban ben jian rong	版本兼容	263
+ban ben kong zhi gong ju	版本控制工具	254
+ban ben chong tu	版本冲突	249
+ban ben guan li gong ju	版本管理工具	216
+ban lian jie	半连接	211
+ban ben hui tui	版本回退	207
+ban tou ming xiao guo	半透明效果	191
+ban ping mian jiao	半平面交	187
+ban jian du xue xi	半监督学习	184
+ban gong zi dong hua	办公自动化	179
+ban sheng dui xiang	伴生对象	160
+ban ben kong zhi qi	版本控制器	144
+ban dao ti cun chu qi	半导体存储器	130
+ban ben shi pei	版本适配	117
+ban ben ding zhi	版本定制	98
+ban ben ce lve	版本策略	84
+ban shuang gong chuan shu	半双工传输	77

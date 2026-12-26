@@ -1,0 +1,6 @@
+sha si jin cheng	杀死进程	270
+sha jin cheng	杀进程	208
+sha he lu jing	沙盒路径	186
+sha he ji zhi	沙盒机制	183
+sha du yin qing	杀毒引擎	102
+sha ruan chang shang	杀软厂商	58

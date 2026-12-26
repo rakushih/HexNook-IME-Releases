@@ -1,0 +1,42 @@
+shou an	手按	750
+shou xi zhi xing guan	首席执行官	721
+shou quan wei tuo shu	授权委托书	670
+shou xi yun ying guan	首席运营官	362
+shou quan jing ying	授权经营	317
+shou dang	收当	257
+shou ding	售定	242
+shou hui tu de shi yong quan	收回土地使用权	234
+shou xi lv shi	首席律师	233
+shou kuan ping zheng	收款凭证	221
+shou wei tuo ren	受委托人	219
+shou gou	手钩	207
+shou xi da fa guan	首席大法官	198
+shou gou tu de	收购土地	193
+shou rang gu quan	受让股权	191
+shou xi fa lv gu wen	首席法律顾问	191
+shou ren min jian du	受人民监督	164
+shou fei gong lu guan li tiao li	收费公路管理条例	162
+shou gou dan wei	收购单位	140
+shou yao guan li tiao li	兽药管理条例	135
+shou hui quan	收回权	112
+shou quan qian zi ren	授权签字人	108
+shou quan xu ke zheng	授权许可证	87
+shou quan xing gui fan	授权性规范	83
+shou gong ye guan li ju	手工业管理局	60
+shou quan xing gui ze	授权性规则	60
+shou quan gui fan	授权规范	55
+shou duan cuo wu	手段错误	47
+shou yao zhu ce ban fa	兽药注册办法	41
+shou tuo bao guan ren	受托保管人	37
+shou gong yang zi nv	受供养子女	32
+shou ci jiu ye he tong	首次就业合同	31
+shou hui zui bian hu	受贿罪辩护	26
+shou ji fu she fa	手机辐射法	26
+shou quan li fa yan jiu	授权立法研究	26
+shou ji xing shi zheng ju shi wu	收集刑事证据实务	24
+shou yao guang gao shen cha ban fa	兽药广告审查办法	24
+shou duan bu neng fan	手段不能犯	23
+shou hui zui yan jiu xin dong xiang	受贿罪研究新动向	22
+shou kuan yin xing xie yi	收款银行协议	18
+shou yang deng ji gong zuo gui fan	收养登记工作规范	12
+shou zhi ping heng ding jia fa	收支平衡定价法	12

@@ -1,0 +1,133 @@
+guan li zhan	管理站	363
+guan yun	灌云	238
+guan yin yan	观音岩	218
+guan yuan	官园	206
+guan yin miao	观音庙	204
+guan shan cun	关山村	200
+guan shan zhong xue	关山中学	199
+guan shan yi lu	关山一路	192
+guan hou	官后	189
+guan miao	关庙	189
+guan zhou	官洲	188
+guan tou	琯头	182
+guan shan cun	观山村	181
+guan guang shi chang	观光市场	180
+guan shan kou	关山口	164
+guan zhuang	关庄	163
+guan lan qi che zhan	观澜汽车站	160
+guan tian cun	官田村	159
+guan qiao cun	官桥村	158
+guan xi xiao qu	关西小区	155
+guan tou zui zhen	罐头嘴镇	153
+guan yin cun	观音村	152
+guan cun	灌村	151
+guan qian	官前	151
+guan wang miao	关王庙	151
+guan hua shi	管华诗	149
+guan yin an	观音庵	149
+guan yin tang xiao qu	观音塘小区	148
+guan xiang kou	官巷口	147
+guan shan shui	观山水	143
+guan ya guang chang	冠亚广场	140
+guan zheng jie	关正街	135
+guan yin qiao cun	观音桥村	134
+guan wang	关王	133
+guan xi	官溪	133
+guan long cun	官龙村	130
+guan tan	官滩	130
+guan li ping jie dao	官黎坪街道	128
+guan shan	管山	128
+guan zhuang xiao xue	官庄小学	128
+guan keng	官坑	127
+guan cheng hui zu	管城回族	126
+guan jia cun	关家村	126
+guan nan xiao qu	关南小区	126
+guan kou jie dao ban shi chu	关口街道办事处	125
+guan nong xin cun	管弄新村	125
+guan tian xiao xue	官田小学	125
+guan gong	管公	123
+guan yin dang zhen	观音垱镇	123
+guan dao mei qi gong si	管道煤气公司	119
+guan di miao cun	关帝庙村	119
+guan men xiang	关门乡	119
+guan zi xiang	罐子乡	119
+guan yao	管窑	117
+guan gong xiang	关公乡	115
+guan yuan	管园	115
+guan yuan she qu	官园社区	115
+guan cang cun	官仓村	113
+guan du qiao	官渡桥	113
+guan miao cun	关庙村	113
+guan yin si cun	观音寺村	113
+guan sheng zhen	官升镇	110
+guan shu yuan hu tong	官书院胡同	110
+guan tou	官头	110
+guan yang	官洋	110
+guan chong	官冲	108
+guan feng hai zhen	观风海镇	108
+guan xi cun	官溪村	108
+guan yin gou	观音沟	108
+guan yin zuo lian	观音座莲	108
+guan zhuang xiang	关庄乡	108
+guan ba xiang	罐坝乡	105
+guan feng xiang	观凤乡	105
+guan shan lin chang	官山林场	105
+guan sheng zhen	官盛镇	105
+guan ba xiang	关坝乡	102
+guan er xiang	官儿乡	102
+guan shi zhen	关市镇	102
+guan yang	官阳	102
+guan yang cun	官洋村	102
+guan zhi cun	关址村	102
+guan zhuang xiang	观庄乡	102
+guan he zhong lu	关河中路	98
+guan jia cun	官家村	98
+guan ping cun	管坪村	98
+guan shan fan dian	关山饭店	98
+guan shuai	管帅	98
+guan yin zuo qian	观音座前	98
+guan bo xiang	关卜乡	93
+guan dao lu kou	官道路口	93
+guan hua xue xiao	冠华学校	93
+guan lan di er zhong xue	观澜第二中学	93
+guan lan ying ju yuan	观澜影剧院	93
+guan tan xiang	官滩乡	93
+guan ya cheng shi hua yuan	冠亚城市花园	93
+guan ye miao	关爷庙	93
+guan dao ye hua qi gong si	管道液化气公司	87
+guan di xiang	关帝乡	87
+guan dou miao zu xiang	观斗苗族乡	87
+guan he dong lu	关河东路	87
+guan he xi lu	关河西路	87
+guan jia chuan xiang	关家川乡	87
+guan lan zhen zheng fu	观澜镇政府	87
+guan niu fang	官牛坊	87
+guan qiao she qu	官桥社区	87
+guan tao cun	管陶村	87
+guan zhi juan cun	官志卷村	87
+guan zhuang cun wei hui	官庄村委会	87
+guan zhuang dao kou	官庄道口	87
+guan zi yao zhen	罐子窑镇	87
+guan bao hang	官保巷	77
+guan dai cun	管埭村	77
+guan dong dian bei jie dong kou	关东店北街东口	77
+guan du xiang	关渡乡	77
+guan er hu tong	罐儿胡同	77
+guan fang hu tong	官房胡同	77
+guan hang	馆巷	77
+guan hou jie	关后街	77
+guan jiao cun	官窖村	77
+guan lu xiang	关路乡	77
+guan shan xiang	观山乡	77
+guan shu yuan	官书院	77
+guan tang san cun	官塘三村	77
+guan yin an hu tong	观音庵胡同	77
+guan yin si hu tong	观音寺胡同	77
+guan yin si nan li she qu	观音寺南里社区	77
+guan yu zhen	观鱼镇	77
+guan yuan jie dao	官园街道	77
+guan zhai miao zu xiang	官寨苗族乡	77
+guan zhuang cun cun wei hui	管庄村村委会	77
+guan zhuang cun wei hui	管庄村委会	77
+guan zhuang hui he jian cai shi chang	管庄惠河建材市场	77
+guan zhuang ju wei hui	关庄居委会	77

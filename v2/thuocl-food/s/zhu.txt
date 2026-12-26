@@ -1,0 +1,43 @@
+zhu jiang pi jiu	珠江啤酒	248
+zhu tong fan	竹筒饭	224
+zhu gan si	煮干丝	186
+zhu biao rou	猪膘肉	180
+zhu jie xia	竹节虾	159
+zhu du bao ji	猪肚包鸡	149
+zhu gu bao	猪骨煲	149
+zhu hong xing	朱鸿兴	141
+zhu shan cha	珠山茶	111
+zhu gan lv dou zhou	猪肝绿豆粥	106
+zhu gan bo cai tang	猪肝菠菜汤	99
+zhu gan shui	猪肝水	93
+zhu zang mian	猪脏面	90
+zhu you jia sha zong zi	猪油夹沙粽子	87
+zhu guan chang	猪灌肠	85
+zhu liu dan han bao	猪柳蛋汉堡	85
+zhu bo bo guo zi	煮饽饽锅子	79
+zhu liu mai man fen	猪柳麦满分	76
+zhu ye kang yang hua wu	竹叶抗氧化物	76
+zhu tong fen zheng chang	竹筒粉蒸肠	75
+zhu tong zhu tang	竹筒煮汤	75
+zhu you mi hua tang	猪油米花糖	74
+zhu zhou shen jin cai	株洲什锦菜	73
+zhu du huang qi tang	猪肚黄芪汤	71
+zhu gu li mu si	朱古力慕丝	70
+zhu xi hong shao rou	主席红烧肉	70
+zhu you bai guo song gao	猪油百果松糕	68
+zhu sun xiang gu tang	竹笋香菇汤	66
+zhu you song gao	猪油松糕	64
+zhu you song zi su	猪油松子酥	64
+zhu pi luo bo	猪皮萝卜	59
+zhu ji ji zhun zhou	猪脊鸡肫粥	51
+zhu pi zao mi zhou	猪脾枣米粥	51
+zhu rou jiu cai xian shui jiao	猪肉韭菜馅水饺	51
+zhu rou shao mai	猪肉烧卖	51
+zhu tong zong zi	竹桶粽子	51
+zhu tou fang rou	猪头方肉	51
+zhu you jia sha qiu	猪油夹沙球	51
+zhu du bao xian cai	猪肚煲咸菜	44
+zhu gan gou qi zi tang	猪肝枸杞子汤	44
+zhu jie ji zhong	竹节鸡盅	44
+zhu sun xi gua pi li yu tang	竹笋西瓜皮鲤鱼汤	44
+zhu ying hai can	竹影海参	44

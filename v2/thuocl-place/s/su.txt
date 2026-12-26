@@ -1,0 +1,107 @@
+su zhou shi	苏州市	383
+su qian shi	宿迁市	326
+su zhou shi	宿州市	299
+su liao chang	塑料厂	258
+su ao	苏澳	245
+su tong da qiao	苏通大桥	241
+su xian	苏仙	232
+su zhou lu	苏州路	227
+su dan ni ye	苏丹尼耶	226
+su po	苏坡	226
+su song lu	宿松路	208
+su zhou qiao	苏州桥	176
+su xian	宿县	171
+su min	苏民	170
+su liao gong si	塑料公司	168
+su zhou gu dian yuan lin	苏州古典园林	167
+su xi	苏溪	160
+su jia cun	苏家村	153
+su tang	苏塘	147
+su xian de qu	宿县地区	147
+su jia dun	苏家墩	146
+su jia zhuang	苏家庄	145
+su gong ta	苏公塔	143
+su he	苏合	141
+su bai	苏白	140
+su mu xi yao zu xiang	苏木溪瑶族乡	140
+su zhou hu tong	苏州胡同	140
+su gang	苏岗	137
+su jia wan	苏家湾	137
+su keng	苏坑	137
+su ji tan xiang	苏吉滩乡	135
+su ling	苏岭	135
+su yang	苏洋	135
+su jia hang	苏家巷	134
+su long jie dao	素龙街道	134
+su mu ta shen xiang	苏木塔什乡	133
+su shan	苏山	133
+su yuan	苏园	132
+su she jie dao	素社街道	130
+su jia dang xiang	苏家垱乡	128
+su de	苏地	127
+su ning yin he	苏宁银河	127
+su keng cun	苏坑村	126
+su nei	苏内	125
+su qian xian	宿迁县	123
+su wang cun	苏王村	123
+su tun cun	苏屯村	117
+su jian yan yang ju	苏建艳阳居	115
+su tun	苏屯	115
+su xiao ling	苏小玲	115
+su cuo	苏厝	113
+su tang cun	苏塘村	113
+su zhou hua yuan	苏州花园	113
+su ning qian qiu qing yuan	苏宁千秋情缘	110
+su xi cun	苏溪村	110
+su zhou dao	苏州道	110
+su lu xiang	苏鲁乡	108
+su shan cun	苏山村	108
+su ba xiang	苏坝乡	105
+su jia po	苏家坡	105
+su cheng yuan	苏城苑	102
+su he xiang	苏河乡	102
+su ning xin gui yuan	苏宁馨瑰园	102
+su qian	苏前	102
+su yuan xiang	苏元乡	102
+su cuo cun	苏厝村	98
+su gong tuo xiang	苏公坨乡	98
+su mi tu su mu	苏米图苏木	98
+su yi er cun	苏一二村	98
+su di nan lu	苏堤南路	93
+su dong chang	速冻厂	93
+su feng cun	苏丰村	93
+su fu ren gu miao	苏夫人姑庙	93
+su jia chong	苏家冲	93
+su jia yuan	苏家园	93
+su jian hao ting	苏建豪庭	93
+su liao cheng guan wei hui	塑料城管委会	93
+su meng	苏孟	93
+su mu cun	苏木村	93
+su qian she qu	苏前社区	93
+su san si cun	苏三四村	93
+su an cun	苏垵村	87
+su bao zhen	苏堡镇	87
+su fen cun	苏坟村	87
+su ji chang	塑机厂	87
+su jia dian xiang	苏家店乡	87
+su nei she qu	苏内社区	87
+su shan tou	苏山头	87
+su wa long xiang	苏哇龙乡	87
+su wei lu	宿纬路	87
+su wen	苏闻	87
+su xi xiang	苏溪乡	87
+su xiong xiang	苏雄乡	87
+su zhou qiao bei	苏州桥北	87
+su hai cun wei hui	苏海村委会	77
+su he cun	苏和村	77
+su ji gou	苏计沟	77
+su luo xiang	苏洛乡	77
+su nei cun	苏内村	77
+su ning ya gui yuan	苏宁雅瑰园	77
+su ping	苏坪	77
+su shan jie dao	苏山街道	77
+su shi jiu lou	苏轼酒楼	77
+su tang she qu	苏塘社区	77
+su tuo cun	苏坨村	77
+su yang cun	苏洋村	77
+su zhuang cun wei hui	苏庄村委会	77

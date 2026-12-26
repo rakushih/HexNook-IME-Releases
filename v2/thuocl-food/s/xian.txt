@@ -1,0 +1,66 @@
+xian heng	咸亨	262
+xian cheng duo	鲜橙多	239
+xian ling pi	仙灵脾	221
+xian li zhi	鲜荔枝	217
+xian nai dan gao	鲜奶蛋糕	199
+xian cai hong	苋菜红	182
+xian yu rou	鲜鱼肉	177
+xian rou bao	鲜肉包	161
+xian dan zheng rou bing	咸蛋蒸肉饼	155
+xian ren zhang guo	仙人掌果	147
+xian rou xiao long	鲜肉小笼	142
+xian bing	鲜饼	141
+xian rou bao zi	鲜肉包子	135
+xian ya shao huang dou	咸鸭烧黄豆	128
+xian hua mei gui bing	鲜花玫瑰饼	117
+xian yang cha	纤扬茶	111
+xian yu qie zi bao	咸鱼茄子煲	109
+xian hua dou fu	鲜花豆腐	102
+xian rou tang tuan	鲜肉汤团	102
+xian rou zheng hun tun	鲜肉蒸馄饨	89
+xian shu zu zun niu bao	鲜蔬足尊牛堡	86
+xian san zi	咸馓子	85
+xian guo bu ding	鲜果布丁	83
+xian xia he ye fan	鲜虾荷叶饭	80
+xian qian tang tuan	县前汤团	76
+xian jin zao	咸金枣	75
+xian xia fu pi juan	鲜虾腐皮卷	75
+xian yu pian pian	咸鱼片片	75
+xian he bao yu	仙鹤鲍鱼	74
+xian xia ji dan juan	鲜虾鸡蛋卷	74
+xian gu xia wan tang	鲜菇虾丸汤	73
+xian cai ya	咸菜鸭	71
+xian dan jie gua yu wei tang	咸蛋节瓜鱼尾汤	71
+xian ning cui xia qiu	鲜柠脆虾球	71
+xian dou miao	鲜豆苗	68
+xian rou mao er duo	鲜肉猫耳朵	68
+xian nai mo gu	鲜奶蘑菇	66
+xian wei nai you tang	咸味奶油糖	66
+xian you zi zhi	鲜柚子汁	66
+xian ju su	鲜菊酥	64
+xian nai yu	鲜奶鱼	64
+xian bai he jian niang lv dou	鲜百合煎酿绿豆	62
+xian rou zha cai yue bing	鲜肉榨菜月饼	62
+xian guo geng	鲜果羹	56
+xian guo xian tang yuan	鲜果馅汤元	56
+xian jiao nen zai ji	鲜椒嫩仔鸡	56
+xian nai pao fu	鲜奶泡夫	56
+xian niu nai zhu yu	鲜牛奶煮鱼	56
+xian rou chao shou	鲜肉抄手	56
+xian du shi ka fei	仙度氏咖啡	51
+xian lian chao zi ji	鲜莲炒子鸡	51
+xian yu qie gua bao	咸鱼茄瓜煲	51
+xian bei dong gua qiu	鲜贝冬瓜球	44
+xian cai hong lv se dian	苋菜红铝色淀	44
+xian cheng shu sha	仙城束沙	44
+xian ha mi gua zhi	鲜哈蜜瓜汁	44
+xian he wang jin qiao	仙鹤望金桥	44
+xian hua teng luo bing	鲜花藤萝饼	44
+xian mo chao rou pian	鲜蘑炒肉片	44
+xian mo zheng ji	鲜蘑蒸鸡	44
+xian nai yu rong geng	鲜奶鱼茸羹	44
+xian rou xiang gu shao mai	鲜肉香菇烧麦	44
+xian wei da xia	鲜味大虾	44
+xian xia ba dou miao	鲜虾扒豆苗	44
+xian yao zhu niu rou	鲜瑶柱牛肉	44
+xian zhen su	咸真酥	44

@@ -1,0 +1,3 @@
+chui zhi fen pian	垂直分片	79
+chui zhi sao miao pin lv	垂直扫描频率	71
+chui zhi ke du	垂直刻度	68

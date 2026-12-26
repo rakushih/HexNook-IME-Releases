@@ -1,0 +1,7 @@
+zong xian jie gou	总线结构	171
+zong xian pin lv	总线频率	143
+zong xian zhong cai	总线仲裁	143
+zong xian wang	总线网	85
+zong ti mo xing	总体模型	71
+zong xiang sao miao	纵向扫描	66
+zong xian shu biao	总线鼠标	60

@@ -1,0 +1,125 @@
+zhi qi guan xiao chuan	支气管哮喘	473
+zhi bing wei sheng wu	致病微生物	399
+zhi ye zhu li yi shi	执业助理医师	381
+zhi dian	止点	368
+zhi ye kang fu	职业康复	344
+zhi ti ma mu	肢体麻木	339
+zhi qi guan kuo zhang	支气管扩张	323
+zhi qi guan fei yan	支气管肺炎	313
+zhi jie si yin	直接死因	309
+zhi jia	趾甲	281
+zhi neng zhang ai	智能障碍	277
+zhi rong xing wei sheng su	脂溶性维生素	266
+zhi wu zhuang tai	植物状态	249
+zhi qi guan jing luan	支气管痉挛	239
+zhi yuan ti gan ran	支原体感染	231
+zhi xin ai ren	知心爱人	228
+zhi xue qian	止血钳	214
+zhi shi	枳实	212
+zhi yi xing pi yan	脂溢性皮炎	210
+zhi yi xing tuo fa	脂溢性脱发	207
+zhi qi guan jing jian cha	支气管镜检查	194
+zhi duan fei da zheng	肢端肥大症	184
+zhi tong gao	止痛膏	183
+zhi chang tuo chui	直肠脱垂	182
+zhi yuan ti fei yan	支原体肺炎	182
+zhi bai de huang wan	知柏地黄丸	179
+zhi pu fa	质谱法	179
+zhi gu gu zhe	趾骨骨折	178
+zhi ye xing zhong liu	职业性肿瘤	177
+zhi chang yan	直肠炎	176
+zhi gu gu zhe	跖骨骨折	176
+zhi gu gu zhe	指骨骨折	175
+zhi pi shu	植皮术	173
+zhi tu bian zuo yong	致突变作用	173
+zhi ye xing pi fu bing	职业性皮肤病	169
+zhi shou wu	制首乌	163
+zhi wu dai	植物带	161
+zhi zi beng	质子泵	161
+zhi fang shuan se	脂肪栓塞	156
+zhi he shou wu	制何首乌	156
+zhi juan ku wen	致倦库蚊	156
+zhi duo tang	脂多糖	153
+zhi fang ru	脂肪乳	153
+zhi bei dai	植被带	149
+zhi ji wu	致畸物	149
+zhi bing qiu ben	治病求本	145
+zhi qi guan fei fa yu bu liang	支气管肺发育不良	144
+zhi he su	脂褐素	142
+zhi chi guan zhou yan	智齿冠周炎	140
+zhi hai chuan bei pi pa lou	治咳川贝枇杷露	138
+zhi qu	跖屈	129
+zhi chang yin dao lou	直肠阴道瘘	127
+zhi shan	直疝	120
+zhi ye xing xiao chuan	职业性哮喘	114
+zhi zi jin hua wan	栀子金花丸	114
+zhi qi guan ji fa shi yan	支气管激发试验	112
+zhi liu	脂瘤	109
+zhi wu xue ning su	植物血凝素	109
+zhi xuan an shen ke li	止眩安神颗粒	109
+zhi chan	滞产	103
+zhi chang xian	直肠腺	103
+zhi chi xing xin li zhi liao	支持性心理治疗	99
+zhi chuang zhi xue ke li	痔疮止血颗粒	99
+zhi fang chou xi shu	脂肪抽吸术	99
+zhi ya zhi xue fa	指压止血法	99
+zhi yi xing jiao hua bing	脂溢性角化病	99
+zhi chang nian mo tuo chui	直肠粘膜脱垂	95
+zhi jie dan hong su	直接胆红素	95
+zhi shang ruan gao	治伤软膏	95
+zhi xue san	止血散	95
+zhi gan cao tang	炙甘草汤	91
+zhi mi jie di zu zhi	致密结缔组织	91
+zhi qi guan shu zhang shi yan	支气管舒张试验	91
+zhi bao san bian wan	至宝三鞭丸	87
+zhi gu tong	跖骨痛	87
+zhi shu wan	枳术丸	82
+zhi wu ning ji su	植物凝集素	82
+zhi yao gong cheng she ji	制药工程设计	82
+zhi fang ying yang bu liang	脂肪营养不良	76
+zhi hai chuan bei pi pa di wan	治咳川贝枇杷滴丸	76
+zhi hai ding chuan wan	止咳定喘丸	76
+zhi mei jun su pian	制霉菌素片	76
+zhi qi guan jie shi	支气管结石	76
+zhi qi guan xiong mo lou	支气管胸膜瘘	76
+zhi bao san bian jiu	至宝三鞭酒	69
+zhi bi tuo pian	脂必妥片	69
+zhi fang xi shou bu liang	脂肪吸收不良	69
+zhi qi ke li	智杞颗粒	69
+zhi shi dao zhi wan	枳实导滞丸	69
+zhi xue jiao nang	痔血胶囊	69
+zhi ye xing bai nei zhang	职业性白内障	69
+zhi ye xing cuo chuang	职业性痤疮	69
+zhi bei tu	植被图	61
+zhi fang liu qie chu shu	脂肪瘤切除术	61
+zhi fang ru zhu she ye	脂肪乳注射液	61
+zhi gan jia pian	治感佳片	61
+zhi he jun shu	志贺菌属	61
+zhi jiang ning pian	脂降宁片	61
+zhi tong tou gu gao	止痛透骨膏	61
+zhi wen	脂纹	61
+zhi wen fa	指纹法	61
+zhi zhi guan jie tuo wei	跖趾关节脱位	61
+zhi bai de huang ke li	知柏地黄颗粒	48
+zhi chang yin dao lou xiu bu shu	直肠阴道瘘修补术	48
+zhi chuan ling qi wu ji	止喘灵气雾剂	48
+zhi dan bai xue zheng	脂蛋白血症	48
+zhi hai hua tan wan	止咳化痰丸	48
+zhi hai ju hong jiao nang	止咳橘红胶囊	48
+zhi hai ju hong ke li	止咳橘红颗粒	48
+zhi hai ju hong kou fu ye	止咳橘红口服液	48
+zhi ji xi ye	痔疾洗液	48
+zhi jue heng chang xing	知觉恒常性	48
+zhi kang jiao nang	致康胶囊	48
+zhi mai kang jiao nang	脂脉康胶囊	48
+zhi mi ling shuan	治糜灵栓	48
+zhi pian tong ke li	治偏痛颗粒	48
+zhi shang xiao yu wan	治伤消瘀丸	48
+zhi sou hua tan ke li	止嗽化痰颗粒	48
+zhi sou qing guo wan	止嗽青果丸	48
+zhi sou san	止嗽散	48
+zhi sou sao tan wan	止嗽扫痰丸	48
+zhi xie ke li	止泻颗粒	48
+zhi yang xiao yan shui	止痒消炎水	48
+zhi you	趾疣	48
+zhi zi gan	栀子苷	48

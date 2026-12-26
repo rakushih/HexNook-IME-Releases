@@ -1,0 +1,10 @@
+kk	酷壳	199
+kkcx	可扩充性	187
+kkxsj	可靠性设计	105
+kkxfx	可靠性分析	99
+kkxsj	可靠性数据	84
+kksx	可扩缩性	70
+kkxpj	可靠性评价	70
+kkzyy	可扩展语言	70
+kkxmx	可靠性模型	65
+kkxzz	可靠性增长	55

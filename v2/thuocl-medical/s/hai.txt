@@ -1,0 +1,33 @@
+hai di huo shan	海底火山	266
+hai zao suan na	海藻酸钠	264
+hai yang yao wu	海洋药物	227
+hai mian zhuang xue guan liu	海绵状血管瘤	203
+hai mian dou	海绵窦	165
+hai te ling jiao nang	咳特灵胶囊	155
+hai chuan ning	咳喘宁	127
+hai mian dong wu	海绵动物	122
+hai te ling	咳特灵	103
+hai chuan ning jiao nang	咳喘宁胶囊	91
+hai kun shen xi jiao nang	海昆肾喜胶囊	82
+hai xin kang pian	咳欣康片	82
+hai chuan shu pian	咳喘舒片	76
+hai yu fen zhi gan jun	海鱼分枝杆菌	76
+hai yuan gu jing wan	还原固精丸	76
+hai yuan xing gu guang gan tai	还原型谷胱甘肽	76
+hai mian shen	海绵肾	69
+hai ning jiao nang	咳宁胶囊	69
+hai zao suan gai	海藻酸钙	69
+hai chuan ning kou fu ye	咳喘宁口服液	61
+hai chuan ting gao	咳喘停膏	61
+hai ma duo bian wan	海马多鞭丸	61
+hai nai ji guang qi	氦氖激光器	61
+hai shu tang jiang	咳舒糖浆	61
+hai bai he lei	海百合类	48
+hai lou kou fu ye	咳露口服液	48
+hai ma ba ji jiao nang	海马巴戟胶囊	48
+hai mian zhuang lin ba guan liu	海绵状淋巴管瘤	48
+hai ning tang jiang	咳宁糖浆	48
+hai tan qing tang jiang	咳痰清糖浆	48
+hai wang yin de fei	海王银得菲	48
+hai zao duo tang kong xin jiao nang	海藻多糖空心胶囊	48
+hai zhu chuan xi ding pian	海珠喘息定片	48

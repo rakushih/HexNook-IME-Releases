@@ -1,0 +1,27 @@
+shang xiao hua dao chu xue	上消化道出血	255
+shang shi zhi tong gao	伤湿止痛膏	205
+shang han gan jun	伤寒杆菌	202
+shang han za bing lun	伤寒杂病论	201
+shang qing ye	上清液	184
+shang shi	伤食	150
+shang shu	伤暑	138
+shang he gu gu zhe	上颌骨骨折	109
+shang han yi miao	伤寒疫苗	103
+shang xiao hua dao zao ying	上消化道造影	103
+shang zhi zhang	上肢长	87
+shang shi qu tong gao	伤湿祛痛膏	82
+shang ke jie gu pian	伤科接骨片	69
+shang pi sheng zhang yin zi	上皮生长因子	69
+shang pi yang xi bao	上皮样细胞	69
+shang yi qi wu ji	伤益气雾剂	69
+shang he dou nang zhong	上颌窦囊肿	61
+shang pi zhu	上皮珠	61
+shang qiang jing mai zong he zheng	上腔静脉综合征	61
+shang feng ting pian	伤风停片	48
+shang feng zhi hai tang jiang	伤风止咳糖浆	48
+shang hai kou qiang yi xue	上海口腔医学	48
+shang han jun miao	伤寒菌苗	48
+shang han lun xuan du	伤寒论选读	48
+shang he dou gu zhe	上颌窦骨折	48
+shang pi yang rou liu	上皮样肉瘤	48
+shang shi zhuang dou xue shuan xing cheng	上矢状窦血栓形成	48

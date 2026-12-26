@@ -1,0 +1,6 @@
+zhuo mian kuai jie fang shi	桌面快捷方式	217
+zhuo mian cao zuo xi tong	桌面操作系统	169
+zhuo mian ji suan ji	桌面计算机	152
+zhuo mian xu ni hua	桌面虚拟化	131
+zhuo mian jian cha	桌面检查	87
+zhuo mian chu li qi	桌面处理器	60

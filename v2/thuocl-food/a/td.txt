@@ -1,0 +1,13 @@
+tddnr	土豆炖牛肉	163
+tdspg	土豆烧排骨	149
+tdsr	土豆烧肉	133
+td	桐蛋	91
+tdpgt	土豆排骨汤	87
+tdmd	泰德马帝	80
+tdbb	土豆粑粑	62
+tdsg	土豆松糕	62
+tdsrd	土豆烧肉丁	59
+tdhtsl	土豆火腿沙拉	56
+tdmj	天冬蜜饯	56
+tddg	土豆蛋糕	44
+tdgmj	土豆罐焖鸡	44

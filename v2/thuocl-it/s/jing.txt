@@ -1,0 +1,72 @@
+jing tai fang fa	静态方法	616
+jing tai bian liang	静态变量	548
+jing tai cheng yuan	静态成员	425
+jing tai wen jian	静态文件	371
+jing tai zi yuan	静态资源	359
+jing tai han shu	静态函数	357
+jing tai lei	静态类	349
+jing tai cheng yuan bian liang	静态成员变量	341
+jing tai shu xing	静态属性	333
+jing tai cun chu	静态存储	332
+jing tai dai ma kuai	静态代码块	323
+jing tai chu shi hua	静态初始化	315
+jing tai cheng yuan han shu	静态成员函数	309
+jing tai gong chang fang fa	静态工厂方法	299
+jing tai lian jie ku	静态链接库	283
+jing dian suan fa	经典算法	279
+jing tai hua	静态化	273
+jing tai bian yi	静态编译	271
+jing tai shu ju cheng yuan	静态数据成员	270
+jing tai quan ju bian liang	静态全局变量	262
+jing tai zhu ce	静态注册	255
+jing tai wang ye	静态网页	254
+jing tai ju bu bian liang	静态局部变量	251
+jing du wen ti	精度问题	250
+jing gao kuang	警告框	247
+jing tai bang ding	静态绑定	238
+jing tai dai li	静态代理	238
+jing tai gong chang	静态工厂	235
+jing tai yu	静态域	232
+jing tai jia zai	静态加载	216
+jing tai lu you	静态路由	214
+jing tai shu ju qu	静态数据区	214
+jing mo an zhuang	静默安装	197
+jing xiang yuan	镜像源	175
+jing tai jian cha	静态检查	172
+jing tai lian biao	静态链表	172
+jing dian mo shi	经典模式	167
+jing jian zhi ling	精简指令	164
+jing tai ce shi	静态测试	159
+jing dian mo xing	经典模型	149
+jing que fu gai	精确覆盖	148
+jing he	净荷	145
+jing tai cha zhao	静态查找	145
+jing dian dai ma	经典代码	138
+jing dian cuo wu	经典错误	137
+jing tai bo ke	静态博客	135
+jing tai cun chu fen pei	静态存储分配	135
+jing mian fan she guang	镜面反射光	134
+jing ti zhen dang qi	晶体振荡器	134
+jing tai dai li mo shi	静态代理模式	131
+jing tai dai ma jian cha	静态代码检查	131
+jing dian pai xu suan fa	经典排序算法	130
+jing tai huan chong qu	静态缓冲区	122
+jing tai cun chu qi	静态存储器	119
+jing tou guang yun	镜头光晕	118
+jing ji ke xing xing	经济可行性	114
+jing tai zhong ding wei	静态重定位	103
+jing tai diao du	静态调度	100
+jing tai wang luo	静态网络	100
+jing dian si xiang	经典思想	87
+jing pin ruan jian	精品软件	87
+jing duo tai	静多态	82
+jing dian suan fa wen ti	经典算法问题	79
+jing tai huan chong	静态缓冲	79
+jing zheng wang luo	竞争网络	78
+jing tai yu ming	静态域名	75
+jing tai fen xi cheng xu	静态分析程序	68
+jing tai yu ming jie xi	静态域名解析	66
+jing yan xi tong	经验系统	62
+jing zhi tu xiang ya suo	静止图像压缩	62
+jing ding wei	精定位	55
+jing shi ruan jian gong cheng	净室软件工程	53

@@ -1,0 +1,6 @@
+rmyy	人民医院	1852
+rms	乳酶生	160
+rmyqdb	人免疫球蛋白	159
+rmzxl	绒毛状腺瘤	87
+rmtzjz	溶酶体贮积症	82
+rmmspa	绒毛膜上皮癌	69

@@ -1,0 +1,37 @@
+feng shi xing guan jie yan	风湿性关节炎	446
+feng shi xing xin zang bing	风湿性心脏病	369
+feng shi	风蚀	368
+feng kou ji	封口机	362
+feng zhen bing du	风疹病毒	238
+feng fang	蜂房	234
+feng han ke sou	风寒咳嗽	225
+feng shi gu tong	风湿骨痛	217
+feng chi	风池	216
+feng zhen yi miao	风疹疫苗	183
+feng shi zheng	风湿症	169
+feng re ke sou	风热咳嗽	164
+feng fu xue	风府穴	149
+feng xi lian jie	缝隙连接	149
+feng shi xing duo ji tong	风湿性多肌痛	109
+feng re gan mao ke li	风热感冒颗粒	106
+feng han gan mao ke li	风寒感冒颗粒	99
+feng shi gu tong jiao nang	风湿骨痛胶囊	99
+feng han gan mao chong ji	风寒感冒冲剂	91
+feng shi ding jiao nang	风湿定胶囊	87
+feng shi tie	风湿贴	87
+feng shi guan jie yan pian	风湿关节炎片	76
+feng shi guan jie yan wan	风湿关节炎丸	76
+feng xuan	风眩	76
+feng zhen jian du huo yi miao	风疹减毒活疫苗	76
+feng han shuang li guai jiao nang	风寒双离拐胶囊	69
+feng he chu bi ding	枫荷除痹酊	69
+feng shi an tai pian	风湿安泰片	61
+feng shi gu tong yao jiu	风湿骨痛药酒	61
+feng wen fei re bing	风温肺热病	61
+feng fei	风痱	48
+feng han shuang li guai pian	风寒双离拐片	48
+feng liao chang wei kang jiao nang	枫蓼肠胃康胶囊	48
+feng shi han tong pian	风湿寒痛片	48
+feng shi ma qian pian	风湿马钱片	48
+feng shi tong yao jiu	风湿痛药酒	48
+feng tong ning pian	风痛宁片	48

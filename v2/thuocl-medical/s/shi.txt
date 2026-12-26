@@ -1,0 +1,163 @@
+shi jie wei sheng zu zhi	世界卫生组织	1325
+shi neng	失能	751
+shi xue xing xiu ke	失血性休克	687
+shi li yi yuan	市立医院	568
+shi yuan xing ji bing	食源性疾病	542
+shi di shui	十滴水	396
+shi wang mo bing bian	视网膜病变	389
+shi er zhi chang kui yang	十二指肠溃疡	387
+shi yan shi jian cha	实验室检查	384
+shi jian ge que sun	室间隔缺损	357
+shi shen jing wei suo	视神经萎缩	301
+shi wang mo tuo li	视网膜脱离	296
+shi ban	尸斑	279
+shi wang mo mu xi bao liu	视网膜母细胞瘤	254
+shi wang mo se su bian xing	视网膜色素变性	245
+shi ke	史克	243
+shi song	石松	243
+shi ying zhang ai	适应障碍	242
+shi chang pu	石菖蒲	225
+shi guan yan	食管炎	221
+shi yan shi sheng wu an quan	实验室生物安全	221
+shi li sang shi	视力丧失	207
+shi ti fu bai	尸体腐败	196
+shi xue xing pin xue	失血性贫血	190
+shi le	诗乐	181
+shi er zhi chang yan	十二指肠炎	180
+shi liu pi	石榴皮	180
+shi ge xi bao liu	嗜铬细胞瘤	179
+shi pan	视盘	179
+shi wang mo bian xing	视网膜变性	179
+shi shen jing yan	视神经炎	177
+shi xing xin dong guo su	室性心动过速	174
+shi suan xing li xi bao	嗜酸性粒细胞	170
+shi wang mo ji bing	视网膜疾病	170
+shi xing xin lv shi chang	室性心律失常	170
+shi fei jun tuan jun	嗜肺军团菌	165
+shi fang	失访	164
+shi jun zi	使君子	164
+shi run ji	湿润剂	164
+shi suan ru gan jun	嗜酸乳杆菌	164
+shi zi zhi	视紫质	164
+shi yan xin li xue	实验心理学	163
+shi jin mo	施今墨	161
+shi wang mo bing	视网膜病	160
+shi wang mo zhen dang	视网膜震荡	157
+shi wang mo yan	视网膜炎	155
+shi mian fei	石棉肺	153
+shi quan da bu tang	十全大补汤	150
+shi shang xing xin dong guo su	室上性心动过速	150
+shi xuan	十宣	150
+shi yu kang jin	食欲亢进	150
+shi di	柿蒂	149
+shi wang mo se su	视网膜色素	149
+shi guan lie kong shan	食管裂孔疝	147
+shi guan xia zhai	食管狭窄	147
+shi shi cheng xiang	实时成像	147
+shi guan	石关	140
+shi jian ge que sun xiu bu shu	室间隔缺损修补术	138
+shi er wan ji liu suan na	十二烷基硫酸钠	131
+shi shen jing bing bian	视神经病变	131
+shi guan jing mai qu zhang	食管静脉曲张	129
+shi quan da bu wan	十全大补丸	127
+shi ru tou shui zhong	视乳头水肿	122
+shi wang mo xue guan yan	视网膜血管炎	120
+shi wang mo dong mai zu sai	视网膜动脉阻塞	117
+shi wang mo jing mai zu sai	视网膜静脉阻塞	117
+shi jian ge mo bu	室间隔膜部	114
+shi yan she hui xin li xue	实验社会心理学	114
+shi de ning	士的宁	112
+shi wei hei bing pian wan	十味黑冰片丸	112
+shi wei ru xiang jiao nang	十味乳香胶囊	112
+shi er zhi chang lou	十二指肠瘘	109
+shi hu ye guang wan	石斛夜光丸	109
+shi wang mo cuo shang	视网膜挫伤	106
+shi yi	食亦	106
+shi er zhi chang jiang bu	十二指肠降部	103
+shi guan	石管	103
+shi jiao cha shang he	视交叉上核	103
+shi run shao shang gao	湿润烧伤膏	103
+shi shen jing ji bing	视神经疾病	103
+shi er zhi chang xi rou	十二指肠息肉	99
+shi guan qi guan lou	食管气管瘘	99
+shi shan jian jia jiao nang	石杉碱甲胶囊	99
+shi jian ge chuan kong	室间隔穿孔	95
+shi quan da bu gao	十全大补膏	95
+shi wang mo wei suo	视网膜萎缩	95
+shi wu wei long dan hua wan	十五味龙胆花丸	95
+shi wu wei ru peng wan	十五味乳鹏丸	95
+shi jian xing li xi bao	嗜碱性粒细胞	91
+shi jue	尸厥	91
+shi suan xing xi bao	嗜酸性细胞	91
+shi yi wei gan lou jiao nang	十一味甘露胶囊	91
+shi du qing jiao nang	湿毒清胶囊	87
+shi guan lie kong shan xiu bu shu	食管裂孔疝修补术	87
+shi ren an wen	嗜人按蚊	87
+shi jian ge que sun feng du shu	室间隔缺损封堵术	82
+shi mian	嗜眠	82
+shi wei	石苇	82
+shi zhen yang pi yan	湿疹样皮炎	82
+shi zhong xing li xi bao	嗜中性粒细胞	82
+shi ba wei du juan wan	十八味杜鹃丸	76
+shi bing	虱病	76
+shi di shui ruan jiao nang	十滴水软胶囊	76
+shi jian xiang guan dian wei	事件相关电位	76
+shi la	尸蜡	76
+shi leng	尸冷	76
+shi shen jing ru tou shui zhong	视神经乳头水肿	76
+shi suan xing rou ya zhong	嗜酸性肉芽肿	76
+shi wang mo dong mai ying hua	视网膜动脉硬化	76
+shi wang mo jing mai zhou wei yan	视网膜静脉周围炎	76
+shi xiao san	失笑散	76
+shi dao	尸道	69
+shi guan ning ji shi yan	试管凝集试验	69
+shi jue you fa dian wei	视觉诱发电位	69
+shi re yun jie zheng	湿热蕴结证	69
+shi wang mo dian tu	视网膜电图	69
+shi wu wei hei yao jiao nang	十五味黑药胶囊	69
+shi xiang zhi tong wan	十香止痛丸	69
+shi yi suan gao tong	十一酸睾酮	69
+shi ba wei dang can wan	十八味党参丸	61
+shi ba wei he zi li niao wan	十八味诃子利尿丸	61
+shi da gong lao ye	十大功劳叶	61
+shi duo ning	施多宁	61
+shi er zhi chang shui ping bu	十二指肠水平部	61
+shi lin tong pian	石淋通片	61
+shi liu ri lun wan	石榴日轮丸	61
+shi liu wei xiao ke jiao nang	十六味消渴胶囊	61
+shi long qing xue ke li	石龙清血颗粒	61
+shi mian chen zhe bing	石棉沉着病	61
+shi pu shan	施普善	61
+shi re xia zhu zheng	湿热下注证	61
+shi san wei xi ming wan	十三味菥蓂丸	61
+shi shen jing jiao zhi liu	视神经胶质瘤	61
+shi shen jing ru tou yan	视神经乳头炎	61
+shi wei jiang tang ke li	十味降糖颗粒	61
+shi wei ru xiang san	十味乳香散	61
+shi wu wei luo di ming mu wan	十五味萝蒂明目丸	61
+shi xiang nuan qi gao	十香暖脐膏	61
+shi xue fen zhi gan jun	嗜血分枝杆菌	61
+shi yong zheng	失用症	61
+shi bao li tong pian	施保利通片	48
+shi dao ping san	食道平散	48
+shi diao lan	石吊兰	48
+shi du qing ruan gao	湿毒清软膏	48
+shi er zhi chang sun shang	十二指肠损伤	48
+shi hui san	十灰散	48
+shi liu jian wei san	石榴健胃散	48
+shi mian dai	石棉带	48
+shi mian zhuang kang zhen	石棉状糠疹	48
+shi pin li hua jian yan	食品理化检验	48
+shi re yong zhi zheng	湿热壅滞证	48
+shi wang mo dian liu tu	视网膜电流图	48
+shi wang mo zhao du	视网膜照度	48
+shi wei di da jiao nang	十味蒂达胶囊	48
+shi wei long dan hua ke li	十味龙胆花颗粒	48
+shi wei ru xiang wan	十味乳香丸	48
+shi wei yu quan jiao nang	十味玉泉胶囊	48
+shi wu wei ru peng jiao nang	十五味乳鹏胶囊	48
+shi xiang ding tong wan	十香定痛丸	48
+shi yan he yi xue	实验核医学	48
+shi yan zhen duan xue	实验诊断学	48
+shi yi suan gao tong jiao wan	十一酸睾酮胶丸	48
+shi yin zheng	失音症	48

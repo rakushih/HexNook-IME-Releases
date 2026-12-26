@@ -1,0 +1,56 @@
+qi dong fu wu	启动服务	442
+qi dong guo cheng	启动过程	397
+qi dong jiao ben	启动脚本	352
+qi dong ying yong	启动应用	332
+qi dong fang shi	启动方式	328
+qi dong mo shi	启动模式	324
+qi dong wen jian	启动文件	304
+qi ye ji ying yong	企业级应用	296
+qi dong shi bai	启动失败	290
+qi dong liu cheng	启动流程	281
+qi dong dai ma	启动代码	272
+qi dong shun xu	启动顺序	269
+qi dong pan	启动盘	246
+qi dong dong hua	启动动画	225
+qi ceng mo xing	七层模型	216
+qi dong tu pian	启动图片	207
+qi dong bao cuo	启动报错	197
+qi ci zuo biao	齐次坐标	190
+qi fa shi sou suo	启发式搜索	189
+qi ye xin xi hua	企业信息化	188
+qi dong ye mian	启动页面	186
+qi ye jia gou	企业架构	183
+qi ceng xie yi	七层协议	180
+qi fa shi suan fa	启发式算法	178
+qi dong tu	启动图	177
+qi fa shi fang fa	启发式方法	168
+qi ye zhang hao	企业账号	163
+qi fa shi he bing	启发式合并	160
+qi niu yun cun chu	七牛云存储	160
+qi pao pai xu	起泡排序	150
+qi pan wen ti	棋盘问题	149
+qi ye an quan	企业安全	145
+qi yi zhi fen jie	奇异值分解	143
+qi ou pai xu	奇偶排序	134
+qi pan you xi	棋盘游戏	132
+qi fa shi han shu	启发式函数	126
+qi fa shi gui ze	启发式规则	122
+qi kan hui yi	期刊会议	122
+qi pai you xi	棋牌游戏	121
+qi ye zi yuan gui hua	企业资源规划	117
+qi fa shi ji shu	启发式技术	111
+qi dong shi da kai	启动时打开	110
+qi ou jian yan	奇偶检验	104
+qi ye dui qi ye	企业对企业	101
+qi ci zuo biao xi	齐次坐标系	97
+qi ye xin xi an quan	企业信息安全	95
+qi dong zi cheng xu	启动子程序	92
+qi ye mo xing	企业模型	78
+qi shu chang	奇数场	77
+qi ye ji kuang jia	企业级框架	76
+qi ye liu cheng guan li	企业流程管理	74
+qi ou jian yan wei	奇偶检验位	72
+qi fa shi xin xi	启发式信息	70
+qi jian yan	奇检验	66
+qi ye de tu kai fa	企业地图开发	63
+qi fa shi zhi shi	启发式知识	60

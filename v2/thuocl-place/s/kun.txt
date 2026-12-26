@@ -1,0 +1,22 @@
+kun ming shi	昆明市	434
+kun shan shi	昆山市	308
+kun he	坤和	189
+kun shan lu	昆山路	186
+kun shan xi lu	昆山西路	177
+kun shan zhong lu	昆山中路	148
+kun shan dong lu	昆山东路	146
+kun ming jie	昆明街	140
+kun sha xiang	昆莎乡	117
+kun ming chi lu	昆明池路	113
+kun de lun mu chang	昆得仑牧场	110
+kun lun qiao jie dao	昆仑桥街道	110
+kun shan xian	昆山县	108
+kun ban	昆坂	102
+kun lun jing ji kai fa qu	昆仑经济开发区	102
+kun de	坤地	93
+kun ming lu jian cai shi chang	昆明路建材市场	87
+kun ban cun	昆坂村	77
+kun he shan shui ren jia	坤和山水人家	77
+kun ping xiang	坤平乡	77
+kun xi ju wei hui	昆西居委会	77
+kun zhou	坤洲	77

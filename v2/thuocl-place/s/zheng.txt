@@ -1,0 +1,82 @@
+zheng zhou shi	郑州市	479
+zheng yi lu	正义路	223
+zheng da guang chang	正大广场	210
+zheng jue si	正觉寺	194
+zheng cun	郑村	178
+zheng dian jie	郑店街	175
+zheng jia zhuang	郑家庄	174
+zheng zhuang	郑庄	170
+zheng gu yi yuan	正骨医院	168
+zheng jia yuan zi	郑家院子	165
+zheng duan	郑段	162
+zheng jia cun	郑家村	159
+zheng mu	郑母	158
+zheng zi xi	正字戏	158
+zheng he mu	郑和墓	156
+zheng li lu	政立路	154
+zheng fa gan xiao	政法干校	146
+zheng wang fen	郑王坟	144
+zheng yu tong zhong xue	郑裕彤中学	144
+zheng tong shun jie	正通顺街	142
+zheng cheng gong ji nian guan	郑成功纪念馆	140
+zheng hang	正巷	140
+zheng xian	郑县	140
+zheng chang zhuang	郑常庄	137
+zheng fu jie	正府街	133
+zheng jia he	郑家河	132
+zheng fu hou yuan	政府后院	131
+zheng ma	整嘛	130
+zheng chang	正场	128
+zheng xin hua yuan	政新花园	128
+zheng qiao	郑桥	126
+zheng yang cun	正阳村	126
+zheng keng cun	郑坑村	125
+zheng yi lu nan kou	正义路南口	123
+zheng zhou dong lu	郑州东路	123
+zheng jia mo cun	郑家磨村	122
+zheng xue lu	正学路	122
+zheng dong zhen	整董镇	119
+zheng ben lu	政本路	115
+zheng cheng gong shi ji	郑成功史迹	115
+zheng dou xiang	正斗乡	115
+zheng liu	郑陆	115
+zheng xi xiang	正西乡	113
+zheng ao	正岙	110
+zheng fu dao	政府道	110
+zheng keng	郑坑	110
+zheng yu	正余	110
+zheng cuo cun	郑厝村	108
+zheng zhuang zi	郑庄子	108
+zheng fu si	正福寺	105
+zheng ke xiang	正科乡	105
+zheng qi xiang	郑旗乡	105
+zheng zhou xi lu	郑州西路	105
+zheng dian jie dao	郑店街道	102
+zheng xing xiang	正兴乡	102
+zheng yang lu bu xing jie	正阳路步行街	102
+zheng yang qiao bei	正阳桥北	102
+zheng biao	正表	98
+zheng dong shang jie	正东上街	98
+zheng ge zhuang	郑戈庄	98
+zheng li lu shi guang lu	政立路市光路	98
+zheng shan xiang	郑山乡	98
+zheng da hua yuan	正大花园	93
+zheng da qi pei	正大汽配	93
+zheng jia ji xiang	郑家集乡	93
+zheng yu jiao	郑玉娇	93
+zheng zong si	正宗寺	93
+zheng guo lu	郑国路	87
+zheng su hang	正素巷	87
+zheng yang he jie dao	正阳河街道	87
+zheng yuan lu	正原路	87
+zheng zhuang zi da jie	郑庄子大街	87
+zheng chang zhuang cun	郑常庄村	77
+zheng da lu xi kou	正大路西口	77
+zheng de xiang	郑地乡	77
+zheng fa xue yuan nan xiao qu	政法学院南校区	77
+zheng fu zhuang	郑福庄	77
+zheng jue hu tong	正觉胡同	77
+zheng keng wei	正坑尾	77
+zheng shang gang	正上岗	77
+zheng sheng xiang	争胜乡	77
+zheng zha zi cun	郑栅子村	77

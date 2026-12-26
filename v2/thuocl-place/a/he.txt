@@ -1,0 +1,17 @@
+hebs	哈尔滨市	390
+hebl	哈尔滨路	219
+hes	鸿恩寺	217
+hebd	哈尔滨道	180
+hex	孩儿巷	176
+he	湖二	132
+hemstd	哈尔姆斯塔德	123
+helz	胡尔勒镇	108
+heysq	核二院社区	105
+hec	虹二村	102
+hemsxy	霍尔姆斯学院	102
+hebx	霍尔巴乡	87
+henx	哈尔脑乡	87
+hex	花萼乡	87
+hexq	侯二小区	87
+hec	湖二村	77
+hedx	哈尔墩乡	77

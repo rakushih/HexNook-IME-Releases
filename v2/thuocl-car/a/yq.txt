@@ -1,0 +1,12 @@
+yqmzd	一汽马自达	335
+yqjc	一汽轿车	327
+yqyzb	右前翼子板	67
+yqmbl	右前门玻璃	66
+yqggy	引擎盖隔音	63
+yqyzb	右前叶子板	63
+yqjlsy	一汽吉林森雅	50
+yqzxd	右前转向灯	46
+yqb	引擎宝	43
+yqgfm	引擎盖覆膜	37
+yqcmbl	右前车门玻璃	35
+yqbs	引擎波司	31

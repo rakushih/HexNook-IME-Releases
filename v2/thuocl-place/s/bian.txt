@@ -1,0 +1,28 @@
+bian jian zhan	边检站	355
+bian fang zhi dui	边防支队	347
+bian fang ju	边防局	243
+bian jia cun	边家村	207
+bian shi	边石	195
+bian min zhong xin	便民中心	192
+bian ya qi chang	变压器厂	184
+bian shan	边山	179
+bian jiang bin guan	边疆宾馆	166
+bian min zhan	便民站	152
+bian ying	边营	143
+bian jia	边家	139
+bian tang	汴塘	117
+bian he jie dao	汴河街道	113
+bian jia cun	卞家村	108
+bian min he	便民河	108
+bian dan hu tong	扁担胡同	98
+bian fu she qu	边府社区	98
+bian ba zhen	边坝镇	93
+bian er	边耳	93
+bian ma xiang	边马乡	93
+bian min jie dong kou	便民街东口	93
+bian xiong xiang	边雄乡	93
+bian ba xiang	边巴乡	87
+bian zhang zi xiang	边杖子乡	87
+bian jiang cun	边江村	77
+bian min jie xi kou	便民街西口	77
+bian qiao	卞桥	77

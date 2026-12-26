@@ -1,0 +1,17 @@
+si gang fa dong ji	四缸发动机	236
+si lun die sha	四轮碟刹	214
+si lun ding wei yi	四轮定位仪	164
+si chuan feng tian	四川丰田	153
+si chong cheng fa dong ji	四冲程发动机	138
+si ke da ou ya	斯柯达欧雅	119
+si chuang	四窗	115
+si chuan xian dai	四川现代	94
+si ba lu ao hu	斯巴鲁傲虎	90
+si lun huan wei	四轮换位	83
+si lun dong ping heng	四轮动平衡	81
+si ke da ming rui	斯科达明锐	74
+si lun bao yang	四轮保养	61
+si xing cheng yin qing	四行程引擎	54
+si dang chi	四档齿	45
+si chong cheng xun huan	四冲程循环	41
+si dang tong bu qi	四档同步器	23

@@ -1,0 +1,80 @@
+gan zhou shi	赣州市	320
+gan nan zhou	甘南州	253
+gan yu xian	赣榆县	212
+gan jia kou	甘家口	209
+gan keng	甘坑	177
+gan bing yi yuan	肝病医院	176
+gan nang	干馕	167
+gan jia kou da xia	甘家口大厦	165
+gan quan lu	甘泉路	161
+gan hai zi	干海子	160
+gan su kuang qu	甘肃矿区	160
+gan su sheng jin ta xian	甘肃省金塔县	159
+gan mian hu tong	干面胡同	156
+gan zi he xiang	甘子河乡	140
+gan shan	干山	132
+gan tian xiang	甘田乡	132
+gan zhuang	甘庄	131
+gan jia kou she qu	甘家口社区	130
+gan xi cun	干溪村	127
+gan ye si	感业寺	127
+gan jiang lu	赣江路	126
+gan lou yuan xiao qu	甘露园小区	126
+gan jia hu mu chang	甘家湖牧场	125
+gan yu gou cun	干峪沟村	125
+gan zhang cun	甘长村	122
+gan zhe zhen	甘蔗镇	122
+gan quan cun	甘泉村	120
+gan yu hu tong	甘雨胡同	119
+gan ju chang	柑桔场	117
+gan dong da dao	赣东大道	115
+gan tang qiao she qu	甘棠桥社区	115
+gan yan tang	干堰塘	115
+gan jian yu cun	甘涧峪村	110
+gan qi mao dao kou an	甘其毛道口岸	110
+gan shan cun	干山村	110
+gan dai	甘代	108
+gan jia kou shang chang	甘家口商场	108
+gan lou yuan xi li	甘露园西里	108
+gan wang lu	甘王路	108
+gan xi	泔溪	108
+gan xi lu	甘溪路	108
+gan cun	绀村	105
+gan yang jie dao	淦阳街道	105
+gan yuan	甘园	105
+gan guan tun xiang	甘官屯乡	102
+gan quan xin cun	甘泉新村	102
+gan quan zhong xue	甘泉中学	102
+gan chai ling	干柴岭	98
+gan deng xiang	甘登乡	98
+gan dong she qu	甘东社区	98
+gan jian yu	甘涧峪	98
+gan jing hu tong	甘井胡同	98
+gan shi	柑市	98
+gan shui tang	干水塘	98
+gan tang xiang zheng fu	甘棠乡政府	98
+gan xi she qu	甘西社区	98
+gan bian chao mian	干煸炒面	93
+gan jiang tou xiang	甘江头乡	93
+gan liao	干疗	93
+gan lou hu tong	甘露胡同	93
+gan qu zhen	甘曲镇	93
+gan quan yi yuan	甘泉医院	93
+gan shu xia	柑树下	93
+gan wang xin cun	甘王新村	93
+gan zhu er su mu	甘珠尔苏木	93
+gan an jie dao	甘岸街道	87
+gan he zi lin chang	干河子林场	87
+gan hua hu tong	感化胡同	87
+gan keng lin chang	甘坑林场	87
+gan tang qiao	甘棠桥	87
+gan tang xiang	甘塘乡	87
+gan zi shu	柑梓树	87
+gan hai xiang	干海乡	77
+gan jia hu lin chang	甘家湖林场	77
+gan jing zi fa yuan	甘井子法院	77
+gan ju shi fan chang	柑桔示范场	77
+gan shan zhen	干山镇	77
+gan shui qiao hu tong	甘水桥胡同	77
+gan zhou ken zhi chang	干洲垦殖场	77
+gan zi yuan xiang	柑子园乡	77

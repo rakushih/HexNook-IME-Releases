@@ -1,0 +1,17 @@
+rong ku	荣枯	375
+rong xue xing pin xue	溶血性贫血	302
+rong he ji yin	融合基因	165
+rong mao mo cu xing xian ji su	绒毛膜促性腺激素	161
+rong xue xing huang dan	溶血性黄疸	152
+rong shuan nao tong jiao nang	溶栓脑通胶囊	137
+rong qi bu shen jian pi cha	茸杞补肾健脾茶	106
+rong mao zhuang xian liu	绒毛状腺瘤	87
+rong mei ti zhu ji zheng	溶酶体贮积症	82
+rong mao mo shang pi ai	绒毛膜上皮癌	69
+rong jun mei han pian	溶菌酶含片	61
+rong can bu shen jiao nang	茸参补肾胶囊	48
+rong de yi shen jiao nang	茸地益肾胶囊	48
+rong fa jiao nang	荣发胶囊	48
+rong jie du can shu	溶解度参数	48
+rong qi yi shen kou fu ye	茸芪益肾口服液	48
+rong xue bu nao ye	茸血补脑液	48

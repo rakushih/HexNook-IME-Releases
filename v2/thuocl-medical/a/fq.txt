@@ -1,0 +1,8 @@
+fqgr	腹腔感染	248
+fqjy	腹腔积液	213
+fqsrg	肤轻松软膏	137
+fqccs	腹腔穿刺术	87
+fq	肥气	69
+fqzp	肺气肿片	69
+fq	茯芩	48
+fqwlw	分清五淋丸	48

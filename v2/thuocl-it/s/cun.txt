@@ -1,0 +1,42 @@
+cun chu fang shi	存储方式	440
+cun chu jie gou	存储结构	415
+cun chu wei zhi	存储位置	395
+cun chu wen jian	存储文件	325
+cun qu su du	存取速度	287
+cun chu lei xing	存储类型	285
+cun chu guan li	存储管理	282
+cun qu fang fa	存取方法	245
+cun qu shi jian	存取时间	211
+cun dang wen jian	存档文件	196
+cun dao wen jian	存到文件	196
+cun chu pei zhi	存储配置	192
+cun chu zhuan fa	存储转发	189
+cun chu kong jian bu zu	存储空间不足	179
+cun qu kong zhi	存取控制	171
+cun chu zhen lie	存储阵列	160
+cun chu mei ti	存储媒体	159
+cun chu mo kuai	存储模块	159
+cun chu mi du	存储密度	158
+cun chu bao hu	存储保护	155
+cun chu ti	存储体	148
+cun chu ju zhen	存储矩阵	145
+cun qu xu ke	存取许可	128
+cun chu xu ni hua	存储虚拟化	127
+cun chu sui pian	存储碎片	121
+cun chu qi ceng ci	存储器层次	117
+cun chu qi fen pei	存储器分配	112
+cun chu guan li fu wu	存储管理服务	102
+cun chu zhou qi	存储周期	99
+cun chu qi dai kuan	存储器带宽	98
+cun qu lei xing	存取类型	92
+cun chu qi zong xian	存储器总线	87
+cun qu ju zhen	存取矩阵	79
+cun qu bi	存取臂	74
+cun qu ji bie	存取级别	67
+cun chu xuan qu	存储选区	65
+cun qu kong zhi ji zhi	存取控制机制	64
+cun qu dui lie	存取队列	63
+cun qu fan chou	存取范畴	62
+cun chu guan li bu jian	存储管理部件	55
+cun chu guan li ce lve	存储管理策略	55
+cun qu chong tu	存取冲突	53

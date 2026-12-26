@@ -1,0 +1,43 @@
+miao jia	苗家	263
+miao qian	庙前	242
+miao qian jie dao	庙前街道	176
+miao hou	庙后	172
+miao shang	庙上	168
+miao wan	庙湾	160
+miao tou cun	庙头村	154
+miao guo si	妙果寺	147
+miao cheng	庙城	144
+miao qiao	庙桥	137
+miao li cun	庙李村	135
+miao lu	庙路	134
+miao ping cun	庙坪村	126
+miao qian cun	庙前村	123
+miao ling cun	庙岭村	119
+miao jia cun	苗家村	117
+miao nan	庙南	115
+miao xi	庙西	115
+miao po tou cun	庙坡头村	113
+miao shan guan wei hui	庙山管委会	113
+miao su xian	苗粟县	113
+miao an xiang	庙安乡	108
+miao er shi	苗儿石	108
+miao hang	庙巷	108
+miao feng an	妙峰庵	105
+miao wang cun	庙王村	105
+miao dong cun	庙东村	102
+miao bei	庙背	98
+miao shan cun	妙山村	98
+miao ai xiang	妙隘乡	93
+miao dian	庙店	93
+miao jiao	庙角	93
+miao pu	庙铺	93
+miao cheng de qu	庙城地区	87
+miao jing lu	庙泾路	87
+miao po cun	庙坡村	87
+miao pu nong chang	苗圃农场	87
+miao er he xiang	苗二河乡	77
+miao quan xiang	妙泉乡	77
+miao xi cun	妙西村	77
+miao yang po	庙阳坡	77
+miao zhai xiang	苗寨乡	77
+miao zhuang	庙庄	77

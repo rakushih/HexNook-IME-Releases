@@ -1,0 +1,3 @@
+lang quan	狼犬	187
+lang de e	朗德鹅	135
+lang de e	郎德鹅	111

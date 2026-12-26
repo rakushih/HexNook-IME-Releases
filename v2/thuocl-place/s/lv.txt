@@ -1,0 +1,58 @@
+lv you ji san zhong xin	旅游集散中心	307
+lv dou	绿都	266
+lv you wei yuan hui	旅游委员会	253
+lv yuan	绿苑	193
+lv bin	吕滨	192
+lv de shi ji cheng	绿地世纪城	180
+lv zhou hua yuan	绿洲花园	179
+lv hua ji de	绿化基地	176
+lv you zi xun dian hua	旅游咨询电话	172
+lv yuan xiao qu	绿苑小区	166
+lv zhou jia yuan	绿洲家园	152
+lv dong cun jie dao	绿东村街道	150
+lv xiao zhai	吕小寨	145
+lv jia ying	吕家营	142
+lv zhuang cun	吕庄村	137
+lv shun kai fa qu	旅顺开发区	134
+lv cuo	吕厝	132
+lv se you hua zhi dou	绿色油化之都	132
+lv xian ting jie dao	吕仙亭街道	127
+lv cun cun wei hui	吕村村委会	126
+lv jing er lu	绿景二路	123
+lv se ting che chang	绿色停车场	123
+lv jing hua yuan	绿景花园	120
+lv yin xiao qu	绿茵小区	119
+lv dao jia yuan	绿岛家园	117
+lv yuan lu	绿苑路	117
+lv jing xiao qu	绿景小区	115
+lv dou hua yuan	绿都花园	110
+lv feng jia yuan	绿丰家园	110
+lv gong bao zhen	吕公堡镇	110
+lv zhuan	旅专	110
+lv ying hua yuan	吕营花园	108
+lv dao gong yuan	绿岛公园	102
+lv de	吕地	102
+lv shui zhong chu chang	绿水种畜场	102
+lv yuan lin chang	绿源林场	102
+lv biao	吕标	98
+lv dao hua ting	绿岛华庭	98
+lv yi pin	吕一品	93
+lv yuan ai she	绿园爱舍	93
+lv yuan du jia cun	绿园度假村	93
+lv jia zhuang cun wei hui	吕家庄村委会	87
+lv shan cun	吕山村	87
+lv shu	吕墅	87
+lv tang xiang	绿塘乡	87
+lv wu	吕屋	87
+lv yin xi qu	绿荫西区	87
+lv bu tun	吕布屯	77
+lv chuan xiao qu	绿川小区	77
+lv cun nan zhan	吕村南站	77
+lv cuo cun	吕厝村	77
+lv de yi yuan	绿地医院	77
+lv hong cun	吕虹村	77
+lv pu ba qu	吕浦八区	77
+lv yang xin cun	绿杨新村	77
+lv yin yuan xiao qu	绿茵园小区	77
+lv yuan chen guang	绿苑晨光	77
+lv zhou wan gong yu	绿洲湾公寓	77

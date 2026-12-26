@@ -1,0 +1,4 @@
+wen du chuan gan qi	温度传感器	251
+wen kong kai guan	温控开关	151
+wen ding qian yin kong zhi xi tong	稳定牵引控制系统	38
+wen du chuan gan qi xian shu	温度传感器线束	31

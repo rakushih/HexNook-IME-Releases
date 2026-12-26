@@ -1,0 +1,4 @@
+azmlny	澳洲美利奴羊	91
+azydl	澳洲有袋类	81
+azxdl	澳洲星点龙	79
+azxtp	澳洲小兔猼	67

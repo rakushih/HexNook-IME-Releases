@@ -1,0 +1,8 @@
+xiao pai liang qi che	小排量汽车	321
+xiao zi	肖子	320
+xiao pai liang jiao che	小排量轿车	211
+xiao xing cheng yong che	小型乘用车	141
+xiao pi liang chan pin	小批量产品	109
+xiao mao shou xu	小贸手续	75
+xiao xing leng cang che	小型冷藏车	68
+xiao sheng qi jie guan	消声器接管	41

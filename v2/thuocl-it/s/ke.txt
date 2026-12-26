@@ -1,0 +1,63 @@
+ke zhi xing wen jian	可执行文件	585
+ke zhi xing cheng xu	可执行程序	434
+ke hu duan cheng xu	客户端程序	414
+ke xuan can shu	可选参数	385
+ke bian can shu	可变参数	359
+ke yi zhi	可移植	292
+ke xue ji shu fa	科学计数法	272
+ke hu duan kai fa	客户端开发	266
+ke hu duan ce shi	客户端测试	260
+ke ce shi xing	可测试性	254
+ke bian zi fu chuan	可变字符串	242
+ke shi hua gong ju	可视化工具	242
+ke hu duan fu wu qi	客户端服务器	239
+ke chuan dai she bei	可穿戴设备	220
+ke xuan lei xing	可选类型	220
+ke guan li xing	可管理性	214
+ke xuan zhi	可选值	213
+ke bian can shu lie biao	可变参数列表	192
+ke hu hua	客户化	189
+ke kuo chong xing	可扩充性	187
+ke ca	可擦	175
+ke shi hua bian cheng	可视化编程	174
+ke zhong ru han shu	可重入函数	174
+ke jian xing wen ti	可见性问题	166
+ke xiu gai xing	可修改性	161
+ke bian zhang can shu	可变长参数	160
+ke bian can shu han shu	可变参数函数	156
+ke ping bi zhong duan	可屏蔽中断	154
+ke bian can shu mo ban	可变参数模板	122
+ke chuan xing xing	可串行性	120
+ke ti huan can shu	可替换参数	120
+ke bian fen qu	可变分区	116
+ke bian bi te lv	可变比特率	115
+ke bian cheng kong zhi qi	可编程控制器	114
+ke fen pei kong jian	可分配空间	107
+ke kao xing she ji	可靠性设计	105
+ke kao xing fen xi	可靠性分析	99
+ke xin ji suan	可信计算	99
+ke jian dian	可见点	98
+ke bian zi zhang	可变字长	95
+ke ji suan xing li lun	可计算性理论	89
+ke man zu xing wen ti	可满足性问题	85
+ke kao xing shu ju	可靠性数据	84
+ke chuan dai ying yong	可穿戴应用	83
+ke ce shi xing she ji	可测试性设计	81
+ke fu yong gou jian	可复用构件	76
+ke ji lun wen xie zuo	科技论文写作	76
+ke kao xing ping jia	可靠性评价	70
+ke kuo suo xing	可扩缩性	70
+ke kuo zhan yu yan	可扩展语言	70
+ke lu you xie yi	可路由协议	69
+ke ji suan han shu	可计算函数	68
+ke ji chao liu	科技潮流	65
+ke kao xing mo xing	可靠性模型	65
+ke xin ji suan ji	可信计算基	65
+ke xue shu ju ku	科学数据库	65
+ke shi yu yan	可视语言	62
+ke xuan gong zuo liu	可选工作流	61
+ke cha xun lei xing	可查询类型	56
+ke chuan dai ji suan ji	可穿戴计算机	56
+ke shi hua guan li qi	可视化管理器	56
+ke kao xing zeng zhang	可靠性增长	55
+ke lin bi bao	克林闭包	55

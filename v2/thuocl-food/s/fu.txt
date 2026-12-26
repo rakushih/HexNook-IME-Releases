@@ -1,0 +1,46 @@
+fu ma suan	富马酸	205
+fu jian wu long	福建乌龙	171
+fu ma suan ya tie	富马酸亚铁	160
+fu rong dan	芙蓉蛋	156
+fu jian cai	福建菜	152
+fu ling bing	茯苓饼	152
+fu xi jiao mu	富硒酵母	125
+fu rong xian shu tang	芙蓉鲜蔬汤	121
+fu rong ji yu	芙蓉鲫鱼	117
+fu pi bao huang yu	腐皮包黄鱼	114
+fu zhou mo li hua cha	福州茉莉花茶	109
+fu rong can ting	芙蓉餐厅	108
+fu jian chao fan	福建炒饭	99
+fu rong hai can	芙蓉海参	95
+fu rong yan cai	芙蓉燕菜	94
+fu yuan tang	复元汤	89
+fu chun jiang shi yu	富春江鲥鱼	87
+fu ling mei gui su	伏岭玫瑰酥	87
+fu chen nian zao dan	府陈年糟蛋	83
+fu pen zi tong	复盆子酮	81
+fu shou gao	福寿糕	81
+fu gui you yu	富贵有鱼	80
+fu qi fei pian dian	夫妻肺片店	80
+fu wan li	富万利	80
+fu chun ji	富春鸡	76
+fu pi rou juan	腐皮肉卷	75
+fu zi gua shao li ji	福字瓜烧里脊	75
+fu rong da xia	芙蓉大虾	71
+fu jian nian gao	福建年糕	70
+fu rong bai hua bao	芙蓉百花鲍	70
+fu ping tai hou bing	富平太后饼	68
+fu zi tong huan	父子同欢	68
+fu feng lu gao mo	扶风鹿糕馍	66
+fu gui huang jin juan	富贵黄金卷	66
+fu pian gui qi dun yang rou	附片归杞炖羊肉	66
+fu you bao	富油包	66
+fu rong huo xiang jiao	芙蓉藿香饺	62
+fu xian hu kang lang yu	抚仙湖抗浪鱼	62
+fu shan shao xiao ji	福山烧小鸡	59
+fu feng lu gao mo	扶风鹿羔馍	56
+fu rong hai di	芙蓉海底	56
+fu rong shao mai	芙蓉烧麦	56
+fu ling bing gan	茯苓饼干	44
+fu pi xia bao	腐皮虾包	44
+fu rong cai xin	芙蓉菜心	44
+fu rong lu wei	芙蓉鹿尾	44

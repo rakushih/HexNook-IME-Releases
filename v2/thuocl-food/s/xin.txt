@@ -1,0 +1,30 @@
+xin hong	新红	327
+xin yang mao jian	信阳毛尖	227
+xin ao er liang kao chi	新奥尔良烤翅	196
+xin hua	馨华	185
+xin ding	鑫鼎	178
+xin ao er liang kao ji tui bao	新奥尔良烤鸡腿堡	159
+xin yang mao jian cha	信阳毛尖茶	145
+xin nan xuan	新南轩	110
+xin zhou wa su	忻州瓦酥	105
+xin jiang xing	新疆杏	104
+xin zhu gong wan	新竹贡丸	103
+xin gui suan gan you zhi	辛癸酸甘油酯	101
+xin zhang fa tang chao li zi	新长发糖炒栗子	95
+xin jia po rou gu cha	新加坡肉骨茶	91
+xin suan yi zhi	辛酸乙酯	91
+xin yi dai zhang cheng	新一代长城	90
+xin xing niu rou wan	新兴牛肉丸	83
+xin xing yuan zheng jiao	新兴园蒸饺	82
+xin yuan zhai suan mei tang	信远斋酸梅汤	81
+xin jiang liang mian	新疆凉面	75
+xin ao er liang a zhi liao	新奥尔良腌制料	71
+xin zhu rou yuan	新竹肉圆	68
+xin dou gui hua gao	新都桂花糕	62
+xin nan xuan jiu jia	新南轩酒家	62
+xin zheng ding jia fen zheng rou	新郑丁家粉蒸肉	59
+xin hong lv se dian	新红铝色淀	56
+xin jiang liu li pu tao	新疆琉璃葡萄	56
+xin jiang si lu ming zhu	新疆丝路明珠	56
+xin jiang zhua fan shao mai	新疆抓饭烧麦	56
+xin dou jiang tang	新都姜糖	44

@@ -1,0 +1,8 @@
+qwsy	全文索引	274
+qwss	全文搜索	264
+qwb	取文本	100
+qwttj	青蛙跳台阶	99
+qwjzd	取文件长度	76
+qwjsx	取文件属性	66
+qwbzd	取文本长度	63
+qwcx	趣味程序	62

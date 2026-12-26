@@ -1,0 +1,10 @@
+ablbd	埃博拉病毒	795
+ablcxr	埃博拉出血热	512
+ablbdb	埃博拉病毒病	201
+abw	安博维	155
+abxl	氨苄西林	149
+abdzp	阿苯达唑片	122
+abxln	氨苄西林钠	61
+ab	鞍背	48
+abdzkl	阿苯达唑颗粒	48
+abxljn	氨苄西林胶囊	48

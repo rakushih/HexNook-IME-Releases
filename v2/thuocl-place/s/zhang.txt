@@ -1,0 +1,487 @@
+zhang jia jie shi	张家界市	365
+zhang tu qi che zhan	长途汽车站	346
+zhang zhou shi	漳州市	328
+zhang zhi shi	长治市	326
+zhang jia kou shi	张家口市	304
+zhang dan	张丹	297
+zhang feng	长丰	295
+zhang ye shi	张掖市	293
+zhang sha huo che zhan	长沙火车站	286
+zhang hai yi yuan	长海医院	258
+zhang tu qi che zong zhan	长途汽车总站	256
+zhang zheng yi yuan	长征医院	254
+zhang tu che zhan	长途车站	253
+zhang bei	张北	247
+zhang jiang gao ke ji yuan qu	张江高科技园区	245
+zhang le shi	长乐市	242
+zhang jiang dong lu	长江东路	239
+zhang an yi yuan	长安医院	236
+zhang jia wan	张家湾	236
+zhang shu shi	樟树市	230
+zhang jiang cun	长江村	216
+zhang zhuang	张庄	215
+zhang jia bao	张家堡	214
+zhang ba dong lu	丈八东路	210
+zhang sha shi jie zhi chuang	长沙世界之窗	207
+zhang fang	张坊	205
+zhang jiang nan lu	长江南路	205
+zhang wan	张湾	204
+zhang xin	长新	202
+zhang ji	张集	200
+zhang an qu zheng fu	长安区政府	198
+zhang shi gao su	张石高速	198
+zhang zi zhong lu	张自忠路	194
+zhang tu qi che dong zhan	长途汽车东站	192
+zhang yuan	长源	192
+zhang sha da xue	长沙大学	191
+zhang guo zhuang	张郭庄	190
+zhang an xian	长安县	188
+zhang chun lei	张春雷	184
+zhang lai	长来	184
+zhang qiao	张桥	183
+zhang feng cun	长丰村	182
+zhang jia shan	张家山	182
+zhang jia zhuang	张家庄	182
+zhang shi	张市	182
+zhang zheng chu fa de	长征出发地	182
+zhang keng	樟坑	181
+zhang xia	张夏	181
+zhang yuan	长园	181
+zhang jian feng	张剑锋	180
+zhang han	张韩	177
+zhang an cun	长安村	175
+zhang sha hai di shi jie	长沙海底世界	175
+zhang an xiao qu	长安小区	174
+zhang cheng fan dian	长城饭店	174
+zhang gang zhen	长港镇	173
+zhang rong hua	张荣华	173
+zhang tian	长田	173
+zhang zhen	长圳	172
+zhang wen bo	张文波	171
+zhang xing	张行	171
+zhang tu ke yun zhong xin	长途客运中心	170
+zhang jia hang	张家巷	169
+zhang jiang yi yuan	长江医院	169
+zhang ping cun	长坪村	169
+zhang shan ying	张山营	169
+zhang wen guang	张文广	169
+zhang chong	长冲	168
+zhang ge	长各	168
+zhang men	张门	168
+zhang jia wan cun	张家湾村	167
+zhang le cun	长乐村	167
+zhang an li jiao	长安立交	166
+zhang jia yuan	张家园	166
+zhang jia bang	张家浜	165
+zhang shan lu	长善路	165
+zhang ba	长坝	164
+zhang jiang lu	张江路	164
+zhang shou xian	长寿县	164
+zhang song si	长松寺	164
+zhang xue min	张学敏	164
+zhang yong kang	张永康	164
+zhang guang wen	张广文	163
+zhang hua bang	张华浜	163
+zhang hua	长华	162
+zhang jia kou shi xuan hua qu	张家口市宣化区	162
+zhang long cun	长龙村	162
+zhang ping	长坪	162
+zhang bei	嶂背	161
+zhang jian bing	张建兵	161
+zhang cheng da xia	长城大厦	160
+zhang jia dian	张家店	160
+zhang wan	张万	159
+zhang gong ling	张公岭	158
+zhang jiang shui ku	长江水库	158
+zhang lin lu	长临路	158
+zhang yong chao	张永超	158
+zhang yong jian	张永健	158
+zhang zi ying	长子营	156
+zhang an yi zhong	长安一中	155
+zhang chun cun	长春村	155
+zhang jia gou	张家沟	155
+zhang jia lou	张家楼	155
+zhang cheng hua yuan	长城花园	154
+zhang ji	长基	153
+zhang chong cun	长冲村	152
+zhang gang cun	长岗村	152
+zhang gong yuan	张公园	152
+zhang jia si	张家寺	152
+zhang tian cun	长田村	152
+zhang tu qi che xi zhan	长途汽车西站	152
+zhang ban hang	长板巷	151
+zhang dian	长店	149
+zhang dui	张兑	149
+zhang shan cun	长山村	149
+zhang xin	张辛	149
+zhang qing xian	长清县	148
+zhang shou qiao	长寿桥	148
+zhang wang miao	张王庙	148
+zhang yang hua yuan	长阳花园	148
+zhang lou	张楼	147
+zhang yan mei	张艳梅	146
+zhang dian cun	张店村	145
+zhang cha yi yuan	张槎医院	144
+zhang jiang xin cun	长江新村	144
+zhang zheng di yi du	长征第一渡	144
+zhang zhuang	长庄	143
+zhang an	章安	142
+zhang cheng zhong xue	长城中学	142
+zhang jia fen	张家坟	142
+zhang nan	长南	142
+zhang xin zhuang	张辛庄	142
+zhang an	长岸	141
+zhang feng qiao dong	长风桥东	141
+zhang hu cun	长湖村	141
+zhang jiang lu jiu hao	长江路九号	141
+zhang wan	长湾	141
+zhang xin dian yi yuan	长辛店医院	141
+zhang yang zhen zheng fu	长阳镇政府	141
+zhang yong qiang	张勇强	141
+zhang yuan cun	长源村	141
+zhang ge xian	长葛县	140
+zhang wa lu	张洼路	140
+zhang xing she qu	长兴社区	140
+zhang cheng cun	长城村	139
+zhang dong	长东	139
+zhang lin cun	樟林村	139
+zhang feng qiao xi	长风桥西	138
+zhang qiu xian	章丘县	138
+zhang an da xue wei shui xiao qu	长安大学渭水校区	137
+zhang chun ming zhu	长春明珠	137
+zhang gou yu	长沟峪	137
+zhang jia chong	张家冲	137
+zhang jia yuan zi	张家院子	137
+zhang jiang shi chang	长江市场	137
+zhang lang	长朗	137
+zhang ling si	章灵寺	137
+zhang qing gong yuan	长青公园	137
+zhang xi cun	长西村	137
+zhang xin cun	长新村	137
+zhang zhai	张宅	137
+zhang jiang de tie zhan	张江地铁站	136
+zhang jiang xiao qu	长江小区	136
+zhang an qi che zhan	长安汽车站	135
+zhang gui zhuang	张贵庄	135
+zhang shun lu	长顺路	135
+zhang ge zhuang	张格庄	134
+zhang jia pan zhen	张家畔镇	134
+zhang mian	张面	134
+zhang zheng qiao	长征桥	133
+zhang ge zhuang	张各庄	132
+zhang jia wo	张家窝	132
+zhang tian wan xiang	长田湾乡	131
+zhang xi cun	长溪村	131
+zhang sha shi lao dong dong lu	长沙市劳动东路	130
+zhang di cun	长堤村	128
+zhang qiao xin cun	长桥新村	128
+zhang xi	长西	128
+zhang chun jie lu kou xi	长椿街路口西	127
+zhang chun qiao lu	长春桥路	127
+zhang he	张何	127
+zhang jia qiao	张家桥	127
+zhang jia shan cun	张家山村	127
+zhang jia tai	张家台	127
+zhang po cun	长坡村	127
+zhang yi lu	长逸路	127
+zhang an lu kou	长安路口	126
+zhang er	张耳	126
+zhang keng cun	长坑村	126
+zhang le xian	长乐县	126
+zhang jiang ke ji yuan qu	张江科技园区	125
+zhang kui	张葵	125
+zhang lin cun	长林村	125
+zhang ban	张坂	123
+zhang feng ting che chang	长风停车场	123
+zhang he zhong xue	长河中学	123
+zhang keng	张坑	123
+zhang lin cun	张林村	123
+zhang shi gang	张世刚	123
+zhang bing	张炳	122
+zhang jia ba	章家坝	122
+zhang jia ci	张家祠	122
+zhang qing yuan she qu	长青园社区	122
+zhang sha gan ma xiang	长沙干马乡	122
+zhang ting cun	长汀村	122
+zhang xi he xiang	张西河乡	122
+zhang feng jie dong kou	长风街东口	120
+zhang hong ke ji da xia	长虹科技大厦	120
+zhang jia miao	张家庙	120
+zhang mu qiao	长木桥	120
+zhang zhi shan	张芝山	120
+zhang cai zhuang xiang	张蔡庄乡	119
+zhang cuo	张厝	119
+zhang feng er cun	长风二村	119
+zhang he	张河	119
+zhang hong qiao dong	长虹桥东	119
+zhang hong qiao nan	长虹桥南	119
+zhang hui gao su gong lu	长珲高速公路	119
+zhang jia tun	张家屯	119
+zhang lan cun	樟岚村	119
+zhang mu xin cun	长木新村	119
+zhang zheng xin cun	长征新村	119
+zhang an chan ye yuan	长安产业园	117
+zhang ba bin guan	丈八宾馆	117
+zhang chun hang	长春巷	117
+zhang cun cun	张村村	117
+zhang dian jie dao	张甸街道	117
+zhang fang ping	张方平	117
+zhang jiang zhi jia	长江之家	117
+zhang keng cun	张坑村	117
+zhang li bing	张利兵	117
+zhang qiao lu	长桥路	117
+zhang qing bin guan	长庆宾馆	117
+zhang wu	张屋	117
+zhang xie	张谢	117
+zhang xin zhuang	张新庄	117
+zhang yang lu kou	长阳路口	117
+zhang deng jun	张登军	115
+zhang he qiao	长河桥	115
+zhang jia bu	张家埠	115
+zhang jin li	张金丽	115
+zhang pu zi miao zu xiang	长铺子苗族乡	115
+zhang qiao cun	长桥村	115
+zhang qiao shui chang	长桥水厂	115
+zhang shi cun	长石村	115
+zhang ting lu	长汀路	115
+zhang xing yuan	长兴苑	115
+zhang zhuang cun cun wei hui	张庄村村委会	115
+zhang zhuang lu jie dao	张庄路街道	115
+zhang an lu	长岸路	113
+zhang cao	张曹	113
+zhang cheng huan dao	长城环岛	113
+zhang gang jie dao	漳港街道	113
+zhang guan cheng	长冠城	113
+zhang jia chang	张家场	113
+zhang jia qiao	章家桥	113
+zhang li cun	张李村	113
+zhang ping cun	长平村	113
+zhang qiao tou	涨桥头	113
+zhang xi zhuang	张喜庄	113
+zhang xie cun	张谢村	113
+zhang yi cun nan zhan	张仪村南站	113
+zhang an hua yuan	长安花园	110
+zhang bao zai dong	张保仔洞	110
+zhang fu cun	长富村	110
+zhang gou zhen zheng fu	长沟镇政府	110
+zhang hong lu	张虹路	110
+zhang hua cun	彰化村	110
+zhang jia pai	张家牌	110
+zhang jia tang	张家塘	110
+zhang jiang zhong xue	张江中学	110
+zhang le xin cun	长乐新村	110
+zhang qing zhong jie	长青中街	110
+zhang shan ying cun	张山营村	110
+zhang shou xin cun	长寿新村	110
+zhang tai zhen	章台镇	110
+zhang ti ai	长梯隘	110
+zhang bang zhen	张塝镇	108
+zhang fa yin zuo	长发银座	108
+zhang fu cun	长福村	108
+zhang guan zhen	张关镇	108
+zhang jian qiao	张建桥	108
+zhang pu	长埔	108
+zhang shan hu tong	掌扇胡同	108
+zhang sheng lu	长盛路	108
+zhang shou xi	长寿西	108
+zhang ta	长塔	108
+zhang tan	樟潭	108
+zhang tan ping xiang	长潭坪乡	108
+zhang tian zhen	长田镇	108
+zhang xin dian cun	长辛店村	108
+zhang ying shi ji cun	长影世纪村	108
+zhang zhong shi	张仲实	108
+zhang zhou wan	长洲湾	108
+zhang zhuang cun wei hui	张庄村委会	108
+zhang er zhuang	张二庄	105
+zhang fang zhong xue	张坊中学	105
+zhang hang xin cun	长航新村	105
+zhang he xiang	长河乡	105
+zhang hua bin	张华滨	105
+zhang ji tie lu	长吉铁路	105
+zhang jia cun cun wei hui	张家村村委会	105
+zhang jia ta	张家塔	105
+zhang jia wan kai fa qu	张家湾开发区	105
+zhang jiu cun	长久村	105
+zhang kang zhen	长康镇	105
+zhang ping xian	漳平县	105
+zhang sha	张沙	105
+zhang sha jie dao ban shi chu	长沙街道办事处	105
+zhang shao ying cun	长哨营村	105
+zhang tan cun	长潭村	105
+zhang wang hu tong	张旺胡同	105
+zhang xi bao zhen	张西堡镇	105
+zhang xia	嶂下	105
+zhang xing shi chang	长兴市场	105
+zhang xing zhuang	张兴庄	105
+zhang yi cun	长一村	105
+zhang zhuang xiao xue	张庄小学	105
+zhang an lou	长安楼	102
+zhang ba dong cun	丈八东村	102
+zhang ban po	长板坡	102
+zhang cao	长操	102
+zhang he	樟河	102
+zhang jia nong	张家弄	102
+zhang jia ying zi	张家营子	102
+zhang jia yu	张家峪	102
+zhang jiang jie dao	长江街道	102
+zhang na xiang	章纳乡	102
+zhang wan cun	长湾村	102
+zhang xing lun	张兴伦	102
+zhang yan	长堰	102
+zhang yu yu	张玉玉	102
+zhang an tu jia zu xiang	长安土家族乡	98
+zhang an xin cheng she qu	长安新城社区	98
+zhang dao qu	长岛区	98
+zhang de gong yu	长德公寓	98
+zhang fu ji	张福记	98
+zhang gui xiang	长桂乡	98
+zhang hong qiao xi	长虹桥西	98
+zhang jia fen bei	张家坟北	98
+zhang jia nian	张家碾	98
+zhang jia nian cun	张家碾村	98
+zhang jiao cun	樟脚村	98
+zhang le hang	长乐巷	98
+zhang li ji xiang	章里集乡	98
+zhang ling	长另	98
+zhang me xiang	獐么乡	98
+zhang pu cun	长埔村	98
+zhang qing xiao qu	长庆小区	98
+zhang rong jie	长融街	98
+zhang sha gong ma xiang	长沙贡马乡	98
+zhang shou she	长寿社	98
+zhang wu xiang	张午乡	98
+zhang xin dian bei kou	长辛店北口	98
+zhang yang che zhan	长阳车站	98
+zhang yang huan dao nan	长阳环岛南	98
+zhang ying bin guan	长缨宾馆	98
+zhang zhi cun	张芝村	98
+zhang zhuang	章庄	98
+zhang zi kou	张自口	98
+zhang chun jie dao	长春街道	93
+zhang chun jie she qu	长椿街社区	93
+zhang duo xiang	章多乡	93
+zhang feng xin cun	长丰新村	93
+zhang feng yuan she qu	长丰园社区	93
+zhang feng yuan yi qu	长丰园一区	93
+zhang gu	章谷	93
+zhang hong xin cun	长虹新村	93
+zhang hu zhai	漳浒寨	93
+zhang ji ying xiang	章吉营乡	93
+zhang jia zhai	张家宅	93
+zhang jia zhuang zi	张家庄子	93
+zhang jiang guo ji hua yuan	长江国际花园	93
+zhang jiao ba xiang	长角坝乡	93
+zhang jing	樟井	93
+zhang keng shui	长坑水	93
+zhang lan	樟岚	93
+zhang li cun	漳里村	93
+zhang qing jing ying suo	长青经营所	93
+zhang shan tou nong chang	长山头农场	93
+zhang ting li	长汀里	93
+zhang tong jie dao	长通街道	93
+zhang wang tuan xiang	张王疃乡	93
+zhang xin dian nan kou	长辛店南口	93
+zhang ye xian	张掖县	93
+zhang yuan cun	长元村	93
+zhang zheng guang chang	长征广场	93
+zhang bai shu	张柏树	87
+zhang bai xiang	长柏乡	87
+zhang bin qiao	张斌桥	87
+zhang dao lv yuan	长岛绿园	87
+zhang dian jie dao	长甸街道	87
+zhang dou xiang	章都乡	87
+zhang du cun	张杜村	87
+zhang fa xi lu	长发西路	87
+zhang feng yuan er qu	长丰园二区	87
+zhang feng yuan nan zhan	长丰园南站	87
+zhang fu	长扶	87
+zhang fu shan	长富山	87
+zhang fu she qu	长福社区	87
+zhang gao zhen	张皋镇	87
+zhang guang lu	长广路	87
+zhang hua cun lu	彰化村路	87
+zhang huang gang	张黄港	87
+zhang ji gao su gong lu chu kou	长吉高速公路出口	87
+zhang jia bian xiang	张家砭乡	87
+zhang jia dai cun	章家埭村	87
+zhang jia sha gou	张家沙沟	87
+zhang jia wu chang	张家屋场	87
+zhang jia xiang	章佳乡	87
+zhang jiang lv dao	长江绿岛	87
+zhang le nan yuan	长乐南苑	87
+zhang li cun	掌礼村	87
+zhang long cun	长隆村	87
+zhang lou cun wei hui	张楼村委会	87
+zhang ping yao zu xiang	长坪瑶族乡	87
+zhang qian she qu	张前社区	87
+zhang qing zhen	长清镇	87
+zhang shan yu zhen	长山峪镇	87
+zhang shou hang	长寿巷	87
+zhang shu tan	樟树潭	87
+zhang tai xiang	长台乡	87
+zhang tang ju wei hui	长塘居委会	87
+zhang tang xiang	长塘乡	87
+zhang wan fen	张万坟	87
+zhang xi xiang	长溪乡	87
+zhang xing gong yu	长兴公寓	87
+zhang zhai cun cun wei hui	张寨村村委会	87
+zhang zhai cun wei hui	张寨村委会	87
+zhang zheng gong yuan	长征公园	87
+zhang zuo cun	彰作村	87
+zhang ba si zhen	丈八寺镇	77
+zhang cheng lv you xue yuan	长城旅游学院	77
+zhang cun cun wei hui	张村村委会	77
+zhang dang jie dao	章党街道	77
+zhang deng zhen	张登镇	77
+zhang dong jie dao	长东街道	77
+zhang er cun	长二村	77
+zhang fu qiu cun wei hui	张浮丘村委会	77
+zhang gang shan	长岗山	77
+zhang gong qiao jie dao	张公桥街道	77
+zhang guan ling cun	张官岭村	77
+zhang guan xiang	彰冠乡	77
+zhang he lang jie dao	长和廊街道	77
+zhang he xiao qu	长河小区	77
+zhang hu wei	长湖围	77
+zhang ji cun	长基村	77
+zhang jia cun cun	张家村村	77
+zhang jiang xi yuan	长江西苑	77
+zhang kuan jie dao	张宽街道	77
+zhang lao ying	张老营	77
+zhang le bei yuan	长乐北苑	77
+zhang leng xiang	长堎乡	77
+zhang li xiang	张里乡	77
+zhang lin lu	长林路	77
+zhang lin xiang	张林乡	77
+zhang ling yuan	长陵园	77
+zhang lu da qing he yan chang	长芦大清河盐场	77
+zhang lu hui zu zhen	张鲁回族镇	77
+zhang luo xiang	长洛乡	77
+zhang mao ling xiang	长毛岭乡	77
+zhang mian xiang	张棉乡	77
+zhang mu cun	长睦村	77
+zhang mu tan	樟木滩	77
+zhang pan zhen	张畔镇	77
+zhang pu cun	张埔村	77
+zhang qing hu tong	长庆胡同	77
+zhang qing hu tong	长青胡同	77
+zhang rong xin cheng	长荣新城	77
+zhang sheng hang	长生巷	77
+zhang shi dao	长实道	77
+zhang shu long	樟树垄	77
+zhang shui yu cun	长水峪村	77
+zhang tan zhen	樟潭镇	77
+zhang tang cun wei hui	张堂村委会	77
+zhang wan cun wei hui	张湾村委会	77
+zhang xi cun	漳溪村	77
+zhang xian zhuang cun	张先庄村	77
+zhang xing ji xiang	长兴集乡	77
+zhang xu gan ma xiang	长须干马乡	77
+zhang yang er cun	长阳二村	77
+zhang ye nong chang	张掖农场	77
+zhang yi cun bei zhan	张仪村北站	77
+zhang yi cun zong zhan	张仪村总站	77
+zhang ying cun wei hui	张营村委会	77
+zhang zhen xiang	长畛乡	77
+zhang zhong wu cun	张中坞村	77

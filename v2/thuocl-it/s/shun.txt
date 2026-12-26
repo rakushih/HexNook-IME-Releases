@@ -1,0 +1,22 @@
+shun xu cun chu	顺序存储	341
+shun xu cha zhao	顺序查找	285
+shun xu cun chu jie gou	顺序存储结构	263
+shun xu hao	顺序号	248
+shun xu chu li	顺序处理	247
+shun xu diao yong	顺序调用	241
+shun xu zhan	顺序栈	215
+shun xu tu	顺序图	214
+shun xu rong qi	顺序容器	205
+shun xu sou suo	顺序搜索	197
+shun xu fa sheng	顺序发生	195
+shun xu kong zhi	顺序控制	188
+shun xu cun qu	顺序存取	182
+shun xu dui lie	顺序队列	177
+shun xu cao zuo	顺序操作	169
+shun xu wen jian	顺序文件	161
+shun xu suo yin	顺序索引	152
+shun xu tong ji liang	顺序统计量	113
+shun xu diao du	顺序调度	104
+shun xu jin cheng	顺序进程	87
+shun xu cheng xu she ji	顺序程序设计	76
+shun tai fen xi	瞬态分析	55

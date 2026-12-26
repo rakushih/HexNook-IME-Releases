@@ -1,0 +1,3 @@
+gua qi zhuang tai	挂起状态	260
+gua qi jin cheng	挂起进程	161
+gua qi yuan yu	挂起原语	71

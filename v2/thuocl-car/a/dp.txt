@@ -1,0 +1,8 @@
+dpd	多普达	581
+dpfdj	电喷发动机	223
+dphj	陡坡缓降	144
+dpgy	底盘隔音	100
+dphjkz	陡坡缓降控制	99
+dpljx	电瓶连接线	47
+dpcgj	地盘测功机	23
+dpgb	电瓶盖板	23

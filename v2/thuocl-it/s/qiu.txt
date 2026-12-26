@@ -1,0 +1,4 @@
+qiu ni xu shu	求逆序数	187
+qiu jie ce lve	求解策略	84
+qiu zi ran dui shu	求自然对数	82
+qiu zhi zhun bei	求职准备	68

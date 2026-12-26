@@ -1,0 +1,107 @@
+ren min yi yuan	人民医院	518
+ren min guang chang	人民广场	355
+ren min gong yuan	人民公园	313
+ren min nan lu	人民南路	293
+ren min zheng fu ban gong ting	人民政府办公厅	281
+ren fang ban	人防办	278
+ren min xi lu	人民西路	267
+ren min bei lu	人民北路	264
+ren min da jie	人民大街	264
+ren min dong lu	人民东路	261
+ren min zhong lu	人民中路	261
+ren ji yi yuan	仁济医院	252
+ren min qiao	人民桥	237
+ren huai shi	仁怀市	230
+ren cai da xia	人才大厦	225
+ren cai da shi chang	人才大市场	220
+ren min shang chang	人民商场	205
+ren min lu kou	人民路口	188
+ren min ti yu chang	人民体育场	186
+ren ju li jiao	刃具立交	179
+ren feng	仁风	178
+ren he yi yuan	仁和医院	178
+ren min lu li jiao qiao	人民路立交桥	177
+ren nan	任南	177
+ren min zhong lu san duan	人民中路三段	176
+ren la jian kang	人拉肩扛	165
+ren min bao xian	人民保险	165
+ren dong	人东	164
+ren yi cun	仁义村	164
+ren min nan lu yi duan	人民南路一段	163
+ren min zhong lu er duan	人民中路二段	161
+ren min xin cun	人民新村	158
+ren zhuang	任庄	157
+ren min nan lu er duan	人民南路二段	156
+ren jia zhuang	任家庄	153
+ren min bei lu er duan	人民北路二段	153
+ren min lu zhong duan	人民路中段	153
+ren min cun	人民村	148
+ren min bei lu yi duan	人民北路一段	146
+ren min zhi lu	人民支路	144
+ren jia kou	任家口	143
+ren cai chu bei zhong xin	人才储备中心	137
+ren heng cui zhu yuan	仁恒翠竹园	137
+ren min lu jie dao ban shi chu	人民路街道办事处	133
+ren qiao	任桥	133
+ren tian	稔田	133
+ren chao xi xiang	人潮溪乡	130
+ren guo xiang	仁果乡	130
+ren li she qu	仁里社区	128
+ren shou cun	仁寿村	128
+ren min da xue xi men	人民大学西门	123
+ren ying	任营	122
+ren he jia yuan	仁和家园	119
+ren huai xian	仁怀县	119
+ren tou	任头	119
+ren fu cun	仁福村	113
+ren jia zhai	任家寨	113
+ren nan li jiao qiao dong	人南立交桥东	113
+ren xi	任西	113
+ren he jia yuan	人和家园	110
+ren jia qiao	任家桥	110
+ren min guang chang nan	人民广场南	110
+ren heng guo ji gong yu	仁恒国际公寓	108
+ren qiu xian	任丘县	108
+ren gang lu	任港路	105
+ren qiao	仁桥	105
+ren hai	稔海	102
+ren min jia yuan	人民家园	102
+ren min nan lu yi huan lu kou	人民南路一环路口	102
+ren wan	稔湾	102
+ren de yi yuan	仁德医院	98
+ren jia xiang	仁加乡	98
+ren min cun bei zhan	人民村北站	98
+ren min guang chang dong	人民广场东	98
+ren min nan lu san duan zhong	人民南路三段中	98
+ren xiang	仁香	98
+ren zhuang cun cun wei hui	任庄村村委会	98
+ren ding hu she qu	人定湖社区	93
+ren ding hu xi li she qu	人定湖西里社区	93
+ren feng she qu	仁风社区	93
+ren he dian	人和店	93
+ren wei jie dao	任圩街道	93
+ren zhai cun	仁宅村	93
+ren feng	仁峰	87
+ren feng cun	仁峰村	87
+ren he bin guan	人和宾馆	87
+ren huang shan lu	仁皇山路	87
+ren min lu yan shen duan	人民路延伸段	87
+ren min ri bao she qu	人民日报社区	87
+ren zhuang xiang	壬庄乡	87
+ren ai hua yuan	仁爱花园	77
+ren dui xiang	仁堆乡	77
+ren he cun wei hui	仁和村委会	77
+ren heng yu lan shan zhuang	仁恒玉兰山庄	77
+ren jia cun cun	任家村村	77
+ren li jie dao	仁里街道	77
+ren mei yuan	仁美园	77
+ren min da xia gong yu	人民大厦公寓	77
+ren min da yuan nong chang	人民大垸农场	77
+ren min nan lu si duan bei	人民南路四段北	77
+ren min nan lu si duan nan	人民南路四段南	77
+ren min ri bao ji zhe zhan	人民日报记者站	77
+ren ren le xi li dian	人人乐西丽店	77
+ren rui lu	人瑞路	77
+ren xing yuan	仁兴园	77
+ren zhai	仁宅	77
+ren zhuang cun wei hui	任庄村委会	77

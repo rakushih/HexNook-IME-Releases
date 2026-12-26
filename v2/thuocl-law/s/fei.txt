@@ -1,0 +1,90 @@
+fei zhuan ye ren shi	非专业人士	358
+fei yin xing jin rong ji gou	非银行金融机构	313
+fei fa jing ying zui	非法经营罪	287
+fei fa zhuan rang	非法转让	273
+fei fa zheng quan huo dong	非法证券活动	271
+fei zhuan li ji shu	非专利技术	266
+fei fa yong gong	非法用工	257
+fei fa ju jin zui	非法拘禁罪	249
+fei guan shui bi lei	非关税壁垒	228
+fei quan ri zhi yong gong	非全日制用工	228
+fei fa zhan di	非法占地	225
+fei jin rong ji gou	非金融机构	212
+fei hun sheng zi nv	非婚生子女	206
+fei fa qin zhan	非法侵占	200
+fei ju min qi ye	非居民企业	190
+fei fa zhan yong tu de	非法占用土地	181
+fei fa yin xiang zhi pin	非法音像制品	178
+fei fa zhuan rang tu de	非法转让土地	172
+fei di ke	菲迪克	170
+fei fa jing ying shu e	非法经营数额	165
+fei zhi wu fa ming	非职务发明	155
+fei fa tong ju guan xi	非法同居关系	151
+fei fa xing yi zui	非法行医罪	151
+fei fa chi you du pin zui	非法持有毒品罪	141
+fei fa jiu ye	非法就业	118
+fei fa zheng ju pai chu gui ze	非法证据排除规则	118
+fei ju min ge ren	非居民个人	118
+fei fa qin ru zhu zhai zui	非法侵入住宅罪	107
+fei fa dai bu	非法逮捕	106
+fei qi ye fa ren	非企业法人	106
+fei ying li xing ji gou	非赢利性机构	106
+fei fa xing xing wei	非法性行为	105
+fei fa chai qian	非法拆迁	102
+fei hun xing xing wei	非婚性行为	102
+fei fa zhan yong nong yong de zui	非法占用农用地罪	94
+fei quan ri zhi zhi gong	非全日制职工	93
+fei gong si zhi qi ye	非公司制企业	92
+fei xian chang ji he	非现场稽核	92
+fei ju min na shui ren	非居民纳税人	89
+fei quan ri zhi lao dong he tong	非全日制劳动合同	88
+fei fa mu juan	非法募捐	75
+fei xing ji ben gui ze	飞行基本规则	74
+fei fa wei tuo	非法委托	70
+fei cai chan ze ren	非财产责任	69
+fei fa zhan yong geng de zui	非法占用耕地罪	67
+fei ling dao zhi wu ceng ci	非领导职务层次	67
+fei gong shi gao	非公室告	66
+fei fa bu lao shui chan pin zui	非法捕捞水产品罪	62
+fei fa zu zhi mai xue zui	非法组织卖血罪	62
+fei gui fan xing fa lv wen jian	非规范性法律文件	60
+fei fa fu zhi pin	非法复制品	57
+fei feng bi yang tai	非封闭阳台	54
+fei fa chu shou fa piao zui	非法出售发票罪	53
+fei shang ye xing feng xian	非商业性风险	51
+fei ji ben dang shi ren	非基本当事人	50
+fei chu zhi wai fa quan	废除治外法权	49
+fei lao dong jia zhi	非劳动价值	48
+fei ju min na shui yi wu ren	非居民纳税义务人	46
+fei sheng xi zi chan	非生息资产	46
+fei fa guan zhi zui	非法管制罪	45
+fei zhuan rang bei shu	非转让背书	45
+fei xian zhi xing zhai quan	非限制性债权	42
+fei zhai qing chang	非债清偿	42
+fei gen ben xing wei yue	非根本性违约	40
+fei fa zhan you zui	非法占有罪	38
+fei cui fen ji biao zhun	翡翠分级标准	35
+fei yue quan	飞越权	35
+fei ba su quan	废罢诉权	34
+fei su song shi xiao	非诉讼时效	34
+fei chang su song	非常诉讼	30
+fei chu zai hua zhi wai fa quan	废除在华治外法权	29
+fei wu zhi xing jie guo	非物质性结果	29
+fei biao yi xing wei	非表意行为	28
+fei fang bian fa yuan	非方便法院	28
+fei bi yao gong tong su song	非必要共同诉讼	25
+fei ji hua he tong	非计划合同	24
+fei ding xiang pai mai	非定向拍卖	23
+fei zi zhi xing tiao yue	非自执行条约	23
+fei chang fa lv yu wen	非常法律语文	22
+fei fa chu jing xing wei	非法出境行为	22
+fei fa jian jian wu	非法僭建物	20
+fei fa ren tuan ti yan jiu	非法人团体研究	20
+fei fa zhuan rang ji shu	非法转让技术	20
+fei fan zui hua yan jiu	非犯罪化研究	18
+fei jin rong bu men zhai quan	非金融部门债权	18
+fei fa cha feng cai chan	非法查封财产	12
+fei he huo lv shi	非合伙律师	12
+fei su wei quan	非诉维权	12
+fei xian chang jiao tong wei zhang	非现场交通违章	12
+fei xing jian ge gui ding	飞行间隔规定	12

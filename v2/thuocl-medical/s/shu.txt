@@ -1,0 +1,67 @@
+shu di huang	熟地黄	258
+shu ye beng	输液泵	233
+shu luan guan yan	输卵管炎	216
+shu yi gan jun	鼠疫杆菌	210
+shu luan guan nian lian	输卵管粘连	207
+shu ye fan ying	输液反应	205
+shu tu zhuang xi bao	树突状细胞	188
+shu xue fan ying	输血反应	178
+shu luan guan ren shen	输卵管妊娠	164
+shu jin tong luo	舒筋通络	159
+shu le an ding	舒乐安定	159
+shu luan guan ji shui	输卵管积水	153
+shu luan guan jie zha shu	输卵管结扎术	149
+shu hou zhen tong	术后镇痛	144
+shu jing guan jie zha shu	输精管结扎术	142
+shu niao guan xia zhai	输尿管狭窄	137
+shu liang	薯莨	135
+shu niao guan kuo zhang	输尿管扩张	122
+shu jiang zhi	舒降之	120
+shu xue ning zhu she ye	舒血宁注射液	114
+shu luan guan san	输卵管伞	109
+shu niao guan sun shang	输尿管损伤	109
+shu xue tong	疏血通	109
+shu xue tong zhu she ye	疏血通注射液	109
+shu luan guan wen he shu	输卵管吻合术	106
+shu song jie di zu zhi	疏松结缔组织	106
+shu luan guan jie he	输卵管结核	103
+shu luan guan tong ye shu	输卵管通液术	99
+shu niao guan ji xing	输尿管畸形	99
+shu gan jian wei wan	舒肝健胃丸	95
+shu feng ding tong wan	疏风定痛丸	91
+shu jin huo xue pian	舒筋活血片	91
+shu luan guan tong shui	输卵管通水	91
+shu zhi zhuang xi bao	树枝状细胞	91
+shu jin huo luo jiu	舒筋活络酒	87
+shu jing guan fu tong shu	输精管复通术	82
+shu jing guan wen he shu	输精管吻合术	82
+shu jin ding tong pian	舒筋定痛片	76
+shu niao guan jing sui shi shu	输尿管镜碎石术	76
+shu gan zhi tong wan	舒肝止痛丸	69
+shu jing guan zao ying	输精管造影	69
+shu luan guan luan chao nong zhong	输卵管卵巢脓肿	69
+shu luan guan nang zhong	输卵管囊肿	69
+shu xin ning pian	舒心宁片	69
+shu fu zhi yang ding	舒肤止痒酊	61
+shu jin huo xue wan	舒筋活血丸	61
+shu jin jiao nang	舒筋胶囊	61
+shu liang yi chuan xue	数量遗传学	61
+shu luan guan ji nong	输卵管积脓	61
+shu mian jiao nang	舒眠胶囊	61
+shu niao guan qie kai qu shi shu	输尿管切开取石术	61
+shu re gan mao ke li	暑热感冒颗粒	61
+shu shen jing sheng zhang yin zi	鼠神经生长因子	61
+shu tan luo	舒坦罗	61
+shu tong an tu mo ji	疏痛安涂膜剂	61
+shu xiong jiao nang	舒胸胶囊	61
+shu yu zao gan	薯蓣皂苷	61
+shu zhi chuan dao zu zhi	束支传导阻滞	61
+shu feng zai zao wan	疏风再造丸	48
+shu gan he wei wan	舒肝和胃丸	48
+shu jin tong luo ke li	舒筋通络颗粒	48
+shu jing guan que ru	输精管缺如	48
+shu luan guan e xing zhong liu	输卵管恶性肿瘤	48
+shu luan guan fa yu yi chang	输卵管发育异常	48
+shu niao guan zhong liu	输尿管肿瘤	48
+shu shi gan mao ke li	暑湿感冒颗粒	48
+shu zheng	暑证	48

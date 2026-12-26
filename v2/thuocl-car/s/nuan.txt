@@ -1,0 +1,4 @@
+nuan feng kai guan	暖风开关	83
+nuan feng dian ji	暖风电机	82
+nuan feng ji zong cheng	暖风机总成	53
+nuan feng ji chu feng kou	暖风机出风口	23

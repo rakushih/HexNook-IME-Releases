@@ -1,0 +1,9 @@
+qcrn	秦川肉牛	104
+qc	羌虫	89
+qcm	缺翅目	89
+qcmtnk	鞘翅目天牛科	86
+qcx	嵌齿象	85
+qcy	缺齿鼹	85
+qcq	青川犬	70
+qcm	全齿目	67
+qcdw	桥虫动物	62

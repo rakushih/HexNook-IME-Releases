@@ -1,0 +1,8 @@
+sezcky	十二指肠溃疡	387
+sedss	深二度烧伤	252
+sezcy	十二指肠炎	180
+sezcl	十二指肠瘘	109
+sezcjb	十二指肠降部	103
+sezcxr	十二指肠息肉	99
+sexzl	肾恶性肿瘤	82
+sezcss	十二指肠损伤	48

@@ -1,0 +1,134 @@
+zi lai shui gong si	自来水公司	369
+zi zhi xian	自治县	354
+zi bo shi	淄博市	344
+zi lai shui chang	自来水厂	331
+zi zhi qu zheng fu	自治区政府	314
+zi xing shi	资兴市	298
+zi gong shi	自贡市	296
+zi yang shi	资阳市	292
+zi jing hua	紫荆花	258
+zi zhu yuan	紫竹院	229
+zi zhu yuan gong yuan	紫竹院公园	223
+zi you da lu	自由大路	215
+zi zhang	子长	215
+zi zhou	子洲	215
+zi qiang xi lu	自强西路	209
+zi xi	资溪	205
+zi zhi qu dang xiao	自治区党校	192
+zi zhu qiao	紫竹桥	192
+zi you lu	自由路	187
+zi wei tian yuan dou shi	紫薇田园都市	186
+zi xia hu	紫霞湖	185
+zi wu lu	子午路	181
+zi liu jing	自流井	178
+zi zhu lin	紫竹林	175
+zi ya he	子牙河	173
+zi jing bei lu	紫荆北路	170
+zi li cun	自力村	169
+zi wei hua yuan	紫薇花园	168
+zi yuan	梓园	166
+zi jing xi lu	紫荆西路	165
+zi he	淄河	164
+zi jing shu	紫荆树	162
+zi jie	字街	160
+zi zhu yuan	紫竹苑	157
+zi zhu yuan	紫竹园	156
+zi jing yuan	紫荆园	153
+zi dong hua gong cheng xue yuan	自动化工程学院	152
+zi fu	资福	151
+zi zhi qu xing zheng qu	自治区行政区	151
+zi wei cheng shi hua yuan	紫薇城市花园	145
+zi xing xian	资兴县	145
+zi yun cun	紫云村	145
+zi jing yuan	紫荆苑	141
+zi yuan xiao qu	紫苑小区	139
+zi tong qiao xi jie	梓潼桥西街	137
+zi jin nan yuan	紫金南苑	135
+zi nan jia yuan	紫南家园	135
+zi yun hua yuan	紫云花园	135
+zi ran ling	自然岭	133
+zi xin zhong hua guang chang	紫鑫中华广场	132
+zi zhu bei jie	紫竹北街	131
+zi yun she qu	紫云社区	130
+zi lang	紫琅	128
+zi sha lu	紫沙路	128
+zi yang de qu	资阳地区	128
+zi jin shan da jiu dian	紫金山大酒店	126
+zi jing jie	紫荆街	125
+zi qiang jie	自强街	125
+zi yang xian	资阳县	125
+zi wei dong lu	紫薇东路	123
+zi hua lu	紫花路	122
+zi geng xiang	子庚乡	120
+zi xin lu	自新路	120
+zi hu	紫湖	119
+zi qiang xiao qu	自强小区	119
+zi zhang lu	子长路	119
+zi qiao	子桥	117
+zi zhu yuan nan men	紫竹院南门	117
+zi teng hua yuan	紫藤花园	115
+zi xin cheng	紫鑫城	115
+zi ying	子英	115
+zi zhu qiao nan	紫竹桥南	115
+zi an cun	自安村	113
+zi fang yuan she qu	紫芳园社区	113
+zi jing nan lu	紫荆南路	113
+zi song	紫松	113
+zi ge zhuang cun	紫各庄村	110
+zi yang li jiao qiao	紫阳立交桥	110
+zi yun xiao qu	紫云小区	110
+zi fang lu	紫芳路	108
+zi guang guo ji jiao liu zhong xin	紫光国际交流中心	108
+zi jing hua lu nan kou	紫荆花路南口	108
+zi run xiang	滋润乡	108
+zi you jie cun	自由街村	108
+zi fang cun	梓坊村	105
+zi ke tan zhen	子科滩镇	105
+zi quan	紫泉	105
+zi qiang jie dao	自强街道	102
+zi you lu	自有路	102
+zi zhi qu shou fu la sa shi	自治区首府拉萨市	102
+zi fang pan xiang	紫坊畔乡	98
+zi fang shan	子房山	98
+zi ga xiang	字嘎乡	98
+zi gan xiang	子干乡	98
+zi hu cun	紫湖村	98
+zi jing xi lu chuang ye lu kou	紫荆西路创业路口	98
+zi juan xin cun	紫鹃新村	98
+zi li cun	梓里村	98
+zi nan shi chang	紫南市场	98
+zi qing ting	自清亭	98
+zi yang hua yuan	紫阳花苑	98
+zi zhu qiao bei	紫竹桥北	98
+zi fang lu	子芳路	93
+zi ku jie	字库街	93
+zi mei cun	紫美村	93
+zi nan jia yuan she qu	紫南家园社区	93
+zi si qiao cun	子思桥村	93
+zi xi cun	梓溪村	93
+zi zhong xiang	子中乡	93
+zi cai xi da jie	子材西大街	87
+zi chuang miao xiang	梓橦庙乡	87
+zi guang lu	紫光路	87
+zi ke tan	子科滩	87
+zi shan cun	紫山村	87
+zi shi zhen	资市镇	87
+zi song feng lin shang cheng	紫菘枫林上城	87
+zi tuo zhen	孜托镇	87
+zi wei lu	紫微路	87
+zi yang lu	资阳路	87
+zi ying cun	子英村	87
+zi zhu yuan gong yuan	紫竹园公园	87
+zi zhu yuan she qu	紫竹院社区	87
+zi jiang lu	紫江路	77
+zi li jia xiang	子里甲乡	77
+zi nan jia yuan bei zhan	紫南家园北站	77
+zi shui dao	资水道	77
+zi wei er cun	紫薇二村	77
+zi wu xiang	子午乡	77
+zi xi jie dao	资溪街道	77
+zi ya he bei	子牙河北	77
+zi ya he bei lu	子牙河北路	77
+zi ya he nan lu	子牙河南路	77
+zi yu xiang	资峪乡	77
+zi zhou lu	子洲路	77

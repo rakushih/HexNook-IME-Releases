@@ -1,0 +1,208 @@
+ji nan shi	济南市	468
+ji jiu zhong xin	急救中心	393
+ji mao shi chang	集贸市场	367
+ji lin shi	吉林市	344
+ji ning shi	济宁市	315
+ji chang lu	机场路	311
+ji an shi	吉安市	291
+ji long shi	基隆市	287
+ji yuan shi	济源市	284
+ji nian ta	纪念塔	262
+ji xi shi	鸡西市	258
+ji li ji tuan	吉利集团	244
+ji chang pai chu suo	机场派出所	237
+ji xiang lu	吉祥路	233
+ji xi	绩溪	231
+ji ming si	鸡鸣寺	229
+ji shan	稷山	229
+ji lin sheng tong hua shi	吉林省通化市	226
+ji li	集里	221
+ji mu nai	吉木乃	221
+ji ming	季明	217
+ji lin sheng si ping shi	吉林省四平市	216
+ji nan lu	济南路	216
+ji dian shi chang	机电市场	214
+ji zhou shi	冀州市	213
+ji chang zhuan xian	机场专线	210
+ji dian gong cheng xue yuan	机电工程学院	210
+ji xiang cun	吉祥村	210
+ji dian gong si	机电公司	209
+ji chuang chang	机床厂	208
+ji an shi	集安市	206
+ji mu sa er	吉木萨尔	203
+ji gong shan	鸡公山	198
+ji men qiao	蓟门桥	195
+ji chu gong si	基础公司	193
+ji che chang	机车厂	192
+ji shan	吉山	190
+ji xin	集新	186
+ji tou zhen	机投镇	183
+ji che che liang chang	机车车辆厂	182
+ji zhuang xiang gong si	集装箱公司	180
+ji nuo zu	基诺族	178
+ji chang lu kou	机场路口	175
+ji xiang niao	吉祥鸟	173
+ji zhong cun	集中村	170
+ji long shan	鸡笼山	167
+ji an lu	吉安路	166
+ji jia miao	纪家庙	163
+ji xiang jie	吉祥街	162
+ji lin sheng tu men shi	吉林省图们市	158
+ji tang	姬堂	157
+ji qing jia yuan	吉庆家园	156
+ji li da xue	吉利大学	153
+ji long	吉龙	151
+ji dong che liang guan li suo	机动车辆管理所	146
+ji shan cun	吉山村	146
+ji chang dao	机场道	145
+ji le	集乐	144
+ji shi guai	鸡市拐	144
+ji yi	集义	144
+ji pu lu	吉浦路	143
+ji mo xian	即墨县	141
+ji ning lu	济宁路	141
+ji tou qiao jie dao	机投桥街道	141
+ji chu gong ye xun lian zhong xin	基础工业训练中心	139
+ji an de qu	吉安地区	137
+ji bu ku zhen	吉布库镇	137
+ji shan	鸡山	137
+ji shi gang zhen	集士港镇	137
+ji ning shi	集宁市	136
+ji li jie dao ban shi chu	集里街道办事处	133
+ji xing	集星	133
+ji shan xin yu	积善新寓	132
+ji chuang yan jiu suo	机床研究所	131
+ji dian wu jin cheng	机电五金城	130
+ji zhou	鸡洲	130
+ji bei	集北	128
+ji tai cun	祭台村	128
+ji lin sheng mei he kou	吉林省梅河口	127
+ji xian ma shen qiao zhen	蓟县马伸桥镇	127
+ji chang guang chang	机场广场	125
+ji men qiao xi	蓟门桥西	125
+ji shen xin cun	机神新村	123
+ji xiang cheng xin shang ye jie	吉祥诚信商业街	123
+ji xie da xia	机械大厦	120
+ji feng zhen	鸡峰镇	119
+ji ju zhan	机具站	119
+ji liang ji tuan	吉粮集团	119
+ji men qiao bei	蓟门桥北	119
+ji shen cun	机神村	119
+ji an xian	集安县	117
+ji chang xin cun	机场新村	117
+ji chuan jie dao	济川街道	117
+ji cui xiang	积翠乡	117
+ji dian da xia	机电大厦	117
+ji qing lu	吉庆路	117
+ji shui xian wen feng zhen	吉水县文峰镇	117
+ji zhua shan	鸡爪山	117
+ji chang dao kou	机场道口	115
+ji ru xiang	吉汝乡	115
+ji shi	嵇师	115
+ji zhuang	纪庄	115
+ji men qiao dong	蓟门桥东	113
+ji sheng bie shu	吉晟别墅	113
+ji shi zhen	冀氏镇	113
+ji long po da jiu dian	吉隆坡大酒店	110
+ji ri ga lang tu ga cha	吉日嘎郎图嘎查	110
+ji shan zhong xue	稽山中学	110
+ji yan	季延	110
+ji er ge lang xiang	吉尔格郎乡	108
+ji wei	基尾	108
+ji xian sun ge zhuang man zu xiang	蓟县孙各庄满族乡	108
+ji xiang wu ye	吉祥物业	108
+ji yang jie dao	洎阳街道	108
+ji hua yuan xi men	季华园西门	105
+ji jia zhuang	姬家庄	105
+ji qu xiang	吉曲乡	105
+ji shi	矶石	105
+ji wa chang	机瓦厂	105
+ji xiong zhen	吉雄镇	105
+ji chuan cun	济川村	102
+ji dong	稽东	102
+ji jia	计家	102
+ji ju	吉居	102
+ji mai zhen	吉迈镇	102
+ji pan xiang	纪畔乡	102
+ji qing zhuang	吉庆庄	102
+ji shan xin cun	吉山新村	102
+ji wang zhen	纪王镇	102
+ji xiang nan lu	吉祥南路	102
+ji yuan	季园	102
+ji yuan xian	济源县	102
+ji hong yuan	集虹苑	98
+ji ju xiang	吉居乡	98
+ji ling cun	吉岭村	98
+ji ni sai xiang	吉尼赛乡	98
+ji ren gao le zhen	吉仁高勒镇	98
+ji ri ga lang tu zhen	吉日嘎朗图镇	98
+ji ri ga lang tu zhen	吉日嘎郎吐镇	98
+ji tai	纪台	98
+ji tang zhen	吉塘镇	98
+ji yun lu	纪蕴路	98
+ji zhao lu	吉兆路	98
+ji bei cun	集北村	93
+ji beng gang jie dao	吉崩岗街道	93
+ji cang xiang	吉仓乡	93
+ji da xiang	吉达乡	93
+ji dian xiang	集店乡	93
+ji fu jie	吉福街	93
+ji ge si tai zhen	吉格斯太镇	93
+ji he jie dao	济河街道	93
+ji jia zhuang xiang	吉家庄乡	93
+ji jiu ling	祭酒岭	93
+ji keng	吉坑	93
+ji li cun	辑里村	93
+ji liang kang jun	吉粮康郡	93
+ji lin sheng jiang yuan xian	吉林省江源县	93
+ji men qiao nan	蓟门桥南	93
+ji sheng lu	吉盛路	93
+ji xia	祭下	93
+ji xiao	极孝	93
+ji zhuang she qu	季庄社区	93
+ji da zong zhan	吉大总站	87
+ji er meng xiang	吉尔孟乡	87
+ji gong tan	鸡公滩	87
+ji jia cun	季家村	87
+ji le an	极乐庵	87
+ji li xu	吉利墟	87
+ji long shan lin chang	鸡笼山林场	87
+ji mi zhen	吉米镇	87
+ji qing yuan	吉庆苑	87
+ji qing zhuang cun	吉庆庄村	87
+ji shi shan bao an zu	积石山保安族	87
+ji shui men	吉水门	87
+ji ti xiang	集体乡	87
+ji xia cun	吉厦村	87
+ji ya hang	鸡鸭巷	87
+ji zhao hu tong	吉兆胡同	87
+ji zhuang gong si	基桩公司	87
+ji an xian gong ye yuan qu	吉安县工业园区	77
+ji ba	吉坝	77
+ji bei gong ye qu	集北工业区	77
+ji chang lu xin guang lu kou	机场路新光路口	77
+ji chang shui zu xiang	基场水族乡	77
+ji chang zhuang xiang	纪昌庄乡	77
+ji cun wei hui	吉村委会	77
+ji da shi chang	吉大市场	77
+ji ding zhen	吉定镇	77
+ji jia fang	吉家坊	77
+ji jia zhuang	季家庄	77
+ji jue xiang	基觉乡	77
+ji ka xiang	吉卡乡	77
+ji long shui ku	吉隆水库	77
+ji ming qiao	鸡鸣桥	77
+ji ming xiang	鸡鸣乡	77
+ji qing gong lu	集青公路	77
+ji shan xiang	积善乡	77
+ji shan ying	稷山营	77
+ji shui ba	积水坝	77
+ji suan xin cun	计算新村	77
+ji tan	吉滩	77
+ji tou shi chang	矶头市场	77
+ji xian xu jia tai xiang	蓟县许家台乡	77
+ji xie chang you er yuan	机械厂幼儿园	77
+ji xing cun	集星村	77
+ji xiu chang su she	机修厂宿舍	77
+ji yao cun	纪窑村	77
+ji zhua hu tong	鸡爪胡同	77

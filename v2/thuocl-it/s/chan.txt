@@ -1,0 +1,8 @@
+chan pin wen dang	产品文档	189
+chan sheng shi gui ze	产生式规则	107
+chan ye sheng tai lian	产业生态链	106
+chan ye hu lian wang	产业互联网	105
+chan pin ping lun	产品评论	99
+chan pin yan fa guan li	产品研发管理	86
+chan pin shu ju guan li	产品数据管理	81
+chan sheng shi xi tong	产生式系统	78

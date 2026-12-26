@@ -1,0 +1,74 @@
+man xing fei chuan ran xing ji bing	慢性非传染性疾病	417
+man xing zu sai xing fei ji bing	慢性阻塞性肺疾病	342
+man xing qian lie xian yan	慢性前列腺炎	327
+man xing shen gong neng shuai jie	慢性肾功能衰竭	325
+man xing shen zang bing	慢性肾脏病	322
+man xing fu xie	慢性腹泻	296
+man xing qi guan yan	慢性气管炎	271
+man xing pen qiang yan	慢性盆腔炎	258
+man xing dan nang yan	慢性胆囊炎	240
+man xing jie chang yan	慢性结肠炎	239
+man xing bai xue bing	慢性白血病	234
+man xing bi dou yan	慢性鼻窦炎	233
+man xing yi xian yan	慢性胰腺炎	232
+man xing jiu jing zhong du	慢性酒精中毒	216
+man xing shen xiao qiu shen yan	慢性肾小球肾炎	208
+man xing jie mo yan	慢性结膜炎	207
+man xing qian biao xing wei yan	慢性浅表性胃炎	203
+man xing xun ma zhen	慢性荨麻疹	199
+man xing xin li shuai jie	慢性心力衰竭	196
+man xing wei chang yan	慢性胃肠炎	192
+man xing zhong er yan	慢性中耳炎	189
+man xing pi lao zong he zheng	慢性疲劳综合症	183
+man xing bian tao ti yan	慢性扁桃体炎	182
+man xing lan wei yan	慢性阑尾炎	181
+man jing zi	蔓荆子	176
+man xing huo dong xing gan yan	慢性活动性肝炎	174
+man xing gu sui yan	慢性骨髓炎	170
+man xing bing du xing gan yan	慢性病毒性肝炎	160
+man xing hou yan	慢性喉炎	160
+man xing fei yuan xing xin zang bing	慢性肺源性心脏病	159
+man xing wei kui yang	慢性胃溃疡	145
+man xing hua nong xing zhong er yan	慢性化脓性中耳炎	144
+man xing lei nang yan	慢性泪囊炎	140
+man xing ya zhou yan	慢性牙周炎	137
+man xing shen yu shen yan	慢性肾盂肾炎	135
+man xing shu luan guan yan	慢性输卵管炎	120
+man xing bang guang yan	慢性膀胱炎	117
+man xing pai chi fan ying	慢性排斥反应	114
+man shi die gong tao chong	曼氏迭宫绦虫	112
+man xing bi jiao xing qing guang yan	慢性闭角型青光眼	109
+man xing jian zhi xing shen yan	慢性间质性肾炎	109
+man xing ying mo xia xue zhong	慢性硬膜下血肿	109
+man xing xin bao yan	慢性心包炎	95
+man xing bi yan yan	慢性鼻咽炎	91
+man xing ru xian yan	慢性乳腺炎	91
+man xing shi guan yan	慢性食管炎	91
+man xing wai er dao yan	慢性外耳道炎	91
+man xing qian yan xing gan yan	慢性迁延性肝炎	82
+man xing ya ken yan	慢性牙龈炎	82
+man xing ya sui yan	慢性牙髓炎	82
+man xing zi gong nei mo yan	慢性子宫内膜炎	82
+man shan bai	满山白	76
+man xing gen jian zhou yan	慢性根尖周炎	76
+man xing hua nong xing gu sui yan	慢性化脓性骨髓炎	76
+man xing dan guan yan	慢性胆管炎	69
+man xing feng shi xing xin zang bing	慢性风湿性心脏病	69
+man xing fu mo yan	慢性腹膜炎	69
+man xing jia zhuang xian yan	慢性甲状腺炎	69
+man bing du gan ran	慢病毒感染	61
+man gai	鳗钙	61
+man xing guang hua xing pi yan	慢性光化性皮炎	61
+man xing hua nong xing bi dou yan	慢性化脓性鼻窦炎	61
+man pi yan	螨皮炎	48
+man shan bai tang jiang	满山白糖浆	48
+man shen bao he ji	慢肾宝合剂	48
+man xing dan chun xing qing guang yan	慢性单纯性青光眼	48
+man xing nao mo yan	慢性脑膜炎	48
+man xing sai xian yan	慢性腮腺炎	48
+man xing shen yan zong he zheng	慢性肾炎综合征	48
+man xing shen yan zong he zheng	慢性肾炎综合症	48
+man xing you zou xing hong ban	慢性游走性红斑	48
+man xing zhi chang yan	慢性直肠炎	48
+man xiu lei dun bao he gao	曼秀雷敦薄荷膏	48
+man zhuang xue guan liu	蔓状血管瘤	48

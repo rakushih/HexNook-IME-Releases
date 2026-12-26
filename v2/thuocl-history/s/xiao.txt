@@ -1,0 +1,125 @@
+xiao quan	小泉	673
+xiao gang	肖刚	591
+xiao chun	小春	554
+xiao tian	小天	552
+xiao yan	小燕	537
+xiao yang	肖扬	495
+xiao ke	小柯	480
+xiao luo huo fu	肖洛霍夫	356
+xiao feng	肖峰	349
+xiao qian	萧乾	343
+xiao ze zheng er	小泽征尔	340
+xiao wen di	孝文帝	338
+xiao guo dong	肖国栋	334
+xiao jun	萧军	331
+xiao xue	晓雪	325
+xiao shu shen	萧淑慎	320
+xiao jin guang	肖劲光	317
+xiao jin	肖劲	314
+xiao ye li sha	小野丽莎	313
+xiao liang zhi	肖良志	312
+xiao yan	萧衍	309
+xiao tai hou	萧太后	305
+xiao hui	晓慧	303
+xiao jin guang	萧劲光	296
+xiao feng	萧峰	292
+xiao tong	萧统	270
+xiao wu di	孝武帝	265
+xiao you mei	萧友梅	265
+xiao tian qie rang	小田切让	260
+xiao yi su	萧毅肃	258
+xiao gong quan	萧公权	249
+xiao san	萧三	249
+xiao chu nv	萧楚女	238
+xiao dao cheng	萧道成	234
+xiao xiao lin	肖晓琳	232
+xiao bo er jia	小波尔加	228
+xiao jia	小甲	226
+xiao zhuo ji	萧灼基	226
+xiao ding	萧鼎	224
+xiao lin cheng	小林诚	219
+xiao bo ren	萧博仁	217
+xiao yi	小乙	217
+xiao li xun	小栗旬	212
+xiao ze ma li ya	小泽玛利亚	212
+xiao gang	萧纲	204
+xiao yi	萧绎	204
+xiao zheng nan	萧正楠	204
+xiao ming di	孝明帝	198
+xiao shi zhe zai	小室哲哉	198
+xiao li hua	肖利华	195
+xiao lin guang yi	小林光一	191
+xiao qiu shui	萧秋水	191
+xiao zhang hua	萧长华	191
+xiao jing di	孝静帝	188
+xiao yao nan	萧耀南	188
+xiao bao juan	萧宝卷	184
+xiao lu chun zi	小鹿纯子	184
+xiao bo na	肖伯纳	176
+xiao chu hui jie	小出惠介	176
+xiao ze	萧赜	176
+xiao lin jue	小林觉	166
+xiao yan	萧燕	166
+xiao chao gui	萧朝贵	161
+xiao luan	萧鸾	161
+xiao yun cong	萧云从	155
+xiao bao rong	萧宝融	148
+xiao cang you zi	小仓优子	148
+xiao chen	萧晨	148
+xiao fang zhi	萧方智	148
+xiao jian	孝建	148
+xiao lin xun	小林薰	148
+xiao lin you mei	小林优美	148
+xiao quan jin ri zi	小泉今日子	148
+xiao quan xiao tai lang	小泉孝太郎	148
+xiao xiang mei nai zi	小向美奈子	148
+xiao zhao di	孝昭帝	148
+xiao zhao ye	萧昭业	148
+xiao lin ai	小林爱	140
+xiao yuan liang zi	筱原凉子	140
+xiao zhuang di	孝庄帝	140
+xiao ge lian	肖革联	130
+xiao kui	萧岿	130
+xiao xi xing zhang	小西行长	130
+xiao xin	小辛	130
+xiao ye xian zhang	小野贤章	130
+xiao ze zheng yue	小泽征悦	130
+xiao zhuang	萧庄	130
+xiao zhuang huang hou	孝庄皇后	130
+xiao chu	笑楚	117
+xiao dong	萧栋	117
+xiao ji mei	肖纪美	117
+xiao liang you	萧良有	117
+xiao qiao hui	小桥惠	117
+xiao song tuo ye	小松拓也	117
+xiao tian he zheng	小田和正	117
+xiao xi zhen nai mei	小西真奈美	117
+xiao ze yuan	小泽圆	117
+xiao zhao wen	萧昭文	117
+xiao ban you jia	小阪由佳	98
+xiao chi rong zi	小池荣子	98
+xiao chuan yue si	小川悦司	98
+xiao cong	萧琮	98
+xiao dao guan	萧道管	98
+xiao dao nan	小岛南	98
+xiao dao sheng	小岛圣	98
+xiao de zao	萧德藻	98
+xiao guan yin	萧观音	98
+xiao lin hui mei	小林惠美	98
+xiao lin long	小林隆	98
+xiao lin xiang cai	小林香菜	98
+xiao lin you zi	小林优子	98
+xiao long you	萧龙友	98
+xiao pei yuan	萧培元	98
+xiao qi ai	筱崎爱	98
+xiao qing shui ya mei	小清水亚美	98
+xiao sen mei guo	小森美果	98
+xiao shan li ye	小山力也	98
+xiao shan ling	肖山令	98
+xiao shi you li	小室友里	98
+xiao tian jian	小畑健	98
+xiao xian zhen shu	小县真树	98
+xiao ye da fu	小野大辅	98
+xiao ye you shu	小野友树	98
+xiao zao chuan long jing	小早川隆景	98
+xiao zao chuan xiu qiu	小早川秀秋	98

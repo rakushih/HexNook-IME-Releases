@@ -1,0 +1,27 @@
+chu zhou shi	滁州市	310
+chu kou jia gong qu	出口加工区	292
+chu zu gong si	出租公司	292
+chu xiong zhou	楚雄州	276
+chu xiong shi	楚雄市	230
+chu zhou qu	楚州区	200
+chu qi men	储奇门	198
+chu jia	初家	140
+chu jia	褚家	134
+chu wang ling	楚王陵	128
+chu ni xiang	杵坭乡	120
+chu xiang jie	楚湘街	120
+chu fu jiang zhen	出阝江镇	113
+chu ku ying hu tong	储库营胡同	108
+chu xiong xian	楚雄县	108
+chu mu liang zhong chang	畜牧良种场	105
+chu yun chu	储运处	105
+chu kou gong ye qu	出口工业区	102
+chu yan suo	畜研所	102
+chu ni	杵坭	98
+chu ji xiang	褚集乡	93
+chu mu chang	畜牧厂	87
+chu xiong xi dao	楚雄西道	87
+chu an cun	楚安村	77
+chu ku ying	储库营	77
+chu mu guo lin chang	畜牧果林场	77
+chu zai	处仔	77

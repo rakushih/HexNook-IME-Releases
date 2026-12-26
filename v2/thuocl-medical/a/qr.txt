@@ -1,0 +1,16 @@
+qrht	清热化痰	274
+qrxh	清热泻火	272
+qrsj	清热生津	259
+qrqs	清热祛湿	243
+qrtljn	清热通淋胶囊	222
+qrhs	清热化湿	180
+qry	清热药	161
+qrjdkl	清热解毒颗粒	91
+qrjdp	清热解毒片	82
+qrlkl	清热灵颗粒	69
+qrbwjn	清热八味胶囊	61
+qrjdjn	清热解毒胶囊	61
+qrmmc	清热明目茶	61
+qrqskl	清热祛湿颗粒	61
+qracw	清热暗疮丸	48
+qrtlp	清热通淋片	48

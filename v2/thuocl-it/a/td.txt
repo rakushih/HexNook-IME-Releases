@@ -1,0 +1,16 @@
+tdxjf	梯度下降法	277
+tdbx	凸多边形	237
+tdxjsf	梯度下降算法	207
+tdbl	图的遍历	200
+tdcc	图的存储	176
+tdxz	替代选择	121
+tdms	通道模式	113
+tdxzgj	团队协作工具	112
+tdjk	通道接口	93
+tdml	通道命令	89
+tdsxsq	头戴式显示器	84
+tdmm	替代密码	83
+tds	推导树	72
+tdspq	通道适配器	65
+tdkzq	通道控制器	55
+tdw	土地网	53

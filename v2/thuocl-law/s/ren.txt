@@ -1,0 +1,34 @@
+ren min jian cha yuan	人民检察院	815
+ren min zheng zhi xie shang hui yi	人民政治协商会议	383
+ren min bi sheng zhi ya li	人民币升值压力	312
+ren jun guo nei sheng chan zong zhi	人均国内生产总值	282
+ren lei jing zi ku	人类精子库	192
+ren yuan jian du	人员监督	188
+ren xing heng dao xian	人行横道线	185
+ren min pei shen yuan zhi du	人民陪审员制度	183
+ren min jian du yuan zhi du	人民监督员制度	178
+ren xing hua zhi fa	人性化执法	175
+ren min fa yuan zu zhi fa	人民法院组织法	167
+ren min bi guan li tiao li	人民币管理条例	150
+ren da dai biao yi an	人大代表议案	143
+ren ti qi guan yi zhi tiao li	人体器官移植条例	129
+ren qian gong shi zhi	任前公示制	117
+ren shi dai li zhi du	人事代理制度	109
+ren min jian cha yuan zu zhi fa	人民检察院组织法	105
+ren min fa yuan shen pan an jian	人民法院审判案件	90
+ren qin liu gan zhen liao fang an	人禽流感诊疗方案	88
+ren shi jian du	人事监督	82
+ren zhi qian gong shi zhi	任职前公示制	82
+ren zhi shi yong qi zhi du	任职试用期制度	77
+ren yi xing gui ding	任意性规定	71
+ren shi pin yong he tong	人事聘用合同	65
+ren quan he gong min quan xuan yan	人权和公民权宣言	60
+ren min jie fang jun cai wu bu	人民解放军财务部	32
+ren min diao jie yuan su zhi	人民调解员素质	30
+ren cai pai qian fa	人才派遣法	25
+ren lei sheng zhi ke ji tiao li	人类生殖科技条例	22
+ren zhen dui dai ren quan	认真对待人权	20
+ren cai gong xian lv	人才贡献率	16
+ren min bi hui lv fa an	人民币汇率法案	16
+ren min fa ting shu ji yuan	人民法庭书记员	16
+ren ge quan fa zhuan lun	人格权法专论	12

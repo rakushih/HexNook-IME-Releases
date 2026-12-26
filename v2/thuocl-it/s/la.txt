@@ -1,0 +1,7 @@
+la ji hui shou qi	垃圾回收器	404
+la ji shou ji	垃圾收集	386
+la ji hui shou ji zhi	垃圾回收机制	383
+la ji shou ji qi	垃圾收集器	374
+la ji hui shou suan fa	垃圾回收算法	237
+la ji shou ji suan fa	垃圾收集算法	209
+la pu la si suan zi	拉普拉斯算子	166

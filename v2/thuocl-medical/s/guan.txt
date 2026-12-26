@@ -1,0 +1,42 @@
+guan zhuang bing du	冠状病毒	491
+guan jie dian	关节点	418
+guan cong	灌丛	318
+guan xi	灌洗	284
+guan jie jing	关节镜	280
+guan tong shang	贯通伤	276
+guan zhuang dong mai zao ying	冠状动脉造影	245
+guan yuan	关元	223
+guan zhuang dong mai jing luan	冠状动脉痉挛	223
+guan liu	灌流	219
+guan yuan xue	关元穴	217
+guan jie niu shang	关节扭伤	207
+guan zhuang dong mai da qiao shu	冠状动脉搭桥术	199
+guan zhuang dong mai xia zhai	冠状动脉狭窄	193
+guan jie huo dong du	关节活动度	170
+guan yi	管轶	168
+guan xi wang xiang	关系妄想	163
+guan mu tong	关木通	153
+guan mai da qiao shu	冠脉搭桥术	152
+guan jie qiang zhi	关节强直	147
+guan jie jing jian cha	关节镜检查	120
+guan zha guang chang	关闸广场	114
+guan mu dai	灌木带	112
+guan zha ma lu	关闸马路	109
+guan zu	管足	109
+guan li xue ji chu	管理学基础	106
+guan jie zhi tong gao	关节止痛膏	95
+guan xin su he wan	冠心苏合丸	95
+guan mai tong pian	冠脉通片	87
+guan jie nei you li ti	关节内游离体	82
+guan zhuang hua	管状花	76
+guan qiao	官窍	69
+guan xin ning	冠心宁	69
+guan gou	冠沟	61
+guan xin ning zhu she ye	冠心宁注射液	61
+guan xin sheng mai wan	冠心生脉丸	61
+guan xin su he jiao nang	冠心苏合胶囊	61
+guan huang gan mao ke li	贯黄感冒颗粒	48
+guan tong shu jiao nang	关通舒胶囊	48
+guan xin dan can jiao nang	冠心丹参胶囊	48
+guan xin dan can pian	冠心丹参片	48
+guan xin jing pian	冠心静片	48

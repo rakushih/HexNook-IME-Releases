@@ -1,0 +1,46 @@
+qiang hua mian yi	强化免疫	404
+qiang xin yao	强心药	174
+qiang li mei su	强力霉素	171
+qiang li pi pa lou	强力枇杷露	135
+qiang li nao xin kang jiao nang	强力脑心康胶囊	99
+qiang shang nang	腔上囊	99
+qiang yang bao shen wan	强阳保肾丸	99
+qiang po xing ren ge zhang ai	强迫型人格障碍	91
+qiang li tian ma du zhong jiao nang	强力天麻杜仲胶囊	87
+qiang po xing shen jing zheng	强迫性神经症	87
+qiang shen yang xin jiao nang	强肾养心胶囊	87
+qiang yi ji dian fen	羟乙基淀粉	87
+qiang bing ji dian fen	羟丙基淀粉	82
+qiang bing ji jia ji xian wei su	羟丙基甲基纤维素	82
+qiang jia ji kang quan	羟甲基糠醛	82
+qiang zhi xing ji ying yang bu liang	强直性肌营养不良	82
+qiang bing ji xian wei su	羟丙基纤维素	76
+qiang dan chuang	枪弹创	69
+qiang gu jiao nang	强骨胶囊	69
+qiang gu sheng xue kou fu ye	强骨生血口服液	69
+qiang jia ji xian wei su	羟甲基纤维素	69
+qiang ben huang suan gai	羟苯磺酸钙	61
+qiang ding suan na	羟丁酸钠	61
+qiang huo sheng shi tang	羌活胜湿汤	61
+qiang jia xiang dou su	羟甲香豆素	61
+qiang jia yan an pian	羟甲烟胺片	61
+qiang li gan mao pian	强力感冒片	61
+qiang li pi kang wang	强力皮康王	61
+qiang long yi shen jiao nang	强龙益肾胶囊	61
+qiang yi ji dian fen zhu she ye	羟乙基淀粉注射液	61
+qiang ben huang suan gai jiao nang	羟苯磺酸钙胶囊	48
+qiang jia ji xian wei su na	羟甲基纤维素钠	48
+qiang jia xi long	羟甲烯龙	48
+qiang jin jian gu wan	强筋健骨丸	48
+qiang jing mai zao ying	腔静脉造影	48
+qiang jing mai zu sai zong he zheng	腔静脉阻塞综合征	48
+qiang li an chuan tong	强力安喘通	48
+qiang li ding xuan pian	强力定眩片	48
+qiang li jian shen jiao nang	强力健身胶囊	48
+qiang li pi pa jiao nang	强力枇杷胶囊	48
+qiang qin	羟嗪	48
+qiang shen jiao nang	强身胶囊	48
+qiang suan zhong du	强酸中毒	48
+qiang xi shu jian	羟喜树碱	48
+qiang yi ji xian wei su	羟乙基纤维素	48
+qiang yue ru gao	羌月乳膏	48

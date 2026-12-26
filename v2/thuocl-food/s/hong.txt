@@ -1,0 +1,106 @@
+hong shao shi zi tou	红烧狮子头	211
+hong mao dan	红毛丹	207
+hong sui cha	红碎茶	205
+hong bin lou	鸿宾楼	202
+hong shao niu rou mian	红烧牛肉面	195
+hong shao zhu ti	红烧猪蹄	189
+hong shao li yu	红烧鲤鱼	182
+hong dou zhou	红豆粥	181
+hong gao	烘糕	170
+hong shu fen si	红薯粉丝	165
+hong shu zhou	红薯粥	160
+hong cu li	红醋栗	158
+hong hua huang	红花黄	156
+hong shan yu	烘山芋	151
+hong shu fen tiao	红薯粉条	150
+hong you chao shou	红油抄手	150
+hong men rou	红焖肉	144
+hong qu hong	红曲红	140
+hong shao niu nan	红烧牛腩	135
+hong shao hai can	红烧海参	133
+hong shao da xia	红烧大虾	123
+hong ya wai wei tao	红芽歪尾桃	119
+hong shao ti jin	红烧蹄筋	116
+hong zao nian gao	红枣年糕	116
+hong shao wu hua rou	红烧五花肉	112
+hong shao suo zi xie	红烧梭子蟹	110
+hong shao tu tou	红烧兔头	110
+hong zao fu ling zhou	红枣茯苓粥	107
+hong shao ye ya	红烧野鸭	106
+hong shao hui yu	红烧鮰鱼	103
+hong mi hong	红米红	102
+hong zao ju hua zhou	红枣菊花粥	101
+hong jiao niang rou	红椒酿肉	100
+hong song bao	红松宝	100
+hong xia su xin tang	红虾酥心糖	100
+hong shao niu rou guan tou	红烧牛肉罐头	94
+hong ba yu chi	红扒鱼翅	93
+hong shao dong gua	红烧冬瓜	92
+hong xing tai	鸿兴泰	87
+hong jiang ya	洪江鸭	86
+hong shao cao yu	红烧草鱼	86
+hong miao su bing	红庙酥饼	83
+hong dou ji	洪都鸡	82
+hong guo cha	红果茶	82
+hong shao li zi ji	红烧栗子鸡	81
+hong men hai can	红焖海参	78
+hong jiu zhu pai	红酒猪排	77
+hong shao zhu ti zi	红烧猪蹄子	77
+hong shao ni	红苕泥	76
+hong luo bo pai gu tang	红萝卜排骨汤	74
+hong shao xia ba	红烧下巴	74
+hong dou li yu tang	红豆鲤鱼汤	73
+hong shao gu lu rou	红烧咕噜肉	73
+hong shao quan gou	红烧全狗	73
+hong mei pai cui song tang	红梅牌脆松糖	70
+hong pao lian zi	红袍莲子	70
+hong shao chi bei	红烧赤贝	70
+hong song gui yu	红松鳜鱼	70
+hong you ya zi	红油鸭子	70
+hong zi ji si huang gua	洪字鸡丝黄瓜	70
+hong shan qiao guang bing	洪山桥光饼	68
+hong shao zhu du	红烧猪肚	68
+hong si cai	红丝菜	68
+hong shao juan ji	红烧卷鸡	66
+hong yan tang	红颜汤	66
+hong dong lao zao	洪洞醪糟	64
+hong la jiao bao chao shan pian	红辣椒爆炒鳝片	64
+hong wan shou	红万寿	64
+hong shao bing	红苕饼	62
+hong shao zhu yao	红烧猪腰	62
+hong shu kuan fen	红薯宽粉	62
+hong zao yi ren zhou	红枣薏仁粥	62
+hong dou bai he tang shui	红豆百合糖水	59
+hong qi huo yu	红杞活鱼	59
+hong shu suan nai	红薯酸奶	59
+hong ka li jin gua jia ji ya	红咖喱金瓜加积鸭	56
+hong qing ting yu tou huo guo	红蜻蜓鱼头火锅	56
+hong shao qi lin mian	红烧麒麟面	56
+hong shao zhu nao	红烧猪脑	56
+hong xi bao	红喜包	56
+hong zao yu si	红糟鱼丝	56
+hong ba pai chi	红扒排翅	51
+hong cha bing gan	红茶饼干	51
+hong cha fa shi bao bing	红茶法式薄饼	51
+hong cha hai mian dan gao	红茶海绵蛋糕	51
+hong jiao bao xian xia	红椒爆鲜虾	51
+hong jiu niu nan	红酒牛腩	51
+hong qi shun fan guan	鸿起顺饭馆	51
+hong qiao lv dou gao	虹桥绿豆糕	51
+hong shao fu pi	红烧浮皮	51
+hong tang guo kui	红糖锅盔	51
+hong you chao shou jiang	红油抄手酱	51
+hong zao dun li	红枣炖梨	51
+hong zao gou qi nai	红枣枸杞奶	51
+hong zao hong tang zhu nan gua	红枣红糖煮南瓜	51
+hong zao su rou	红枣酥肉	51
+hong bai guo ren tang	红白果仁汤	44
+hong cong shao la rou	红葱烧腊肉	44
+hong dou lian zao zong	红豆莲枣粽	44
+hong dou yuan zai tang	红豆圆仔汤	44
+hong hua tan xiang cha	红花檀香茶	44
+hong lian shao bing	红脸烧饼	44
+hong lou gao dian	红楼糕点	44
+hong shao hou tou mo	红烧猴头蘑	44
+hong tang mi hua tang	红糖米花糖	44
+hong zao dun ji yu tang	红枣炖鲫鱼汤	44

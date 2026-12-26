@@ -1,0 +1,6 @@
+mai chong kuan du	脉冲宽度	164
+mai zi xue yuan	麦子学院	131
+mai chong zao sheng	脉冲噪声	115
+mai chong pin lv	脉冲频率	101
+mai chong fu du	脉冲幅度	79
+mai dong zhen lie	脉动阵列	53

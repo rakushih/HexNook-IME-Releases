@@ -1,0 +1,102 @@
+xi jing yi yuan	西京医院	519
+xi bu qu ming	西布曲明	398
+xi shou ji liang lv	吸收剂量率	375
+xi tong xing hong ban lang chuang	系统性红斑狼疮	375
+xi ru xing sun shang	吸入性损伤	359
+xi zang gao yuan	西藏高原	356
+xi bao sheng wu xue	细胞生物学	347
+xi jun xing shi wu zhong du	细菌性食物中毒	347
+xi ru xing fei yan	吸入性肺炎	340
+xi jun xing li ji	细菌性痢疾	317
+xi guan xing liu chan	习惯性流产	307
+xi bo ke la di	希波克拉底	280
+xi guan jie bing	膝关节病	274
+xi jun xing gan ran	细菌性感染	255
+xi bao yi zhi	细胞移植	245
+xi zhi qi guan	细支气管	230
+xi shi ye	稀释液	223
+xi jun xing fei yan	细菌性肺炎	219
+xi di lan	西地兰	214
+xi tong sheng wu xue	系统生物学	211
+xi jun xing qian lie xian yan	细菌性前列腺炎	202
+xi guan jie sun shang	膝关节损伤	199
+xi jun xing yin dao yan	细菌性阴道炎	192
+xi bao ku	细胞库	188
+xi jun du su	细菌毒素	185
+xi bao sheng li xue	细胞生理学	183
+xi bao ai	细胞癌	181
+xi jun nei du su	细菌内毒素	178
+xi si min	息斯敏	174
+xi yan ping zhu she ye	喜炎平注射液	169
+xi mi ti ding	西咪替丁	168
+xi huang cao	溪黄草	165
+xi bao yi chuan xue	细胞遗传学	164
+xi jun xing nao mo yan	细菌性脑膜炎	164
+xi luo da	希罗达	159
+xi gen	吸根	156
+xi bao fen lie su	细胞分裂素	155
+xi guan jie zhi huan shu	膝关节置换术	152
+xi fang wen ming shi	西方文明史	147
+xi bi tai	洗必泰	144
+xi yang can jiao nang	西洋参胶囊	144
+xi jun xing chang yan	细菌性肠炎	140
+xi jun xing jie mo yan	细菌性结膜炎	138
+xi xin nao zhu she ye	细辛脑注射液	138
+xi tong jie pou	系统解剖	135
+xi guan jie tuo wei	膝关节脱位	133
+xi xin nao	细辛脑	131
+xi zhi qi guan yan	细支气管炎	129
+xi jun xing xin nei mo yan	细菌性心内膜炎	127
+xi yang can han pian	西洋参含片	127
+xi jun xing yin dao bing	细菌性阴道病	117
+xi tong xing xue guan yan	系统性血管炎	117
+xi bao sheng zhang yin zi	细胞生长因子	114
+xi chen	矽尘	112
+xi gua shuang run hou pian	西瓜霜润喉片	112
+xi ru xing tan ju	吸入性炭疽	106
+xi tuo xi dan kang	西妥昔单抗	106
+xi bao bing li xue	细胞病理学	103
+xi jun xue jian yan	细菌学检验	103
+xi ni luo he re	西尼罗河热	103
+xi shun xian chong bing	吸吮线虫病	103
+xi jun xing fu mo yan	细菌性腹膜炎	95
+xi bao jiao dan bai	细胞角蛋白	91
+xi bao xing tai xue	细胞形态学	91
+xi jiao de huang tang	犀角地黄汤	91
+xi bao mian yi xue	细胞免疫学	87
+xi de dian han pian	西地碘含片	87
+xi tong jie pou xue	系统解剖学	87
+xi bao zhou qi dan bai	细胞周期蛋白	82
+xi guan xing tuo wei	习惯性脱位	82
+xi jun xing jiao mo yan	细菌性角膜炎	82
+xi shu jian	喜树碱	82
+xi si ta ding na	西司他丁钠	82
+xi huang wan	西黄丸	76
+xi lian cao	豨莶草	76
+xi luo ta zuo pian	西洛他唑片	76
+xi pa yi gu ken ye	西帕依固龈液	76
+xi yi nei ke xue	西医内科学	76
+xi bao sheng zhang tai	细胞生长肽	69
+xi jun xing bang guang yan	细菌性膀胱炎	69
+xi ni xian	悉尼线	69
+xi bao nian fu fen zi	细胞粘附分子	61
+xi bi lv an han pian	西吡氯铵含片	61
+xi jun xing jiao mo kui yang	细菌性角膜溃疡	61
+xi ru ma zui yao	吸入麻醉药	61
+xi shan lie xi	喜山鬣蜥	61
+xi bao biao mian kang yuan	细胞表面抗原	48
+xi bao dong li xue	细胞动力学	48
+xi guan jie jie he	膝关节结核	48
+xi hong hua gan	西红花苷	48
+xi huang qing xing wan	西黄清醒丸	48
+xi jiao cha ren dai	膝交叉韧带	48
+xi jiao de huang wan	犀角地黄丸	48
+xi jiao hua du wan	犀角化毒丸	48
+xi li duan jia zhi	膝离断假肢	48
+xi ling jie du wan	犀羚解毒丸	48
+xi mi ti ding pian	西咪替丁片	48
+xi suo mi xing	西索米星	48
+xi tong xing jie chu xing pi yan	系统性接触性皮炎	48
+xi wu er quan rong ye	稀戊二醛溶液	48
+xi yi wai ke xue	西医外科学	48
+xi zhi qi guan fei pao ai	细支气管肺泡癌	48

@@ -1,0 +1,17 @@
+rlgs	热力公司	302
+rls	瑞丽市	246
+rljk	人拉肩扛	165
+rl	荣隆	155
+rl	瑞立	151
+rl	容里	150
+rlsq	仁里社区	128
+rlyj	儒林雅居	119
+rlx	日朗乡	105
+rlx	瑞丽县	105
+rlxx	容里小学	105
+rlzx	容里中学	98
+rlx	热龙乡	93
+rlgqz	热力供气站	77
+rljd	仁里街道	77
+rlsq	儒林社区	77
+rlx	日龙乡	77

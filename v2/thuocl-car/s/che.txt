@@ -1,0 +1,32 @@
+che zhan qi jian	车展期间	275
+che zai dian hua	车载电话	251
+che zai bing xiang	车载冰箱	221
+che zai dian nao	车载电脑	207
+che zai dian tai	车载电台	174
+che zai dao hang xi tong	车载导航系统	172
+che men bo li	车门玻璃	170
+che nei hou shi jing	车内后视镜	164
+che mi pin dao	车迷频道	135
+che men fu shou	车门扶手	133
+che zai zi dong zhen duan xi tong	车载自动诊断系统	121
+che nei zhong kong suo	车内中控锁	118
+che zai dui jiang ji	车载对讲机	113
+che men ge yin	车门隔音	84
+che xian ji suan	车险计算	84
+che nei yue du deng	车内阅读灯	83
+che ti bao yang	车体保养	74
+che tie wen hua	车贴文化	62
+che lun shi gai	车轮饰盖	60
+che zai ying die ji	车载影碟机	59
+che shen zhu dong kong zhi xi tong	车身主动控制系统	55
+che lun dong ping heng ji	车轮动平衡机	54
+che nei wen du chuan gan qi	车内温度传感器	54
+che shen xiao zheng she bei	车身校正设备	54
+che su biao jian yan tai	车速表检验台	49
+che guan xue yuan	车管学院	47
+che liang wai qian	车辆外迁	41
+che men kai du xian wei qi	车门开度限位器	41
+che liang wai bai zhi	车辆外摆值	23
+che shen qing xi she bei	车身清洗设备	23
+che tan bai fen bai	车坛百分百	23
+che zai hou zuo yu le xi tong	车载后座娱乐系统	23

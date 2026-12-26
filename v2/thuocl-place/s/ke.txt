@@ -1,0 +1,110 @@
+ke ji ju	科技局	354
+ke ji cheng	科技城	340
+ke yun zhong xin	客运中心	307
+ke yun duan	客运段	298
+ke luo la duo zhou	科罗拉多州	297
+ke la ma yi shi	克拉玛依市	296
+ke yun zong zhan	客运总站	283
+ke yun ma tou	客运码头	278
+ke lai si te che qi	克赖斯特彻奇	270
+ke cun	客村	265
+ke yun zhong xin zhan	客运中心站	256
+ke ji gong ye yuan	科技工业园	237
+ke er ke zi zu	柯尔克孜族	235
+ke ji da xia	科技大厦	222
+ke da	科达	220
+ke yun xi zhan	客运西站	209
+ke yun dong zhan	客运东站	203
+ke ji er lu	科技二路	195
+ke cheng	柯城	189
+ke la ma yi lu	克拉玛依路	183
+ke ji liu lu	科技六路	177
+ke ji lu xi kou	科技路西口	174
+ke yuan lu	科苑路	173
+ke ji si lu	科技四路	170
+ke la ma yi xi lu	克拉玛依西路	167
+ke ji yuan zhong	科技园中	166
+ke long kong tiao	科龙空调	166
+ke tuo nu	科托努	165
+ke ji yi lu	科技一路	161
+ke tou	客头	159
+ke ji jing ying guan li xue yuan	科技经营管理学院	158
+ke la ma yi dong lu	克拉玛依东路	158
+ke jia	柯家	157
+ke xi lu	克西路	157
+ke shan lu	克山路	147
+ke sheng xiang	柯生乡	147
+ke fa lu	科发路	142
+ke hu de zhi	客户地址	141
+ke ji san lu	科技三路	141
+ke ji wu lu	科技五路	141
+ke hu zhen	克虎镇	137
+ke ling xiang	克令乡	137
+ke dong lu	克东路	135
+ke mao da xia	科贸大厦	135
+ke lin	柯麟	134
+ke tang	可塘	134
+ke zi le su zhou	克孜勒苏州	134
+ke er gu ti xiang	克尔古提乡	132
+ke cheng qu zheng fu	柯城区政府	130
+ke ke tie re ke xiang	科克铁热克乡	126
+ke hu	可湖	125
+ke ji xin cun	科技新村	125
+ke yan feng jing qu	柯岩风景区	125
+ke zi le tao xiang	克孜勒陶乡	125
+ke ke ya xiang	科克亚乡	120
+ke yuan hua yuan	科苑花园	119
+ke li si tuo ba er	克里斯托巴尔	117
+ke feng qiao nan	科丰桥南	115
+ke ji shang mao xue yuan	科技商贸学院	115
+ke le lu	可乐路	115
+ke luo dong	柯洛洞	115
+ke qiao zhen	柯桥镇	115
+ke bo ke yu zi xiang	克伯克于孜乡	113
+ke li yang xiang	克里阳乡	113
+ke mu cun	可慕村	113
+ke bo zhong xin	科博中心	110
+ke cai xiang	科才乡	110
+ke ji lu xiao qu	科技路小区	110
+ke ji jing ji guan li xue yuan	科技经济管理学院	108
+ke ji yuan nan	科技园南	108
+ke jie hua qiao nong chang	柯街华侨农场	108
+ke la	柯拉	105
+ke mu	可慕	102
+ke qiao zhong xue	柯桥中学	102
+ke ji liu lu zhong duan	科技六路中段	98
+ke lan xian	苛岚县	98
+ke lin xiang	克林乡	98
+ke lou	客楼	98
+ke zi le su xiang	克孜勒苏乡	98
+ke guo xiang	克果乡	93
+ke he xiang	柯河乡	93
+ke ji er lu zhong duan	科技二路中段	93
+ke ji si lu dong duan	科技四路东段	93
+ke jia zhai	柯家寨	93
+ke lu ke zhen	柯鲁柯镇	93
+ke wang cun	科旺村	93
+ke zhang xiang	克长乡	93
+ke chuang er jie	科创二街	87
+ke chun she qu	科春社区	87
+ke cuo cun	柯厝村	87
+ke hua lu er huan lu kou	科华路二环路口	87
+ke la xiang	柯拉乡	87
+ke luo dong xiang	柯洛洞乡	87
+ke qi li ke nong chang	克其力克农场	87
+ke ren cun	科任村	87
+ke shan cun	科山村	87
+ke xue lu jie dao	科学路街道	87
+ke yi he zhen	克一河镇	87
+ke hua nan lu bei	科华南路北	77
+ke hua qiao	柯华桥	77
+ke hua zhong lu nan	科华中路南	77
+ke ji da xue guan zhuang xiao qu	科技大学管庄校区	77
+ke ji liu lu xi duan	科技六路西段	77
+ke ke li xiang	柯柯里乡	77
+ke ma xiang	克玛乡	77
+ke qu zhen	柯曲镇	77
+ke shan gong yuan	科山公园	77
+ke xu she qu	科煦社区	77
+ke xue yuan xiao qu	科学院小区	77
+ke yan bei lu	科研北路	77

@@ -1,0 +1,22 @@
+bo luo mi	菠萝蜜	275
+bo pu	博普	197
+bo luo guan tou	菠萝罐头	170
+bo yu	拨鱼	154
+bo bo tang	波波糖	149
+bo cai zhu gan tang	菠菜猪肝汤	124
+bo cai ji dan tang	菠菜鸡蛋汤	106
+bo yu mian	拨御面	94
+bo wang guo kui	博望锅盔	91
+bo li you yu	玻璃鱿鱼	85
+bo luo ji ding	菠萝鸡丁	81
+bo cai jin gou dou fu tang	菠菜金钩豆腐汤	80
+bo shan kao rou	博山烤肉	80
+bo cai wan zi tang	菠菜丸子汤	79
+bo li xian mo	玻璃鲜墨	64
+bo cai chao sheng yu pian	菠菜炒生鱼片	59
+bo li dan gao	玻璃蛋糕	59
+bo li su ji	玻璃酥鸡	59
+bo luo ruan tang	菠萝软糖	59
+bo ai jiang mian tiao	博爱浆面条	44
+bo cai dan rong	菠菜蛋蓉	44
+bo luo long yan yu	菠萝龙眼鱼	44

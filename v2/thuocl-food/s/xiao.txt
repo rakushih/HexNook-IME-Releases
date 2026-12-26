@@ -1,0 +1,50 @@
+xiao pao ji	消泡剂	260
+xiao long bao zi	小笼包子	219
+xiao cong ban dou fu	小葱拌豆腐	195
+xiao bian dou	小扁豆	173
+xiao yuan mian bao	小圆面包	169
+xiao gan ma tang	孝感麻糖	163
+xiao long man tou	小笼馒头	163
+xiao mai pi jiu	小麦啤酒	149
+xiao shao xing ji zhou	小绍兴鸡粥	140
+xiao shan luo bo gan	萧山萝卜干	132
+xiao shan hua bian	萧山花边	124
+xiao yue dan zai mian	小月担仔面	124
+xiao hong tou	小红头	119
+xiao long zheng niu rou	小笼蒸牛肉	116
+xiao long guan tang bao	小笼灌汤包	112
+xiao chao niu rou	小炒牛肉	106
+xiao hua pian	小花片	106
+xiao mao jiao	小猫脚	98
+xiao chao huang niu rou	小炒黄牛肉	95
+xiao dou gao	小豆糕	95
+xiao tao yuan wei tang	小桃园煨汤	94
+xiao zheng bao	小蒸包	93
+xiao huang yu	小黄玉	92
+xiao mi	宵米	91
+xiao long fen zheng niu rou	小笼粉蒸牛肉	89
+xiao xiao huo shao	筱筱火勺	89
+xiao hai su tang	小孩酥糖	88
+xiao guo lu er kuai	小锅卤饵块	83
+xiao shan yang mei	萧山杨梅	81
+xiao xiang zhu shou	潇湘猪手	80
+xiao dou geng	小豆羹	77
+xiao mi sha la	小米沙拉	76
+xiao shu dong gua zhong	消暑冬瓜盅	75
+xiao chao pang xie	小炒螃蟹	74
+xiao lin jian bing	小林煎饼	73
+xiao mai cao dan ta	小麦草蛋挞	73
+xiao suan liu an su	硝酸硫胺素	73
+xiao cong bing	小葱饼	71
+xiao nao ke shao kao	小脑壳烧烤	68
+xiao xiang wu yuan gui	潇湘五元龟	66
+xiao ji zhu xi fan	小鸡煮稀饭	62
+xiao lin huang jiang	小林黄姜	59
+xiao xi gua gua	小稀瓜瓜	59
+xiao yang geng	小羊羹	59
+xiao chao bai cai	小炒白菜	56
+xiao cong shao cai yu	小葱烧财鱼	56
+xiao rou mian	小肉面	56
+xiao yi huo shao	孝义火烧	56
+xiao cha gao	小茶糕	51
+xiao bai cai yi mi zhou	小白菜苡米粥	44

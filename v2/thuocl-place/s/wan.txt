@@ -1,0 +1,157 @@
+wan ning shi	万宁市	306
+wan shou lu	万寿路	268
+wan yuan shi	万源市	242
+wan sheng wei	万胜围	214
+wan shou si	万寿寺	207
+wan xian	万县	207
+wan fo shan	万佛山	204
+wan hang du lu	万航渡路	200
+wan ping nan lu	宛平南路	188
+wan ke mei li zhi cheng	万科魅力之城	183
+wan ke jin se jia yuan	万科金色家园	181
+wan nian hua cheng	万年花城	180
+wan yuan lu	万源路	180
+wan da	晚大	177
+wan nian lu	万年路	177
+wan mi po zhen	碗米坡镇	171
+wan shou qiao	万寿桥	170
+wan chuan	万川	169
+wan quan si	万泉寺	167
+wan shan te qu	万山特区	167
+wan guo guang chang	万国广场	166
+wan fo hua qiao ling yuan	万佛华侨陵园	165
+wan rong lu	万荣路	164
+wan fu qiao	万福桥	161
+wan an lu	万安路	160
+wan ping lu	宛平路	160
+wan kang	万康	159
+wan nan gu cun luo	皖南古村落	158
+wan bai lin qu wei	万柏林区委	157
+wan he lu	万和路	157
+wan shou xi gong	万寿西宫	157
+wan zhuang	万庄	157
+wan jia zhuang	万家庄	155
+wan da hua fu	万达华府	154
+wan tang	湾塘	154
+wan feng cun	万丰村	153
+wan shou gong yuan	万寿公园	153
+wan fu she qu	万福社区	152
+wan shi li ji tuan	万事利集团	151
+wan ke guang ming cheng shi	万科光明城市	148
+wan liu zhong lu	万柳中路	146
+wan shou zhong lu	万寿中路	146
+wan hong	万虹	144
+wan shou zhuang	万寿庄	144
+wan jia hua cheng	万家花城	142
+wan xin cun	万新村	141
+wan xian shi	万县市	140
+wan an cun	万安村	139
+wan song ling lu kou	万松岭路口	138
+wan zhuang cun	万庄村	138
+wan di	湾底	137
+wan ning xian	万宁县	137
+wan tian	万田	137
+wan jia bai huo	万佳百货	136
+wan jiang gong he xin cheng	万江共和新城	136
+wan fang le zou you yu tian	万方乐奏有于阗	134
+wan yi shui ku	万宜水库	134
+wan tan	湾潭	133
+wan yu	万鱼	133
+wan yuan xian	万源县	133
+wan quan zhuang	万泉庄	132
+wan ping zhen	万坪镇	131
+wan yang	万杨	131
+wan tong da xia	万通大厦	128
+wan ke hua yuan	万科花园	127
+wan shou lu bei kou	万寿路北口	127
+wan guo yuan	万果园	126
+wan hong xi jie	万红西街	126
+wan sheng shi lin	万盛石林	126
+wan shou chan si	万寿禅寺	123
+wan jia qiao	万家桥	122
+wan liu lu	万柳路	120
+wan min xiang	万民乡	120
+wan shun lu	万顺路	120
+wan de lu	万德路	119
+wan li cun	湾里村	119
+wan ke dong jun	万科东郡	117
+wan xia cun	湾厦村	117
+wan zi cun	湾子村	117
+wan bu	万埠	115
+wan hua shan xiang	万花山乡	115
+wan ba	湾坝	113
+wan guo jin se jia yuan	万国金色家园	113
+wan shan hu	万山湖	110
+wan da zi jin ming zhu	万达紫金明珠	108
+wan dong	万洞	108
+wan jia tong	万佳通	108
+wan ke mei li cheng	万科魅力城	108
+wan liu zhong lu nan kou	万柳中路南口	108
+wan shou chang	万寿场	108
+wan ting shi	畹町市	108
+wan xiang yuan	万象园	108
+wan zi ying	万子营	108
+wan fang qiao dong	万芳桥东	105
+wan feng zhen	万丰镇	105
+wan he yuan	万和源	105
+wan liu cun	万柳村	105
+wan liu cun da jie	万柳村大街	105
+wan nian hu tong	万年胡同	105
+wan shui jie dao	宛水街道	105
+wan de zhuang da jie	万德庄大街	102
+wan mu cun	万亩村	102
+wan mu liu yuan	万亩榴园	102
+wan nian chang gong jiao su she	万年场公交宿舍	102
+wan chuan lu	万川路	98
+wan ci hang	万祠巷	98
+wan da jiang nan ming zhu	万达江南明珠	98
+wan de zhuang	万德庄	98
+wan he yong zhen	万合永镇	98
+wan jie yi yuan	万杰医院	98
+wan ju zhuang cun	万聚庄村	98
+wan ren can ting	万人餐厅	98
+wan shang dian nao cheng	万商电脑城	98
+wan xin cui yuan	万欣翠园	98
+wan yu he xiang	万峪河乡	98
+wan zhang cun	湾张村	98
+wan zhong cun	万众村	98
+wan zi tou	湾子头	98
+wan gong zhen	完工镇	93
+wan gou men xiang	湾沟门乡	93
+wan jia zhai zhen	万家寨镇	93
+wan jia zhuang xiang	万家庄乡	93
+wan ke shang dong qu	万科上东区	93
+wan li xin cun	万里新村	93
+wan qiao	晚桥	93
+wan qing lu jie dao	万青路街道	93
+wan tian cun	万田村	93
+wan wu bian	万屋边	93
+wan feng lu nan kou	万丰路南口	87
+wan fu jie dao	万福街道	87
+wan jiao	湾角	87
+wan li xiao qu	湾里小区	87
+wan liu yuan she qu	万柳园社区	87
+wan ping xiang	万坪乡	87
+wan quan zhuang nan she qu	万泉庄南社区	87
+wan shi li hua yuan	万事利花园	87
+wan tian xiang zheng fu	万田乡政府	87
+wan zai xian gong ye yuan qu	万载县工业园区	87
+wan zhang hu nong chang	万丈湖农场	87
+wan bao hu	万宝湖	77
+wan bo hua yuan	万博花园	77
+wan cun cun wei hui	万村村委会	77
+wan de zhuang nan bei jie	万德庄南北街	77
+wan fang qiao bei	万芳桥北	77
+wan feng lin chang	万峰林场	77
+wan li zhen	万利镇	77
+wan liu cun cun	万柳村村	77
+wan liu zhong lu bei kou	万柳中路北口	77
+wan nong	湾弄	77
+wan qiu yi zu xiang	湾丘彝族乡	77
+wan quan si she qu	万泉寺社区	77
+wan rong xiao qu	万荣小区	77
+wan sheng xian dai cheng	万晟现代城	77
+wan shou lu nan kou	万寿路南口	77
+wan wan shu	弯弯树	77
+wan yuan jie xi kou	万源街西口	77
+wan zhai gang	万寨港	77

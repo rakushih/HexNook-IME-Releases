@@ -1,0 +1,58 @@
+dou jiang yan shi	都江堰市	313
+dou xin	都心	248
+dou yun shi	都匀市	230
+dou dian	窦店	209
+dou shi hua yuan	都市花园	208
+dou zheng jie	都正街	175
+dou ling	陡岭	144
+dou men xian	斗门县	141
+dou zheng jie jie dao	都正街街道	140
+dou shi hua ting	都市华庭	139
+dou ban hu tong	豆瓣胡同	135
+dou men cun	斗门村	134
+dou chi	斗池	132
+dou ge zhuang xiang zheng fu	豆各庄乡政府	131
+dou lai ti ba ge jie dao	都来提巴格街道	128
+dou cun	窦村	126
+dou fu	都伏	126
+dou ling lu	陡岭路	125
+dou fu yan	豆腐堰	120
+dou jiao de	豆角地	117
+dou tang	都塘	117
+dou xi	都溪	117
+dou gu xiang	斗古乡	115
+dou men zhen zheng fu	斗门镇政府	113
+dou shi gang wan	都市港湾	113
+dou fu zhen	都伏镇	110
+dou men tou	陡门头	108
+dou fu qiao	豆腐桥	105
+dou ge zhuang lu kou xi	豆各庄路口西	102
+dou gu	窦固	102
+dou jiao hu tong	豆角胡同	102
+dou dian qi che zhan	窦店汽车站	98
+dou xin cun	都心村	98
+dou fu ying jie dao	豆腐营街道	93
+dou po	豆坡	93
+dou po xiang	陡坡乡	93
+dou tan	斗潭	93
+dou yu xiang	斗玉乡	93
+dou an xiang	都安乡	87
+dou dian huan dao	窦店环岛	87
+dou dian zhen zheng fu	窦店镇政府	87
+dou ge zhuang lu kou nan	豆各庄路口南	87
+dou jia zhuang	窦家庄	87
+dou ting xiang	都亭乡	87
+dou xi cun	都溪村	87
+dou zhuang	豆庄	87
+dou zui hu tong	豆嘴胡同	87
+dou chi yuan	豆豉园	77
+dou dang xiang	都党乡	77
+dou dian huo che zhan	窦店火车站	77
+dou fu chen hu tong	豆腐陈胡同	77
+dou ge zhuang xiang zheng fu dong	豆各庄乡政府东	77
+dou ji keng	斗鸡坑	77
+dou shan cun	斗山村	77
+dou shi ya ju	都市雅居	77
+dou yue li xiao qu	都悦里小区	77
+dou yun xian	都匀县	77
+dou zhuang cun	豆庄村	77

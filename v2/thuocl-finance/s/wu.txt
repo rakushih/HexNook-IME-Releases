@@ -1,0 +1,14 @@
+wu gang	武钢	1577
+wu jia zhi shu	物价指数	1514
+wu xi dai kuan	无息贷款	1186
+wu chang yu	武昌鱼	707
+wu wu jiao huan	物物交换	605
+wu hu gang	芜湖港	394
+wu kuang zheng quan	五矿证券	367
+wu kuang jian she	五矿建设	286
+wu liang	五粮	258
+wu han fan gu	武汉凡谷	224
+wu xi shang de	无锡尚德	214
+wu mao zhong xin	物贸中心	162
+wu kuang qi huo	五矿期货	79
+wu nian qi yi shang	五年期以上	79

@@ -1,0 +1,16 @@
+qf	祛风	449
+qf	驱风	237
+qfz	裘法祖	214
+qfht	清肺化痰	195
+qfy	驱风油	173
+qf	气腹	138
+qfqcs	全肺切除术	122
+qfsbww	清肺十八味丸	120
+qfsjw	清肺散结丸	106
+qfyhw	清肺抑火丸	76
+qfsyj	祛风湿药酒	69
+qfxyw	清肺消炎丸	61
+qfyhp	清肺抑火片	61
+qfhtw	清肺化痰丸	48
+qfkfy	清肺口服液	48
+qfsjs	去腐生肌散	48

@@ -1,0 +1,199 @@
+jia li fu ni ya zhou	加利福尼亚州	357
+jia xing shi	嘉兴市	323
+jia qi zhan	加气站	321
+jia shi jie	家世界	319
+jia dian shi chang	家电市场	291
+jia yi shi	嘉义市	282
+jia ri jiu dian	假日酒店	267
+jia yu guan shi	嘉峪关市	264
+jia mu si shi	佳木斯市	244
+jia jiang	夹江	241
+jia hua da qiao	嘉华大桥	228
+jia ling jiang da qiao	嘉陵江大桥	228
+jia xi	甲西	214
+jia lu he	贾鲁河	206
+jia yuan li	家园里	198
+jia ge da qi	加格达奇	195
+jia bin lu	嘉滨路	189
+jia he lu	嘉禾路	184
+jia bin lu	嘉宾路	183
+jia yue	贾悦	182
+jia yu lu	嘉雨路	179
+jia xing lu	嘉兴路	176
+jia jie	嘉节	174
+jia gang	夹岗	170
+jia xiu	甲秀	167
+jia bei	嘉北	166
+jia cun	假村	166
+jia dong	甲东	163
+jia na li qun dao	加纳利群岛	162
+jia mu si lu	佳木斯路	161
+jia zhuang cun	贾庄村	161
+jia ning na guang chang	佳宁娜广场	159
+jia shan si	夹山寺	153
+jia jia zhuang	贾家庄	151
+jia ze	嘉泽	151
+jia lv yuan	嘉绿苑	149
+jia da	佳达	146
+jia xiang qin	家乡亲	143
+jia xing da ju yuan	嘉兴大剧院	142
+jia zi li	夹子里	142
+jia xing yi zhong	嘉兴一中	141
+jia ha wu la si tai xiang	加哈乌拉斯台乡	140
+jia shi xiang	贾市乡	140
+jia ye guo ji cheng	嘉业国际城	140
+jia xing fu wu qu	嘉兴服务区	139
+jia shui	夹水	138
+jia guang xiang	贾光乡	137
+jia suo	甲所	137
+jia xin hua yuan	佳馨花园	137
+jia shan	贾山	135
+jia xing zhi ye ji shu xue yuan	嘉兴职业技术学院	135
+jia yu guan lu jie dao	嘉峪关路街道	135
+jia ba xiang	贾坝乡	132
+jia zhi jie dao	葭沚街道	132
+jia ye yang guang cheng	嘉业阳光城	131
+jia ju cheng	家俱城	130
+jia nan	加南	130
+jia yuan yi li	嘉园一里	130
+jia jing tian cheng	佳境天城	128
+jia xing xiang	加兴乡	128
+jia yuan san li	嘉园三里	128
+jia shan xiang	槚山乡	127
+jia yi	加义	126
+jia ding xian	嘉定县	125
+jia ming yuan	嘉铭园	125
+jia bi xiang	夹壁乡	123
+jia shan guan li chu	夹山管理处	123
+jia an cun	甲岸村	122
+jia ma	加马	122
+jia de shi jia you zhan	加德士加油站	120
+jia gang	贾岗	120
+jia xin cheng shi hua yuan	嘉信城市花园	120
+jia zi gang	甲子港	119
+jia le quan xiang	嘉乐泉乡	117
+jia zi zhong xue	甲子中学	117
+jia ding shan gong yuan	嘉定山公园	115
+jia gen ba xiang	甲根坝乡	115
+jia he yuan	嘉禾苑	115
+jia hua yuan	嘉华苑	115
+jia jia wan	贾家湾	115
+jia ma	夹马	115
+jia dong zhong xue	甲东中学	113
+jia jia gou	贾家沟	113
+jia jia nong	贾家弄	113
+jia ke di xiang	架科底乡	113
+jia yu kou	贾峪口	113
+jia zi cun	甲子村	113
+jia ga si tai xiang	加尕斯台乡	110
+jia gang men	夹岗门	110
+jia tang xiang	贾塘乡	110
+jia hua xiao qu	嘉华小区	108
+jia huo xiang	贾豁乡	108
+jia xing er yuan	嘉兴二院	108
+jia xing shi wei dang xiao	嘉兴市委党校	108
+jia zi qiao	甲子桥	108
+jia che xiang	驾车乡	105
+jia jia hua yuan	贾家花园	105
+jia la	甲拉	105
+jia mian xiang	加勉乡	105
+jia shi jie chao shi	家世界超市	105
+jia yang lu	加洋路	105
+jia er ga le sai han zhen	嘉尔嘎勒赛汉镇	102
+jia he tao	夹河套	102
+jia heng lu	佳亨路	102
+jia jia tun xiang	贾家屯乡	102
+jia ling cun	嘉陵村	102
+jia luo xiang	贾洛乡	102
+jia shen zi	贾什字	102
+jia xue xiang	甲学乡	102
+jia zhang zhen	贾掌镇	102
+jia zhu lin zhen	甲竹林镇	102
+jia zi jiao	甲子角	102
+jia de yuan xiao qu	嘉德园小区	98
+jia dong da qiao	甲东大桥	98
+jia jun xiang	加郡乡	98
+jia li qiao	甲里桥	98
+jia lv ming yuan	嘉绿名苑	98
+jia ma xiang	加麻乡	98
+jia mu lin chang	佳木林场	98
+jia run bi ze yuan	家润碧泽园	98
+jia shan xian	嘉山县	98
+jia shu cun	家属村	98
+jia tian xia guang chang	甲天下广场	98
+jia wa xiang	甲洼乡	98
+jia ying xiang	甲英乡	98
+jia yuan er li nan men	嘉园二里南门	98
+jia bei	甲北	93
+jia chuan lu	嘉川路	93
+jia chuan xiang	贾川乡	93
+jia er bu la ke nong chang	加尔布拉克农场	93
+jia feng xin cheng	嘉丰新城	93
+jia gong xiang	加贡乡	93
+jia he qiao	嘉禾桥	93
+jia jia nong xin cun	贾家弄新村	93
+jia jia yao	贾家窑	93
+jia jun	加郡	93
+jia li zhen	甲里镇	93
+jia lin lu	佳林路	93
+jia nan gong yu	嘉南公寓	93
+jia rong xiang	甲戎乡	93
+jia shan xin cun	假山新村	93
+jia tang cun	夹塘村	93
+jia xing xue yuan yi xue yuan	嘉兴学院医学院	93
+jia yi xiang	加依乡	93
+jia you zhen	加尤镇	93
+jia yuan bei li	佳园北里	93
+jia yuan er li dong men	嘉园二里东门	93
+jia cuo xiong xiang	甲措雄乡	87
+jia dou xiang	加斗乡	87
+jia feng gong lu	嘉凤公路	87
+jia han ba ge xiang	加汗巴格乡	87
+jia he bei jing cheng	嘉禾北京城	87
+jia jia ping zhen	贾家坪镇	87
+jia jia xiang	贾加乡	87
+jia jia yuan xiang	贾家垣乡	87
+jia la sa xiang	加拉萨乡	87
+jia la xi xiang	甲拉西乡	87
+jia li fang	嘉利坊	87
+jia ling lu gao xin lu kou	佳灵路高新路口	87
+jia nian hua cheng bao	嘉年华城堡	87
+jia nong zhuang	假农庄	87
+jia ye cang shu lou	嘉业藏书楼	87
+jia yuan er li xi men	嘉园二里西门	87
+jia yuan san li bei	嘉园三里北	87
+jia zhai cun wei hui	贾寨村委会	87
+jia cuo xiang	加措乡	77
+jia dao ju	夹道居	77
+jia dao ju hu tong	夹道居胡同	77
+jia dong jie	甲东街	77
+jia er duo xiang	甲尔多乡	77
+jia ge zhuang	贾戈庄	77
+jia gu xiang	甲谷乡	77
+jia he hua yuan	嘉禾花苑	77
+jia he kuang	夹河矿	77
+jia hui zhen	嘉会镇	77
+jia jia cun cun	贾家村村	77
+jia jia cun cun wei hui	贾家村村委会	77
+jia jia dian nong chang	贾家店农场	77
+jia ke xi xiang	加克西乡	77
+jia kou xiang	泇口乡	77
+jia le zhen	嘉乐镇	77
+jia lie xiang	甲烈乡	77
+jia ling cun	贾岭村	77
+jia ling xiang	嘉陵乡	77
+jia lv yuan xi	嘉绿苑西	77
+jia ma tie li ke xiang	加马铁力克乡	77
+jia mu xiang	佳木乡	77
+jia pai cun	嘉排村	77
+jia shan jie dao	甲山街道	77
+jia sheng lu	嘉盛路	77
+jia shi he xiang	甲石河乡	77
+jia shun hua yuan	嘉顺花园	77
+jia si kong xiang	甲斯孔乡	77
+jia tian xia dian nao cheng	甲天下电脑城	77
+jia xiu shu yuan	甲秀书院	77
+jia yuan cun	加元村	77
+jia zheng jie	甲正街	77
+jia zhuang cun wei hui	贾庄村委会	77
+jia zhuang ju wei hui	贾庄居委会	77

@@ -1,0 +1,7 @@
+pian hao she zhi	偏好设置	319
+pian xuan	片选	233
+pian xu	偏序	215
+pian wei fen fang cheng	偏微分方程	173
+pian han shu	偏函数	155
+pian zui xiao er cheng	偏最小二乘	117
+pian cha kong zhi	偏差控制	63

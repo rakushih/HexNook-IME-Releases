@@ -1,0 +1,87 @@
+ruan lian jie	软链接	355
+ruan jian gong cheng shi	软件工程师	346
+ruan yin yong	软引用	328
+ruan lian jie	软连接	316
+ruan jian pan	软键盘	310
+ruan zhong duan	软中断	296
+ruan jian kai fa guo cheng	软件开发过程	290
+ruan jian kuang jia	软件框架	229
+ruan jian pei zhi	软件配置	226
+ruan jian zhong duan	软件中断	226
+ruan jian kai fa gong ju	软件开发工具	222
+ruan jian zi yuan	软件资源	221
+ruan jian jie gou	软件结构	220
+ruan jian guan li	软件管理	218
+ruan jian she ji mo shi	软件设计模式	205
+ruan jian gou jian	软件构建	198
+ruan jian guo cheng	软件过程	198
+ruan jian jia gou shi	软件架构师	195
+ruan jian xing neng	软件性能	192
+ruan jian wei hu	软件维护	191
+ruan jian she ji shi	软件设计师	188
+ruan jian jia gou she ji	软件架构设计	186
+ruan jian xiang mu guan li	软件项目管理	186
+ruan jian ti xi jie gou	软件体系结构	182
+ruan jian an quan	软件安全	175
+ruan jian que xian	软件缺陷	175
+ruan jian kai fa fang fa	软件开发方法	173
+ruan jian fu yong	软件复用	171
+ruan jian kai fa liu cheng	软件开发流程	166
+ruan jian cuo wu	软件错误	159
+ruan jian pei zhi guan li	软件配置管理	158
+ruan jian ding yi wang luo	软件定义网络	156
+ruan jian kai fa huan jing	软件开发环境	155
+ruan jian ji chu	软件基础	154
+ruan jian kai fa zhou qi	软件开发周期	153
+ruan jian wen dang	软件文档	147
+ruan pan qu dong qi	软盘驱动器	147
+ruan jian po jie	软件破解	144
+ruan jian kai fa mo xing	软件开发模型	141
+ruan jian zhi liang bao zheng	软件质量保证	141
+ruan zhong duan xin hao	软中断信号	141
+ruan jian sheng cun zhou qi	软件生存周期	133
+ruan jian gou jia	软件构架	131
+ruan jian bao hu	软件保护	130
+ruan jian ke kao xing	软件可靠性	130
+ruan jian da bao	软件打包	126
+ruan jian jia mi	软件加密	126
+ruan jian kai fa guan li	软件开发管理	126
+ruan jian huo qu	软件获取	124
+ruan jian dan yuan	软件单元	123
+ruan jian zuo pin	软件作品	119
+ruan jian gong cheng si xiang	软件工程思想	118
+ruan gong wen dang	软工文档	113
+ruan jian ce shi gong ju	软件测试工具	113
+ruan zhong duan ji zhi	软中断机制	113
+ruan jian ban quan	软件版权	112
+ruan jian yan fa guo cheng	软件研发过程	110
+ruan jian an quan xing	软件安全性	107
+ruan jian jiao cheng	软件教程	106
+ruan jian ping ce	软件评测	105
+ruan jian ce shi guan li	软件测试管理	104
+ruan jian sheng chan lv	软件生产率	101
+ruan jian chuang ye	软件创业	99
+ruan jian kai fa ji hua	软件开发计划	96
+ruan jian ke wei hu xing	软件可维护性	92
+ruan jian ce shi li lun	软件测试理论	89
+ruan jian zong xian	软件总线	88
+ruan jian shu ju ku	软件数据库	86
+ruan jian kai fa lei	软件开发类	85
+ruan jian yan shou	软件验收	85
+ruan jian si xiang	软件思想	84
+ruan jian an zhuang pei zhi	软件安装配置	82
+ruan jian ke yi zhi xing	软件可移植性	81
+ruan jian fen xiang	软件分享	80
+ruan jian fang fa xue	软件方法学	75
+ruan jian feng xian	软件风险	75
+ruan jian gong cheng huan jing	软件工程环境	69
+ruan jian kai fa pei xun	软件开发培训	69
+ruan jian shi yong jiao cheng	软件使用教程	67
+ruan gong xue xi	软工学习	66
+ruan jian gong cheng lei	软件工程类	66
+ruan jian huan jing pei zhi	软件环境配置	65
+ruan jian xian jing	软件陷阱	61
+ruan jian shui ping kao shi	软件水平考试	60
+ruan jian kai fa shou ce	软件开发手册	55
+ruan jian kai fa ku	软件开发库	53
+ruan jian xun lian ying	软件训练营	53

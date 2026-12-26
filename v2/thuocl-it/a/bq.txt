@@ -1,0 +1,15 @@
+bqfdxx	不区分大小写	415
+bqk	标签库	314
+bqm	标签名	312
+bqy	不启用	286
+bqsx	标签属性	255
+bqys	标签样式	169
+bqsb	表情识别	162
+bqy	标签云	141
+bqxp	北桥芯片	131
+bqkd	标签宽度	114
+bqfz	标签分组	74
+bqdzs	不确定知识	71
+bqdxtl	不确定性推理	66
+bqdtl	不确定推理	59
+bqgz	变迁规则	56

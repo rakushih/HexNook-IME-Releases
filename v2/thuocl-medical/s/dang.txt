@@ -1,0 +1,16 @@
+dang gui sheng jiang yang rou tang	当归生姜羊肉汤	191
+dang gui wei	当归尾	133
+dang gui bu xue tang	当归补血汤	109
+dang gui si ni tang	当归四逆汤	91
+dang gui san	当归散	87
+dang gui fu tong ning di wan	当归腹痛宁滴丸	69
+dang gui long hui pian	当归龙荟片	69
+dang gui shao yao san	当归芍药散	69
+dang gui bu xue kou fu ye	当归补血口服液	61
+dang gui hong hua ding	当归红花酊	61
+dang gui liu huang tang	当归六黄汤	61
+dang gui liu jin gao	当归流浸膏	61
+dang gui long hui wan	当归龙荟丸	61
+dang gui nian tong tang	当归拈痛汤	61
+dang gui bu xue wan	当归补血丸	48
+dang gui ku can wan	当归苦参丸	48

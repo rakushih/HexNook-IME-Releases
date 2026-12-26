@@ -1,0 +1,9 @@
+sdbsx	手动变速箱	349
+sdhh	手动豪华	258
+sdzx	随动转向	225
+sdkt	手动空调	214
+sdzxdd	随动转向大灯	117
+sdbsxy	手动变速箱油	65
+sdz	随动闸	56
+sdc	四档齿	45
+sdtbq	四档同步器	23

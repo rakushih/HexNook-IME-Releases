@@ -1,0 +1,34 @@
+ci xi shi	慈溪市	269
+ci yun si	慈云寺	203
+ci qu	次渠	196
+ci ge zhuang	磁各庄	141
+ci guang	慈光	140
+ci tang cun	祠堂村	134
+ci hui tang jie	慈惠堂街	132
+ci xi xian	慈溪县	130
+ci tang shang	祠堂上	128
+ci jia wu	磁家务	125
+ci tong gong yuan	刺桐公园	120
+ci qu zhen	次渠镇	113
+ci gu tang jie dao	茨菇塘街道	110
+ci kou xiang	慈口乡	108
+ci xian hu	赐闲湖	108
+ci qi ku hu tong	磁器库胡同	105
+ci shan er jie	磁山二街	105
+ci tang xia	祠堂下	102
+ci hui hu tong	慈慧胡同	93
+ci lin zhen	慈林镇	93
+ci wu xiang	茨巫乡	93
+ci zhong	磁钟	93
+ci da xiang	茨达乡	87
+ci hang dao	慈航道	87
+ci qu lu kou	次渠路口	87
+ci tong xin cun	刺桐新村	87
+ci ba xiang	慈坝乡	77
+ci bi xiang	茈碧乡	77
+ci lu shu zhen	鴜鹭树镇	77
+ci shan yi jie	磁山一街	77
+ci tang qiao	祠堂桥	77
+ci yin jie dao	慈音街道	77
+ci ying zi xiang	茨营子乡	77
+ci zao gu yao zhi	磁灶古窑址	77

@@ -1,0 +1,41 @@
+long xin	隆鑫	297
+long jing xia ren	龙井虾仁	209
+long xu mian	龙须面	209
+long xu cai	龙须菜	202
+long feng pei	龙凤配	185
+long chi	龙翅	171
+long xu tang	龙须糖	163
+long xia tang	龙虾汤	145
+long xu su	龙须酥	145
+long feng bing	龙凤饼	118
+long yan su	龙眼酥	117
+long xu gao	龙须糕	106
+long cha	笼茶	102
+long shen feng wei xia	龙身凤尾虾	99
+long dan jiu	龙胆酒	98
+long ji cha	龙脊茶	97
+long zhua rou si	龙爪肉丝	93
+long feng mian	龙凤面	92
+long hu feng hui	龙虎凤烩	83
+long li yu	龙俐鱼	83
+long feng rou qing	龙凤柔情	78
+long yan xia ren	龙眼虾仁	77
+long chao shou can ting	龙抄手餐厅	76
+long xian ma ti su	陇县马蹄酥	73
+long zhou jue yu	龙舟镢鱼	73
+long feng xian tang	龙凤鲜汤	70
+long chao shou	龙炒手	68
+long chuan kuang quan shui	龙川矿泉水	68
+long jing jin yu	龙井金鱼	68
+long yan yang can yin	龙眼洋参饮	66
+long yan tian shao bai	龙眼甜烧白	64
+long feng chao fan	龙凤炒饭	59
+long feng wa su	龙凤瓦酥	59
+long xian hai tang	龙衔海棠	59
+long yan lian zi geng	龙眼莲子羹	59
+long cheng gou rou	龙城狗肉	56
+long ling wu chao fen	龙岭五炒粉	56
+long gong zhao bao ya	龙宫照宝鸭	51
+long feng shuang chui	龙凤双锤	44
+long xia su tang	龙虾酥糖	44
+long yan xian shao bai	龙眼咸烧白	44

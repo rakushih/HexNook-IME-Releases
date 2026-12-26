@@ -1,0 +1,37 @@
+gong sheng	共生	887
+gong pei yang	共培养	376
+gong ye fen chen	工业粉尘	304
+gong gu gu zhe	肱骨骨折	286
+gong yun shu	共运输	266
+gong jing gua pian	宫颈刮片	243
+gong neng xing xiao hua bu liang	功能性消化不良	207
+gong jing xi rou	宫颈息肉	204
+gong xing chong bing	弓形虫病	182
+gong dong mai	肱动脉	168
+gong jing tu pian	宫颈涂片	159
+gong qiang jing jian cha	宫腔镜检查	152
+gong ye wei sheng wu	工业微生物	144
+gong neng xing fu xie	功能性腹泻	140
+gong neng xing wei chang bing	功能性胃肠病	137
+gong ju jiao xian wei jing	共聚焦显微镜	129
+gong gu gan gu zhe	肱骨干骨折	124
+gong gu wai ke jing gu zhe	肱骨外科颈骨折	124
+gong gu wai ke gu zhe	肱骨外髁骨折	109
+gong jing ji liu	宫颈肌瘤	103
+gong tong xing xie shi	共同性斜视	99
+gong neng xing chang bing	功能性肠病	91
+gong xue ning jiao nang	宫血宁胶囊	87
+gong gu nei shang ke gu zhe	肱骨内上髁骨折	82
+gong liu qing pian	宫瘤清片	76
+gong xiu hong rong ye	汞溴红溶液	76
+gong dong mai sun shang	肱动脉损伤	61
+gong mo pu tao zhong	巩膜葡萄肿	61
+gong tong xing wai xie shi	共同性外斜视	61
+gong yan ping pian	宫炎平片	61
+gong ye xing fu bing	工业性氟病	61
+gong dong mai	弓动脉	48
+gong gu ke jian gu zhe	肱骨髁间骨折	48
+gong gu tou gu zhe	肱骨头骨折	48
+gong lao mu	功劳木	48
+gong neng jie pou xue	功能解剖学	48
+gong yan ping jiao nang	宫炎平胶囊	48

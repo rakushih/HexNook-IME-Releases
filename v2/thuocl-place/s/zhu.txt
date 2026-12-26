@@ -1,0 +1,200 @@
+zhu hai shi	珠海市	400
+zhu zhou shi	株洲市	386
+zhu jiang xin cheng	珠江新城	359
+zhu ma dian shi	驻马店市	310
+zhu hong lu	朱宏路	238
+zhu hai ji chang	珠海机场	236
+zhu cheng shi	诸城市	223
+zhu lian	竹联	220
+zhu que men	朱雀门	214
+zhu jia jian	朱家尖	213
+zhu jiang di jing	珠江帝景	212
+zhu zi lin	竹子林	212
+zhu qiao	朱桥	198
+zhu shi kou	珠市口	198
+zhu hai gang	珠海港	196
+zhu shan lu	竹山路	194
+zhu shu qiao	株树桥	189
+zhu lin cun	竹林村	187
+zhu xin zhuang	朱辛庄	187
+zhu yuan cun	竹园村	186
+zhu jia yu	朱家峪	184
+zhu jiang hua yuan	珠江花园	181
+zhu ba shi	竹笆市	176
+zhu shan cun	竹山村	175
+zhu hai yu nv	珠海渔女	173
+zhu quan lu	珠泉路	172
+zhu cao	猪槽	169
+zhu lin si	竹林寺	164
+zhu keng	竹坑	162
+zhu hai bao shui qu	珠海保税区	161
+zhu zhou	竹洲	161
+zhu ji ping	朱继平	160
+zhu ma dian de qu	驻马店地区	160
+zhu jia wan	朱家湾	159
+zhu bao jie	珠宝街	158
+zhu jiang zhen	珠江镇	158
+zhu jiang cun	珠江村	155
+zhu gan xiang	竹竿巷	154
+zhu jia fen	朱家坟	152
+zhu lou	朱楼	151
+zhu jia qiao	朱家桥	149
+zhu jia jian zhen	朱家尖镇	146
+zhu hong lu ji dian shi chang	朱宏路机电市场	144
+zhu xing	竹行	144
+zhu ye ping xiang	竹叶坪乡	143
+zhu hai dan xin	珠海丹心	141
+zhu xing	朱行	141
+zhu guan chang	铸管厂	139
+zhu ping cun	竹坪村	139
+zhu que shan	朱雀山	139
+zhu jia xiang	珠嘉乡	137
+zhu guang cun	珠光村	136
+zhu wa gen zhen	竹瓦根镇	136
+zhu yu	朱于	135
+zhu yuan xiao qu	竹苑小区	135
+zhu gan she qu	竹杆社区	134
+zhu zhai	朱寨	134
+zhu guo si	祝国寺	133
+zhu jia hua yuan	朱家花园	133
+zhu guan si zhen	竹管寺镇	132
+zhu cheng lu	诸城路	131
+zhu ma tang	竹马塘	131
+zhu wa	竹瓦	131
+zhu ji xian	诸暨县	128
+zhu xi cun	竹溪村	128
+zhu yuan lu	竹苑路	128
+zhu cheng jie dao	邾城街道	127
+zhu jiang	竹江	127
+zhu zhang du	朱张渡	127
+zhu hai bai huo	珠海百货	126
+zhu zhou shi	株州市	126
+zhu jia cun	祝家村	123
+zhu ri he zhen	朱日和镇	123
+zhu dong	朱洞	122
+zhu jia ping	朱家坪	122
+zhu xing	祝兴	120
+zhu hai dian tai	珠海电台	119
+zhu yuan xin cun	竹园新村	117
+zhu zao cun	铸造村	117
+zhu ba long xiang	竹巴龙乡	115
+zhu jian ping	朱剑平	115
+zhu lin hang	竹林巷	115
+zhu shi jie	珠市街	115
+zhu cheng xian	诸城县	113
+zhu hai dian chang	珠海电厂	113
+zhu jia men	朱家门	113
+zhu ling	朱岭	113
+zhu wo	朱倭	113
+zhu de	朱地	110
+zhu dun cun	竹墩村	110
+zhu ge	朱戈	110
+zhu jing cha yu	竹径茶语	110
+zhu pan	朱攀	110
+zhu shi nong	朱仕农	110
+zhu gen cun	竹根村	108
+zhu hai da qiao xi	珠海大桥西	108
+zhu huang	祝黄	108
+zhu jia bang	朱家浜	108
+zhu keng	朱坑	108
+zhu kou	竹口	108
+zhu shou zhen	竹寿镇	108
+zhu wan cun	朱湾村	108
+zhu xia	朱夏	108
+zhu xian xiang	竹贤乡	108
+zhu zhang ban shi chu	驻长办事处	108
+zhu gu xiang	珠固乡	105
+zhu hai yue ju tuan	珠海粤剧团	105
+zhu shi jie	朱市街	105
+zhu shu xia she qu	竹树下社区	105
+zhu tian cun	朱田村	105
+zhu wang shan	竹望山	105
+zhu zai	竹仔	105
+zhu hai da qiao dong	珠海大桥东	102
+zhu jia guan zhuang	朱家官庄	102
+zhu jia hu tong	朱家胡同	102
+zhu lao da zong zi	诸老大粽子	102
+zhu qing xiang	竹庆乡	102
+zhu hu xiang	珠湖乡	98
+zhu jia bu	朱家埠	98
+zhu keng zhen	朱坑镇	98
+zhu lan	竹榄	98
+zhu liu	朱刘	98
+zhu shan xia	竹山下	98
+zhu shu xia	竹树下	98
+zhu shui qing bo	珠水晴波	98
+zhu tang	珠塘	98
+zhu tou bei	竹头背	98
+zhu wu	朱屋	98
+zhu xiao qu ti yu guan	主校区体育馆	98
+zhu yang	珠洋	98
+zhu yuan xiang	朱元乡	98
+zhu yuan xiang	竹院乡	98
+zhu zhong hu tong	铸钟胡同	98
+zhu de cun	朱地村	93
+zhu feng cun	祝冯村	93
+zhu feng ting	祝丰亭	93
+zhu gou	注沟	93
+zhu jia yuan zi	朱家院子	93
+zhu lin cun	朱林村	93
+zhu lin xin cun	竹林新村	93
+zhu ling yu	朱玲玉	93
+zhu liu	诸流	93
+zhu que xin cun	朱雀新村	93
+zhu ta	珠塔	93
+zhu yang cun	朱杨村	93
+zhu zhai xiang	朱寨乡	93
+zhu zhou jiang miao zu xiang	竹舟江苗族乡	93
+zhu chong cun	朱冲村	87
+zhu ge ci	诸葛祠	87
+zhu guan zhai xiang	朱官寨乡	87
+zhu hong bao	朱宏堡	87
+zhu jia fan cun	朱家畈村	87
+zhu jiang su liao chang	珠江塑料厂	87
+zhu kou cun	竹口村	87
+zhu lin gong lu	竹林公路	87
+zhu mu qiao	株木桥	87
+zhu niu xiang	朱牛乡	87
+zhu qing	竹庆	87
+zhu ru jie dao	侏儒街道	87
+zhu xia	朱厦	87
+zhu yang cun	珠洋村	87
+zhu yang cun	竹阳村	87
+zhu yang xiang	竹垟乡	87
+zhu you jia yuan	住友家园	87
+zhu yuan bei	竹园背	87
+zhu zhai	朱宅	87
+zhu a jue xiang	竹阿觉乡	77
+zhu bo xiang	逐卜乡	77
+zhu cuo cun	朱厝村	77
+zhu feng cun	祝丰村	77
+zhu gan hang	竹杆巷	77
+zhu gan hu tong	竹杆胡同	77
+zhu hai yi shu xue yuan	珠海艺术学院	77
+zhu hong cun	朱洪村	77
+zhu hua jie dao	祝华街道	77
+zhu jia wu cun	朱家务村	77
+zhu jia xiang	珠加乡	77
+zhu jia xiang	诸家乡	77
+zhu lian xiang	祝联乡	77
+zhu lian zhen	竹帘镇	77
+zhu ma ba	猪麻坝	77
+zhu ma dian	朱马店	77
+zhu ma zhuang	驻马庄	77
+zhu quan jie dao	珠泉街道	77
+zhu sang xiang	祝桑乡	77
+zhu shi tou lin chang	猪石头林场	77
+zhu si hua jie dao	珠斯花街道	77
+zhu tang cun	朱堂村	77
+zhu tian cun	珠田村	77
+zhu wei bo hu tong	朱苇箔胡同	77
+zhu wo xiang	朱倭乡	77
+zhu xi cun	株溪村	77
+zhu yuan	祝园	77
+zhu yuan xia	竹园下	77
+zhu zai keng shui ku	竹仔坑水库	77
+zhu zhai	诸宅	77
+zhu zhuang cun wei hui	朱庄村委会	77
+zhu zi cun	朱紫村	77
+zhu zi qiao	竹子桥	77
+zhu zi yuan	竹子园	77

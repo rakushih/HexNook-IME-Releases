@@ -1,0 +1,2 @@
+chai dian	拆点	236
+chai dian fa	拆点法	84

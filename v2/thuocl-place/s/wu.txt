@@ -1,0 +1,521 @@
+wu shui chu li chang	污水处理厂	414
+wu xi shi	无锡市	353
+wu hu shi	芜湖市	333
+wu han li gong da xue	武汉理工大学	304
+wu huan lu	五环路	304
+wu jing yi yuan	武警医院	299
+wu lan cha bu shi	乌兰察布市	296
+wu chang huo che zhan	武昌火车站	291
+wu yi guang chang	五一广场	288
+wu wei shi	武威市	286
+wu zhong shi	吴忠市	286
+wu yi lu	五一路	284
+wu han ke ji da xue	武汉科技大学	283
+wu zhou shi	梧州市	283
+wu hai shi	乌海市	282
+wu su shi	乌苏市	280
+wu li dian	五里店	268
+wu yi da dao	五一大道	266
+wu jing zhi dui	武警支队	262
+wu gang shi	武冈市	259
+wu zhi shan shi	五指山市	255
+wu an shi	武安市	253
+wu yi shan shi	武夷山市	251
+wu lin guang chang	武林广场	250
+wu si guang chang	五四广场	244
+wu qiao	吴桥	238
+wu jia qu shi	五家渠市	233
+wu long	五龙	233
+wu shan	乌山	233
+wu shan guang chang	吴山广场	232
+wu jiang shi	吴江市	231
+wu han gong cheng da xue	武汉工程大学	229
+wu si lu	五四路	229
+wu li dun	五里墩	227
+wu li pai	五里牌	227
+wu jiang	武江	225
+wu jin cheng	五金城	222
+wu long xian nv shan	武隆仙女山	221
+wu ling yuan feng jing ming sheng qu	武陵源风景名胜区	218
+wu ning lu	武宁路	217
+wu bu	吴堡	216
+wu han ti yu zhong xin	武汉体育中心	216
+wu shan	武山	216
+wu gang shi	舞钢市	215
+wu bian	吴边	213
+wu cheng	武城	213
+wu cheng	婺城	212
+wu di	无棣	212
+wu xian	吴县	212
+wu shi	乌石	210
+wu zhi	武陟	209
+wu lan hao te shi	乌兰浩特市	208
+wu cheng lu	坞城路	207
+wu da dao	五大道	207
+wu yi	武邑	206
+wu ding men	武定门	205
+wu han zhi ye ji shu xue yuan	武汉职业技术学院	205
+wu yi cun	五一村	204
+wu feng	五丰	203
+wu li qiao	五里桥	203
+wu jia bao	吴家堡	198
+wu lao cun	五老村	198
+wu jia gang	伍家岗	197
+wu li tuo	五里坨	196
+wu kui gao su	乌奎高速	195
+wu jia cun	吴家村	191
+wu kuai shi ke yun zhan	五块石客运站	191
+wu li cun	五里村	191
+wu song lu	吴淞路	186
+wu yi hua yuan	武夷花园	186
+wu hai shi hai bo wan qu	乌海市海勃湾区	183
+wu tang cun	五塘村	183
+wu tong qiao	五通桥	183
+wu tong shan sui dao	梧桐山隧道	183
+wu ma jie	五马街	181
+wu xing jie	五星街	181
+wu zhuang	吴庄	180
+wu jing	吴泾	179
+wu jing xue yuan	武警学院	178
+wu chang lu	武昌路	177
+wu ge zhuang	吴各庄	177
+wu shan	午山	176
+wu shi cun	乌石村	176
+wu feng	吴凤	175
+wu hai shi wu da qu	乌海市乌达区	174
+wu han bo wu guan	武汉博物馆	174
+wu jia ying	吴家营	174
+wu jian fang	五间房	174
+wu lin xiao guang chang	武林小广场	174
+wu long shan	五龙山	174
+wu zi bie ke	乌孜别克	174
+wu zi xue yuan	物资学院	173
+wu bao	五堡	172
+wu li dui jie dao	五里堆街道	172
+wu tong lu	梧桐路	172
+wu yi xiao xue	五一小学	172
+wu chuan xian	务川县	171
+wu da lian chi shi	五大连池市	171
+wu dang shan gu jian zhu qun	武当山古建筑群	171
+wu dao ying hu tong	五道营胡同	171
+wu hai shi hai nan qu	乌海市海南区	170
+wu jia	五甲	170
+wu jia wan	吴家湾	170
+wu li xin cun	五里新村	170
+wu dong lou	五栋楼	169
+wu yi lu	武夷路	169
+wu yi xin cun	五一新村	169
+wu jiang jian yu	武江监狱	168
+wu feng cun	五丰村	167
+wu song ma tou	吴淞码头	167
+wu suo cun	五所村	167
+wu gui qiao gong jiao zhan	五桂桥公交站	166
+wu li ping	五里坪	165
+wu lu mu qi lu	乌鲁木齐路	165
+wu jia zhuang	武家庄	164
+wu lan cha bu meng	乌兰察布盟	164
+wu long cun	五龙村	162
+wu ling	五凌	161
+wu lun gu he	乌伦古河	161
+wu shan gong jiao zhan	吴山公交站	161
+wu tong she qu	梧桐社区	161
+wu cun	吴村	160
+wu cun	梧村	160
+wu jia hang	吴家巷	160
+wu li gou	五里沟	160
+wu dong lu	武东路	159
+wu fu cun	五福村	158
+wu gui shan	乌龟山	158
+wu jing zong yuan	武警总院	158
+wu ning nan lu	武宁南路	158
+wu qiao lu	吴桥路	158
+wu si cun	五四村	157
+wu cheng jie dao	坞城街道	156
+wu tong yuan	梧桐苑	156
+wu tuan zhen	五团镇	156
+wu ding xin cun	武定新村	155
+wu lian shan	五莲山	155
+wu lu mu qi nan lu	乌鲁木齐南路	155
+wu song da qiao	吴淞大桥	155
+wu yi xi lu	五一西路	155
+wu gang	武岗	154
+wu qin lu	五琴路	154
+wu tong cun	梧桐村	154
+wu wei de qu	武威地区	154
+wu gui cun	五桂村	153
+wu si lu kou	五四路口	153
+wu dan	乌丹	152
+wu da hua yuan	五大花园	151
+wu chuan lu	武川路	150
+wu hai shi hai bo wan	乌海市海勃湾	150
+wu lan ha da	乌兰哈达	150
+wu long jiang da qiao	乌龙江大桥	150
+wu xi da dui	乌西大队	150
+wu jia zhuang	吴家庄	149
+wu lu mu qi bei lu	乌鲁木齐北路	149
+wu shi	伍市	149
+wu ding qiao	五丁桥	147
+wu hai shi wu da	乌海市乌达	147
+wu gang	吴港	146
+wu he lu	五河路	146
+wu sheng lu	武圣路	146
+wu an xian	武安县	144
+wu jia fen	吴家坟	144
+wu jiang xian	吴江县	144
+wu jing san zhi dui	武警三支队	144
+wu shan cun	吴山村	144
+wu zhong lu	五中路	144
+wu ding xi lu	武定西路	143
+wu jia ping	吴家坪	143
+wu jing qi zhi dui	武警七支队	142
+wu xian shi	吴县市	142
+wu xing she qu	五星社区	142
+wu chang xian	武昌县	141
+wu er yi yi yuan	五二一医院	141
+wu gang chang qu	武钢厂区	141
+wu he sha lu xiang	吾合沙鲁乡	141
+wu su jian yu	乌苏监狱	141
+wu bai cun	五百村	140
+wu jun	吴郡	140
+wu lu mu qi zhong lu	乌鲁木齐中路	140
+wu jia gou	吴家沟	139
+wu jia wan xiang	伍家湾乡	139
+wu jia yao er hao lu	吴家窑二号路	139
+wu qi gong si	五汽公司	139
+wu gang xian	武冈县	138
+wu qi	吴旗	138
+wu qun	五群	138
+wu jia bao jie dao	吴家堡街道	137
+wu jin xian	武进县	137
+wu jing bian fang zhi dui	武警边防支队	137
+wu lu qiao	五路桥	137
+wu ping	五坪	137
+wu shen zhao zhen	乌审召镇	137
+wu shui jing hua zhong xin	污水净化中心	137
+wu tiao hang	五条巷	137
+wu xi xian	无锡县	137
+wu du	五渡	136
+wu tu	乌土	136
+wu qing xian	武清县	135
+wu tong hua yuan	梧桐花园	135
+wu yun shan	乌云山	135
+wu zhou da xia	五洲大厦	135
+wu hou ci dong jie	武侯祠东街	134
+wu lin men bei	武林门北	134
+wu feng cun	五峰村	133
+wu jia cun	五甲村	133
+wu kan gang	乌坎港	133
+wu shun	吴顺	133
+wu tong cun	五通村	133
+wu shan lu kou	乌山路口	132
+wu tai hua yuan	五台花园	132
+wu tang xin cun er duan	五塘新村二段	132
+wu li gou jie dao	五里沟街道	131
+wu xi	吾西	131
+wu dou xian	武都县	130
+wu fu jia yuan	五福家园	130
+wu niu zhen	乌牛镇	130
+wu san nong chang	五三农场	130
+wu tu	五图	130
+wu fang	五坊	128
+wu feng si lu	五峰四路	128
+wu bao	伍堡	127
+wu jia zhuang cun	吴家庄村	127
+wu ye	吴叶	127
+wu yuan	吴园	127
+wu zong	五总	127
+wu li ke xue xue yuan	物理科学学院	126
+wu ta qi jian yu	乌塔其监狱	126
+wu xue yuan	武学园	126
+wu zhou	乌洲	126
+wu ai tun	五爱屯	125
+wu chang xian	五常县	125
+wu cheng zhen	午城镇	125
+wu de xing	吴德星	125
+wu fang yuan	五芳园	125
+wu fen chang	五分场	125
+wu jia yao	吴家窑	125
+wu qiu	乌丘	125
+wu jian lou	五间楼	123
+wu jiang xiang	务江乡	123
+wu dao qing xiang	五道箐乡	122
+wu jia ba	吴家坝	122
+wu kou	浯口	122
+wu li jiang	武利江	122
+wu long fu rong dong	武隆芙蓉洞	122
+wu wei zhen	五圩镇	122
+wu ya xiang	乌鸦乡	122
+wu ai guang chang	五爱广场	120
+wu bao lu	吴宝路	120
+wu feng jie dao	舞凤街道	120
+wu jia yao da jie	吴家窑大街	120
+wu xing jia yuan	五星家园	120
+wu an shi ren min zheng fu	武安市人民政府	119
+wu guan xiang	五官乡	119
+wu li di	五里堤	119
+wu tong gong yu	梧桐公寓	119
+wu tong miao	五通庙	119
+wu zhong su she	武重宿舍	119
+wu zhuang	雾庄	119
+wu cuo cun	吴厝村	117
+wu jia he xiang	武家河乡	117
+wu jia zhuang zhen	武家庄镇	117
+wu li ling cun	五里岭村	117
+wu lin men xi	武林门西	117
+wu qi lu	五七路	117
+wu sheng xiang	武圣乡	117
+wu ai dao	五爱道	115
+wu ding hu tong	武定胡同	115
+wu gui bei	乌龟碑	115
+wu ma chang ha sa ke zu xiang	五马场哈萨克族乡	115
+wu su xian	乌苏县	115
+wu tao	伍涛	115
+wu zhou gong yuan	婺州公园	115
+wu ai jia yuan	五爱家园	113
+wu hai shi hai nan	乌海市海南	113
+wu han jie	武汉街	113
+wu hou da dao kou	武侯大道口	113
+wu hua	吾华	113
+wu huan chen xi	五环晨曦	113
+wu la si tai nong chang	乌拉斯台农场	113
+wu lai xiang	乌来乡	113
+wu lian	武莲	113
+wu mei feng	吴美凤	113
+wu shi ling	乌石岭	113
+wu tai zha hua yuan xiao qu	武泰闸花园小区	113
+wu tang xin cun yi duan	五塘新村一段	113
+wu tu jie dao	五图街道	113
+wu xi	五西	113
+wu yi da lou	五一大楼	113
+wu yi ju chang	五一剧场	113
+wu cheng cun	吴城村	110
+wu dao ying she qu	五道营社区	110
+wu jia qiao	吴家桥	110
+wu li dun dong lu	五里墩东路	110
+wu li dun zhi lu	五里墩支路	110
+wu li gong ye qu	五里工业区	110
+wu li ting da qiao	五里亭大桥	110
+wu lin men nan	武林门南	110
+wu mu shan	乌木山	110
+wu shan cun	乌山村	110
+wu sheng dong li	武圣东里	110
+wu shi gong ye yuan	伍市工业园	110
+wu wan	五湾	110
+wu hao	伍号	108
+wu jia jing	伍家井	108
+wu jia zhai	吴家宅	108
+wu jing wu zhi dui	武警五支队	108
+wu lan bu lang	乌兰不浪	108
+wu li cang	五里仓	108
+wu ling	吴岭	108
+wu qi	五旗	108
+wu sha cun	乌沙村	108
+wu she zhen	五厍镇	108
+wu song mei qi chang	吴淞煤气厂	108
+wu tu cun	乌土村	108
+wu tun	吴屯	108
+wu yao cun	武窑村	108
+wu ai bei lu	五爱北路	105
+wu ba	五坝	105
+wu chun hui	伍春晖	105
+wu ci lu	梧慈路	105
+wu dao gou cun	五道沟村	105
+wu gai su mu	乌盖苏木	105
+wu jia tun	吴家屯	105
+wu lan tao le gai zhen	乌兰陶勒盖镇	105
+wu li dian cun	五里店村	105
+wu liang tai xiang	五良太乡	105
+wu ling cun	吴岭村	105
+wu nao shan lin chang	五脑山林场	105
+wu qi cun	五七村	105
+wu shan	梧山	105
+wu shan zhen	郚山镇	105
+wu shi	五狮	105
+wu shi she qu	乌石社区	105
+wu xian xia dong	五仙霞洞	105
+wu zhong jie	蜈蚣街	105
+wu chuan xian	吴川县	102
+wu di ling	武帝陵	102
+wu dou	吾都	102
+wu fang qiao xi	五方桥西	102
+wu feng	吾峰	102
+wu guan yi zhen	武关驿镇	102
+wu la xi xiang	乌拉溪乡	102
+wu lu mu qi ba zhong	乌鲁木齐八中	102
+wu lu mu qi dong lu jie dao	乌鲁木齐东路街道	102
+wu lu qiao dong	五路桥东	102
+wu peng xiang	武棚乡	102
+wu shan cun	午山村	102
+wu xing lu jian gong yi yuan	五星路建工医院	102
+wu yi da qiao	五一大桥	102
+wu zhong cun	吾中村	102
+wu bai tan	五百滩	98
+wu dao ying zi man zu xiang	五道营子满族乡	98
+wu hang zhen	吴航镇	98
+wu hu xiang	五户乡	98
+wu hua cun	五化村	98
+wu jia ceng	五家曾	98
+wu jia pu	吴家铺	98
+wu lin dong lin chang	五林洞林场	98
+wu liu cun	五柳村	98
+wu long miao	乌龙庙	98
+wu lu mu qi xi lu jie dao	乌鲁木齐西路街道	98
+wu ma xiang	物玛乡	98
+wu ma ying xiang	吴马营乡	98
+wu ni tang	乌泥塘	98
+wu qiao	午桥	98
+wu qiao cun cun wei hui	吴桥村村委会	98
+wu qing qu	武青区	98
+wu shu	乌树	98
+wu su pi jiu chang	乌苏啤酒厂	98
+wu su tu jie dao	乌素图街道	98
+wu tong shan shou fei zhan	梧桐山收费站	98
+wu tong shu	梧桐墅	98
+wu xin cun	五新村	98
+wu xiong si	吴雄寺	98
+wu ya	五雅	98
+wu yao	吴窑	98
+wu yong	吴涌	98
+wu yu xiang	舞雩乡	98
+wu yue lu	吴越路	98
+wu zhong	吾中	98
+wu bang	吾邦	93
+wu bao si qu	五堡四区	93
+wu bu er bao li ge su mu	乌布尔宝力格苏木	93
+wu chang lu jie dao	乌昌路街道	93
+wu dian yi cun	庑殿一村	93
+wu dong jie dao	武东街道	93
+wu fu tian qiao	五福天桥	93
+wu gu xiang	五股乡	93
+wu gui tang	乌龟塘	93
+wu he cun	五鹤村	93
+wu he lu	五和路	93
+wu ji	午汲	93
+wu jia shi qiao	吴家石桥	93
+wu jiang xin cun	婺江新村	93
+wu jin cun	乌金村	93
+wu la xi	乌拉溪	93
+wu lan jian yu	乌兰监狱	93
+wu li dian di er she qu	五里店第二社区	93
+wu liang da ren hu tong	无量大人胡同	93
+wu lin xi cun	吴林西村	93
+wu long gang	五龙岗	93
+wu long zhuang zu xiang	五龙壮族乡	93
+wu ning xin cun	武宁新村	93
+wu pao xiang	乌抛乡	93
+wu ping xiang	武平乡	93
+wu qi qiao	五七桥	93
+wu qi xian	吴旗县	93
+wu sha xiao xue	五沙小学	93
+wu shan	郚山	93
+wu sheng jie	武圣街	93
+wu tan san chu	物探三处	93
+wu tong shan cun	五通山村	93
+wu yi	吴翼	93
+wu yue xiang shan	五月香山	93
+wu zhuang cun	五庄村	93
+wu zong bu la ke mu chang	吾宗布拉克牧场	93
+wu zun bu la ke xiang	乌尊布拉克乡	93
+wu bao san qu	五堡三区	87
+wu bao she qu	伍堡社区	87
+wu cun cun	吴村村	87
+wu dao he xiang	五道河乡	87
+wu dian san cun	庑殿三村	87
+wu dian zi	吴店子	87
+wu er qi xiang	乌尔其乡	87
+wu fang ying	吴坊营	87
+wu feng	梧峰	87
+wu gen lin hu tong	五根檩胡同	87
+wu gou xiang	武沟乡	87
+wu hao cun	五号村	87
+wu jia cun lu xi kou	吴家村路西口	87
+wu jia da yuan	伍家大院	87
+wu jia gou	五家沟	87
+wu jia lou	吴家楼	87
+wu jia yuan zi	吴家院子	87
+wu jiang qiao	武江桥	87
+wu jing lu	吴泾路	87
+wu ke xiang	乌科乡	87
+wu keng	乌坑	87
+wu keng cun	梧坑村	87
+wu la gai mu chang	乌拉盖牧场	87
+wu la tai ha sa ke zu xiang	乌拉台哈萨克族乡	87
+wu la wan	乌拉湾	87
+wu lei dao wan	五垒岛湾	87
+wu li cang jia ju cheng	五里仓家具城	87
+wu li po cun	五里坡村	87
+wu lin men hu shu lu kou	武林门湖墅路口	87
+wu long gou xiang	乌龙沟乡	87
+wu ma tang xiang	乌玛塘乡	87
+wu mao zi xiang	武峁子乡	87
+wu ping xiang	武坪乡	87
+wu pu cun	伍浦村	87
+wu shan cun	梧山村	87
+wu she nong ye yuan qu	五厍农业园区	87
+wu shi xian	无氏县	87
+wu si cun	吴寺村	87
+wu si tang bo yi jie dao	吾斯塘博依街道	87
+wu xing jie jie dao	五星街街道	87
+wu ya pao zhen	乌鸦泡镇	87
+wu zhi xiang	五指乡	87
+wu bao cun	伍堡村	77
+wu cheng da qiao	武城大桥	77
+wu chi xiang	五尺乡	77
+wu da lian chi shi	五大莲池市	77
+wu dian lu nan kou	庑殿路南口	77
+wu ding cun	吾顶村	77
+wu er cheng	吴儿城	77
+wu er si chang	五二四厂	77
+wu feng cun	梧峰村	77
+wu gang	吾岗	77
+wu gu quan xiang	五股泉乡	77
+wu guan chu	乌管处	77
+wu guo dian xiang	五郭店乡	77
+wu han cun	雾寒村	77
+wu hao lu si hao da jie kou	五号路四号大街口	77
+wu he cun	吴合村	77
+wu hou lu kou	五侯路口	77
+wu hu xin qu	五湖新区	77
+wu hua cun	吾华村	77
+wu huan jia ju cheng	五环家具城	77
+wu jia cun lu dong kou	吴家村路东口	77
+wu jia cun wei hui	吴家村委会	77
+wu jia si	吴家寺	77
+wu jia zhuang cun wei hui	武家庄村委会	77
+wu jia zhuang zi	吴家庄子	77
+wu ke song she qu	五棵松社区	77
+wu keng cun	吾坑村	77
+wu lan bu tong xiang	乌兰布统乡	77
+wu lao hu tong	五老胡同	77
+wu le xiang	武乐乡	77
+wu li cang di er she qu	五里仓第二社区	77
+wu li pai shui ku	五里牌水库	77
+wu lin cun	伍林村	77
+wu lin xiang	吴林乡	77
+wu long qiao	乌龙桥	77
+wu ma ying	吴马营	77
+wu mei lu	五美路	77
+wu ni keng	乌泥坑	77
+wu qing yuan hui zu xiang	五顷塬回族乡	77
+wu shan gang cun	午山岗村	77
+wu shan ken zhi chang	武山垦殖场	77
+wu shan qiao xi	乌山桥西	77
+wu shan zhong xue	五山中学	77
+wu she cun	五社村	77
+wu shen ta la hui zu xiang	乌什塔拉回族乡	77
+wu si chang	五四场	77
+wu tan cun	浯潭村	77
+wu tong keng	梧桐坑	77
+wu tu he nong chang	五图河农场	77
+wu xia ke ba shen zhen	乌夏克巴什镇	77
+wu xian guan ju wei hui	悟仙观居委会	77
+wu xian xiang	五宪乡	77
+wu yan ling lin chang	乌岩岭林场	77
+wu yi lin chang	五一林场	77
+wu yi xiang	吾伊乡	77
+wu zhai cun	梧宅村	77
+wu zhuang cun cun wei hui	吴庄村村委会	77
+wu zhuang nan zhan	吴庄南站	77
+wu zhuang xiao qu	吴庄小区	77
+wu zi da lou	物资大楼	77
+wu zi shang mao cheng	物资商贸城	77

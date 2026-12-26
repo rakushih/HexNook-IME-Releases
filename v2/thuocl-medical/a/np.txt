@@ -1,0 +1,7 @@
+npc	脓疱疮	182
+npxyxb	脓疱型银屑病	122
+npxgjy	牛皮癣关节炎	69
+npdep	萘哌地尔片	61
+nps	奈普生	61
+npde	萘哌地尔	48
+npszyz	内皮舒张因子	48

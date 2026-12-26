@@ -1,0 +1,16 @@
+tun men qu	屯门区	171
+tun xi lu	屯溪路	158
+tun dian	屯佃	140
+tun li lin chang	屯里林场	125
+tun xi shi	屯溪市	119
+tun xia	屯下	105
+tun ken zhen	屯垦镇	98
+tun chang zhen	屯昌镇	93
+tun pan xiang	吞盘乡	87
+tun wei cun	屯圩村	87
+tun zhai	屯寨	87
+tun juan hu tong	屯绢胡同	77
+tun jun ying cun	屯军营村	77
+tun ken dui zhen	屯垦队镇	77
+tun liang hang	屯粮巷	77
+tun zhuang ying xiang	屯庄营乡	77

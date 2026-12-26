@@ -1,0 +1,97 @@
+bai dou	白豆	284
+bai qie	白切	277
+bai du	白肚	251
+bai lan di jiu	白兰地酒	225
+bai mo	白蘑	204
+bai lan gua	白兰瓜	188
+bai long	柏龙	173
+bai chang	白肠	160
+bai tang gao	白糖糕	159
+bai shui yang tou	白水羊头	153
+bai yun zhu shou	白云猪手	144
+bai cai dou fu tang	白菜豆腐汤	142
+bai shi yi ban ya	白市驿板鸭	129
+bai guo shao ji	白果烧鸡	124
+bai yu fei cui	白玉翡翠	123
+bai yun feng zhua	白云凤爪	122
+bai jia fei chang fen	白家肥肠粉	121
+bai jin zhen	白金针	116
+bai yun zhang bao zi	白运章包子	110
+bai cheng tang	白橙糖	109
+bai zhan he tian ji	白斩河田鸡	107
+bai feng gao	白蜂糕	105
+bai qiao ke li dan gao	白巧克力蛋糕	105
+bai yue bing	白月饼	103
+bai he guan tou	百合罐头	101
+bai rou zhao huo shao	白肉罩火烧	101
+bai guo gao	百果糕	99
+bai mi shi	白蜜食	99
+bai li xiang ye	百里香叶	98
+bai tang lun jiao gao	白糖伦教糕	98
+bai he gao	百合糕	97
+bai ling gu guan tou	白灵菇罐头	96
+bai shou tao	百寿桃	96
+bai tang yang mei	白糖杨梅	94
+bai pi su	白皮酥	93
+bai hua chuan jiang cai	百花串酱菜	91
+bai shui yang rou	白水羊肉	89
+bai ba bao yu	白扒鲍鱼	83
+bai cai guo zi	白菜锅子	83
+bai cu ji dan	白醋鸡蛋	83
+bai lu sun guan tou	白芦笋罐头	82
+bai yin ru yi	白银如意	82
+bai mian guo kui	白面锅魁	80
+bai he lian zi jiang	百合莲子浆	79
+bai chao san qi hua tian ji	白炒三七花田鸡	77
+bai guo jia	百果佳	74
+bai xia gan	白虾干	73
+bai tang lian xin zhou	白糖莲心粥	71
+bai zhuo xiang luo pian	白灼响螺片	71
+bai he nuo mi zhou	百合糯米粥	70
+bai zhi chang yu	白汁鲳鱼	70
+bai zhi quan yu	白汁全鱼	70
+bai e luo si ji wei jiu	白俄罗斯鸡尾酒	68
+bai he liu ji pian	百合熘鸡片	68
+bai zhi gui yu	白汁鳜鱼	68
+bai feng rou	白封肉	66
+bai gong cheng	白宫城	66
+bai qie xia	白切虾	66
+bai he niu rou	百合牛肉	64
+bai mi su	白米酥	64
+bai cao li gao tang	百草梨膏糖	62
+bai qiao ke li bing qi lin	白巧克力冰淇淋	62
+bai yang shen geng	白羊肾羹	62
+bai yu cang zhu	白玉藏珠	62
+bai zhi tang	白芷汤	62
+bai he ling zhi	百合灵芝	59
+bai xian diao gua zi	白岘吊瓜子	59
+bai guo nan xing sheng yu tang	白果南杏生鱼汤	56
+bai guo ti jiang bing	百果提浆饼	56
+bai guo xian jiu niang yuan zi	百果馅酒酿圆子	56
+bai jiao yong yu tou	白浇鳙鱼头	56
+bai li feng pu	白梨凤脯	56
+bai mi huang luo	白蜜黄螺	56
+bai sha jing shui zhu bai zha rou	白沙井水煮白扎肉	56
+bai chao mo yu juan	白炒墨鱼卷	51
+bai e wei dan cai	白鹅煨淡菜	51
+bai guo gui hua geng	白果桂花羹	51
+bai he bing ka fei	百合冰咖啡	51
+bai ye su	百叶酥	51
+bai zhi cai xin	白汁菜心	51
+bai zhi gan sun	白汁甘笋	51
+bai zi dong gua	百子冬瓜	51
+bai ba guo	白八粿	44
+bai cai mu xu	白菜木须	44
+bai chao dao yu si	白炒刀鱼丝	44
+bai chao xiang luo	白焯响螺	44
+bai feng gao	白丰糕	44
+bai gan zhu san si	白干煮三丝	44
+bai guo hai xian geng	白果海鲜羹	44
+bai hao yin zhen cha	白豪银针茶	44
+bai he chao xi lan hua	百合炒西兰花	44
+bai he zao ren tang	百合枣仁汤	44
+bai ji bing tang yan wo	白芨冰糖燕窝	44
+bai shu zhu du tang	白术猪肚汤	44
+bai you rou pian	白油肉片	44
+bai yuan dan gao	白圆蛋糕	44
+bai zhi wu liu yu	白汁五柳鱼	44

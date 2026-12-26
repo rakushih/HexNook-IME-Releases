@@ -1,0 +1,37 @@
+qiao ke li dan gao	巧克力蛋糕	260
+qiao ke li nai	巧克力奶	198
+qiao ke li pai	巧克力派	189
+qiao jia zha	乔家栅	160
+qiao ke li mu si	巧克力慕斯	154
+qiao ke li nai cha	巧克力奶茶	136
+qiao ke li nai xi	巧克力奶昔	133
+qiao su	巧酥	118
+qiao ke li pao fu	巧克力泡芙	110
+qiao mai fan	荞麦饭	106
+qiao ke li bu lang ni	巧克力布朗尼	104
+qiao ke li sha si	巧克力沙司	102
+qiao ke li tian tian quan	巧克力甜甜圈	92
+qiao ke li jia xin dan gao	巧克力夹心蛋糕	88
+qiao duo mian	荞剁面	87
+qiao ke li xin de	巧克力新地	87
+qiao mian bao	荞面包	86
+qiao ke li xiao dan gao	巧克力小蛋糕	85
+qiao ke li zhi shi dan gao	巧克力芝士蛋糕	81
+qiao ke li dan juan	巧克力蛋卷	80
+qiao tou huo guo dian	桥头火锅店	77
+qiao ke li bao mi hua	巧克力爆米花	75
+qiao tuo	荞坨	75
+qiao ke li ji wei jiu	巧克力鸡尾酒	73
+qiao ke li bing gao	巧克力冰糕	71
+qiao mian he luo	荞面合络	71
+qiao shou shao yan yuan	巧手烧雁鸢	68
+qiao chuan	荞串	64
+qiao mai mian ba gao	荞麦面扒糕	59
+qiao ke li song lou dan gao	巧克力松露蛋糕	56
+qiao jue xiang sheng li	荞蕨象生梨	51
+qiao ke li shou dan pao zhan	巧克力收蛋泡盏	51
+qiao mian bao zi	荞面包子	51
+qiao jia zha zong zi	乔家栅粽子	44
+qiao ke li ci wei	巧克力刺猬	44
+qiao ke li qi jiu	巧克力汽酒	44
+qiao ke li wu hua guo qiu	巧克力无花果球	44

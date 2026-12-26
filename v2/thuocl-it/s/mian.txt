@@ -1,0 +1,29 @@
+mian xiang dui xiang bian cheng	面向对象编程	404
+mian xiang lian jie	面向连接	361
+mian xiang dui xiang she ji	面向对象设计	335
+mian xiang dui xiang yu yan	面向对象语言	330
+mian xiang jie kou bian cheng	面向接口编程	297
+mian xiang qie mian bian cheng	面向切面编程	294
+mian xiang fu wu	面向服务	277
+mian xiang dui xiang si xiang	面向对象思想	269
+mian xiang qie mian	面向切面	242
+mian xiang dui xiang ji shu	面向对象技术	230
+mian mi ma	免密码	218
+mian xiang dui xiang fang fa	面向对象方法	210
+mian mi ma deng lu	免密码登录	201
+mian xiang fang mian bian cheng	面向方面编程	200
+mian xiang dui xiang fen xi	面向对象分析	199
+mian xiang guo cheng bian cheng	面向过程编程	184
+mian deng liu	免登陆	169
+mian xiang guo cheng yu yan	面向过程语言	140
+mian xiang dui xiang yuan ze	面向对象原则	130
+mian xiang dui xiang jian mo	面向对象建模	123
+mian fei duan xin	免费短信	115
+mian xiang lian jie xie yi	面向连接协议	105
+mian xiang dui xiang gao ji	面向对象高级	103
+mian xiang dui xiang shu ju	面向对象数据	91
+mian xiang shu ju jie gou	面向数据结构	85
+mian xiang dui xiang ce shi	面向对象测试	76
+mian xiang kong zhi	面向控制	70
+mian xiang zhi zao	面向制造	60
+mian xiang ji qi yu yan	面向机器语言	56

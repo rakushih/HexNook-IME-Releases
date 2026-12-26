@@ -1,0 +1,27 @@
+mian yang shi	绵阳市	343
+mian zhu shi	绵竹市	267
+mian fang chang	棉纺厂	226
+mian shui shang dian	免税商店	225
+mian ning	冕宁	215
+mian fang zhi chang	棉纺织厂	175
+mian shui shang chang	免税商场	175
+mian ma gong si	棉麻公司	166
+mian hua cang ku	棉花仓库	152
+mian hua hu tong	棉花胡同	148
+mian xie ying	棉鞋营	143
+mian zhu xian	绵竹县	137
+mian yang xian	沔阳县	134
+mian hua hang	棉花巷	133
+mian da xiang	面达乡	117
+mian shi chang	面市场	117
+mian hua ping yao zu xiang	棉花坪瑶族乡	113
+mian cheng jie dao	棉城街道	110
+mian hua yuan zhong chang	棉花原种场	105
+mian xiao xue	面小学	102
+mian zha	绵扎	102
+mian shan	棉山	93
+mian yang shan	绵羊山	93
+mian fang xin cun	棉纺新村	87
+mian bei lu	沔北路	77
+mian ji chang	棉机厂	77
+mian mao chang	棉毛厂	77

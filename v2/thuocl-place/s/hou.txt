@@ -1,0 +1,243 @@
+hou ceng	后曾	360
+hou suo	后所	332
+hou zhan	后占	260
+hou zi shi da qiao	猴子石大桥	239
+hou zai men	后宰门	235
+hou jia tang	侯家塘	233
+hou lou	后楼	225
+hou cun	后村	224
+hou ma shi	侯马市	224
+hou men	鲘门	211
+hou chong	后冲	209
+hou lin	后林	203
+hou qin xue yuan	后勤学院	193
+hou gou	后沟	188
+hou qin gong cheng xue yuan	后勤工程学院	188
+hou nei	后内	184
+hou ying	后营	184
+hou fu	后福	182
+hou deng	后邓	177
+hou shan cun	后山村	174
+hou dian	后店	173
+hou tian	后田	173
+hou xu	后许	173
+hou ji da lou	候机大楼	171
+hou bao	后堡	167
+hou ping	后坪	166
+hou zhu	后渚	166
+hou shi	后石	165
+hou chen cun	后陈村	164
+hou tang	后塘	163
+hou xi	后西	163
+hou xiang cun	后乡村	162
+hou po	后坡	161
+hou du	后杜	159
+hou guo	后郭	158
+hou jing	后京	157
+hou ku	后库	157
+hou tang yao zu xiang	后塘瑶族乡	155
+hou hu lu	后湖路	152
+hou keng	后坑	152
+hou hai cun	后海村	149
+hou jian	后间	149
+hou quan lu	后泉路	149
+hou hai xiao xue	后海小学	148
+hou jia zhuang	侯家庄	148
+hou men zhen	鲘门镇	148
+hou ting	后亭	146
+hou zhuang	侯庄	145
+hou hu cun	后湖村	144
+hou zhi	后支	144
+hou ban cun	后坂村	141
+hou wang miao	猴王庙	141
+hou hong	后洪	140
+hou keng cun	后坑村	139
+hou tang cun	后塘村	139
+hou xi cun	后溪村	139
+hou yang	后阳	139
+hou zhuang cun	后庄村	139
+hou gong	后工	138
+hou hu jie dao	后湖街道	138
+hou tun	后屯	138
+hou suo cun	后所村	137
+hou wan	后完	137
+hou xing	后兴	137
+hou ba cun	后坝村	136
+hou nan cang	后南仓	136
+hou tian cun	后田村	135
+hou jing	后井	134
+hou he cun	后河村	133
+hou an cun	后安村	132
+hou lin cun	后林村	132
+hou chang cun lu	后厂村路	130
+hou long cun	后龙村	130
+hou zhang cun	后张村	130
+hou ao	后澳	128
+hou ban	后坂	128
+hou lu	后鲁	127
+hou qin zhuang bei bu	后勤装备部	126
+hou cuo	后厝	125
+hou yuan en si hu tong	后圆恩寺胡同	125
+hou fu	后伏	123
+hou hu guan li qu	后湖管理区	123
+hou pu cun	后埔村	123
+hou pu she qu	后埔社区	123
+hou yang cun	后洋村	123
+hou yang	后洋	122
+hou liao	后寮	120
+hou ba jia	后八家	119
+hou jing	后径	119
+hou ting she qu	后亭社区	119
+hou fu	后甫	117
+hou hai xi yan she qu	后海西沿社区	117
+hou po cun	后坡村	117
+hou ren cun	后任村	117
+hou shi men	后石门	117
+hou wei	后圩	117
+hou de cun	厚德村	115
+hou jing cun	后井村	115
+hou shan	吼山	115
+hou ting cun	后亭村	115
+hou yu cun	后峪村	115
+hou peng	后棚	113
+hou bei gong cun	后北宫村	110
+hou bi lin	后壁林	110
+hou yang	后垟	110
+hou ye	后野	110
+hou zhuang zi	侯庄子	110
+hou gang cun	后港村	108
+hou guai bang hu tong	后拐棒胡同	108
+hou keng she qu	后坑社区	108
+hou ling	后岭	108
+hou shan pu	后山铺	108
+hou xiao jia hu tong	后肖家胡同	108
+hou yan	后岩	108
+hou zhai cun	后宅村	108
+hou zui jie dao	猴嘴街道	108
+hou cun zhen	侯村镇	105
+hou ge	后格	105
+hou guan zhen	侯贯镇	105
+hou mao	后茂	105
+hou qi li he	后七里河	105
+hou shui yu	后水峪	105
+hou wei cun	后圩村	105
+hou wei gou cun	后苇沟村	105
+hou wu cun	后坞村	105
+hou yang	厚阳	105
+hou yu	后屿	105
+hou yu hang	后余杭	105
+hou chao gong yu	候潮公寓	102
+hou cun	候村	102
+hou heng jie	后横街	102
+hou ji hui zu zhen	侯集回族镇	102
+hou jia gang xiang	侯家岗乡	102
+hou kan	后坎	102
+hou li jia	后李家	102
+hou shan she qu	后山社区	102
+hou an ding	后安定	98
+hou bei gong	后北宫	98
+hou bian cun	后边村	98
+hou chang cun	后厂村	98
+hou fu cun	后甫村	98
+hou fu cun	后福村	98
+hou jia chuan xiang	侯家川乡	98
+hou li jia	后李甲	98
+hou niu jiao hu tong	后牛角胡同	98
+hou xi wa chang hu tong	后细瓦厂胡同	98
+hou xin pian	后新片	98
+hou xu cun	后许村	98
+hou yong kang hu tong	后永康胡同	98
+hou zhen zi xiang	厚畛子乡	98
+hou cai cun	后蔡村	93
+hou du	后渎	93
+hou ge cun	后格村	93
+hou he xi	后河西	93
+hou jia yu cun	侯家峪村	93
+hou jian cun	后建村	93
+hou qiao	侯桥	93
+hou qu	后渠	93
+hou sha jian	后沙涧	93
+hou shi zhen	猴石镇	93
+hou song yuan	后松园	93
+hou tao yuan hu tong	后桃园胡同	93
+hou tuan	后疃	93
+hou tuo cun	后坨村	93
+hou wang hui	后王会	93
+hou wei hu tong	侯位胡同	93
+hou yi zi hu tong	后椅子胡同	93
+hou zhai hu tong	后宅胡同	93
+hou bo nai tuo xiang	候播乃拖乡	87
+hou cheng kou	后城口	87
+hou cheng wen hua jie	后城文化街	87
+hou dong cun	后东村	87
+hou er xiao qu	侯二小区	87
+hou gan	后杆	87
+hou gan bing	后杆柄	87
+hou gao cun	后皋村	87
+hou jiang dai	后江埭	87
+hou ku cun	后堀村	87
+hou lin xin cun	后林新村	87
+hou lou cun	侯楼村	87
+hou lu cun	后卢村	87
+hou luo zhuang cun	后罗庄村	87
+hou ma chang hu tong	后马厂胡同	87
+hou mao she qu	后茂社区	87
+hou quan cun	厚全村	87
+hou shan ting che chang	后山停车场	87
+hou shan wo	侯山窝	87
+hou tao wa cun	后桃洼村	87
+hou tou cun	后头村	87
+hou wang zhuang	后王庄	87
+hou xia de qu	后峡地区	87
+hou xiao jing hu tong	后小井胡同	87
+hou yan cun	后盐村	87
+hou yang chen lu	后洋陈路	87
+hou yu lu	后屿路	87
+hou yu xiang	后域乡	87
+hou zhou zhen	后周镇	87
+hou zhu cun	后渚村	87
+hou bai shan	后柏山	77
+hou ceng cun	后曾村	77
+hou chang bao xiang	猴场堡乡	77
+hou chang cun dong	后厂村东	77
+hou chen cun cun wei hui	后陈村村委会	77
+hou cuo she qu	后厝社区	77
+hou de hang	厚德巷	77
+hou fang cun	后房村	77
+hou fang zi cun	后坊子村	77
+hou gan bing cun	后杆柄村	77
+hou gao shi chang	后高市场	77
+hou gou hu tong	后沟胡同	77
+hou gu lou yuan hu tong	后鼓楼苑胡同	77
+hou guo cun	后郭村	77
+hou han si zhuang	后韩寺庄	77
+hou heng cun	后横村	77
+hou hong jing hu tong	后红井胡同	77
+hou hua she qu	后花社区	77
+hou jia ying zhen	侯家营镇	77
+hou jia zhai	侯家宅	77
+hou jie cun cun wei hui	后街村村委会	77
+hou jie cun wei hui	后街村委会	77
+hou li cun wei hui	后李村委会	77
+hou lu ping	后路坪	77
+hou luo quan hu tong	后罗圈胡同	77
+hou ming cun	后明村	77
+hou nan tai cun	后南台村	77
+hou nie cun	后聂村	77
+hou shan cun	吼山村	77
+hou shen bu cun	后沈埠村	77
+hou shi dao hu tong	后石道胡同	77
+hou shi qiao	后石桥	77
+hou tang cun	侯堂村	77
+hou wa zi cun	后洼子村	77
+hou xi xiang	后溪乡	77
+hou xia gong zhuang	后夏公庄	77
+hou yan che shi	后盐车市	77
+hou yan shang cun	后堰上村	77
+hou yang cun	后羊村	77
+hou ye chang cun	后野厂村	77
+hou ying fang hu tong	后英房胡同	77
+hou ying xiang	后营乡	77
+hou zhuang cun wei hui	侯庄村委会	77
+hou zhuang lu kou nan	侯庄路口南	77
+hou zi qiao	猴子桥	77

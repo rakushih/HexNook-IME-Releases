@@ -1,0 +1,203 @@
+si da dui	四大队	297
+si ping shi	四平市	257
+si chuan bei lu	四川北路	245
+si hui shi	四会市	243
+si fa xue yuan	司法学院	241
+si fang ping	四方坪	234
+si ma qiao	驷马桥	229
+si mian shan	四面山	221
+si ji hua cheng	四季花城	220
+si hui qiao	四惠桥	219
+si hui zhan	四惠站	219
+si gang	四港	215
+si chuan lu	四川路	213
+si wang zhi hai	死亡之海	212
+si yi yuan	四医院	210
+si ma lu	四马路	197
+si hui dong zhan	四惠东站	194
+si chuan zhong lu	四川中路	188
+si dao kou	四道口	183
+si zhi	四知	183
+si chou bo wu guan	丝绸博物馆	182
+si yi er	四一二	181
+si fa xue xiao	司法学校	177
+si yan jing	四眼井	173
+si dao jie	四道街	172
+si jiao lou	四角楼	172
+si mao shi	思茅市	172
+si chuan sheng da xian	四川省达县	169
+si chou lu	丝绸路	168
+si shi mu	四十亩	167
+si yan xiang	思延乡	163
+si shi ba zhong	四十八中	160
+si fang xin cun	四方新村	157
+si tu cun	司徒村	156
+si fang cun	四方村	153
+si hai qiao	四海桥	150
+si jia cun	四家村	149
+si lian cun	四联村	148
+si shi qi zhong xue	四十七中学	148
+si li cun	四里村	146
+si wan	四湾	146
+si chi	四池	144
+si pu	四铺	144
+si lu hua cheng	丝路花城	142
+si fang tang	四方塘	141
+si he zhuang	四合庄	141
+si li jie	司里街	141
+si dao qiao	四道桥	140
+si huang	四黄	137
+si po	寺坡	137
+si nv si	四女寺	136
+si po cun	寺坡村	136
+si jia cun	四甲村	135
+si bei hou	司背后	134
+si jie fang	四街坊	133
+si hai hua yuan	四海花园	132
+si tan li gang	斯坦利港	132
+si fang xi xiang	四方溪乡	131
+si gou cun	寺沟村	131
+si fang zhan	四方站	128
+si mu	斯木	127
+si shang cun cun wei hui	寺上村村委会	127
+si chou qun diao	丝绸群雕	126
+si fang yan	四方堰	126
+si fu hang	四福巷	126
+si jian fang cun	四间房村	126
+si mao de qu	思茅地区	123
+si tou	寺头	123
+si yuan xue yuan	思源学院	123
+si zhou cun	泗洲村	123
+si tong qiao dong	四通桥东	122
+si feng	四丰	120
+si hui xian	四会县	120
+si ji dong hang	四季东巷	120
+si jia zhuang	四家庄	119
+si zong	四总	119
+si chuan da xia	四川大厦	117
+si hui qiao xi	四惠桥西	117
+si de gong yuan	四得公园	115
+si dou ping xiang	四都坪乡	115
+si fang qiao xi	四方桥西	115
+si ping xiang	泗坪乡	115
+si wei	四圩	115
+si ji qing qiao nan	四季青桥南	113
+si mu xiang	斯木乡	113
+si de ya	斯得雅	110
+si fang shi	四方石	110
+si xi cun	泗溪村	110
+si zhuang	泗庄	110
+si an	四安	108
+si shang	泗上	108
+si shi liu zhong xue	四十六中学	108
+si wa xiang	四洼乡	108
+si xin nong chang	四新农场	108
+si zha xiang	斯闸乡	108
+si bu	四埠	105
+si dou cun	四都村	105
+si huan hu tong	四环胡同	105
+si ji mei jing she qu	四季美景社区	105
+si ji tun cun	四季屯村	105
+si lian	泗联	105
+si shang cun	泗上村	105
+si shi hu xiang	四十户乡	105
+si zhai xiang	寺寨乡	105
+si du zhen	私渡镇	102
+si fang bei	四方碑	102
+si fang cun	四房村	102
+si he cun wei hui	四合村委会	102
+si jiao zhen	泗交镇	102
+si jing lu	四经路	102
+si luo xiang	丝罗乡	102
+si tang xin cun	泗塘新村	102
+si yi jiu yi yuan	四一九医院	102
+si yun si	四运司	102
+si bo zi	四拨子	98
+si cha kou xiang	四岔口乡	98
+si dou ping	四都坪	98
+si e xiang	斯俄乡	98
+si guo	丝国	98
+si he cun	四和村	98
+si he xin cun	四合新村	98
+si ke xiang	四棵乡	98
+si ma li	司马里	98
+si ping dong dao	四平东道	98
+si qiao	寺桥	98
+si tong qiao xi	四通桥西	98
+si xian xiang	思贤乡	98
+si xin zhuang cun	司辛庄村	98
+si yang dao	泗阳道	98
+si yi zhen	思依镇	98
+si zhai	司寨	98
+si bin cun	泗滨村	93
+si da zhai xiang	四大寨乡	93
+si ge zhuang cun	四各庄村	93
+si gen qi gan	四根旗杆	93
+si ji qing qiao bei	四季青桥北	93
+si ji qing qiao xi	四季青桥西	93
+si jia ying cun	司家营村	93
+si meng zhen	思濛镇	93
+si ping xi dao	四平西道	93
+si tang	嘶塘	93
+si tong da	四通达	93
+si xi liang ting	四喜凉亭	93
+si yuan qiao dong	四元桥东	93
+si yuan qiao xi	四元桥西	93
+si an xiang	澌岸乡	87
+si bo xiang	澌波乡	87
+si chou zhi lu bin guan	丝绸之路宾馆	87
+si da lin jie dao	斯大林街道	87
+si dao kou bei	四道口北	87
+si hao da jie wu hao lu kou	四号大街五号路口	87
+si he cun cun wei hui	四合村村委会	87
+si he jie dao	泗河街道	87
+si ji qing qiao dong	四季青桥东	87
+si ji xiang shan xiao qu	四季香山小区	87
+si ji xin cheng	四季新城	87
+si li xiang	思礼乡	87
+si ling xiang	思灵乡	87
+si men cun	寺门村	87
+si ye ke xiang	斯也克乡	87
+si yuan hu tong	思源胡同	87
+si yuan ting ju wei hui	四员厅居委会	87
+si chuan bei lu shan yin lu	四川北路山阴路	77
+si chuan bei lu tian tong lu	四川北路天潼路	77
+si chuan pi xian xi pu zhen	四川郫县犀浦镇	77
+si cun	思村	77
+si cun xiang	思村乡	77
+si gan pu xiang	四甘普乡	77
+si hao xiang	四皓乡	77
+si huang cun	四黄村	77
+si ji qing te se jie	四季青特色街	77
+si jia cun wei hui	司家村委会	77
+si jie xiang	思界乡	77
+si jing she qu	四境社区	77
+si li ying cun	四里营村	77
+si li zhuang	四里庄	77
+si ling cun	驷岭村	77
+si mao nong chang	思茅农场	77
+si mao xian	思茅县	77
+si nong chang	四农场	77
+si ping dao	四平道	77
+si qing he	四清河	77
+si qing jie dao	四青街道	77
+si qing san cun	四顷三村	77
+si san yi yuan	四三医院	77
+si shan xiang	寺山乡	77
+si shi li liang zhen	四十里梁镇	77
+si si cun	四司村	77
+si tan gou cun	四潭沟村	77
+si ting zhen	虒亭镇	77
+si tong da xiang	四通达乡	77
+si tong qiao nan	四通桥南	77
+si tong shi chang	四通市场	77
+si wa ba de qun dao	斯瓦巴德群岛	77
+si wo pu cun	四窝铺村	77
+si wo xiang	丝窝乡	77
+si xi cun	思溪村	77
+si yan jing hu tong	四眼井胡同	77
+si yang nong chang	泗阳农场	77
+si yi yuan she qu	四医院社区	77
+si ying zi cun	司营子村	77
+si zhai zhen	四寨镇	77
+si zhuang cun	四庄村	77

@@ -1,0 +1,9 @@
+yg	异构	341
+ygms	严格模式	173
+yg	原根	166
+yglpt	云管理平台	109
+ygglxt	员工管理系统	103
+ygtxcl	遥感图像处理	91
+ygj	云告警	86
+ygtl	因果推理	78
+yglj	因果逻辑	73

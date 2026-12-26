@@ -1,0 +1,70 @@
+gang wu ju	港务局	275
+gang cai shi chang	钢材市场	264
+gang shang	岗上	219
+gang tie shi chang	钢铁市场	218
+gang chang yi yuan	肛肠医院	205
+gang nan	港南	189
+gang qiao	港桥	179
+gang zha	港闸	177
+gang dong	港东	176
+gang dou hua yuan	钢都花园	176
+gang wan da dao	港湾大道	174
+gang xi	港西	168
+gang bei	岗贝	167
+gang tou cun	岗头村	166
+gang kou cun	港口村	162
+gang tou	港头	160
+gang ping	岗坪	144
+gang shi	岗市	141
+gang ga zhen	岗嘎镇	136
+gang yao	缸窑	136
+gang yuan	港园	134
+gang wa shi	缸瓦市	133
+gang gong yuan	岗公园	131
+gang dong xiang	岗东乡	126
+gang bei	岗背	122
+gang hong yuan	岗虹苑	122
+gang wei zhen zhuo qi cun	港尾镇卓岐村	122
+gang tang	港塘	120
+gang xia	岗下	119
+gang cheng zhen	堽城镇	117
+gang lian lu	港莲路	117
+gang dui zhen	岗堆镇	115
+gang lie jie dao	岗列街道	113
+gang nan lu	岗南路	113
+gang ni xiang	岗尼乡	113
+gang bian cun	港边村	110
+gang dou hua yuan guan wei hui	钢都花园管委会	110
+gang bei cun	岗贝村	108
+gang wan bei lu	港湾北路	108
+gang nan cun	港南村	105
+gang qian	港墘	105
+gang shan lu	岗山路	105
+gang tuo zhen	岗托镇	105
+gang yan she qu	钢研社区	105
+gang dian jie dao	岗店街道	102
+gang dong gong lu	港东公路	98
+gang chang su she	钢厂宿舍	93
+gang chang zhong	港昌中	93
+gang ling	冈陵	93
+gang long cheng gou wu zhong xin	港隆城购物中心	93
+gang long xiang	岗龙乡	93
+gang mu da xiang	岗木达乡	93
+gang tao chang	缸套厂	93
+gang xin jia yuan	港馨家园	93
+gang qian cun	港前村	87
+gang ta	港塔	87
+gang xi xiao qu	岗西小区	87
+gang zi li	岗子里	87
+gang zi lu kou	岗子路口	87
+gang bei ji yue	岗北集约	77
+gang cha hu tong	刚察胡同	77
+gang chang lu	钢厂路	77
+gang fu she qu	港阜社区	77
+gang hu da qiao	港湖大桥	77
+gang nan xiao qu	港南小区	77
+gang qian	港乾	77
+gang qian cun	港墘村	77
+gang shan cun nan zhan	岗山村南站	77
+gang ta cun	港塔村	77
+gang wu you er yuan	港务幼儿园	77

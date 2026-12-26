@@ -1,0 +1,405 @@
+shang wu ju	商务局	372
+shang shou	上首	336
+shang mao cheng	商贸城	335
+shang ye guang chang	商业广场	329
+shang wu zhong xin	商务中心	318
+shang luo shi	商洛市	316
+shang qiu shi	商丘市	306
+shang hai nan zhan	上海南站	302
+shang jian	上建	299
+shang cheng	上城	282
+shang hai huo che zhan	上海火车站	278
+shang rao shi	上饶市	274
+shang ye cheng	商业城	265
+shang hai lu	上海路	259
+shang hai dian shi tai	上海电视台	258
+shang qing si	上清寺	256
+shang ye da xia	商业大厦	254
+shang hai tu shu guan	上海图书馆	253
+shang hai zhi wu yuan	上海植物园	248
+shang nan lu	上南路	248
+shang hai dong wu yuan	上海动物园	246
+shang hai er tong yi xue zhong xin	上海儿童医学中心	236
+shang cheng lu	商城路	235
+shang hai zhong xue	上海中学	231
+shang ye xue xiao	商业学校	231
+shang cun	上村	225
+shang ye da lou	商业大楼	219
+shang wu xue yuan	商务学院	218
+shang ye da	商业大	216
+shang cheng	尚城	215
+shang xia jiu bu xing jie	上下九步行街	214
+shang hai ti yu guan	上海体育馆	211
+shang qiu shi liang yuan qu	商丘市梁园区	207
+shang qiu shi sui yang qu	商丘市睢阳区	203
+shang hai shi da	上海师大	202
+shang hai ti yu chang	上海体育场	202
+shang sha	上沙	202
+shang huang	上黄	199
+shang mei lin	上梅林	197
+shang bu lu	上步路	195
+shang zhi shi	尚志市	195
+shang hai xi zhan	上海西站	192
+shang yu	商宇	191
+shang yuan	上园	183
+shang hai bin guan	上海宾馆	182
+shang luo de qu	商洛地区	182
+shang yang	上洋	179
+shang zhai	上寨	178
+shang hai hua lian	上海华联	175
+shang yuan	商园	173
+shang qing gong	上清宫	172
+shang bu zhong lu	上步中路	169
+shang dian	上店	168
+shang de men	尚德门	167
+shang hua	上华	167
+shang hai kou	上海口	166
+shang tian zhu	上天竺	166
+shang hai you yong guan	上海游泳馆	164
+shang tuan	上团	164
+shang zhai	上宅	163
+shang bao cun	上堡村	162
+shang san lu	上三路	161
+shang dong	上洞	160
+shang sha cun	上沙村	160
+shang yao	上窑	160
+shang zhou yi zhi	商周遗址	160
+shang jian lu	尚俭路	159
+shang hang lu	上杭路	158
+shang la xiu xiang	上拉秀乡	158
+shang sha he	上沙河	158
+shang zhai cun	上寨村	158
+shang shi	上石	157
+shang yuan	上苑	157
+shang pu	上浦	156
+shang pu lu	上浦路	156
+shang gang san chang	上钢三厂	154
+shang gou	上沟	154
+shang qiu lu	商丘路	154
+shang tang cun	上塘村	154
+shang ye you er yuan	商业幼儿园	153
+shang kan xiang	上龛乡	152
+shang ye chang	商业场	152
+shang dong guo ji	上东国际	151
+shang pu cun	上浦村	151
+shang tian cun	上田村	151
+shang ban	上坂	149
+shang man	上漫	149
+shang hu	上护	148
+shang ting	上厅	147
+shang ying	上英	147
+shang keng	上坑	146
+shang tun	上屯	146
+shang xu	上徐	146
+shang ao	上凹	145
+shang hai dong lu	上海东路	144
+shang ling	上岭	144
+shang rao de qu	上饶地区	144
+shang ji	上鸡	143
+shang nan cun	上南村	143
+shang quan cun	上泉村	143
+shang zhou	上洲	143
+shang zhuang shui ku	上庄水库	143
+shang jiang	上蒋	142
+shang zhi xian	尚志县	142
+shang ai lu	尚爱路	141
+shang bao	上宝	141
+shang cun she qu	上村社区	141
+shang shi cun	上石村	141
+shang song	上宋	141
+shang tang lu kou	上塘路口	141
+shang zhong xi lu	上中西路	141
+shang chong jian cha zhan	上冲检查站	140
+shang gang xin cun	上钢新村	140
+shang lin cun	上林村	140
+shang yang cun	上洋村	140
+shang bu nan lu	上步南路	139
+shang dong	商东	139
+shang hai min xing qu mei long zhen	上海闵行区梅陇镇	139
+shang he cun	上合村	139
+shang nan zhong xue	上南中学	139
+shang ye jie lu kou	商业街路口	139
+shang guo	上郭	138
+shang he cun	上河村	138
+shang zhu	上祝	138
+shang cha yu zhen	上察隅镇	137
+shang cun	尚村	137
+shang pu xi yao zu xiang	上蒲溪瑶族乡	137
+shang sheng cun	上升村	137
+shang hai ji chuang chang	上海机床厂	136
+shang hu cun	上湖村	136
+shang shan cun	上山村	136
+shang xin cun	上新村	135
+shang yu xian	上虞县	135
+shang keng cun	上坑村	134
+shang bu bei lu	上步北路	133
+shang bu zhong xue	上步中学	133
+shang sha jie	上沙街	133
+shang zhou shi	商州市	133
+shang de nan lu	上地南路	131
+shang dong cun	上东村	131
+shang gang lu	上钢路	130
+shang xin bao cun	上辛堡村	128
+shang yang cun	上杨村	128
+shang hai chun cheng	上海春城	127
+shang hai xin cun	上海新村	127
+shang hua cun	上华村	127
+shang pu	上埔	127
+shang wu cun	上屋村	127
+shang jiang	上姜	126
+shang xia chuan	上下川	126
+shang yao	上姚	126
+shang yao	上尧	126
+shang dou men zhu zhai qu	上陡门住宅区	125
+shang jia shi	上佳市	125
+shang yan	上堰	125
+shang yao cun	上尧村	125
+shang hai jin shan qu feng jing zhen	上海金山区枫泾镇	123
+shang lang	上朗	123
+shang wu jiang yao zu xiang	上梧江瑶族乡	123
+shang xi cun	上西村	123
+shang xiao qiang	上肖墙	123
+shang xin wu	上新屋	123
+shang zhuang jie dao	尚庄街道	123
+shang bu	上埠	122
+shang fang cun	上方村	122
+shang hai min xing qu pu jiang zhen	上海闵行区浦江镇	122
+shang hao zhuang cun	上郝庄村	122
+shang hua cha xiang	上花岔乡	122
+shang lou cun	上楼村	122
+shang qiu xian	商丘县	122
+shang yong cun	上涌村	122
+shang bu ma tou	上步码头	120
+shang cun cun	上村村	120
+shang dong kuo	上东廓	120
+shang gang yi chang	上钢一厂	120
+shang hai min xing qu qi bao zhen	上海闵行区七宝镇	120
+shang jie zhen zheng fu	上街镇政府	120
+shang yi er cun	上怡二村	120
+shang dun	上墩	119
+shang hai jia ding qu nan xiang zhen	上海嘉定区南翔镇	119
+shang hai min xing qu hua cao zhen	上海闵行区华漕镇	119
+shang hai song jiang qu jiu ting zhen	上海松江区九亭镇	119
+shang lu yuan xiao qu	上潞园小区	119
+shang da long	上大垅	117
+shang dong jie xiang	上洞街乡	117
+shang hai min xing qu shen zhuang zhen	上海闵行区莘庄镇	117
+shang heng jie	上横街	117
+shang liao	上僚	117
+shang ma dun jie dao	上马墩街道	117
+shang xin zhuang	上新庄	117
+shang ya dong xiang	上亚东乡	117
+shang yi xin cun	上怡新村	117
+shang de wu jie	上地五街	115
+shang hai song jiang qu si jing zhen	上海松江区泗泾镇	115
+shang he ba	上河坝	115
+shang hou jie	上后街	115
+shang lin yuan xiao qu	上林苑小区	115
+shang tu hai xiang	上秃亥乡	115
+shang ao	上岙	113
+shang de jie	尚德街	113
+shang hai feng xian qu jin hui zhen	上海奉贤区金汇镇	113
+shang hai jin shan qu lang xia zhen	上海金山区廊下镇	113
+shang jiu dong	上九东	113
+shang tian ba xiang	上田坝乡	113
+shang xia xiang	上峡乡	113
+shang xin cheng xiang	上新城乡	113
+shang ba miao zhen	上八庙镇	110
+shang dian zi cun	上甸子村	110
+shang hai chong ming xian cheng qiao zhen	上海崇明县城桥镇	110
+shang hai jia ding qu ma liu zhen	上海嘉定区马陆镇	110
+shang hai song jiang qu xin qiao zhen	上海松江区新桥镇	110
+shang ku li nong chang	上库力农场	110
+shang lan jie dao	上兰街道	110
+shang miao	上妙	110
+shang shen jian xiang	上深涧乡	110
+shang si xiang	上司乡	110
+shang si yuan xiang	上司源乡	110
+shang wang	上旺	110
+shang xi cun	上溪村	110
+shang zhai tu jia zu xiang	尚寨土家族乡	110
+shang ba zhai xiang	上八寨乡	108
+shang hai jin shan qu lv hang zhen	上海金山区吕巷镇	108
+shang hai nong xue yuan	上海农学院	108
+shang hai pu dong xin qu tang zhen	上海浦东新区唐镇	108
+shang jia zhen	尚家镇	108
+shang rang tang xiang	上壤塘乡	108
+shang ruan	上阮	108
+shang shen jing	上深井	108
+shang xin bao xin yong she	上辛堡信用社	108
+shang xu cun	上徐村	108
+shang yao cun	上姚村	108
+shang zhou cun	上周村	108
+shang de nan kou	上地南口	105
+shang hai qing pu qu xu jing zhen	上海青浦区徐泾镇	105
+shang hai qing pu qu zhong gu zhen	上海青浦区重固镇	105
+shang hai song jiang qu ye xie zhen	上海松江区叶榭镇	105
+shang he xi xiang	上河溪乡	105
+shang ning qiao	上宁桥	105
+shang quan	上泉	105
+shang shu wei cun	尚书圩村	105
+shang shuai zhen	上帅镇	105
+shang wei cun	上圩村	105
+shang zhang cun	上张村	105
+shang bao	尚保	102
+shang chong zong zhan	上冲总站	102
+shang chun cun	上春村	102
+shang ci tang	上祠堂	102
+shang cuo	上厝	102
+shang de jia yuan	上地佳园	102
+shang feng cun	上丰村	102
+shang ge	上阁	102
+shang hai jia ding qu an ting zhen	上海嘉定区安亭镇	102
+shang hai jia ding qu xu xing zhen	上海嘉定区徐行镇	102
+shang hai jin shan qu cao jing zhen	上海金山区漕泾镇	102
+shang hai min xing qu ma qiao zhen	上海闵行区马桥镇	102
+shang hai min xing qu wu jing zhen	上海闵行区吴泾镇	102
+shang hai min xing qu zhuan qiao zhen	上海闵行区颛桥镇	102
+shang hai nong chan pin shi chang	上海农产品市场	102
+shang hai song jiang qu che dun zhen	上海松江区车墩镇	102
+shang hai xi xin cun	上海西新村	102
+shang he xi	上河西	102
+shang nong xin cun	上农新村	102
+shang san li	上三里	102
+shang sha xin cun	上沙新村	102
+shang shan pai	上山排	102
+shang shen shui	上深水	102
+shang shui mo cun	上水磨村	102
+shang wu cun	上吴村	102
+shang zha	上栅	102
+shang ban cun	上坂村	98
+shang de huan dao dong	上地环岛东	98
+shang de qiao dong	上地桥东	98
+shang gong ma xiang	上贡麻乡	98
+shang guan fang xiang	上官坊乡	98
+shang guo xiang	上郭乡	98
+shang hai feng xian qu nan qiao zhen	上海奉贤区南桥镇	98
+shang hai feng xian qu zhuang xing zhen	上海奉贤区庄行镇	98
+shang hai jin shan qu zhu jing zhen	上海金山区朱泾镇	98
+shang hai qing pu qu lian tang zhen	上海青浦区练塘镇	98
+shang hai qing pu qu zhao hang zhen	上海青浦区赵巷镇	98
+shang lin xiang	商林乡	98
+shang long tan	上龙潭	98
+shang nan er cun	上南二村	98
+shang nian	上辇	98
+shang qian cun	上钱村	98
+shang she cun	上舍村	98
+shang shi jia	上石家	98
+shang shui tou	上水头	98
+shang wu tong	上午通	98
+shang xin tang	上新塘	98
+shang yang lu	上洋路	98
+shang yi yuan	上逸园	98
+shang yun si	商运司	98
+shang bei	上陂	93
+shang cun xiao xue	上村小学	93
+shang da cheng	上大城	93
+shang feng cun	上冯村	93
+shang hai feng xian qu si tuan zhen	上海奉贤区四团镇	93
+shang hai min xing qu hong qiao zhen	上海闵行区虹桥镇	93
+shang hai qing pu qu jin ze zhen	上海青浦区金泽镇	93
+shang he zhen	商河镇	93
+shang hua yuan cun	上花园村	93
+shang jia shi xiao xue	上佳市小学	93
+shang jian	上鉴	93
+shang mu cun	上木村	93
+shang po keng	上坡坑	93
+shang qin cun	上秦村	93
+shang shi bao	上石堡	93
+shang shi cun	上狮村	93
+shang tang	尚塘	93
+shang xi shun cheng jie	上西顺城街	93
+shang yang hui zu xiang	上杨回族乡	93
+shang ye ting nong chang	商业厅农场	93
+shang zhao cun	上赵村	93
+shang zhuang cun	商庄村	93
+shang zhuang zhan	上庄站	93
+shang da long jie dao	上大垅街道	87
+shang de cun	上地村	87
+shang de huan dao nan	上地环岛南	87
+shang deng cun	上灯村	87
+shang gang tou	上岗头	87
+shang gao zhai xiang	上高寨乡	87
+shang hai chong ming xian miao zhen	上海崇明县庙镇	87
+shang hai feng xian qu tou qiao zhen	上海奉贤区头桥镇	87
+shang hai jia ding qu huang du zhen	上海嘉定区黄渡镇	87
+shang hai jia ding qu jiang qiao zhen	上海嘉定区江桥镇	87
+shang hai jin shan qu shan yang zhen	上海金山区山阳镇	87
+shang hai qing pu qu bai he zhen	上海青浦区白鹤镇	87
+shang hai qing pu qu hua xin zhen	上海青浦区华新镇	87
+shang hai song jiang qu dong jing zhen	上海松江区洞泾镇	87
+shang hai song jiang qu xin bang zhen	上海松江区新浜镇	87
+shang he tou	上河头	87
+shang jia shi shi chang	上佳市市场	87
+shang jia zhuang	尚家庄	87
+shang jiang xiang	上降乡	87
+shang lang cun	上郎村	87
+shang lou bei	上楼背	87
+shang lu cun	上路村	87
+shang lu tou	上路头	87
+shang mo shan	上磨山	87
+shang nan hua yuan	上南花苑	87
+shang ping zhai xiang	上坪寨乡	87
+shang ru cun	尚儒村	87
+shang tang lu zhou shan lu kou	上塘路舟山路口	87
+shang xi keng cun	上西坑村	87
+shang yang cun	上扬村	87
+shang ying zi	上营子	87
+shang ying zi cun	上营子村	87
+shang bei liang cun	上北良村	77
+shang chai chang	上柴厂	77
+shang chang ju wei hui	商场居委会	77
+shang cheng qu qiu tao lu	上城区秋涛路	77
+shang cun cun wei hui	尚村村委会	77
+shang cun zai	上村仔	77
+shang cuo cun	上厝村	77
+shang dian lu kou	上店路口	77
+shang dou cun	上都村	77
+shang dou jia yuan	尚都家园	77
+shang gang san cun	上钢三村	77
+shang gu xiang	上固乡	77
+shang guo qiang hu tong	上国强胡同	77
+shang hai feng xian qu qing cun zhen	上海奉贤区青村镇	77
+shang hai jia ding qu wai gang zhen	上海嘉定区外冈镇	77
+shang hai jin shan qu xing ta zhen	上海金山区兴塔镇	77
+shang hai nan hui qu hui nan zhen	上海南汇区惠南镇	77
+shang hai nan hui qu zhou pu zhen	上海南汇区周浦镇	77
+shang hai song jiang qu mao gang zhen	上海松江区泖港镇	77
+shang hang lu fang xin yuan	上杭路芳馨园	77
+shang he bin	上河滨	77
+shang he jie jie dao	上河街街道	77
+shang hong xin cun	上虹新村	77
+shang huan qiao cun	上环桥村	77
+shang ji zhen	尚稽镇	77
+shang ka xiang	尚卡乡	77
+shang lin yuan she qu	上林苑社区	77
+shang mao xin yuan	商茂新园	77
+shang mei cun	尚梅村	77
+shang ming xiang	上明乡	77
+shang mu la xiang	上木拉乡	77
+shang nan xin cun	上南新村	77
+shang qiao jie dao	上桥街道	77
+shang qin hu tong	尚勤胡同	77
+shang shan	尚山	77
+shang shan xi	上山溪	77
+shang sheng xiang	上升乡	77
+shang shui xian nong chang	商水县农场	77
+shang si dian xiang	上寺店乡	77
+shang ting cun	上厅村	77
+shang tuan xiang	上团乡	77
+shang wang jia ping	上王家坪	77
+shang wei xin cun	上围新村	77
+shang xi ban shi chu	上西办事处	77
+shang xi keng	上西坑	77
+shang xi shi cun	上西市村	77
+shang yan cun	上烟村	77
+shang yan he	上延河	77
+shang yang qiao	上洋桥	77
+shang yi yuan	上宜园	77
+shang yu xiang	尚峪乡	77
+shang yun cun	上云村	77
+shang yun cun	尚芸村	77
+shang zhi cun	上智村	77
+shang zhi jie dao	尚志街道	77
+shang zhong cun	尚忠村	77
+shang zhuang cun wei hui	尚庄村委会	77

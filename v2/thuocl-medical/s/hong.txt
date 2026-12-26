@@ -1,0 +1,36 @@
+hong mei su ruan gao	红霉素软膏	189
+hong xi bao zeng duo zheng	红细胞增多症	161
+hong xi bao sheng cheng su	红细胞生成素	159
+hong wai xian zhi liao	红外线治疗	157
+hong mei su yan gao	红霉素眼膏	142
+hong xi bao ning ji	红细胞凝集	127
+hong hua zhu she ye	红花注射液	122
+hong mo jie zhuang ti yan	虹膜睫状体炎	120
+hong bao shi ji guang qi	红宝石激光器	114
+hong fei	红痱	112
+hong pi bing xing yin xie bing	红皮病型银屑病	103
+hong wai xian re xiang yi	红外线热像仪	103
+hong xi bao ji shu	红细胞计数	99
+hong xi bao zeng duo	红细胞增多	95
+hong mei su chang rong pian	红霉素肠溶片	91
+hong hua huang se su	红花黄色素	87
+hong mo gen bu li duan	虹膜根部离断	76
+hong yao qi wu ji	红药气雾剂	76
+hong yao tie gao	红药贴膏	76
+hong san ye cao	红三叶草	61
+hong se mao xuan jun	红色毛癣菌	61
+hong xi bao bao cun ye	红细胞保存液	61
+hong xuan	红癣	61
+hong ban xing zhi tong zheng	红斑性肢痛症	48
+hong cao zhi han ke li	红草止鼾颗粒	48
+hong he fu jie xi ye	红核妇洁洗液	48
+hong hua kou fu ye	红花口服液	48
+hong mei su zhu she ye	红霉素注射液	48
+hong mo qie chu shu	虹膜切除术	48
+hong pi bing xing yin xie bing	红皮病性银屑病	48
+hong qi kou fu ye	红芪口服液	48
+hong sui	红髓	48
+hong xi bao chen jiang lv ce ding	红细胞沉降率测定	48
+hong xi bao shou ming ce ding	红细胞寿命测定	48
+hong zao an suan	红藻氨酸	48
+hong zhang geng	洪长庚	48

@@ -1,0 +1,32 @@
+zhuang hu	庄户	208
+zhuang lang	庄浪	199
+zhuang qiao	庄桥	174
+zhuang nei	庄内	171
+zhuang li cun	庄里村	158
+zhuang yuan fu	状元府	158
+zhuang yuan jie	状元街	155
+zhuang yan	庄岩	141
+zhuang shang cun	庄上村	139
+zhuang he xian	庄河县	126
+zhuang jia cun	庄家村	120
+zhuang yuan zhou jie dao	状元洲街道	120
+zhuang tian cun	庄田村	113
+zhuang yang	庄阳	110
+zhuang ta xiang	庄塌乡	108
+zhuang tou yu cun	庄头峪村	108
+zhuang quan	庄泉	105
+zhuang shang zhen	庄上镇	105
+zhuang cheng	庄城	102
+zhuang he ji zhen	庄禾集镇	102
+zhuang wo	庄窝	98
+zhuang lou	庄楼	93
+zhuang ren she qu	庄任社区	93
+zhuang xi xiang	壮溪乡	93
+zhuang zi ying	庄子营	93
+zhuang ding tun cun	壮丁屯村	87
+zhuang nei cun	庄内村	87
+zhuang shan cun	庄山村	87
+zhuang ding	庄顶	77
+zhuang ke xiang	庄窠乡	77
+zhuang ren	庄任	77
+zhuang zao cun	庄灶村	77

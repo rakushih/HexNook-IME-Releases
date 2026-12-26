@@ -1,0 +1,36 @@
+xiu shan xian	秀山县	239
+xiu feng	秀峰	227
+xiu ning	休宁	226
+xiu xian jie	休闲街	214
+xiu xian zhang lang	休闲长廊	211
+xiu cheng	秀城	208
+xiu zao chang	修造厂	206
+xiu wu	修武	202
+xiu men	休门	171
+xiu mao ping	秀茂坪	165
+xiu yan lu	秀沿路	161
+xiu hua lu	秀华路	157
+xiu shui yuan	秀水苑	150
+xiu zheng lu	修正路	149
+xiu chuan jie dao	秀川街道	138
+xiu tu	秀涂	137
+xiu xi	秀溪	133
+xiu shan cun	秀山村	128
+xiu shan zhong xue	秀山中学	122
+xiu men jie dao	休门街道	119
+xiu li lu	秀丽路	113
+xiu lin jie dao	绣林街道	113
+xiu zhou zhong xue	秀州中学	110
+xiu wen jie	修文街	108
+xiu xi cun	秀溪村	105
+xiu xin lu	秀新路	102
+xiu jiang jie dao	秀江街道	98
+xiu tu cun	秀涂村	93
+xiu zhou gong yuan	秀洲公园	93
+xiu qing lu	秀清路	87
+xiu feng li	秀峰里	77
+xiu jia gou	修家沟	77
+xiu ma xiang	秀麻乡	77
+xiu shui dao	秀水道	77
+xiu zhong xiang	秀钟乡	77
+xiu zhou bei lu	秀州北路	77

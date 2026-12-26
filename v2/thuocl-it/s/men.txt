@@ -1,0 +1,2 @@
+men mian mo shi	门面模式	238
+men zhen lie	门阵列	84

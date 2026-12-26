@@ -1,0 +1,56 @@
+nong mao shi chang	农贸市场	450
+nong ye ju	农业局	397
+nong chan pin shi chang	农产品市场	324
+nong ye shi fan qu	农业示范区	312
+nong gong shang	农工商	270
+nong ye shi fan yuan qu	农业示范园区	261
+nong zhan guan	农展馆	248
+nong ye zhan lan guan	农业展览馆	243
+nong fu chan pin shi chang	农副产品市场	239
+nong ke suo	农科所	239
+nong an	农安	237
+nong jiang suo	农讲所	220
+nong ye cun	农业村	218
+nong ji zhan	农机站	216
+nong min xin cun	农民新村	216
+nong mu chang	农牧场	209
+nong yao chang	农药厂	209
+nong lin da xue	农林大学	196
+nong min ri bao she	农民日报社	188
+nong ji chang	农机厂	184
+nong ji gong si	农机公司	184
+nong ji shi chang	农机市场	182
+nong ye kai fa qu	农业开发区	178
+nong xing cun	农兴村	164
+nong dou shi chang	农都市场	160
+nong ke zhong xin	农科中心	149
+nong ye shi yan zhan	农业试验站	131
+nong gong shang xue yuan	农工商学院	130
+nong feng cun	农丰村	128
+nong ji xiao	农技校	127
+nong ken da xue	农垦大学	127
+nong zhan nan li she qu	农展南里社区	126
+nong min cun	农民村	122
+nong guang dong li	农光东里	120
+nong zuo xiang	农作乡	113
+nong er ge	农二哥	105
+nong hua	农花	105
+nong xing gan xiao	农行干校	105
+nong xuan lu	农轩路	105
+nong da lu bei kou	农大路北口	102
+nong da nan lu xi kou	农大南路西口	102
+nong guang li zhong she qu	农光里中社区	102
+nong mao lu	农贸路	102
+nong mu yu liang zhong chang	农牧渔良种场	102
+nong xin da xia	农信大厦	98
+nong xing lou	农行楼	98
+nong xing xiang	农兴乡	98
+nong chang dong zhan	农场东站	93
+nong liu shi fang cao hu zong chang	农六师芳草湖总场	93
+nong chang kou	农场口	77
+nong chuang cun	农创村	77
+nong er shi yi yuan	农二师医院	77
+nong ke yuan nan men	农科院南门	77
+nong kou cun	弄口村	77
+nong le yuan cun	农乐垸村	77
+nong qiao zhen	浓桥镇	77

@@ -1,0 +1,41 @@
+bu ji nong pi shi chang	布吉农批市场	189
+bu xin lu	布心路	180
+bu ji lu	布吉路	170
+bu sha lu	布沙路	163
+bu ji hai guan	布吉海关	151
+bu ji lian jian zhan	布吉联检站	140
+bu xin hua yuan	布心花园	135
+bu xi jie dao	布溪街道	131
+bu xiao	步校	131
+bu ji zhen zheng fu	布吉镇政府	125
+bu si tun ge mu chang	布斯屯格牧场	122
+bu yu gang	捕鱼港	122
+bu lun tuo hai	布伦托海	120
+bu xi	埠西	119
+bu xin shi chang	布心市场	117
+bu yong cun	步涌村	117
+bu zi	埠子	115
+bu lang he xiang	补浪河乡	113
+bu kou	埠口	108
+bu lian gou	不连沟	108
+bu yue xiang	补约乡	105
+bu zhang nao xin tong	步长脑心通	105
+bu shang	埠上	102
+bu ke sai er	布克赛尔	98
+bu luo jiao	不落教	98
+bu nan	埠南	93
+bu xia	埠下	93
+bu ya xiang	布雅乡	93
+bu zhuo	步卓	93
+bu dun hua mu chang	布敦化牧场	87
+bu gu gou zhen	步古沟镇	87
+bu lang zu dai zu zi zhi xian	布朗族傣族自治县	87
+bu tou jiang miao zu xiang	步头降苗族乡	87
+bu xin shan hu ju zong zhan	布心山湖居总站	87
+bu dui she qu	部队社区	77
+bu duo xiang	布多乡	77
+bu er xiang	补尔乡	77
+bu ga hui zu xiang	布嘎回族乡	77
+bu hang zi hu tong	布巷子胡同	77
+bu lian he	布连河	77
+bu ta xiang	布塔乡	77

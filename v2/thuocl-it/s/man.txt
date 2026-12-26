@@ -1,0 +1,4 @@
+man ha dun ju li	曼哈顿距离	245
+man er cha shu	满二叉树	240
+man qi dong	慢启动	197
+man fan she guang	漫反射光	150

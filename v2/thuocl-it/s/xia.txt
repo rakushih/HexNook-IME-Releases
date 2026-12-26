@@ -1,0 +1,17 @@
+xia la shua xin	下拉刷新	361
+xia zai tu pian	下载图片	351
+xia biao yue jie	下标越界	267
+xia jiang yan	下降沿	255
+xia la lie biao kuang	下拉列表框	235
+xia fang xian shi	下方显示	211
+xia la dian zu	下拉电阻	169
+xia la jia zai	下拉加载	169
+xia wei ji	下位机	169
+xia yi zhuang tai	下一状态	164
+xia zai guan li qi	下载管理器	156
+xia zai huan cun	下载缓存	151
+xia jiang shi jian	下降时间	112
+xia tui zi dong ji	下推自动机	106
+xia xing lian lu	下行链路	102
+xia la fang da	下拉放大	98
+xia la shi xuan dan	下拉式选单	77

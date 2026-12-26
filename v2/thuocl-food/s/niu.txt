@@ -1,0 +1,37 @@
+niu bian	牛鞭	297
+niu bao	牛宝	216
+niu yang rou pao mo	牛羊肉泡馍	188
+niu shui	牛水	187
+niu ban jin	牛板筋	179
+niu rou geng	牛肉羹	166
+niu rou xian bing	牛肉馅饼	146
+niu jie tang	扭结糖	123
+niu rou chao fen	牛肉炒粉	104
+niu rou dan hua zhou	牛肉蛋花粥	104
+niu tou gao	牛头糕	102
+niu rou jia mo	牛肉夹馍	99
+niu yue zhi shi dan gao	纽约芝士蛋糕	96
+niu nai zhu gu li	牛奶朱古力	95
+niu du huo guo	牛肚火锅	91
+niu yang rou zhu mo	牛羊肉煮馍	89
+niu za luo bo tang	牛杂萝卜汤	85
+niu nai tai fei	牛奶太妃	82
+niu rou qiao mian	牛肉荞面	78
+niu nai tai fei bing qi lin	牛奶太妃冰淇淋	76
+niu wang miao guai wei mian	牛王庙怪味面	76
+niu nan lian ou bao	牛腩莲藕煲	75
+niu pai guan tou	牛排罐头	74
+niu wei tang guan tou	牛尾汤罐头	68
+niu zhan tang	牛展汤	66
+niu rou mo chao qin cai	牛肉末炒芹菜	64
+niu bang gao	牛蒡糕	62
+niu liu chao bai mo	牛柳炒白蘑	59
+niu xi dun zhu ti	牛膝炖猪蹄	59
+niu nai qian ceng dan gao	牛奶千层蛋糕	51
+niu nai zhu ping gu	牛奶煮平菇	51
+niu rou si chao qin cai	牛肉丝炒芹菜	51
+niu xi ti jin	牛膝蹄筋	51
+niu bang pai gu tang	牛蒡排骨汤	44
+niu bang sha la	牛蒡沙拉	44
+niu rou shu cai nong tang	牛肉蔬菜浓汤	44
+niu you mi tang yu mi	牛油蜜糖玉米	44

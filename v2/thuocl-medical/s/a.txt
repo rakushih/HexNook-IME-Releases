@@ -1,0 +1,72 @@
+a er ci hai mo bing	阿尔茨海默病	345
+a mo xi lin jiao nang	阿莫西林胶囊	308
+a si pi lin chang rong pian	阿司匹林肠溶片	196
+a la bo jiao	阿拉伯胶	188
+a de fu wei zhi	阿德福韦酯	185
+a tuo fa ta ting	阿托伐他汀	169
+a mo xi lin ke li	阿莫西林颗粒	160
+a pu zuo lun pian	阿普唑仑片	150
+a mi san qin luo ba xin pian	阿米三嗪萝巴新片	144
+a ka bo tang pian	阿卡波糖片	140
+a qi mei su ke li	阿奇霉素颗粒	133
+a mo xi lin fen san pian	阿莫西林分散片	127
+a qi mei su fen san pian	阿奇霉素分散片	124
+a ben da zuo pian	阿苯达唑片	122
+a tuo fa ta ting gai pian	阿托伐他汀钙片	122
+a si pi lin pian	阿司匹林片	120
+a qi mei su jiao nang	阿奇霉素胶囊	117
+a lun lin suan na	阿仑膦酸钠	114
+a la ming	阿拉明	112
+a qi mei su pian	阿奇霉素片	112
+a ti pu mei	阿替普酶	109
+a jiao kou fu ye	阿胶口服液	103
+a rou bi xing	阿柔比星	95
+a de fu wei zhi jiao nang	阿德福韦酯胶囊	91
+a de fu wei zhi pian	阿德福韦酯片	91
+a jiao bu xue kou fu ye	阿胶补血口服液	91
+a mo xi lin ju jue pian	阿莫西林咀嚼片	91
+a jiao bu xue gao	阿胶补血膏	87
+a qi mei su zhu she ye	阿奇霉素注射液	87
+a si pi lin pao teng pian	阿司匹林泡腾片	87
+a xi luo wei pian	阿昔洛韦片	87
+a jiao ji zi huang tang	阿胶鸡子黄汤	82
+a la si jia shen hai yu you	阿拉斯加深海鱼油	82
+a mo xi lin pian	阿莫西林片	82
+a si mi zuo	阿司咪唑	82
+a si pi lin huan shi pian	阿司匹林缓释片	82
+a xi luo wei di yan ye	阿昔洛韦滴眼液	82
+a xi luo wei ru gao	阿昔洛韦乳膏	82
+a wei hua pi gao	阿魏化痞膏	76
+a ka fen jiao nang	阿咖酚胶囊	69
+a li pai zuo pian	阿立哌唑片	69
+a mo xi lin gan hun xuan ji	阿莫西林干混悬剂	69
+a mo xi lin na	阿莫西林钠	69
+a pu ma fei	阿扑吗啡	69
+a qi mei su gan hun xuan ji	阿奇霉素干混悬剂	69
+a si pi lin chang rong jiao nang	阿司匹林肠溶胶囊	69
+a xi luo wei ruan gao	阿昔洛韦软膏	69
+a fa gu hua chun	阿法骨化醇	61
+a hei pi su yuan	阿黑皮素原	61
+a jiao jiao nang	阿胶胶囊	61
+a jiao san bao gao	阿胶三宝膏	61
+a jiao yi shou jing	阿胶益寿晶	61
+a luo xi lin na	阿洛西林钠	61
+a mi ba gan nong zhong	阿米巴肝脓肿	61
+a qu ku an	阿曲库铵	61
+a ben da zuo ke li	阿苯达唑颗粒	48
+a da pa lin ning jiao	阿达帕林凝胶	48
+a er ma er	阿尔马尔	48
+a gui yang xue tang jiang	阿归养血糖浆	48
+a jiao bu xue ke li	阿胶补血颗粒	48
+a jiao pao teng ke li	阿胶泡腾颗粒	48
+a jiao yang xue gao	阿胶养血膏	48
+a li hong hai chuan kou fu ye	阿里红咳喘口服液	48
+a mi ba fei nong zhong	阿米巴肺脓肿	48
+a mi ba xing gan nong zhong	阿米巴性肝脓肿	48
+a mi fu ting	阿米福汀	48
+a pian zhong du	阿片中毒	48
+a qi mei su chang rong pian	阿奇霉素肠溶片	48
+a tuo fa ta ting gai	阿托伐他汀钙	48
+a tuo mo lan	阿拓莫兰	48
+a tuo pin yan gao	阿托品眼膏	48
+a xi luo wei yan gao	阿昔洛韦眼膏	48

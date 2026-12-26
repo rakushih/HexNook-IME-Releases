@@ -1,0 +1,4 @@
+teng xun kai fang ping tai	腾讯开放平台	146
+teng xun de tu	腾讯地图	138
+teng xun bi shi	腾讯笔试	120
+teng xun bi shi ti	腾讯笔试题	96

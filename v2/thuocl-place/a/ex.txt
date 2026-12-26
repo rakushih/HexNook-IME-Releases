@@ -1,0 +1,7 @@
+exq	二仙桥	219
+exm	二校门	172
+exqbl	二仙桥北路	154
+exqbel	二仙桥北二路	149
+exqjd	二仙桥街道	148
+exx	俄西乡	87
+exqxlb	二仙桥西路北	77

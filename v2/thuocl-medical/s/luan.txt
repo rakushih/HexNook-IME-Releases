@@ -1,0 +1,15 @@
+luan chao zhong liu	卵巢肿瘤	280
+luan chao e xing zhong liu	卵巢恶性肿瘤	152
+luan chao liang xing zhong liu	卵巢良性肿瘤	152
+luan chao nang zhong ti chu shu	卵巢囊肿剔除术	135
+luan pao ci ji su	卵泡刺激素	133
+luan chao fa yu bu liang	卵巢发育不良	106
+luan chao ke li xi bao liu	卵巢颗粒细胞瘤	103
+luan chao qie chu shu	卵巢切除术	103
+luan chao ji tai liu	卵巢畸胎瘤	91
+luan chao huang ti po lie	卵巢黄体破裂	82
+luan chao fa yu yi chang	卵巢发育异常	48
+luan huang guan	卵黄管	48
+luan huang lin dan bai	卵黄磷蛋白	48
+luan lin zhi luo he dian	卵磷脂络合碘	48
+luan lin zhi pian	卵磷脂片	48

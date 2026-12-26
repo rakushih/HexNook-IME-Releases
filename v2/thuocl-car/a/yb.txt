@@ -1,0 +1,7 @@
+ybd	仪表灯	150
+ybzsd	仪表指示灯	80
+ybzc	摇臂总成	65
+ybdp	仪表灯泡	61
+ybtzc	仪表台总成	55
+ybescw	延边二手车网	47
+ybdxf	油泵单向阀	33

@@ -1,0 +1,18 @@
+men yuan	门源	214
+men kuang hu tong	门框胡同	141
+men lou xia yao zu xiang	门楼下瑶族乡	141
+men dun	闷墩	132
+men qi	门起	119
+men shi xiang	门士乡	110
+men tou gou quan men	门头沟圈门	110
+men bu xiang	门布乡	105
+men lou hu tong	门楼胡同	98
+men tou xin cun	门头新村	98
+men tou gou bin he xiao qu	门头沟滨河小区	93
+men zhuang xiang	门庄乡	93
+men qian pai	门前牌	87
+men tan lu	门谭路	87
+men tou gou nan cun	门头沟南村	87
+men xian shi xiang	门限石乡	87
+men tang xiang	门堂乡	77
+men tou gou cao jia gou	门头沟曹家沟	77

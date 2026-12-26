@@ -1,0 +1,7 @@
+jrxwt	兼容性问题	353
+jrxcs	兼容性测试	220
+jrxm	加入项目	187
+jrjs	金融计算	96
+jrzf	兼容字符	78
+jrjsj	兼容计算机	74
+jrjz	兼容机制	67

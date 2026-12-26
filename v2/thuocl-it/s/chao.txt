@@ -1,0 +1,18 @@
+chao ji lian jie	超级链接	240
+chao ji ji suan ji	超级计算机	223
+chao ji zhong duan	超级终端	214
+chao mei ti	超媒体	211
+chao xian cheng ji shu	超线程技术	172
+chao ji fu wu qi	超级服务器	133
+chao ji lou ti	超级楼梯	122
+chao ji biao ge	超级表格	107
+chao sheng bo chuan gan qi	超声波传感器	97
+chao sheng bo ce ju	超声波测距	96
+chao chu yin cang	超出隐藏	93
+chao zhang zhi ling zi	超长指令字	88
+chao zhang wen ben	超长文本	82
+chao ji bian yi qi	超级编译器	79
+chao ren xue yuan	超人学院	75
+chao ji xun jing	超级巡警	66
+chao biao liang jie gou	超标量结构	62
+chao liu shui xian jie gou	超流水线结构	53

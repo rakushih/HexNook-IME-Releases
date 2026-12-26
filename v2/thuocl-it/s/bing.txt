@@ -1,0 +1,32 @@
+bing xing zhi xing	并行执行	352
+bing fa chu li	并发处理	311
+bing xing cao zuo	并行操作	259
+bing xing du	并行度	248
+bing xing kai fa	并行开发	230
+bing xing suan fa	并行算法	209
+bing fa jin cheng	并发进程	204
+bing fa mo xing	并发模型	198
+bing xing ren wu	并行任务	190
+bing fa ji he	并发集合	181
+bing fa ce shi	并发测试	171
+bing xing lian jie	并行连接	147
+bing xing shu ju ku	并行数据库	144
+bing fa cheng xu she ji	并发程序设计	143
+bing xing chuan shu	并行传输	140
+bing xing ji suan ji	并行计算机	131
+bing xing cheng xu she ji	并行程序设计	130
+bing fa kong zhi ji zhi	并发控制机制	125
+bing fa she ji	并发设计	122
+bing cha ji wen ti	并查集问题	120
+bing du fen xi	病毒分析	114
+bing fa shu ju jie gou	并发数据结构	112
+bing fa duo xian cheng	并发多线程	101
+bing xing chu li ji shu	并行处理技术	101
+bing cha ji	并差集	88
+bing xing bian cheng yu yan	并行编程语言	78
+bing xing gong cheng	并行工程	67
+bing xing shi shi chu li	并行实时处理	64
+bing fa cao zuo xi tong	并发操作系统	61
+bing cha ji	并査集	55
+bing xing jia fa qi	并行加法器	55
+bing xing pai xu suan fa	并行排序算法	53

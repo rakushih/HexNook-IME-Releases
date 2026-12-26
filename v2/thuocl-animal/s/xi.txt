@@ -1,0 +1,63 @@
+xi niao	犀鸟	144
+xi le di mu yang quan	喜乐蒂牧羊犬	136
+xi gui	蠵龟	121
+xi bu gao de bai geng	西部高地白梗	120
+xi lian cao	豨莶草	117
+xi ma la ya mao	喜马拉雅猫	114
+xi yu	习鱼	113
+xi bao jie dao mian yi	细胞介导免疫	108
+xi cang fei huang	西藏飞蝗	105
+xi bu di de da xing xing	西部低地大猩猩	100
+xi ma la ya han ta	喜马拉雅旱獭	100
+xi de zhang mao tu	西德长毛兔	98
+xi li han geng	西里汉梗	98
+xi han lian zi cao	喜旱莲子草	94
+xi chong	席虫	90
+xi yin du hai niu	西印度海牛	89
+xi mu li ke mao	希姆利克猫	88
+xi ze que	喜泽鹊	86
+xi gou zao	膝沟藻	85
+xi bo li ya he	西伯利亚鹤	84
+xi ban fen die	喜斑粉蝶	83
+xi le di quan	喜乐帝犬	82
+xi pan du juan	溪畔杜鹃	82
+xi cang huang	西藏獚	81
+xi ban ya zhi shi quan	西班牙指示犬	80
+xi fei hai niu	西非海牛	78
+xi fei guan he	西非冠鹤	76
+xi jin gui ke	犀金龟科	76
+xi la lie quan	希腊猎犬	76
+xi ma la ya wu jiu	喜马拉雅兀鹫	75
+xi wa ge	希瓦格	75
+xi ya chai	西亚豺	75
+xi cang gao shan mao niu	西藏高山牦牛	73
+xi hu shu	蜥虎属	73
+xi pi liu wei shou gong	细皮瘤尾守宫	73
+xi bu gao de bai geng	西部高地白挭	70
+xi jiao ci ya mu	蜥脚次亚目	70
+xi la liu gui	希腊陆龟	70
+xi long	膝龙	70
+xi mang she	细盲蛇	70
+xi niu jia chong	犀牛甲虫	70
+xi bei ba mei zhu	西北八眉猪	67
+xi bu hui dai shu	西部灰袋鼠	67
+xi la mu yang quan	希腊牧羊犬	67
+xi li bei si liu gui	西里贝斯陆龟	67
+xi shui si fang	浠水四方	67
+xi bei ou de yu ren zhong	西北欧地域人种	62
+xi bo li ya sen lin mao	西伯利亚森林猫	62
+xi fei di de da xing xing	西非低地大猩猩	62
+xi gui	溪鲑	62
+xi gui tong	蠵龟筒	62
+xi ji lv	西吉驴	62
+xi jin yan huang qi	锡金岩黄耆	62
+xi ke an shi	希科安实	62
+xi li han geng	西里汗梗	62
+xi ma la ya bai tou she	喜玛拉雅白头蛇	62
+xi shan dun tou she	喜山钝头蛇	62
+xi shan wu jiu	喜山兀鹫	62
+xi shan xiao tou she	喜山小头蛇	62
+xi shan yan xi	喜山岩蜥	62
+xi wen wei ying	细纹苇莺	62
+xi xie ke	溪蟹科	62
+xi zu guan gong xie	细足关公蟹	62

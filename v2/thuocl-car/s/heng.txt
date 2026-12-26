@@ -1,0 +1,3 @@
+heng wen kong tiao	恒温空调	268
+heng wen kong zhi	恒温控制	185
+heng bai li ou ju	横摆力偶矩	49

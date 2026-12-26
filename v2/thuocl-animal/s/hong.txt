@@ -1,0 +1,25 @@
+hong zhan sen	红詹森	120
+hong xue lan yan ge	红血蓝眼鸽	99
+hong bao qi e	洪堡企鹅	96
+hong dian chun piao chong	红点唇瓢虫	96
+hong tou mao	红头帽	89
+hong xie lan wei qu	红胁蓝尾鸲	87
+hong jiao ku e niao	红脚苦恶鸟	86
+hong bao	虹鲍	84
+hong niang hua	红娘华	84
+hong yuan tian niu	红缘天牛	84
+hong bian xiao hui die	红边小灰蝶	80
+hong mei gui mao zhi zhu	红玫瑰毛蜘蛛	78
+hong jiao xiao	红角鴞	76
+hong niang hua	红娘花	76
+hong yan chan	红眼蝉	76
+hong hu ban yi guo duan mao mao	红虎斑异国短毛猫	75
+hong zhen zhu guan dao	红珍珠关刀	75
+hong yuan deng e	红缘灯蛾	73
+hong jing wei wu	红颈苇鹀	70
+hong dou la si mu wen gui	洪都拉斯木纹龟	62
+hong fu yao juan	红腹咬鹃	62
+hong jia zhang wen song shu	红颊长吻松鼠	62
+hong tou mao zi jin yu	红头帽子金鱼	62
+hong tui zhang wen song shu	红腿长吻松鼠	62
+hong zui niu liang niao	红嘴牛椋鸟	62

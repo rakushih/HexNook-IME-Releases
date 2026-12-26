@@ -1,0 +1,191 @@
+tong chuan shi	铜川市	313
+tong liao shi	通辽市	306
+tong ji yi yuan	同济医院	303
+tong ling shi	铜陵市	299
+tong qing	同庆	285
+tong ren shi	铜仁市	279
+tong cheng	通城	261
+tong xiang shi	桐乡市	258
+tong shan qu	铜山区	257
+tong shan	通山	250
+tong liang xian	铜梁县	246
+tong bai	桐柏	241
+tong xin shi chang	通信市场	210
+tong zhou bei yuan	通州北苑	209
+tong jian lou	统建楼	204
+tong chuan xin qu	铜川新区	202
+tong zi po	桐梓坡	199
+tong yu	通榆	198
+tong shan xian	铜山县	197
+tong zhi jie	同志街	193
+tong xin cun	同心村	192
+tong ji men	通济门	191
+tong yuan men	通远门	184
+tong ren lu	同仁路	182
+tong jia yuan zi	童家院子	173
+tong gang	通港	166
+tong le cun	同乐村	161
+tong lin ge lu	佟麟阁路	161
+tong san gao su gong lu	同三高速公路	160
+tong ji shi chang	同济市场	159
+tong le guan	同乐关	159
+tong zhou shi	通州市	158
+tong hui men	通惠门	157
+tong an xian	同安县	156
+tong ren lu	铜仁路	156
+tong bei lu	通北路	153
+tong zi lin nan lu	桐梓林南路	153
+tong ren yi yuan yi zhuang fen yuan	同仁医院亦庄分院	152
+tong fu yu gong ye qu	同富裕工业区	149
+tong he xin cun	通河新村	149
+tong ling	桐岭	148
+tong zi lin dong lu	桐梓林东路	148
+tong lin	桐林	145
+tong zhou fu you bao jian yuan	通州妇幼保健院	145
+tong wu cun	桐坞村	144
+tong hua lu	同华路	141
+tong ren lu kou	同仁路口	137
+tong shen	通什	136
+tong yin li	桐荫里	135
+tong che xiang	桶车乡	132
+tong zhou dong guan	通州东关	132
+tong he lu	通河路	131
+tong zuo fang	铜作坊	128
+tong huai guan yue miao	通淮关岳庙	127
+tong jia zhuang zhen	同家庄镇	127
+tong pen hu	铜盆湖	127
+tong shan jie dao	桐山街道	127
+tong xing yuan	同兴园	127
+tong zhou li zhuang	通州李庄	127
+tong zhou zhong yi yuan	通州中医院	127
+tong yi cun	同意村	126
+tong cheng xian	桐城县	125
+tong xie lu kou	同协路口	125
+tong zhou san zhong	通州三中	125
+tong shen shi	通什市	123
+tong xi he xiang	统溪河乡	123
+tong xiang lu	通香路	123
+tong xing	通兴	123
+tong jian da jiang yuan	统建大江园	122
+tong pu zhen	铜普镇	122
+tong xin da xia	通信大厦	122
+tong zhou yang zhuang	通州杨庄	122
+tong zi lin xiao qu	桐梓林小区	122
+tong lin cun	桐林村	120
+tong cheng zhen	鲖城镇	119
+tong pan he	铜盘河	119
+tong dian	童店	115
+tong luo hu nong chang	铜锣湖农场	115
+tong mu xi xiang	桐木溪乡	115
+tong zhou ban bi dian	通州半壁店	115
+tong zhou gu cheng	通州古城	115
+tong zhou jiao tong dui	通州交通队	115
+tong qiao	桐桥	110
+tong ren xian	铜仁县	110
+tong xiang xian	桐乡县	110
+tong yong chang	通用厂	110
+tong zi hu tong	桐梓胡同	110
+tong kou	桐口	108
+tong ren li	同仁里	108
+tong shan zhong xue	铜山中学	108
+tong shi	童市	108
+tong wen lu	同文路	108
+tong xi cun	桐溪村	108
+tong zhou guo shui ju	通州国税局	108
+tong da zhen	通达镇	105
+tong liao xian	通辽县	105
+tong shan xian zheng fu	铜山县政府	105
+tong you lu kou	同友路口	105
+tong zhou qu yi yuan	通州区医院	105
+tong zhou xiao jie qiao dong	通州小街桥东	105
+tong an yi zhen	通安驿镇	102
+tong chang zi	铜厂子	102
+tong dao nan jie	通道南街	102
+tong ji nan ke yi yuan	同济男科医院	102
+tong ji zhi lu	同济支路	102
+tong jiang qiao	通江桥	102
+tong pu jie	铜铺街	102
+tong shan qiao heng jie	同善桥横街	102
+tong sheng hu lu	同升湖路	102
+tong yi zhuang	同义庄	102
+tong zi pai	桐子排	102
+tong bao	童堡	98
+tong hua yuan xiao qu	同华园小区	98
+tong ji zhong lu	同济中路	98
+tong jia fen	佟家坟	98
+tong keng cun	桐坑村	98
+tong nan	童南	98
+tong shan lu	同善路	98
+tong wang	童王	98
+tong xin dian lan chang	通信电缆厂	98
+tong zhou er zhong	通州二中	98
+tong zhou nan guan	通州南关	98
+tong bu zhen	统部镇	93
+tong cheng yin xiang	同城印象	93
+tong fang yuan	铜坊苑	93
+tong fu xiang	通伏乡	93
+tong ge lu	通阁路	93
+tong gou cun	仝沟村	93
+tong jia cun	佟家村	93
+tong ka zhen	同卡镇	93
+tong le miao zu xiang	同乐苗族乡	93
+tong lou gong yuan	佟楼公园	93
+tong lou xiang	桐楼乡	93
+tong mei cun	同美村	93
+tong nan lu	同南路	93
+tong shan huo chang	铜山货场	93
+tong sheng gong ye qu	同胜工业区	93
+tong shu xia	桐树下	93
+tong zhou guo shui ju bei	通州国税局北	93
+tong zhou liu zhuang	通州刘庄	93
+tong zhou san jian fang	通州三间房	93
+tong zhou tong lin ge da jie	通州佟麟阁大街	93
+tong bang chang	铜棒厂	87
+tong cheng hang	通城巷	87
+tong cheng qu	通城区	87
+tong ding xiang	铜鼎乡	87
+tong gu yu	铜鼓峪	87
+tong hu nong chang	桐湖农场	87
+tong ji bei lu	同济北路	87
+tong jun zhuang	统军庄	87
+tong li cun	统里村	87
+tong mu shan	桐木山	87
+tong pei jie dao	铜沛街道	87
+tong shan xian guo shui ju	铜山县国税局	87
+tong xin bu she qu	通信部社区	87
+tong xin xue yuan fu li qu	通信学院福利区	87
+tong xun qi cai chang	通讯器材厂	87
+tong zhou gu wan cheng	通州古玩城	87
+tong zhou yang zhuang nan kou	通州杨庄南口	87
+tong chuan qu he ye jie	通川区荷叶街	77
+tong ci xiang	铜茨乡	77
+tong da yuan she qu	通达园社区	77
+tong dao xian de lian lin chang	通道县地连林场	77
+tong gu lou	铜鼓楼	77
+tong hang cun	桐杭村	77
+tong he zhuang	同合庄	77
+tong jia wu cun	佟家务村	77
+tong jiang xian	同江县	77
+tong li san qu	瞳里三区	77
+tong ling qiao	通灵桥	77
+tong lu zhen	桐庐镇	77
+tong ma lu kou	通马路口	77
+tong mei nong chang	同美农场	77
+tong mu ta yao zu xiang	桐木漯瑶族乡	77
+tong ping	童坪	77
+tong qiao cun	潼桥村	77
+tong qin jie dao	通钦街道	77
+tong shi xiang	同石乡	77
+tong shu ping	桐树坪	77
+tong shun hu tong	通顺胡同	77
+tong tian xiang	通天乡	77
+tong tie chang	铜铁厂	77
+tong xi yi shu jia yuan	同曦艺术家园	77
+tong xing yuan she qu	同兴园社区	77
+tong yi zhuang cun	同义庄村	77
+tong ying cun	佟营村	77
+tong zhou ma fang	通州马房	77
+tong zhou ma fang cun	通州马坊村	77
+tong zhou san jian fang xi	通州三间房西	77
+tong zhou yang zhuang bei kou	通州杨庄北口	77
+tong zhuang cun	仝庄村	77

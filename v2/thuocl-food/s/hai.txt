@@ -1,0 +1,65 @@
+hai hong	海红	327
+hai zao suan na	海藻酸钠	215
+hai tang gao	海棠糕	169
+hai tang guo	海棠果	168
+hai dai jie	海带结	157
+hai xian pin pan	海鲜拼盘	144
+hai dai pai gu tang	海带排骨汤	139
+hai cheng xian bing	海城馅饼	133
+hai mi dong gua	海米冬瓜	126
+hai ji yu	海鲫鱼	120
+hai xian xiao dou fu	海鲜小豆腐	116
+hai tian jin biao sheng chou	海天金标生抽	115
+hai luo jiao	海萝胶	106
+hai tian hai xian jiang	海天海鲜酱	103
+hai zao suan jia	海藻酸钾	103
+hai tu jiang	海兔酱	102
+hai can geng	海参羹	101
+hai tian hai xian jiang you	海天海鲜酱油	101
+hai can su	海参酥	100
+hai can dun shou rou	海参炖瘦肉	98
+hai nan ye zi chuan	海南椰子船	93
+hai tong cha	还童茶	92
+hai dai cha	海带茶	89
+hai zao suan bing er chun zhi	海藻酸丙二醇酯	89
+hai nan jia ji ya	海南嘉积鸭	87
+hai nan ye zi zhong	海南椰子盅	86
+hai shui zhu hai yu	海水煮海鱼	85
+hai luo guan tou	海螺罐头	81
+hai can san da jian	海参三大件	80
+hai nan luo bo gao	海南萝卜糕	80
+hai xian shui guo sha la	海鲜水果沙拉	78
+hai tian cao gu lao chou	海天草菇老抽	77
+hai can wu chang yu	海参武昌鱼	76
+hai nan ye si bao	海南椰丝包	76
+hai bai mi	海白米	74
+hai dong xue li	海东雪梨	74
+hai pai luo song tang	海派罗宋汤	73
+hai tian te ji cao gu lao chou	海天特级草菇老抽	73
+hai mi ban huang gua	海米拌黄瓜	71
+hai mi bai cai tang	海米白菜汤	66
+hai tian huang dou jiang	海天黄豆酱	64
+hai tian lao chou wang	海天老抽王	64
+hai dai luo bo tang	海带萝卜汤	62
+hai dai men fan	海带焖饭	62
+hai mi zhen zhu sun	海米珍珠笋	62
+hai can wan yu	海参碗鱼	59
+hai can zhou zi	海参肘子	59
+hai tian shang deng hao you	海天上等蚝油	59
+hai tian lao chou chi you huang	海天老抽豉油皇	56
+hai xian dou fu geng	海鲜豆腐羹	56
+hai dai ya zi tang	海带鸭子汤	51
+hai tian wei ji xian	海天味极鲜	51
+hai xian fen gan	海鲜粉干	51
+hai can bing	海参饼	44
+hai can mu er tang	海参木耳汤	44
+hai dai qing re tang	海带清热汤	44
+hai dai zhu gu tang	海带猪骨汤	44
+hai mi ban cai hua	海米拌菜花	44
+hai mi luo bo tang	海米萝卜汤	44
+hai mi shao cai hua	海米烧菜花	44
+hai mi shao luo bo	海米烧萝卜	44
+hai mian gao	海绵糕	44
+hai tian xian wei sheng chou	海天鲜味生抽	44
+hai xian tie guo shao	海鲜铁锅烧	44
+hai zhe tou zi	海蜇头子	44

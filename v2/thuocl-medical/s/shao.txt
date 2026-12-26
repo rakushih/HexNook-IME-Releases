@@ -1,0 +1,12 @@
+shao shang mian ji	烧伤面积	630
+shao dian yi yuan	哨点医院	440
+shao hai	少海	230
+shao fu zhu yu tang	少腹逐瘀汤	91
+shao yao gan	芍药苷	69
+shao yao tang	芍药汤	69
+shao lin feng shi die da gao	少林风湿跌打膏	61
+shao fu zhu yu ke li	少腹逐瘀颗粒	48
+shao fu zhu yu wan	少腹逐瘀丸	48
+shao lin die da zhi tong gao	少林跌打止痛膏	48
+shao shang pen wu ji	烧伤喷雾剂	48
+shao tang shang ruan gao	烧烫伤软膏	48

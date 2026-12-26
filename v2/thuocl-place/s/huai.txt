@@ -1,0 +1,69 @@
+huai an shi	淮安市	338
+huai nan shi	淮南市	326
+huai bei shi	淮北市	298
+huai yin	槐荫	278
+huai ji	怀集	267
+huai hai zhong lu	淮海中路	265
+huai ning	怀宁	244
+huai bin	淮滨	215
+huai rou fa yuan	怀柔法院	215
+huai hai xi lu	淮海西路	188
+huai shu jie	槐树街	179
+huai hai dong lu	淮海东路	170
+huai chuan	淮川	164
+huai rou xian	怀柔县	160
+huai rou de qu	怀柔地区	159
+huai shu dian	槐树店	159
+huai he xi lu	淮河西路	158
+huai fang	槐房	156
+huai yuan men	怀远门	153
+huai bai shu jie	槐柏树街	151
+huai zhi	槐植	151
+huai an xian	淮安县	144
+huai hua ji tuan	淮化集团	141
+huai yin xian	淮阴县	135
+huai hai shi pin cheng	淮海食品城	132
+huai de xian	怀德县	128
+huai rou bei da jie	怀柔北大街	128
+huai de nan lu	怀德南路	127
+huai chuan jie dao ban shi chu	淮川街道办事处	125
+huai rou qi che zhan	怀柔汽车站	120
+huai shu guan zhen	槐树关镇	120
+huai shu ling nan zhan	槐树岭南站	120
+huai de yuan	怀德苑	119
+huai shan	槐山	119
+huai shu ling gong jiao zong zhan	槐树岭公交总站	119
+huai hua xian	怀化县	113
+huai rou zhong yi yuan	怀柔中医院	110
+huai ning wan xiang	淮宁湾乡	108
+huai de bei lu	怀德北路	102
+huai fang lu nan kou	槐房路南口	102
+huai yuan dong lu	怀远东路	102
+huai dao xiang	怀道乡	98
+huai dong	槐东	98
+huai qing qiao	淮青桥	98
+huai bai shu jie dong kou	槐柏树街东口	93
+huai dian zhen	槐店镇	93
+huai hua xiang	槐花乡	93
+huai nan xiang	槐南乡	93
+huai nian xiang	槐埝乡	93
+huai qing jie dao	怀庆街道	93
+huai bai shu jie xi kou	槐柏树街西口	87
+huai gu yi cun	槐古一村	87
+huai rou lv you ju	怀柔旅游局	87
+huai shu jie dong	槐树街东	87
+huai shu xin cun	槐树新村	87
+huai an cun	怀安村	77
+huai an huan lu	怀安环路	77
+huai chuan cun	槐川村	77
+huai de ming yuan	怀德名园	77
+huai dong cun	槐东村	77
+huai mao xiang	怀茂乡	77
+huai rou che zhan lu	怀柔车站路	77
+huai shu hu tong	槐树胡同	77
+huai shu jie xi	槐树街西	77
+huai shu ling she qu	槐树岭社区	77
+huai shu wang cun	槐树王村	77
+huai shu yuan	槐树院	77
+huai tou ta la zhen	怀头他拉镇	77
+huai xi ke yun zhan	淮西客运站	77

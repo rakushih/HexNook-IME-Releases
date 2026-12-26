@@ -1,0 +1,70 @@
+bi bu	鼻部	489
+bi gu gu zhe	鼻骨骨折	385
+bi xu zhi fang suan	必需脂肪酸	253
+bi zhong ge pian qu	鼻中隔偏曲	238
+bi sheng yuan	碧生源	213
+bi niao ji	逼尿肌	186
+bi cong shen jing sun shang	臂丛神经损伤	185
+bi jiao xing qing guang yan	闭角型青光眼	179
+bi ma zi	蓖麻子	169
+bi ge lie tong	吡格列酮	165
+bi cong shen jing	臂丛神经	161
+bi zheng	痹证	159
+bi yan yan	鼻咽炎	157
+bi he xing nao sun shang	闭合性脑损伤	147
+bi huo du	比活度	144
+bi qiang yi wu	鼻腔异物	142
+bi gou	鼻沟	140
+bi yan kang pian	鼻炎康片	140
+bi zhong ge chuan kong	鼻中隔穿孔	140
+bi zhong ge ruan gu	鼻中隔软骨	137
+bi ju	鼻疽	135
+bi gao	鼻高	129
+bi suo zong he zheng	闭锁综合征	120
+bi zhong ge jiao zheng shu	鼻中隔矫正术	120
+bi li tong	必理通	106
+bi sai xing dong mai ying hua	闭塞性动脉硬化	106
+bi xie	萆薢	106
+bi nei jing jian cha	鼻内镜检查	103
+bi ding jia suan	吡啶甲酸	99
+bi bing	痹病	91
+bi tong ning jiao nang	痹痛宁胶囊	87
+bi yan ning jiao nang	鼻炎宁胶囊	82
+bi yan pen ji	鼻炎喷剂	82
+bi zhong du	铋中毒	82
+bi bing du gan ran	鼻病毒感染	76
+bi pai suan	吡哌酸	76
+bi zhong ge kui yang	鼻中隔溃疡	76
+bi jiao xin li xue	比较心理学	69
+bi luo xi kang pian	吡罗昔康片	69
+bi sai xing dong mai ying hua zheng	闭塞性动脉硬化症	69
+bi dou e xing zhong liu	鼻窦恶性肿瘤	61
+bi heng gou	鼻横沟	61
+bi jiao mian yi xue	比较免疫学	61
+bi nuo ke xin	吡诺克辛	61
+bi qiang e xing zhong liu	鼻腔恶性肿瘤	61
+bi shan	鼻煽	61
+bi yan ling pian	鼻炎灵片	61
+bi yu san	碧玉散	61
+bi dou yan kou fu ye	鼻窦炎口服液	48
+bi he xing qi xiong	闭合性气胸	48
+bi kong shan	闭孔疝	48
+bi la xi tan pian	吡拉西坦片	48
+bi ling wei tong ke li	荜铃胃痛颗粒	48
+bi mei du	鼻梅毒	48
+bi nuo ke xin na di yan ye	吡诺克辛钠滴眼液	48
+bi rou bi xing	吡柔比星	48
+bi sha ke ding chang rong pian	比沙可啶肠溶片	48
+bi shu shi pian	鼻舒适片	48
+bi sun shang	鼻损伤	48
+bi tong di bi ji	鼻通滴鼻剂	48
+bi tong ning di ji	鼻通宁滴剂	48
+bi xi rou zhai chu shu	鼻息肉摘除术	48
+bi yan ning ke li	鼻炎宁颗粒	48
+bi yi que sun xiu fu shu	鼻翼缺损修复术	48
+bi yi ye	鼻溢液	48
+bi yuan shu kou fu ye	鼻渊舒口服液	48
+bi yuan tang jiang	鼻渊糖浆	48
+bi yuan tong qiao ke li	鼻渊通窍颗粒	48
+bi zhong ge cheng xing shu	鼻中隔成形术	48
+bi zhong ge nong zhong	鼻中隔脓肿	48

@@ -1,0 +1,149 @@
+yuan he	元和	467
+yuan jiang shi	沅江市	246
+yuan ping shi	原平市	245
+yuan jia gang	袁家岗	226
+yuan jia ling	袁家岭	212
+yuan tou zhu	鼋头渚	207
+yuan lin lu	园林路	206
+yuan jia cun	袁家村	203
+yuan dong	元东	202
+yuan ming xin yuan	圆明新园	197
+yuan jia zhuang	袁家庄	185
+yuan lang qu	元朗区	182
+yuan gang	元岗	181
+yuan hai	袁海	181
+yuan peng	元鹏	179
+yuan shang	院上	179
+yuan shen ti yu zhong xin	源深体育中心	175
+yuan ding xiao qu	园丁小区	170
+yuan jiang xian	元江县	170
+yuan xi	元西	168
+yuan xia	院下	164
+yuan qiao	袁桥	161
+yuan pu	袁浦	160
+yuan dong da dao	远东大道	159
+yuan ming yuan gong yuan	圆明园公园	159
+yuan zhuang	袁庄	157
+yuan lin cun	园林村	156
+yuan yi yan jiu suo	园艺研究所	156
+yuan hui	源汇	155
+yuan shen lu	源深路	154
+yuan shui gong si	原水公司	153
+yuan yi cun	园艺村	152
+yuan kou	源口	150
+yuan shui chang	原水厂	149
+yuan dong gong si	远东公司	148
+yuan bei	园北	147
+yuan lin ji de	园林基地	144
+yuan shang	院尚	144
+yuan ming yuan nan men	圆明园南门	143
+yuan bei	元北	142
+yuan yang da xia	远洋大厦	141
+yuan sheng hang	渊声巷	137
+yuan ying	元营	137
+yuan shan cun	袁山村	135
+yuan ming yuan dong men	圆明园东门	134
+yuan ping xian	原平县	134
+yuan lin chang	园林场	133
+yuan ling	元岭	132
+yuan long si xiang	元龙寺乡	130
+yuan yi lu	园艺路	130
+yuan kou yao zu xiang	源口瑶族乡	128
+yuan xin	袁新	128
+yuan wu	袁屋	126
+yuan gang jie dao	元岗街道	125
+yuan jiang xian	沅江县	125
+yuan ming yuan dong lu	圆明园东路	125
+yuan zhuang	元庄	125
+yuan xia shi	院辖市	122
+yuan feng	鸢峰	119
+yuan jia ba	袁家坝	119
+yuan mei	园美	117
+yuan tan	元潭	117
+yuan cuo	原厝	115
+yuan keng	元坑	115
+yuan qiao zhen	院桥镇	115
+yuan ren xiang	原任乡	115
+yuan zhu	远竹	115
+yuan ling zhong lu	园岭中路	113
+yuan shan zi cun	元山子村	113
+yuan jia he	袁家河	110
+yuan yang jing	鸳鸯井	110
+yuan zhong hua yuan	园中花园	110
+yuan zi cha xiang	园子岔乡	110
+yuan da lu xi kou	远大路西口	108
+yuan dong jie dao	苑东街道	108
+yuan jia xi xiang	袁家溪乡	108
+yuan tan	圆潭	108
+yuan cong	袁聪	105
+yuan ding xin cun	园丁新村	105
+yuan jia men kou	袁家门口	105
+yuan men xiang	远门乡	105
+yuan qian cun	院前村	105
+yuan xi	苑西	105
+yuan yang feng jing xiao qu	远洋风景小区	105
+yuan zhang jiang	园长江	105
+yuan da dou shi feng jing	远大都市风景	102
+yuan da lu dong kou	远大路东口	102
+yuan de	圆德	102
+yuan en si she qu	圆恩寺社区	102
+yuan ju	元聚	102
+yuan lin xi	园林西	102
+yuan nan xin cun	园南新村	98
+yuan pei zhong xue	元培中学	98
+yuan tong an	圆通庵	98
+yuan yi chang	园艺厂	98
+yuan dun	园墩	93
+yuan he jian cai cheng	元和建材城	93
+yuan lin da jiu dian	园林大酒店	93
+yuan men kou jie dao	辕门口街道	93
+yuan ming shan zhuang	圆明山庄	93
+yuan qian she qu	院前社区	93
+yuan sheng lu	源盛路	93
+yuan xi	袁西	93
+yuan xi cun	苑西村	93
+yuan xiao deng hui	元霄灯会	93
+yuan yang feng jing she qu	远洋风景社区	93
+yuan yang hui	鸳鸯会	93
+yuan zhang tu qi che zhan	原长途汽车站	93
+yuan ban cun	园坂村	87
+yuan di	园底	87
+yuan dong fu zhuang da xia	远东服装大厦	87
+yuan dong hua yuan	园东花园	87
+yuan jia cun cun wei hui	袁家村村委会	87
+yuan jiang	鸳江	87
+yuan jiang lu jie dao	沅江路街道	87
+yuan jing hu tong	园景胡同	87
+yuan ling lin chang	园岭林场	87
+yuan ling zai	园岭仔	87
+yuan mei cun	园美村	87
+yuan men cun	元门村	87
+yuan meng hua yuan	圆梦花园	87
+yuan qu zong zhan	园区总站	87
+yuan xi cun	沅溪村	87
+yuan xi cun	远西村	87
+yuan zhong yuan	园中苑	87
+yuan zi jie zhen	元子街镇	87
+yuan bao zi zhen	元堡子镇	77
+yuan da jie dao	远达街道	77
+yuan ding gong yu	园丁公寓	77
+yuan dong cun	院东村	77
+yuan hong hu tong	园宏胡同	77
+yuan huai she qu	源淮社区	77
+yuan lin chu miao pu	园林处苗圃	77
+yuan lin lu nan	园林路南	77
+yuan ling shi chang	园岭市场	77
+yuan ming xin yuan	园明新园	77
+yuan nan cun	苑南村	77
+yuan nan san cun	园南三村	77
+yuan ping cun	元坪村	77
+yuan qing lu bei kou	圆清路北口	77
+yuan shan dong	园山东	77
+yuan shan zai	园山仔	77
+yuan shi xiang	元石乡	77
+yuan tian dui	园田队	77
+yuan tong bei lu	元通北路	77
+yuan yang chi gong yuan	鸳鸯池公园	77
+yuan yang po	鸳鸯坡	77
+yuan yin dao	园荫道	77
+yuan zhai cun	员宅村	77

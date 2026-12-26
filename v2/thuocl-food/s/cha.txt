@@ -1,0 +1,16 @@
+cha shao su	叉烧酥	167
+cha san	茶馓	133
+cha ye zhou	茶叶粥	91
+cha shao bao zi	叉烧包子	84
+cha xiang gu	茶香骨	82
+cha kao gui yu	叉烤鳜鱼	78
+cha gen er	插根儿	77
+cha shao zhu rou	叉烧猪肉	70
+cha shu gu shao ji	茶树菇烧鸡	68
+cha ye ji yu tang	茶叶鲫鱼汤	68
+cha ye xun ji	茶叶熏鸡	68
+cha shao chao mian	叉烧炒面	64
+cha shao ya zi	叉烧鸭子	62
+cha zi huo shi	叉子火食	62
+cha lv se su	茶绿色素	59
+cha xun ba zhua yu	茶熏八爪鱼	51

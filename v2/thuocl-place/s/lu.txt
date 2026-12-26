@@ -1,0 +1,179 @@
+lu dian	鲁甸	340
+lu zhou shi	泸州市	336
+lu bei	路北	324
+lu nan	鲁南	286
+lu yi si an na zhou	路易斯安那州	281
+lu quan shi	鹿泉市	269
+lu qiao gong si	路桥公司	253
+lu cheng shi	潞城市	234
+lu yi	鹿邑	233
+lu quan xian	禄劝县	232
+lu xun gong yuan	鲁迅公园	225
+lu hang	鲁巷	223
+lu dong	芦洞	222
+lu he yi yuan	潞河医院	216
+lu gu	鲁谷	213
+lu ban lu	鲁班路	211
+lu shan lu	庐山路	210
+lu huo	炉霍	202
+lu hang guang chang	鲁巷广场	191
+lu xun ji nian guan	鲁迅纪念馆	191
+lu jia bang lu	陆家浜路	189
+lu shan lu	麓山路	182
+lu dan cun	鹿丹村	179
+lu xun zhong xue	鲁迅中学	177
+lu shan feng jing ming sheng qu	庐山风景名胜区	169
+lu di	路底	162
+lu jiang dao	鹭江道	162
+lu gu da dao	麓谷大道	160
+lu xi shi	潞西市	160
+lu zi pu	路子铺	160
+lu jia cun	鲁家村	159
+lu jia he	芦家河	155
+lu kou cun	路口村	154
+lu di yan	芦笛岩	153
+lu tian ji shi	露天集市	153
+lu gou xin qiao	卢沟新桥	152
+lu cheng xian	潞城县	148
+lu zhou	路州	148
+lu cheng gong ye qu	鹿城工业区	147
+lu feng lu	麓枫路	142
+lu tian lu	麓天路	142
+lu shui xian liu ku zhen	泸水县六库镇	141
+lu mu qi	鲁木齐	140
+lu shan	炉山	140
+lu lei cun	胪雷村	136
+lu jing	鹿颈	135
+lu jia	芦家	134
+lu cheng	芦城	133
+lu ming yuan	鹭鸣苑	130
+lu qiao	鲁桥	130
+lu shi	鹿石	128
+lu xi	路溪	128
+lu de	炉地	127
+lu jia cun	路家村	127
+lu lan	鹿栏	127
+lu ling	芦岭	127
+lu mi cang hu tong	禄米仓胡同	127
+lu jia cun	卢家村	126
+lu jia tan	鲁家滩	126
+lu wan zhong xue	卢湾中学	126
+lu yong	路涌	126
+lu zhou ping	碌碡坪	126
+lu zhuang	鲁庄	126
+lu yuan nan da jie	潞苑南大街	125
+lu shan zhen	芦山镇	123
+lu wo	鹿窝	123
+lu zhuang	卢庄	123
+lu lin shi chang	路林市场	122
+lu xun xiao xue	鲁迅小学	122
+lu long shan zhuang	卢龙山庄	120
+lu gu lu dong kou	鲁谷路东口	119
+lu jing	芦井	119
+lu ping xiang	芦坪乡	119
+lu zhuang	路庄	119
+lu ji	芦集	117
+lu ting ao xiang	炉亭坳乡	117
+lu tun xiang	卢屯乡	117
+lu bian jing	路边井	115
+lu gou qiao nong chang	卢沟桥农场	115
+lu gu xi zhan	鲁谷西站	115
+lu hu lu wei chang	漉湖芦苇场	115
+lu ma deng xiang	鹿马登乡	115
+lu shan da xia	庐山大厦	115
+lu tou xiang	鹿头乡	115
+lu xun yuan	鲁迅园	115
+lu cheng	炉城	113
+lu nan yi zu zi zhi xian	路南彝族自治县	113
+lu shan cun	芦山村	113
+lu tian	炉田	113
+lu gu jie dao	鲁谷街道	110
+lu ye	卢野	110
+lu gu ke ji yuan	麓谷科技园	108
+lu jia wan cun	卢家湾村	108
+lu li jie	甪里街	108
+lu ma cun	鹿马村	108
+lu quan lu	麓泉路	108
+lu wang	路旺	108
+lu yuan jie jie dao	炉院街街道	108
+lu yuan lu	麓源路	108
+lu zhou shi	芦洲市	108
+lu ban guan	鲁班馆	105
+lu ge zhuang cun	芦各庄村	105
+lu miao	鲁苗	105
+lu quan cun	鹿圈村	105
+lu shan dao	鲁山道	105
+lu tian cun	芦田村	105
+lu cun	鹿村	102
+lu nong zhuang	鹿农庄	102
+lu ping	炉坪	102
+lu shang fen cun	芦上坟村	102
+lu xi xian	潞西县	102
+lu zhou lu	泸州路	102
+lu cuo	卢厝	98
+lu ge zhuang	芦各庄	98
+lu ge zhuang	鲁各庄	98
+lu hong lu	麓虹路	98
+lu jia gou	芦家沟	98
+lu jia jie dao	芦家街道	98
+lu le	路乐	98
+lu tian	鹿田	98
+lu wei zhen	芦圩镇	98
+lu xi cun	路西村	98
+lu zhuang qiao	路庄桥	98
+lu bian she qu	路边社区	93
+lu cun cun	路村村	93
+lu gu xiang	鹿固乡	93
+lu hua gang	芦花港	93
+lu ji xiang	鲁吉乡	93
+lu ji xiang	鲁基乡	93
+lu jia zhai	卢家寨	93
+lu jing gang	芦泾港	93
+lu long lu	麓龙路	93
+lu qiao	泸桥	93
+lu qiao xiang	路桥乡	93
+lu shan cun	鲁山村	93
+lu xin li qing chang	路新沥青厂	93
+lu ying	路英	93
+lu yun he	鲁运河	93
+lu zi xia	炉子下	93
+lu bu ge zhen	鲁布格镇	87
+lu cheng yao zu xiang	潞城瑶族乡	87
+lu gong zhen	鲁贡镇	87
+lu gu lu ya men kou	鲁谷路衙门口	87
+lu han gong lu	芦汉公路	87
+lu he cun wei hui	鲁河村委会	87
+lu hua zhuang	芦花庄	87
+lu jia hang	卢家巷	87
+lu jia yuan zi	卢家院子	87
+lu jun	鲁郡	87
+lu pan	卢盼	87
+lu quan yi cun	鹿圈一村	87
+lu si gang xiang	鹭鸶港乡	87
+lu tang xiang	芦塘乡	87
+lu xi cun	鹿溪村	87
+lu xing cun	炉星村	87
+lu yan	炉岩	87
+lu yang zhen	鲁阳镇	87
+lu yin jiu dian	鹿茵酒店	87
+lu cheng ying si cun	潞城营四村	77
+lu de cun	炉地村	77
+lu jia wan xiang	芦家湾乡	77
+lu jia wan zhen	逯家湾镇	77
+lu jia zhuang cun	卢家庄村	77
+lu lei ting	胪雷亭	77
+lu lou jie dao	鹿楼街道	77
+lu mu qi shi	鲁木齐市	77
+lu quan xiang	鹿圈乡	77
+lu shan cun	炉山村	77
+lu tian cun	炉田村	77
+lu wei yuan	芦苇园	77
+lu xing lu	麓星路	77
+lu yuan cun	芦院村	77
+lu zhu cun	芦竹村	77
+lu zhuang	鹿庄	77
+lu zhuang cun cun wei hui	路庄村村委会	77
+lu zhuang cun wei hui	路庄村委会	77
+lu zhuang er qu	芦庄二区	77
+lu zhuang liu qu	芦庄六区	77
+lu zhuang xiao qu	芦庄小区	77

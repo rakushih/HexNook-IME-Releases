@@ -1,0 +1,7 @@
+jrs	酱肉丝	190
+jrb	鸡肉饼	145
+jrmgt	鸡茸蘑菇汤	101
+jrsjmt	鸡肉生煎馒头	88
+jrbjyd	鸡茸笔架鱼肚	64
+jrnyg	鸡蓉奶油羹	56
+jrqzt	解热清滞汤	44

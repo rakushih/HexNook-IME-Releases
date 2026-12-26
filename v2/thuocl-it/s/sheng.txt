@@ -1,0 +1,29 @@
+sheng cheng shu	生成树	310
+sheng cun zhou qi	生存周期	281
+sheng ming zhou qi	声明周期	279
+sheng ming shi shi wu	声明式事务	277
+sheng ming zhou qi guan li	生命周期管理	268
+sheng cheng tu pian	生成图片	265
+sheng cheng er wei ma	生成二维码	241
+sheng cheng ce lve	生成策略	235
+sheng chan zhe xiao fei zhe	生产者消费者	209
+sheng cheng ri zhi	生成日志	206
+sheng wu xin xi xue	生物信息学	172
+sheng ming shi bian cheng	声明式编程	156
+sheng cheng qi mo shi	生成器模式	152
+sheng cheng shu wen ti	生成树问题	117
+sheng cheng sui ji yan se	生成随机颜色	112
+sheng yin shi bie	声音识别	111
+sheng chan li gong ju	生产力工具	107
+sheng wu yi xue gong cheng	生物医学工程	98
+sheng bo tong xin	声波通信	96
+sheng yin he cheng	声音合成	93
+sheng xun xi fei dian hua	声讯吸费电话	89
+sheng bo tong xun	声波通讯	82
+sheng ri gong ji	生日攻击	82
+sheng yin shu chu she bei	声音输出设备	82
+sheng bo chuan shu	声波传输	80
+sheng wu ji suan ji	生物计算机	73
+sheng xun dian hua ping tai	声讯电话平台	71
+sheng yin shu ru she bei	声音输入设备	71
+sheng cun zhou qi mo xing	生存周期模型	64

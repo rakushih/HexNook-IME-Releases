@@ -1,0 +1,17 @@
+qzzh	强制转换	470
+qzlxzh	强制类型转换	417
+qzl	取指令	203
+qzgcs	全栈工程师	197
+qzsm	前置声明	189
+qzbds	前缀表达式	161
+qzbh	强制保护	145
+qzfwkz	强制访问控制	145
+qzxzq	群组选择器	131
+qzxds	权值线段树	130
+qzsz	前缀数组	124
+qzhp	强制横屏	117
+qzxx	强制下线	111
+qzrds	求自然对数	82
+qzzb	求职准备	68
+qzxz	前缀性质	63
+qzxs	前置修饰	60

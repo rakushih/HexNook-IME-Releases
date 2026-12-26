@@ -1,0 +1,159 @@
+tang shan shi	唐山市	322
+tang bian	塘边	275
+tang dou yi yuan	唐都医院	250
+tang jia ling	唐家岭	223
+tang qiao	塘桥	209
+tang jia wan	唐家湾	206
+tang shan lu	唐山路	196
+tang he kou	汤河口	194
+tang di	塘底	193
+tang nei	汤内	182
+tang yuan	唐园	181
+tang fang	唐芳	179
+tang jia	汤家	177
+tang xi	汤溪	176
+tang hu	汤湖	175
+tang guo chang	糖果厂	173
+tang xi	塘西	171
+tang hai xian	唐海县	168
+tang jia cun	唐家村	166
+tang li na	唐丽娜	165
+tang duan	汤段	164
+tang tou cun	塘头村	164
+tang cai lu	唐蔡路	163
+tang wei cun	塘尾村	160
+tang jia yuan zi	唐家院子	157
+tang wan	塘湾	156
+tang bian cun	塘边村	155
+tang ci chang	搪瓷厂	154
+tang hong	唐洪	154
+tang xia cun	塘下村	153
+tang mian	塘面	152
+tang gu kai fa qu	塘沽开发区	151
+tang cheng bin guan	唐城宾馆	148
+tang liu lu	唐陆路	148
+tang qian	塘前	147
+tang hui	塘汇	145
+tang wan cun	塘湾村	144
+tang kou cun	汤口村	142
+tang hou	塘后	141
+tang gu lu	塘沽路	140
+tang xi	塘溪	140
+tang zhuang	汤庄	140
+tang hu	塘湖	139
+tang dong	塘东	138
+tang keng cun	塘坑村	138
+tang xun hu bei lu	汤逊湖北路	137
+tang jiao	塘角	136
+tang kou cun	塘口村	134
+tang he xin cun	塘河新村	133
+tang dong cun	塘东村	132
+tang mei	塘美	132
+tang yu	唐虞	132
+tang bei cun	塘北村	127
+tang jia qiao	唐家桥	127
+tang nan cun	塘南村	127
+tang jing jie dao	棠景街道	126
+tang shang cun	塘上村	126
+tang chong cun	塘冲村	125
+tang xi cun	塘西村	123
+tang yan jiu gong si	糖烟酒公司	123
+tang bei	塘背	122
+tang jia cun	汤家村	122
+tang nai hai xiang	唐乃亥乡	122
+tang xia	汤下	122
+tang fang	塘坊	120
+tang gu ying kou dao	塘沽营口道	120
+tang jia gou	汤家沟	120
+tang fang qiao	糖坊桥	119
+tang he kou cun	汤河口村	119
+tang lang cun	塘朗村	119
+tang quan nong chang	汤泉农场	119
+tang zi yan cun	塘子堰村	119
+tang di cun	棠棣村	117
+tang di xiang	塘底乡	117
+tang yuan	汤园	117
+tang jia cun	塘家村	115
+tang wu zhen	鄌郚镇	115
+tang chun	塘唇	113
+tang fang lang	糖坊廊	113
+tang kou zhen	唐口镇	113
+tang xi cun	塘溪村	113
+tang li gou	棠梨沟	110
+tang wo	塘窝	110
+tang zhi shan	唐指山	110
+tang zi hang	堂子巷	110
+tang dong	汤东	108
+tang fang hang	糖坊巷	108
+tang hou cun	塘后村	108
+tang jing	汤井	108
+tang po	塘坡	108
+tang xi	汤西	108
+tang da ming	唐大明	105
+tang gong ling	唐恭陵	105
+tang jia shi chang	唐家市场	105
+tang tou cun	汤头村	105
+tang zhai	唐宅	105
+tang ga ang xiang	唐尕昂乡	102
+tang gou	唐沟	102
+tang jia wan	塘家湾	102
+tang pang zi	唐胖子	102
+tang qiao cun	塘桥村	102
+tang yuan	塘园	102
+tang zhang	棠张	102
+tang zi hu tong	堂子胡同	102
+tang du	塘肚	98
+tang fang	糖房	98
+tang ga xiang	唐嘎乡	98
+tang gu	汤古	98
+tang hua hu tong	棠花胡同	98
+tang jia ping	唐家坪	98
+tang wei jie dao	塘尾街道	98
+tang wu	唐屋	98
+tang xi she qu	塘西社区	98
+tang bing	唐炳	93
+tang jia pu xiang	唐家铺乡	93
+tang kou pai chu suo	塘口派出所	93
+tang ma	塘麻	93
+tang pu	汤铺	93
+tang sen lin	唐森林	93
+tang shan shi nan bao kai fa qu	唐山市南堡开发区	93
+tang shi cun	唐市村	93
+tang wu	鄌郚	93
+tang xiao mei	汤小妹	93
+tang ya zhen	塘雅镇	93
+tang yang xiang	唐央乡	93
+tang bao	汤堡	87
+tang cuo cun	唐厝村	87
+tang da zhuang cun	唐大庄村	87
+tang he cun	塘河村	87
+tang huang hang	堂皇巷	87
+tang jia nian	汤家碾	87
+tang ling jie dao	汤陵街道	87
+tang qiao	汤桥	87
+tang qiao pu dong nan lu	塘桥浦东南路	87
+tang qie xiang	塘且乡	87
+tang shan gong guan	汤山公馆	87
+tang shan jia ri	汤山假日	87
+tang she cun	唐舍村	87
+tang tang xiang	淌塘乡	87
+tang ao xiang	塘坳乡	77
+tang dao he zhen	汤道河镇	77
+tang fang cun	汤坊村	77
+tang ge mu nong chang	塘格木农场	77
+tang he kou she qu	汤河口社区	77
+tang hong cun	塘红村	77
+tang jia ling bei zhan	唐家岭北站	77
+tang jing cun	塘泾村	77
+tang kou xin cun	唐口新村	77
+tang li cun	堂李村	77
+tang lin lin chang	汤林林场	77
+tang nan xin cun	塘南新村	77
+tang qiu xiang	唐邱乡	77
+tang tu man zu xiang	汤图满族乡	77
+tang wan	汤湾	77
+tang xi cha chang	唐溪茶场	77
+tang xi xiang	唐溪乡	77
+tang zhuang cun	倘庄村	77
+tang zhuang cun wei hui	唐庄村委会	77
+tang zi kou cun	唐自口村	77

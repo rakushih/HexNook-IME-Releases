@@ -1,0 +1,7 @@
+xxcyc	小型乘用车	141
+xxlcc	小型冷藏车	68
+xxclzz	行星齿轮装置	49
+xxcltj	行星齿轮托架	38
+xxgzzc	向心滚珠轴承	35
+xxgjt	下悬挂胶套	33
+xxx	楔形销	33

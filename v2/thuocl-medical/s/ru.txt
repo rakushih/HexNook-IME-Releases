@@ -1,0 +1,39 @@
+ru qing dan bai fen	乳清蛋白粉	366
+ru zhong	乳中	304
+ru fang zhong kuai	乳房肿块	239
+ru fang xia chui	乳房下垂	229
+ru tou liu bing du	乳头瘤病毒	198
+ru tou nei xian	乳头内陷	173
+ru mei sheng	乳酶生	160
+ru suan tuo qing mei	乳酸脱氢酶	152
+ru xian xian wei xian liu	乳腺纤维腺瘤	142
+ru xian ai gen zhi shu	乳腺癌根治术	133
+ru fang fa yu bu liang	乳房发育不良	122
+ru fang liang xing zhong liu	乳房良性肿瘤	120
+ru suan xing suan zhong du	乳酸性酸中毒	120
+ru suan jun su pian	乳酸菌素片	114
+ru xian ai gai liang gen zhi shu	乳腺癌改良根治术	103
+ru fang zai zao shu	乳房再造术	99
+ru suan jun su	乳酸菌素	99
+ru pi xiao pian	乳癖消片	95
+ru xian dao guan kuo zhang	乳腺导管扩张	91
+ru fang xuan ren dai	乳房悬韧带	82
+ru tang suan hong mei su	乳糖酸红霉素	82
+ru yi jin huang san	如意金黄散	82
+ru xing man bing	蠕形螨病	61
+ru guo tang kou fu rong ye	乳果糖口服溶液	48
+ru he nei xiao pian	乳核内消片	48
+ru he san jie pian	乳核散结片	48
+ru ning jiao nang	乳宁胶囊	48
+ru ning ke li	乳宁颗粒	48
+ru pi qing jiao nang	乳癖清胶囊	48
+ru suan huan bing sha xing	乳酸环丙沙星	48
+ru suan jun su ke li	乳酸菌素颗粒	48
+ru suan ya tie tang jiang	乳酸亚铁糖浆	48
+ru suan yi sha a ding	乳酸依沙吖啶	48
+ru suan yi sha a ding rong ye	乳酸依沙吖啶溶液	48
+ru suan zuo yang fu sha xing	乳酸左氧氟沙星	48
+ru suan zuo yang fu sha xing pian	乳酸左氧氟沙星片	48
+ru tou zhuang nang xian ai	乳头状囊腺癌	48
+ru tou zhuang xian liu	乳头状腺瘤	48
+ru xian kang zhu she ye	乳腺康注射液	48

@@ -1,0 +1,52 @@
+chi feng shi	赤峰市	333
+chi zhou shi	池州市	285
+chi gang	赤岗	245
+chi gang ta	赤岗塔	203
+chi shui shi	赤水市	203
+chi kan	赤坎	200
+chi shan	赤山	193
+chi xi cun	赤溪村	176
+chi feng lu	赤峰路	172
+chi lun chang	齿轮厂	167
+chi bi lu xiao xue	赤壁路小学	163
+chi cheng jie dao	赤城街道	160
+chi an	赤岸	154
+chi gang cun	赤岗村	152
+chi dao	赤岛	147
+chi shui cun	赤水村	141
+chi hua	赤花	139
+chi tang cun	赤塘村	133
+chi gang dong	赤岗东	132
+chi ling cun	赤岭村	131
+chi gang da tang	赤岗大塘	126
+chi shan cun	赤山村	125
+chi jia	迟家	123
+chi keng	赤坑	123
+chi qiao cun	赤桥村	120
+chi shi cun	赤石村	120
+chi tu cun	赤土村	120
+chi tang	赤塘	119
+chi jiao	池窖	115
+chi zhou de qu	池州地区	115
+chi wei tian qiao	赤尾天桥	113
+chi shan jie dao	斥山街道	108
+chi shui xian	赤水县	105
+chi wan san lu	赤湾三路	105
+chi zhou	赤洲	105
+chi feng xian	赤峰县	102
+chi pian	赤片	98
+chi wan liu lu	赤湾六路	98
+chi xi	赤西	98
+chi bei	池背	93
+chi hu cun	赤湖村	93
+chi tu she qu	赤土社区	93
+chi wan wu lu	赤湾五路	93
+chi wei jie dao	池尾街道	93
+chi hua cun	赤花村	87
+chi sha shui ku	赤沙水库	87
+chi dian cun	池店村	77
+chi duo xiang	赤多乡	77
+chi jian fu cun	赤涧傅村	77
+chi nan xiang	赤南乡	77
+chi pian cun	赤片村	77
+chi wan lu	赤湾路	77

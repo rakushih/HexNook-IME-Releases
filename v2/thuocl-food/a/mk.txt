@@ -1,0 +1,4 @@
+mkbhkf	摩卡薄荷咖啡	110
+mkbkf	摩卡冰咖啡	101
+mkdg	摩卡蛋糕	94
+mknydg	摩卡奶油蛋糕	66

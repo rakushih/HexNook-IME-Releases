@@ -1,0 +1,42 @@
+xing neng fen xi	性能分析	334
+xing neng diao you	性能调优	309
+xing neng bi jiao	性能比较	307
+xing neng dui bi	性能对比	271
+xing neng jian kong	性能监控	262
+xing wei xing mo shi	行为型模式	262
+xing neng ce shi gong ju	性能测试工具	248
+xing neng fen xi gong ju	性能分析工具	237
+xing neng xu qiu	性能需求	220
+xing ren jian ce	行人检测	218
+xing huan chong	行缓冲	199
+xing neng ji shu qi	性能计数器	182
+xing neng ping gu	性能评估	182
+xing bian ji	行编辑	180
+xing shi miao shu	形式描述	175
+xing zhuan lie	行转列	171
+xing wei shi bie	行为识别	169
+xing neng ping ce	性能评测	165
+xing neng guan li	性能管理	163
+xing sao miao	行扫描	163
+xing neng ya li	性能压力	155
+xing wei mo xing	行为模型	154
+xing neng ping jia	性能评价	153
+xing neng jian shi	性能监视	151
+xing zhuang te zheng	形状特征	150
+xing ji zheng ba	星际争霸	146
+xing neng ce liang	性能测量	146
+xing zhuang miao shu	形状描述	140
+xing lie zhuan huan	行列转换	139
+xing ye ruan jian	行业软件	139
+xing neng zhen duan	性能诊断	127
+xing bie shi bie	性别识别	112
+xing neng bao zheng	性能保证	111
+xing neng ce shi fang mian	性能测试方面	101
+xing cheng zhang du bian ma	行程长度编码	96
+xing neng ce shi fen xi	性能测试分析	90
+xing shi yu yan li lun	形式语言理论	80
+xing de zhi xuan tong	行地址选通	76
+xing wei dong hua	行为动画	76
+xing ren shi bie	行人识别	71
+xing shi gui ze	形式规则	71
+xing zhuang qu xian	形状曲线	53

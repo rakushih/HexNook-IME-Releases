@@ -1,0 +1,40 @@
+dong po zhou zi	东坡肘子	193
+dong ting bi luo chun	洞庭碧螺春	191
+dong gua tiao	冬瓜条	178
+dong jiang cai	东江菜	176
+dong bei jiu	东北酒	162
+dong bei luan dun	东北乱炖	145
+dong guo li	冬果梨	138
+dong jiang yan ju ji	东江盐焗鸡	134
+dong guan la chang	东莞腊肠	121
+dong ding wu long	洞顶乌龙	115
+dong gua bie qun geng	冬瓜鳖裙羹	100
+dong gua dun pai gu	冬瓜炖排骨	91
+dong jiang dou fu bao	东江豆腐煲	89
+dong gua bao tang	冬瓜煲汤	83
+dong zi kou zhang liang fen	洞子口张凉粉	80
+dong gu yi pin xian	东古一品鲜	78
+dong cai rou mo	冬菜肉末	77
+dong chong xia cao ya	冬虫夏草鸭	74
+dong jiang dong po yan	东江东坡宴	74
+dong sun li ji si	冬笋里脊丝	71
+dong gua xia pi tang	冬瓜虾皮汤	68
+dong dong rou	冻冻肉	64
+dong gu ji jiao tang	冬菇鸡脚汤	64
+dong gu tang bao	冬菇汤包	64
+dong gu zheng hua ji	冬菇蒸滑鸡	64
+dong ting shui an	洞庭水岸	64
+dong po qie zi	东坡茄子	62
+dong yin gong	东阴宫	62
+dong gua lian guo tang	冬瓜连锅汤	59
+dong gu chao mian	冬菇炒面	56
+dong gu xue er zhu yi tang	冬菇雪耳猪胰汤	56
+dong bei yi guo chu	东北一锅出	51
+dong dou fu jin zhen	冻豆腐金针	51
+dong chong cao dun shui yu	冬虫草炖水鱼	44
+dong fang meng te er	东方蒙特尔	44
+dong gu chong cao dun bao can	冬菇虫草炖鲍参	44
+dong gu dun ji tang	冬菇炖鸡汤	44
+dong gu ou jia	冬菇藕夹	44
+dong po chun jiu kuai	东坡春鸠脍	44
+dong shan wu dou fu pi	东山坞豆腐皮	44

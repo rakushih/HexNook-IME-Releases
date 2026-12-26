@@ -1,0 +1,17 @@
+mi ni du bin quan	迷你杜宾犬	111
+mi ge lu lie quan	米格鲁猎犬	110
+mi feng ke	蜜蜂科	109
+mi ge lu quan	米格鲁犬	100
+mi ge lu lie tu quan	米格鲁猎兔犬	93
+mi feng ma bi bing	蜜蜂麻痹病	84
+mi chi ya gang	迷齿亚纲	80
+mi ni ying guo ke ka quan	迷你英国可卡犬	80
+mi gan da shi ying	蜜柑大实蝇	78
+mi ka dou xi	迷卡斗蟋	75
+mi diao yu	秘雕鱼	73
+mi feng wei bao zi chong	蜜蜂微孢子虫	70
+mi qie er yan die	米切尔眼蝶	70
+mi cai jian du wa	迷彩箭毒蛙	67
+mi qi lin jiao shi	米契林角石	67
+mi xi xi bi chan xun	密西西比铲鲟	67
+mi you xi hu	密疣蜥虎	62

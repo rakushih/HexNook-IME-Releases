@@ -1,0 +1,14 @@
+ybl	迎宾楼	216
+yb	鱼包	206
+yb	盐饼	148
+ybrm	宜宾燃面	129
+ybpgl	延边苹果梨	107
+ybs	元宝酥	103
+ybz	盐饼子	91
+ybx	玉板蟹	68
+yblcg	迎宾楼菜馆	66
+ybcclr	圆白菜炒腊肉	59
+ybyyj	油爆鱿鱼卷	59
+ybfp	宜宾肺片	56
+ybyq	油爆鱼芹	44
+ybys	油爆鸭舌	44

@@ -1,0 +1,22 @@
+guang bo de zhi	广播地址	310
+guang bo jie shou qi	广播接收器	303
+guang du you xian sou suo	广度优先搜索	286
+guang sou	广搜	277
+guang bo jie shou zhe	广播接收者	259
+guang du you xian	广度优先	242
+guang du you xian bian li	广度优先遍历	239
+guang bo ji zhi	广播机制	227
+guang zhao mo xing	光照模型	206
+guang du sou suo	广度搜索	179
+guang yi biao	广义表	173
+guang yi xian xing mo xing	广义线性模型	169
+guang liu fa	光流法	156
+guang xian gen zong	光线跟踪	148
+guang xian tou she	光线投射	141
+guang xian fang xiang	光线方向	133
+guang gao lun bo	广告轮播	130
+guang zha sao miao	光栅扫描	109
+guang yu yan	广语言	103
+guang xue tu xiang	光学图像	92
+guang zi ji suan ji	光子计算机	76
+guang zha xian shi	光栅显示	70

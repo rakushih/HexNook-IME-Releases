@@ -1,0 +1,14 @@
+fen tang	粉汤	223
+fen yu	粉鱼	167
+fen li	粉利	158
+fen jiao	粉饺	150
+fen tang jiao zi	粉汤饺子	144
+fen pi zi	粉皮子	105
+fen jiu niu rou	汾酒牛肉	91
+fen zheng niu yang rou	粉蒸牛羊肉	85
+fen ning bai tang mian hua gao	汾宁白糖棉花糕	64
+fen si hai mi qin cai tang	粉丝海米芹菜汤	56
+fen si xiang gu dan tang	粉丝香菇蛋汤	56
+fen tang cai jiao	粉汤彩饺	51
+fen bai mei ren cha	粉白美人茶	44
+fen si ju gao xie	粉丝焗膏蟹	44

@@ -1,0 +1,17 @@
+xdlj	相对路径	488
+xdf	限定符	328
+xddz	相对地址	280
+xdczxt	现代操作系统	263
+xdms	小端模式	235
+xdxj	线段相交	220
+xdsj	寻道时间	218
+xdzb	相对坐标	218
+xdnc	写到内存	180
+xdfg	线段覆盖	166
+xdcx	协调程序	132
+xdxndz	相对虚拟地址	119
+xdkz	协调控制	113
+xdshb	线段树合并	113
+xdzxt	行地址选通	76
+xdsjsj	协调世界时间	74
+xdyhsf	现代优化算法	59

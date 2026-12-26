@@ -1,0 +1,41 @@
+shuang xiang lian biao	双向链表	391
+shuang jing du	双精度	379
+shuang duan dui lie	双端队列	272
+shuang lian biao	双链表	257
+shuang huan chong	双缓冲	249
+shuang xiang tong xin	双向通信	240
+shuang xiang bang ding	双向绑定	222
+shuang xiang xun huan lian biao	双向循环链表	215
+shuang mu yun suan fu	双目运算符	209
+shuang ji re bei	双机热备	201
+shuang lian tong fen liang	双连通分量	196
+shuang wang ka	双网卡	192
+shuang xiang ren zheng	双向认证	191
+shuang xiang chuan shu	双向传输	187
+shuang huan cun	双缓存	175
+shuang xiang sou suo	双向搜索	168
+shuang lian tong	双连通	167
+shuang qin wei pai mo xing	双亲委派模型	166
+shuang xiang guang sou	双向广搜	159
+shuang bian lv bo	双边滤波	157
+shuang zhong suo ding	双重锁定	141
+shuang gong fang shi	双工方式	136
+shuang duan lian biao	双端链表	131
+shuang lian tong fen liang	双联通分量	130
+shuang zhong jian cha suo	双重检查锁	121
+shuang lian tong fen zhi	双连通分支	120
+shuang xi tong an zhuang	双系统安装	119
+shuang xian xing nei cha	双线性内插	118
+shuang xian xing cha zhi	双线性插值	117
+shuang xun huan lian biao	双循环链表	110
+shuang ji biao qian	双击标签	100
+shuang fei yi bu ju	双飞翼布局	99
+shuang xian xing guo lv	双线性过滤	97
+shuang jing du xiao shu	双精度小数	91
+shuang jin cheng shou hu	双进程守护	86
+shuang lie zhi cha shi	双列直插式	84
+shuang xiang jiao ti tong xin	双向交替通信	83
+shuang gong chuan shu	双工传输	81
+shuang xiang tong shi tong xin	双向同时通信	73
+shuang ji biao qian lan	双击标签栏	63
+shuang lie zhi cha feng zhuang	双列直插封装	59

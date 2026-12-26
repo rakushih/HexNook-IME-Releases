@@ -1,0 +1,36 @@
+liao cheng shi	聊城市	299
+liao yang shi	辽阳市	269
+liao yuan shi	辽源市	255
+liao ning sheng an shan shi	辽宁省鞍山市	247
+liao zhong	辽中	247
+liao ning sheng fu shun shi	辽宁省抚顺市	242
+liao ning lu	辽宁路	232
+liao ning sheng pan jin shi	辽宁省盘锦市	227
+liao ning sheng hu lu dao shi	辽宁省葫芦岛市	211
+liao ning sheng fu xin shi	辽宁省阜新市	195
+liao yang lu	辽阳路	176
+liao ning sheng xing cheng shi	辽宁省兴城市	174
+liao yuan cun	燎原村	158
+liao cheng jing ji kai fa qu	聊城经济开发区	155
+liao cheng xian	聊城县	155
+liao jia cun	廖家村	144
+liao ning sheng pan shan xian	辽宁省盘山县	127
+liao gong zhuang	廖公庄	115
+liao shi xiang	辽市乡	113
+liao jia ping cun	廖家坪村	105
+liao guo rong	廖国荣	102
+liao jia chong	廖家冲	102
+liao ning hai cheng shi xi liu zhen	辽宁海城市西柳镇	102
+liao he dao	辽河道	98
+liao jia po	廖家坡	98
+liao qian	寮前	93
+liao bei wo	寮背窝	87
+liao cuo cun	廖厝村	87
+liao kuo jie dao	廖廓街道	87
+liao shan	寮山	87
+liao bin jie dao	辽滨街道	77
+liao gong zhuang dong zhan	廖公庄东站	77
+liao jia ci	廖家祠	77
+liao ping xiang	蓼坪乡	77
+liao xi xiang	辽西乡	77
+liao ye hu	辽叶湖	77

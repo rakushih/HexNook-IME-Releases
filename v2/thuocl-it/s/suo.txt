@@ -1,0 +1,16 @@
+suo fang bi li	缩放比例	347
+suo dian	缩点	275
+suo biao	锁表	270
+suo jian ji suo de	所见即所得	264
+suo yin cha zhao	索引查找	241
+suo fang dong hua	缩放动画	232
+suo yin you hua	索引优化	201
+suo fang gong ju	缩放工具	147
+suo yin tu xiang	索引图像	136
+suo you zhang hu	所有帐户	116
+suo zhu shu ju ku	锁住数据库	104
+suo ding can kao xian	锁定参考线	82
+suo yin biao zhi	索引标志	69
+suo ding liu lan qi	锁定浏览器	66
+suo ding gong ju lan	锁定工具栏	56
+suo you zhe miao shu	所有者描述	53

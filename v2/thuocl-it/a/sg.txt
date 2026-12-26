@@ -1,0 +1,7 @@
+sgsrf	搜狗输入法	224
+sgllq	搜狗浏览器	165
+sgfs	双工方式	136
+sgcs	搜狗测试	124
+sgdt	搜狗地图	113
+sgcs	双工传输	81
+sgjk	手工建库	79

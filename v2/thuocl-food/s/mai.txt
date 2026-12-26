@@ -1,0 +1,18 @@
+mai fan	麦饭	274
+mai pian zhou	麦片粥	245
+mai jin li	麦金利	217
+mai ru jing	麦乳精	217
+mai ya tang chun	麦芽糖醇	189
+mai ya fen	麦芽酚	175
+mai xiang yu	麦香鱼	168
+mai la ji chi	麦辣鸡翅	130
+mai la ji tui han bao	麦辣鸡腿汉堡	123
+mai de le	麦德乐	115
+mai ya zhou	麦芽粥	99
+mai jiao gai hua chun	麦角钙化醇	88
+mai sui bao	麦穗包	79
+mai zai cha	麦仔茶	76
+mai da gun	麦打滚	66
+mai pei bing gan	麦胚饼干	59
+mai jing su	麦精酥	44
+mai ya shan zha yin	麦芽山楂饮	44

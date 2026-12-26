@@ -1,0 +1,3 @@
+ruo yin yong	弱引用	399
+ruo yi zhi xing mo xing	弱一致性模型	99
+ruo lian tong tu	弱连通图	78

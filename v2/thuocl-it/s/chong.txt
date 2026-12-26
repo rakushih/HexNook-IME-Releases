@@ -1,0 +1,9 @@
+chong ding yi	重定义	359
+chong pai xu	重排序	269
+chong tu jie jue	冲突解决	256
+chong zuo ri zhi	重做日志	250
+chong qi dong	重启动	218
+chong xin cha xun	重新查询	201
+chong tu jian ce	冲突检测	198
+chong xie gui ze	重写规则	182
+chong fu fu gai	重复覆盖	163

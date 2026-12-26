@@ -1,0 +1,30 @@
+ye guang bei	夜光杯	274
+ye zhu rou	野猪肉	260
+ye zi zhi	椰子汁	231
+ye ti shi la	液体石蜡	203
+ye chun	叶醇	163
+ye zi gao	椰子糕	149
+ye lv su tong na yan	叶绿素铜钠盐	125
+ye zhi xi mi gao	椰汁西米糕	99
+ye zhi hong dou gao	椰汁红豆糕	97
+ye cai wo tou	野菜窝头	94
+ye er ba	叶耳粑	94
+ye rong mian bao	椰蓉面包	91
+ye sheng suan zao zhi	野生酸枣汁	87
+ye rong bao	椰蓉包	84
+ye ya cai fan	野鸭菜饭	79
+ye nai bu ding	椰奶布丁	76
+ye zhi ban lan gao	椰汁板兰糕	76
+ye ya tao ren ding	野鸭桃仁丁	75
+ye xiang dong gua zhong	夜香冬瓜盅	73
+ye shan jiao niu rou si	野山椒牛肉丝	70
+ye wu hua guo	野无花果	66
+ye xiang ka li ji	椰香咖喱鸡	59
+ye sheng da yu fang	野生大鱼坊	56
+ye rong ma ka long	椰蓉马卡隆	51
+ye rong xing ren bing	椰蓉杏仁饼	51
+ye xiang hong dou gao	椰香红豆糕	51
+ye ya pu	野鸭脯	51
+ye lv su tong jia yan	叶绿素铜钾盐	44
+ye shan jiao he beng dun zhu jiao	野山椒河蚌炖猪脚	44
+ye zi mian bao	叶子面包	44

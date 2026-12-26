@@ -1,0 +1,15 @@
+dbzf	蛋白质粉	268
+dby	蒂巴因	246
+dbzhc	蛋白质合成	245
+dbj	滴鼻剂	186
+dbmgd	对比敏感度	160
+dbast	多巴胺受体	144
+dbmyzj	蛋白酶抑制剂	144
+dbsjm	蛋白水解酶	117
+dbdbxz	低白蛋白血症	103
+db	癫病	91
+dbdjn	大败毒胶囊	82
+dbx	大包穴	82
+dbsj	多巴丝肼	76
+dbsjp	多巴丝肼片	69
+dbyj	大补元煎	48

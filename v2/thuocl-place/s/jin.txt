@@ -1,0 +1,573 @@
+jin zhong shi	晋中市	333
+jin cheng shi	晋城市	318
+jin jiang shi	晋江市	287
+jin zhou shi	锦州市	268
+jin zhai lu	金寨路	266
+jin ning	晋宁	262
+jin ye	金叶	254
+jin li	锦里	253
+jin mao da xia	金茂大厦	252
+jin xiu lu	锦绣路	240
+jin xiu zhong hua	锦绣中华	240
+jin tan shi	金坛市	239
+jin shi	金狮	235
+jin zhou shi	晋州市	233
+jin zhong	金中	229
+jin ling fan dian	金陵饭店	227
+jin xi	金溪	221
+jin jiang le yuan	锦江乐园	220
+jin ying guo ji	金鹰国际	219
+jin hai lu	金海路	215
+jin sha che zhan	金沙车站	215
+jin yu	金宇	215
+jin lin	金林	214
+jin hai hu	金海湖	213
+jin dong	金东	212
+jin sha jiang lu	金沙江路	210
+jin niu bin guan	金牛宾馆	209
+jin qiao lu	金桥路	209
+jin rong guang chang	金融广场	209
+jin se yang guang	金色阳光	209
+jin yu lan wan	金域蓝湾	209
+jin pen	金盆	208
+jin xing lu	金星路	207
+jin xing cun	金星村	206
+jin xiu da di	锦绣大地	206
+jin xiu da dao	锦绣大道	205
+jin hua lu	金花路	204
+jin shan lu	金山路	203
+jin tian lu	金田路	203
+jin ou	金瓯	202
+jin yuan	锦园	202
+jin cheng shi cheng qu	晋城市城区	201
+jin se jia yuan	金色家园	201
+jin xiu jiang nan	锦绣江南	201
+jin bi lu	金碧路	200
+jin yu chi	金鱼池	199
+jin ping xian	金平县	198
+jin fu	金福	197
+jin hua lu	金华路	197
+jin tai lu	金台路	197
+jin pen ling	金盆岭	195
+jin xiu hua yuan	锦绣花园	195
+jin qiao kai fa qu	金桥开发区	194
+jin cai zhong xue	进才中学	191
+jin long cun	金龙村	191
+jin shan cun	金山村	190
+jin jiang fan dian	锦江饭店	189
+jin se gang wan	金色港湾	189
+jin xi	锦溪	189
+jin yuan	金园	188
+jin gang da dao	进港大道	187
+jin ji shan	金鸡山	187
+jin qiao she qu	金桥社区	187
+jin xiu xian	金秀县	187
+jin hua cun	金花村	184
+jin cheng hua yuan	锦城花园	182
+jin shan da qiao	金山大桥	182
+jin shan da xia	金山大厦	182
+jin shui wan	金水湾	180
+jin xi	锦西	180
+jin ling lu	金陵路	179
+jin hua bei lu	金花北路	178
+jin yuan	锦源	178
+jin ji	金基	177
+jin pu	金普	177
+jin an he	晋安河	176
+jin he lu	金河路	176
+jin qiao shi chang	金桥市场	176
+jin dun lu	金盾路	175
+jin sha gong jiao zhan	金沙公交站	175
+jin jiang ji chang	晋江机场	174
+jin kou he	金口河	174
+jin jia ling	金家岭	173
+jin ma guo ji	金马国际	172
+jin yu jie	金鱼街	172
+jin hu lu	金湖路	171
+jin xiu jia yuan	锦绣家园	170
+jin sheng	金胜	169
+jin chang	金阊	168
+jin hua cun	金华村	167
+jin shan gong yuan	金山公园	167
+jin ji cun	金鸡村	165
+jin pen cun	金盆村	165
+jin tai lu	津泰路	165
+jin ning	金宁	164
+jin zhu cun	金竹村	164
+jin shu shi chang	金属市场	163
+jin yu hu tong	金鱼胡同	163
+jin yuan xiao qu	锦园小区	163
+jin sha cun	金沙村	162
+jin tang cun	金塘村	162
+jin feng	锦丰	161
+jin hua nan lu	金花南路	160
+jin hui lu	金辉路	159
+jin xi	金西	159
+jin xiu da de shi chang	锦绣大地市场	159
+jin yu zhong yang	金域中央	159
+jin hong qiao	金虹桥	158
+jin li zhong lu	锦里中路	158
+jin qiao	金乔	158
+jin se hai an	金色海岸	158
+jin xiu xiao qu	锦绣小区	158
+jin chang shi jin chuan qu	金昌市金川区	157
+jin chuan men	金川门	157
+jin hai hua yuan	金海花园	157
+jin ye yi lu	锦业一路	156
+jin hua shan	金华山	155
+jin shan she qu	金山社区	155
+jin shan xiao xue	金山小学	155
+jin ji	晋机	153
+jin yuan xin shi ji	锦园新世纪	153
+jin bin da dao	津滨大道	152
+jin song zhong jie	劲松中街	152
+jin de hua yuan	金地花园	151
+jin quan lu	金泉路	151
+jin shang	金尚	151
+jin wo	金窝	151
+jin jiang xiao qu	近江小区	150
+jin luo lu	金罗路	150
+jin tai si	金台寺	150
+jin yang xiao qu	金阳小区	150
+jin cheng hua yuan	金城花园	149
+jin le	金乐	148
+jin sha jing	金沙井	148
+jin shou	金首	147
+jin ding wan	金鼎湾	146
+jin dong	锦东	146
+jin gang lu	金港路	146
+jin shan kai fa qu	金山开发区	146
+jin yang jie dao	晋阳街道	146
+jin cheng da xia	金城大厦	144
+jin dou hua yuan	金都花园	144
+jin niu shan gong yuan	金牛山公园	144
+jin tang	金唐	144
+jin tai xiao qu	金泰小区	143
+jin tian cun	金田村	143
+jin xiu jie	锦绣街	143
+jin tan xian	金坛县	141
+jin yang jie kou	晋阳街口	141
+jin yang xin cun	金杨新村	141
+jin de ge lin xiao zhen	金地格林小镇	140
+jin xin	锦信	140
+jin jiang lu	靳江路	139
+jin wan qu fa yuan	金湾区法院	139
+jin xiang	金厢	138
+jin yu qing qing jia yuan	金裕青青家园	138
+jin lian	锦联	137
+jin ma li cheng	金马郦城	137
+jin song nan lu	劲松南路	137
+jin tao	金淘	137
+jin zhu yuan	金竹园	137
+jin bi jie dao	金碧街道	136
+jin gang hua yuan	金港花园	136
+jin qiao hua yuan	金桥花园	136
+jin sha li	金沙里	136
+jin tao zhen	金淘镇	136
+jin xi cun	金溪村	136
+jin zhong he da jie	金钟河大街	136
+jin ji shan gong yuan	金鸡山公园	135
+jin quan she qu	金泉社区	135
+jin rong jie she qu	金融街社区	135
+jin shan gong ye yuan	金山工业园	135
+jin xiu da de wu liu gang	锦绣大地物流港	135
+jin hua qiao jie dao	金花桥街道	134
+jin yin hu jie dao	金银湖街道	134
+jin cheng	锦成	133
+jin jia da yuan	金家大院	133
+jin xiu tian de	锦绣天地	133
+jin xiu xin cun	锦绣新村	133
+jin gui hua yuan	金桂花园	132
+jin hua xian	金华县	132
+jin hua xiao qu	金华小区	132
+jin jiang xian	晋江县	132
+jin ke yuan	金科苑	132
+jin ma gong ye qu	金马工业区	132
+jin zhou ti yu chang	金州体育场	132
+jin bing	金柄	131
+jin gang da xia	金港大厦	131
+jin hua qiao	金花桥	131
+jin jiang jia yuan	近江家园	131
+jin dong	进东	130
+jin qian hang she qu	金钱巷社区	130
+jin tai cun	金台村	130
+jin bei	金北	128
+jin feng cun	金丰村	128
+jin luo	金罗	128
+jin ya zhuang	金衙庄	128
+jin chang shi qu	金昌市区	127
+jin cheng xian	晋城县	127
+jin cheng xiao qu	金城小区	127
+jin dian hua yuan	今典花园	127
+jin jing cun	金井村	127
+jin ma da xia	金马大厦	127
+jin peng da xia	金鹏大厦	127
+jin sha xin cheng	金沙新城	127
+jin chan bei li	金蝉北里	126
+jin ding shi chang	金鼎市场	126
+jin gang ku xiang	金岗库乡	126
+jin hai xue xiao	金海学校	126
+jin jiang cun	近江村	126
+jin ma ju yuan	金马剧院	126
+jin shan shi chang	金山市场	126
+jin shan si cun	金山寺村	126
+jin yu jing	金鱼井	126
+jin gu cun	金谷村	125
+jin quan tai lai yuan	金泉泰来苑	125
+jin se jia yuan	金色嘉园	125
+jin bu hang	进步巷	123
+jin cang lu	金藏路	123
+jin dong hai	金东海	123
+jin shan cun	锦山村	123
+jin song qiao dong	劲松桥东	123
+jin zhong he	金钟河	123
+jin feng	锦凤	122
+jin lin cun	金林村	122
+jin ling si	金陵寺	122
+jin ming lu	金明路	122
+jin ping cun	金坪村	122
+jin xi	金锡	122
+jin yan cun	金岩村	122
+jin yuan zhuang	晋元庄	122
+jin ding nan lu	金顶南路	120
+jin dou da jiu dian	金都大酒店	120
+jin gui da xia	金桂大厦	120
+jin hu tuo	金泘沱	120
+jin jing she qu	金井社区	120
+jin ma zhan	金马站	120
+jin shi yuan	金狮苑	120
+jin wei da xia	金威大厦	120
+jin xia lu	金霞路	120
+jin yi	锦一	120
+jin zhu xin cun	金祝新村	120
+jin bang gong yuan	金榜公园	119
+jin bao gao su gong lu	津保高速公路	119
+jin dou hua ting	金都华庭	119
+jin hua	近华	119
+jin jiang shi ji fang	近江世纪坊	119
+jin qi	金崎	119
+jin quan jie	金泉街	119
+jin se xin cheng	金色新城	119
+jin shan gong ye	金山工业	119
+jin shan lu jie dao	金山路街道	119
+jin shan xian	金山县	119
+jin ta cun	金塔村	119
+jin tian hua yuan	金田花园	119
+jin tong da xia	金通大厦	119
+jin yang lu kou	金阳路口	119
+jin zhou huo che zhan	金州火车站	119
+jin cheng cun	金城村	117
+jin dong cun	金东村	117
+jin ji ta	金鸡塔	117
+jin kun qiao	津昆桥	117
+jin li cun	锦里村	117
+jin ling da gong guan	金陵大公馆	117
+jin ling er cun	金陵二村	117
+jin ping	晋平	117
+jin qiao da xia	金桥大厦	117
+jin san jiao shi chang	金三角市场	117
+jin se wei ye na	金色维也纳	117
+jin sha zhan	金沙站	117
+jin shan ban shi chu	金山办事处	117
+jin yu	金余	117
+jin zhuang cun	靳庄村	117
+jin chan da dao	金蟾大道	115
+jin chang wen hua	锦昌文华	115
+jin chuan hua yuan	金川花苑	115
+jin cun cun wei hui	金村村委会	115
+jin di hua yuan	金帝花园	115
+jin dou da xia	金都大厦	115
+jin gu gong lu	津沽公路	115
+jin ke gong si	金科公司	115
+jin lian cun	金联村	115
+jin ma jie	金马街	115
+jin song qiao bei	劲松桥北	115
+jin xin yuan	金鑫园	115
+jin ding bei lu	金顶北路	113
+jin ding yi yuan	金鼎医院	113
+jin dong hua yuan	锦东花园	113
+jin dou hua fu	金都华府	113
+jin dui cheng xiao qu	金堆城小区	113
+jin e shan jie dao	金鹗山街道	113
+jin hai wan jiu dian	金海湾酒店	113
+jin jing hu tong	金井胡同	113
+jin mao jian cai shi chang	金茂建材市场	113
+jin shun zhen	金顺镇	113
+jin song qiao nan	劲松桥南	113
+jin su an	金粟庵	113
+jin yang	锦洋	113
+jin zi xiang	金子乡	113
+jin zi yan dong zu miao zu xiang	金子岩侗族苗族乡	113
+jin cheng zhen	近城镇	110
+jin ding bin guan	金鼎宾馆	110
+jin hai an zhong xue	金海岸中学	110
+jin hu guo ji	金湖国际	110
+jin hui hua yuan	金汇花园	110
+jin ji lu kou	金鸡路口	110
+jin jiang cun	锦江村	110
+jin ling ming ren ju	金陵名人居	110
+jin meng yuan	金梦园	110
+jin po luo cun	金叵罗村	110
+jin shi cun	金狮村	110
+jin song xi she qu	劲松西社区	110
+jin ze hua yuan	金泽花园	110
+jin zhong cun	金中村	110
+jin bang yuan she qu	金榜园社区	108
+jin cheng shi jiao qu	晋城市郊区	108
+jin chun yuan bin guan	近春园宾馆	108
+jin cun cun	金村村	108
+jin da zhen	金达镇	108
+jin dao	紧倒	108
+jin er	锦二	108
+jin feng xiao qu	金丰小区	108
+jin hu lu	金沪路	108
+jin hua yuan xiao qu	锦华园小区	108
+jin hua zhong	金华中	108
+jin liang ju wei hui	近良居委会	108
+jin shu cun	金树村	108
+jin song bei lu	劲松北路	108
+jin suo cun	金锁村	108
+jin xiang she qu	锦祥社区	108
+jin yu	金屿	108
+jin zhou xiang	金州乡	108
+jin ao	金岙	105
+jin bang cun	金榜村	105
+jin cheng hua yuan	金成花园	105
+jin ding bei jie	金顶北街	105
+jin ding hua yuan	金鼎花园	105
+jin ding zhong xue	金鼎中学	105
+jin gou wan	金钩湾	105
+jin guan xiao qu	金冠小区	105
+jin hua bin guan	金华宾馆	105
+jin hua shang chang	锦华商场	105
+jin jia cun qiao dong	金家村桥东	105
+jin ling shi ji hua yuan	金陵世纪花园	105
+jin ling xin si cun	金陵新四村	105
+jin long hua yuan	金隆花园	105
+jin ping hua qiao nong chang	金坪华侨农场	105
+jin shan pu xiang	金山铺乡	105
+jin shui nong chang	金水农场	105
+jin tang lu	金汤路	105
+jin tian she qu	锦田社区	105
+jin xi lu dong	锦西路东	105
+jin xiang lu	金湘路	105
+jin ying guo ji hua yuan	金鹰国际花园	105
+jin yuan cun	金园村	105
+jin yuan da xia	金苑大厦	105
+jin zhu gang	金竹岗	105
+jin zhu keng	金竹坑	105
+jin zong lv hua yuan	金棕榈花园	105
+jin cheng hua yuan zong zhan	锦城花园总站	102
+jin de hai jing hua yuan	金地海景花园	102
+jin ding gong yu	金鼎公寓	102
+jin dong qu jian cha yuan	金东区检察院	102
+jin dou ming yuan	金都名苑	102
+jin dou qiao	金斗桥	102
+jin hua xin cun	金华新村	102
+jin hua yuan	锦花苑	102
+jin hui xin cun	金晖新村	102
+jin ji cui cheng	金基翠城	102
+jin jiang yuan	锦江园	102
+jin ling dong lu wai tan	金陵东路外滩	102
+jin ling xin liu cun	金陵新六村	102
+jin long xin cun	金龙新村	102
+jin shi jing zhen	金石井镇	102
+jin xi xian	锦西县	102
+jin yang cun	金阳村	102
+jin yi jiu dian	金怡酒店	102
+jin zhuang she qu	金庄社区	102
+jin zuo da xia	金座大厦	102
+jin an cun	金安村	98
+jin dou chao xian zu man zu xiang	金斗朝鲜族满族乡	98
+jin e shan cun	金鹅山村	98
+jin feng cun	进丰村	98
+jin ge zhai	靳各寨	98
+jin hua yan	金花堰	98
+jin hui shang cheng	锦辉商城	98
+jin ji shan lu kou	金鸡山路口	98
+jin jia bao cun	靳家堡村	98
+jin jia jie gong yuan	金家街公园	98
+jin jia tai	金家台	98
+jin jiang gong jiao zhan	近江公交站	98
+jin ling jia tian xia	金陵家天下	98
+jin ling xiang	金铃乡	98
+jin ning xin cun	金宁新村	98
+jin ou cun	金瓯村	98
+jin shi li jiao qiao	金狮立交桥	98
+jin shui cun	锦水村	98
+jin tang xiang	金汤乡	98
+jin ting	锦亭	98
+jin xi shi	锦西市	98
+jin xi yuan	金禧园	98
+jin xian zhen	金仙镇	98
+jin xin yuan	金鑫苑	98
+jin xing shan	金星山	98
+jin xing xia	金星下	98
+jin xiu qian tang	锦绣钱塘	98
+jin ya yao zu xiang	金牙瑶族乡	98
+jin yu	金峪	98
+jin zhan da dao	进站大道	98
+jin an qiao bei	金安桥北	93
+jin bi hui huang yu le cheng	金碧辉煌娱乐城	93
+jin cheng tou zi qu	金城投资区	93
+jin de shang dou	金地商都	93
+jin dou xin cheng	金都新城	93
+jin hai xiao qu	金海小区	93
+jin he xiang	金鹤乡	93
+jin hua kang en bei	金华康恩贝	93
+jin hua shang cheng	金华商城	93
+jin jia jing xiang	金家井乡	93
+jin jiang er zhong	晋江二中	93
+jin jiang hu tong	金奖胡同	93
+jin jiang li dou	锦江丽都	93
+jin jiang yuan	锦江苑	93
+jin lai dao	津涞道	93
+jin lu xiao qu	金鹭小区	93
+jin men min su wen hua cun	金门民俗文化村	93
+jin meng hua yuan	金梦花园	93
+jin qian si	金钱寺	93
+jin san jiao shang cheng	金三角商城	93
+jin se yang guang jia yuan	金色阳光家园	93
+jin shan ming xing	金山明星	93
+jin shan qiao tou	金山桥头	93
+jin shi jia yuan	金狮家园	93
+jin song dong she qu	劲松东社区	93
+jin song xi kou	劲松西口	93
+jin xiang lu	金相路	93
+jin xiu lu	锦锈路	93
+jin yu she qu	金屿社区	93
+jin zhong qiao da jie	金钟桥大街	93
+jin zhu wei	金竹围	93
+jin bu hu tong	近埠胡同	87
+jin cun xiang	靳村乡	87
+jin de jiu dian	金地酒店	87
+jin ding jie san qu	金顶街三区	87
+jin dou jing yuan	金都景苑	87
+jin dou ya yuan	金都雅苑	87
+jin fa guang chang	金发广场	87
+jin feng xin cun	金峰新村	87
+jin gai shan lu	金盖山路	87
+jin gou hai	金钩还	87
+jin gou he lu dong kou	金沟河路东口	87
+jin gu yuan she qu	金谷园社区	87
+jin hua dian da	金华电大	87
+jin hua jie dao	锦华街道	87
+jin huo cun	金火村	87
+jin jia bao	靳家堡	87
+jin jia cun qiao xi	金家村桥西	87
+jin jia ling nong chang	金甲岭农场	87
+jin jiang hua yuan	锦江花苑	87
+jin jiang jie	锦江街	87
+jin jiao jie dao	锦郊街道	87
+jin lin she qu	金林社区	87
+jin liu cun	金刘村	87
+jin mei she qu	锦美社区	87
+jin nan jing ji kai fa qu	津南经济开发区	87
+jin pan ling zhen	金盘岭镇	87
+jin pu she qu	金浦社区	87
+jin qiao shi dai jia yuan	金桥时代家园	87
+jin sha he lin chang	金沙河林场	87
+jin si	金寺	87
+jin sui jie	金穗街	87
+jin tai yuan she qu	金台园社区	87
+jin wan shi chang	金湾市场	87
+jin wu xing bai huo cheng	金五星百货城	87
+jin xi lu xi	锦西路西	87
+jin xia gong yu	金厦公寓	87
+jin xin yuan	金信园	87
+jin xing lu dong	锦兴路东	87
+jin xiu jie	锦秀街	87
+jin xiu shang cheng	锦绣商城	87
+jin yan da xia	金燕大厦	87
+jin yang hua yuan	锦阳花苑	87
+jin zhong gong lu	金钟公路	87
+jin zhou cun	金州村	87
+jin zhou kai fa qu guan wei hui	金州开发区管委会	87
+jin zhou qiao	金洲桥	87
+jin zhuang cun wei hui	金庄村委会	87
+jin an hui zu xiang	进安回族乡	77
+jin an qu ren min lu	金安区人民路	77
+jin bao da jiu dian	金宝大酒店	77
+jin bing she qu	金柄社区	77
+jin chang he	金厂河	77
+jin chi dao	津赤道	77
+jin chuan xiang	锦川乡	77
+jin da yuan	金达苑	77
+jin dai cun	金埭村	77
+jin dao ji zhuang xiang	进道集装箱	77
+jin ding gong ye yuan	金鼎工业园	77
+jin dong qu jiao tong ju	金东区交通局	77
+jin dou cai shi	金都菜市	77
+jin dou xiang	进都乡	77
+jin fa gong ye qu	金发工业区	77
+jin feng cun	锦丰村	77
+jin feng da shi chang	金峰大市场	77
+jin gang lu	津港路	77
+jin ge zhuang	金各庄	77
+jin gou he she qu	金沟河社区	77
+jin gu dong yuan she qu	金谷东园社区	77
+jin gu xiang	金鼓乡	77
+jin hai wan xi da jie	金海湾西大街	77
+jin he ban shi chu	金河办事处	77
+jin hu gong yu	锦湖公寓	77
+jin hua bei yuan	锦华北园	77
+jin hua shang cheng nan	金华商城南	77
+jin hua yuan	锦华园	77
+jin hua yuan she qu	金华园社区	77
+jin huang cun	金黄村	77
+jin hui xiang	金惠乡	77
+jin jia cun di er she qu	金家村第二社区	77
+jin jia cun qiao bei	金家村桥北	77
+jin jia dian cun	金家店村	77
+jin jing qiao	津静桥	77
+jin lin xiang	金林乡	77
+jin ling xiang	金岭乡	77
+jin ling yu qin yuan	金陵御沁园	77
+jin long ke che chang	金龙客车厂	77
+jin lu ya yuan	金鹿雅园	77
+jin mian xiang	金棉乡	77
+jin ming yuan xiao qu	金明园小区	77
+jin pan kai fa qu	金磐开发区	77
+jin qi she qu	金崎社区	77
+jin qiao ban shi chu	金桥办事处	77
+jin qing she qu	锦青社区	77
+jin qiu ban shi chu	锦秋办事处	77
+jin quan yi lu	金泉一路	77
+jin shan nan qu	金山南区	77
+jin shan tou zi qu	金山投资区	77
+jin shan xiao qu	巾山小区	77
+jin shan xin hua tu shu cheng	金山新华图书城	77
+jin shan zhu zhai qu	金山住宅区	77
+jin shang cun	锦尚村	77
+jin song nan lu xi kou	劲松南路西口	77
+jin song qiao xi	劲松桥西	77
+jin tai fu de da xia	金泰富地大厦	77
+jin tan cun	金坛村	77
+jin tang lu kou	金塘路口	77
+jin tang xiang	金堂乡	77
+jin tao cun	金淘村	77
+jin wan da jiu dian	金湾大酒店	77
+jin wan xin cheng	金湾新城	77
+jin wu xing fu zhuang cheng	金五星服装城	77
+jin xi cun	锦溪村	77
+jin xia lu jie dao	金霞路街道	77
+jin xian gang	进鲜港	77
+jin xin xiao qu	金馨小区	77
+jin xing niu chang	金星牛场	77
+jin xing qiao xi	金星桥西	77
+jin xing xiao qu	金杏小区	77
+jin yang lu dong	金阳路东	77
+jin yu da xia	金宇大厦	77
+jin yu lu	金雨路	77
+jin yu qiao	金鱼桥	77
+jin yu xiang	金雨乡	77
+jin yuan qiao dong	晋元桥东	77
+jin yuan qiao nan	晋元桥南	77
+jin yuan qiao xi	晋元桥西	77
+jin yun nan yuan	锦云南园	77
+jin yun zhong yuan	锦云中园	77
+jin zhi dian nao guang chang	金置电脑广场	77
+jin zhong he dong jie	金钟河东街	77
+jin zhou bin guan	金洲宾馆	77
+jin zhu ping	金竹坪	77
+jin zi ba	金子坝	77

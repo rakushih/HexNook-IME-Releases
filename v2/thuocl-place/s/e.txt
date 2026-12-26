@@ -1,0 +1,47 @@
+e er duo si shi	鄂尔多斯市	323
+e zhou shi	鄂州市	310
+e mei shan shi	峨眉山市	244
+e ke la he ma zhou	俄克拉何马州	238
+e shan	峨山	235
+e mei	峨嵋	210
+e er gu na shi	额尔古纳市	188
+e gan jiang	鹅肝酱	181
+e yu gong yuan	鳄鱼公园	172
+e shan xian	峨山县	169
+e hu	鹅湖	162
+e bu	鹅埠	155
+e shan lu	峨山路	155
+e yu dao	鳄鱼岛	144
+e mei ling	峨嵋岭	133
+e le zai te wu lu xiang	额勒再特乌鲁乡	127
+e cheng xian	鄂城县	126
+e cheng dun	鄂城墩	122
+e bao zhen	峨堡镇	119
+e hu tan xiang	恶虎滩乡	119
+e tang	鹅塘	119
+e ya na xi zu xiang	俄亚纳西族乡	119
+e mei xian	峨眉县	115
+e shan xiang	莪山乡	115
+e wu xiang	鹅屋乡	115
+e gong ling dong zu miao zu xiang	鹅公岭侗族苗族乡	113
+e keng qiao	鹅坑桥	110
+e rong zhen	峨溶镇	110
+e er deng bu la ge su mu	额尔登布拉格苏木	105
+e fang	鹅房	105
+e nan	俄南	105
+e er deng ao bao ga cha	额尔登敖包嘎查	102
+e er gu na you qi	额尔古纳右旗	102
+e le shun zhen	额勒顺镇	102
+e zhou jie	鄂州街	102
+e er gu na zuo qi	额尔古纳左旗	98
+e gu	恶古	98
+e er duo si lu jie dao	鄂尔多斯路街道	93
+e er ke ha shen ha su mu	额尔克哈什哈苏木	93
+e duo ma xiang	俄多马乡	87
+e feng ying	鹅凤营	87
+e ling xiang	鹅岭乡	87
+e ti zhen	俄体镇	87
+e tou cun	鹅头村	87
+e xi xiang	俄西乡	87
+e shan jie dao	鹅山街道	77
+e sheng hang	鄂省巷	77

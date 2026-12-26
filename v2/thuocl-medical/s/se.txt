@@ -1,0 +1,10 @@
+se su ban	色素斑	200
+se su zhi	色素痣	193
+se chang zhi xie	涩肠止泻	142
+se su xing shi wang mo yan	色素性视网膜炎	137
+se su xing mao biao pi zhi	色素性毛表皮痣	69
+se gan suan na di yan ye	色甘酸钠滴眼液	61
+se gan suan na qi wu ji	色甘酸钠气雾剂	61
+se su xing qing guang yan	色素性青光眼	61
+se qiang bing na	色羟丙钠	48
+se su shi jin zheng	色素失禁症	48

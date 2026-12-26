@@ -1,0 +1,8 @@
+yhmbl	右后门玻璃	57
+yhyzb	右后叶子板	51
+yhcgq	油耗传感器	48
+yhyzb	右后翼子板	45
+yhlm	右后轮眉	38
+yhdnb	右后挡泥板	35
+yhcw	右后侧围	27
+yhcmbl	右后车门玻璃	23

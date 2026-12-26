@@ -1,0 +1,95 @@
+you yi yi yuan	友谊医院	285
+you yi lu	友谊路	279
+you yang xian	酉阳县	264
+you dian ju	邮电局	242
+you xian dian shi tai	有线电视台	238
+you yu	右玉	235
+you xi	尤溪	223
+you zhi gong si	油脂公司	217
+you an men	右安门	215
+you yi qiao	友谊桥	213
+you yi shang cheng	友谊商城	207
+you dian da lou	邮电大楼	190
+you yi nan lu	友谊南路	190
+you yi ji tuan	友谊集团	189
+you yi cun	友谊村	188
+you yi guang chang	友谊广场	187
+you zheng da xia	邮政大厦	182
+you yi cun	又一村	181
+you jian wang qu	油尖旺区	179
+you dian xin cun	邮电新村	175
+you an men wai	右安门外	171
+you xi zhou da qiao	尤溪洲大桥	171
+you dian xue xiao	邮电学校	163
+you pu jie	油铺街	159
+you shi xue xiao	幼师学校	158
+you ji	有济	155
+you an men qiao	右安门桥	152
+you dian bei hang	邮电北巷	151
+you li cun	尤李村	151
+you tian zong yi yuan	油田总医院	150
+you yi xiao qu	友谊小区	138
+you gu shen tan	幽谷神潭	136
+you yi xin cun	友谊新村	134
+you hao guang chang	友好广场	130
+you yi bei lu	友谊北路	130
+you jia zhuang	尤家庄	128
+you jiang kuang wu ju	右江矿务局	127
+you jiang min zu yi xue yuan	右江民族医学院	127
+you ji ping	游击坪	123
+you zheng gong yu	邮政公寓	122
+you lin lu	友邻路	119
+you song cun	油松村	117
+you tan	右滩	117
+you che cun	油车村	115
+you jiang ri bao	右江日报	113
+you yi zhi lu	友谊支路	113
+you dian gong yu	邮电公寓	110
+you jia cun	尤家村	108
+you li dong cun	尤李东村	108
+you li xi cun	尤李西村	108
+you qi zuo	油漆作	108
+you xi cun	油溪村	108
+you yuan	油园	108
+you an men da jie	右安门大街	105
+you hao yuan	友好园	105
+you jin	右近	105
+you jun	尤俊	105
+you zheng yan jiu yuan	邮政研究院	102
+you hang	油巷	98
+you jia cun	由家村	98
+you mu tang lu	佑母塘路	98
+you fang tou	油坊头	93
+you fang wan	油房湾	93
+you shan xiao xue	幼山小学	93
+you sheng guan lu kou	佑圣观路口	93
+you xin jie dao	友新街道	93
+you yong chang bei lu dong kou	游泳场北路东口	93
+you yun xiang	优云乡	93
+you zhao xiang	油召乡	93
+you fang cun wei hui	油坊村委会	87
+you fang hu tong	油坊胡同	87
+you fang tai zi	油坊台子	87
+you gan shu	柚柑树	87
+you ji cun	有济村	87
+you jia du	游家渡	87
+you jia zhuang	游家庄	87
+you ma cun	游马村	87
+you qi zuo hu tong	油漆作胡同	87
+you qia xiang	油恰乡	87
+you zhang cun	尤彰村	87
+you zhou cun	酉洲村	87
+you beng chang she qu	油泵厂社区	77
+you dian da xue she qu	邮电大学社区	77
+you dian xue yuan nan xiao qu	邮电学院南校区	77
+you du yuan	尤渡苑	77
+you fang hu tong	油房胡同	77
+you hao ye shi	友好夜市	77
+you ju hang	右局巷	77
+you jun cun	尤俊村	77
+you ping xiang	幼平乡	77
+you shan	柚山	77
+you tian lin chang	油田林场	77
+you ye er qiang he	有叶尔羌河	77
+you yi lu you yi	友谊路友谊	77
+you yue lu jie dao	优越路街道	77

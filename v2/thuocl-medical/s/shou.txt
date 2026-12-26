@@ -1,0 +1,32 @@
+shou zu kou bing	手足口病	685
+shou zu xuan	手足癣	235
+shou shu xian wei jing	手术显微镜	228
+shou zu xin re	手足心热	221
+shou shu liao fa	手术疗法	220
+shou ti zu zhi ji	受体阻滞剂	202
+shou zu jun lie	手足皲裂	155
+shou wu teng	首乌藤	152
+shou xiao du ji	手消毒剂	149
+shou lian ji	收敛剂	144
+shou yang ming da chang jing	手阳明大肠经	142
+shou ti dan bai zhi	受体蛋白质	133
+shou shao yin xin jing	手少阴心经	127
+shou bi zhen dong bing	手臂振动病	122
+shou jue yin xin bao jing	手厥阴心包经	120
+shou tai yin fei jing	手太阴肺经	120
+shou shao yang san jiao jing	手少阳三焦经	106
+shou tai yang xiao chang jing	手太阳小肠经	99
+shou ming biao	寿命表	95
+shou shu fang da jing	手术放大镜	91
+shou zhi zai zao shu	手指再造术	76
+shou zu xu dong zheng	手足徐动症	76
+shou ji	手肌	69
+shou wu yan shou pian	首乌延寿片	69
+shou ji	收肌	61
+shou ming shan jiao nang	首明山胶囊	61
+shou sheng zhi guan	受盛之官	61
+shou wu qiang shen pian	首乌强身片	61
+shou bi shan pian	寿比山片	48
+shou can shen bao jiao nang	手参肾宝胶囊	48
+shou guan xiao chu	首关消除	48
+shou shi zhen	手湿疹	48

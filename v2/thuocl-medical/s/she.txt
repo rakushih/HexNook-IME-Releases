@@ -1,0 +1,61 @@
+she qu yi liao	社区医疗	599
+she qu kang fu	社区康复	560
+she hui xin li xue	社会心理学	404
+she qu hu li	社区护理	277
+she qu wei sheng fu wu guan li	社区卫生服务管理	272
+she pin xiao rong shu	射频消融术	259
+she ai	舌癌	254
+she hui yi xue	社会医学	253
+she hong	舌红	231
+she hui kang fu	社会康复	211
+she chuang zi	蛇床子	206
+she xiang bao xin wan	麝香保心丸	188
+she hui ju li	社会距离	182
+she qu bao jian	社区保健	181
+she tai huang ni	舌苔黄腻	165
+she wen shi	蛇纹石	157
+she dan chuan bei ye	蛇胆川贝液	152
+she tong	舌痛	144
+she qu ji jiu	社区急救	138
+she xia xian nang zhong	舌下腺囊肿	129
+she yan shen jing tong	舌咽神经痛	129
+she hui xing kun chong	社会性昆虫	117
+she xiang jie gu jiao nang	麝香接骨胶囊	117
+she xiang zhuang gu gao	麝香壮骨膏	112
+she dan chuan bei pi pa gao	蛇胆川贝枇杷膏	109
+she hui sheng wu xue	社会生物学	109
+she lie	舌裂	109
+she xi dai guo duan	舌系带过短	106
+she dan chuan bei san	蛇胆川贝散	103
+she xiang xin nao tong jiao nang	麝香心脑通胶囊	95
+she xiang kang shuan wan	麝香抗栓丸	91
+she xiang zhui feng gao	麝香追风膏	87
+she dan chen pi kou fu ye	蛇胆陈皮口服液	82
+she qu hu li xue	社区护理学	82
+she xiang feng shi jiao nang	麝香风湿胶囊	82
+she dan chen pi san	蛇胆陈皮散	76
+she xiang cao fen	麝香草酚	76
+she xiang zhi chuang shuan	麝香痔疮栓	76
+she hui xue ji chu	社会学基础	69
+she dan chuan bei kou fu ye	蛇胆川贝口服液	61
+she gong	舌弓	61
+she xiang hai ma zhui feng gao	麝香海马追风膏	61
+she xiang shu huo jing	麝香舒活精	61
+she xiang xin nao le pian	麝香心脑乐片	61
+she xiang zhen tong gao	麝香镇痛膏	61
+she dan chen pi ye	蛇胆陈皮液	48
+she dan chuan bei jiao nang	蛇胆川贝胶囊	48
+she dan zhui feng wan	蛇胆追风丸	48
+she du xue ning mei	蛇毒血凝酶	48
+she gan kang bing du zhu she ye	射干抗病毒注射液	48
+she gan li yan kou fu ye	射干利咽口服液	48
+she gu shang ji qun	舌骨上肌群	48
+she liu gu	蛇六谷	48
+she qu xin li xue	社区心理学	48
+she shang jie du pian	蛇伤解毒片	48
+she tong zheng	舌痛症	48
+she xiang die da feng shi gao	麝香跌打风湿膏	48
+she xiang gou pi gao	麝香狗皮膏	48
+she xiang qu tong cha ji	麝香祛痛搽剂	48
+she xiang qu tong qi wu ji	麝香祛痛气雾剂	48
+she xiang xin nao le jiao nang	麝香心脑乐胶囊	48

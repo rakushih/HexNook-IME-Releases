@@ -1,0 +1,78 @@
+yi li te	伊力特	269
+yi pin xiang	一品香	221
+yi da li mei shi	意大利美食	203
+yi liang kao ya	宜良烤鸭	189
+yi suan na	乙酸钠	187
+yi li duo	益力多	185
+yi mi ren	薏米仁	184
+yi fu mian	伊府面	180
+yi niu	伊牛	170
+yi jiu	蚁酒	167
+yi ji mai ya fen	乙基麦芽酚	165
+yi kou su	一口酥	152
+yi mi fen	薏米粉	152
+yi pin dou fu	一品豆腐	136
+yi kang huai xue suan	异抗坏血酸	135
+yi mai ya tong tang	异麦芽酮糖	133
+yi suan ding zhi	乙酸丁酯	131
+yi er an si yi suan er na	乙二胺四乙酸二钠	130
+yi bin ran mian	宜宾燃面	129
+yi wei tang	益胃汤	129
+yi ji xiang lan su	乙基香兰素	124
+yi xing bai he	宜兴百合	124
+yi kang huai xue suan na	异抗坏血酸钠	122
+yi xian huang an suan jia	乙酰磺胺酸钾	122
+yi mai ya tong tang chun	异麦芽酮糖醇	121
+yi yang ji kui	乙氧基喹	114
+yi tiao long fan zhuang	壹条龙饭庄	112
+yi da li jiao zi	意大利饺子	110
+yi da li qian ceng mian	意大利千层面	110
+yi suan fang zhang zhi	乙酸芳樟酯	106
+yi luan fu shuang feng	一卵孵双凤	102
+yi suan bian zhi	乙酸苄酯	101
+yi pin shao bing	一品烧饼	97
+yi pin nan ru rou	一品南乳肉	95
+yi si lan shao bing	伊斯兰烧饼	94
+yi suan long nao zhi	乙酸龙脑酯	91
+yi suan yi wu zhi	乙酸异戊酯	89
+yi pin xiang fan dian	一品香饭店	86
+yi lou you shui jiao	一篓油水饺	82
+yi pin yu dai gao	一品玉带糕	80
+yi suan bao he zhi	乙酸薄荷酯	78
+yi suan song you zhi	乙酸松油酯	77
+yi wu suan yi wu zhi	异戊酸异戊酯	76
+yi yang song hua pi dan	益阳松花皮蛋	76
+yi shi xiang nong cai tang	意式香浓菜汤	75
+yi wei lian	怡味莲	75
+yi wu suan yi zhi	异戊酸乙酯	75
+yi sheng yong xun ji	义盛永熏鸡	74
+yi shu gao tuan	艺术糕团	74
+yi zhang xue	一掌雪	68
+yi li bao	益力宝	66
+yi nai fen	乙萘酚	66
+yi da li diao liao	意大利调料	64
+yi ji yu chuang mu fen	乙基愈创木酚	64
+yi shi la hua	意式拉花	64
+yi suan xiang ye zhi	乙酸香叶酯	64
+yi suan yi ding suan zhe tang zhi	乙酸异丁酸蔗糖酯	64
+yi you yu wan	依幼鱼丸	64
+yi da li shi mi fan	意大利式米饭	62
+yi ren zhu du tang	薏仁猪肚汤	62
+yi pin dou fu tang	一品豆腐汤	59
+yi pin su fang	一品酥方	59
+yi pin zheng huang yu	一品蒸黄鱼	59
+yi bin fei pian	宜宾肺片	56
+yi chun song hua pi dan	宜春松花皮蛋	56
+yi pin shu bao	一品薯包	56
+yi shen yin liao	怡神饮料	56
+yi wei hu dou	怿味胡豆	56
+yi zheng que pu cai	仪征雀脯菜	56
+yi ling chun juan	夷陵春卷	51
+yi pin pei fang	一品配方	51
+yi da li xiao song bing	意大利小松饼	44
+yi gou hua ru tang ye	异构化乳糖液	44
+yi jia zui xia	彝家醉虾	44
+yi mei su	薏美酥	44
+yi mi shan ji	薏米膳继	44
+yi pin suan la ji	一品酸辣鸡	44
+yi ren ku gua zhou	薏仁苦瓜粥	44

@@ -1,0 +1,43 @@
+dao fu	道孚	232
+dao nan	道南	192
+dao bei	到背	179
+dao zhen xian	道真县	179
+dao xiang yuan	稻香园	178
+dao liu	到流	169
+dao wu shan	道吾山	151
+dao jiao	道角	149
+dao shan lu	道山路	147
+dao wei	刀围	147
+dao shan lu kou	道山路口	135
+dao tian cun	稻田村	134
+dao wu	道吾	131
+dao wan	到湾	130
+dao kou nan cun	倒口南村	127
+dao shi	道石	127
+dao de	稻地	123
+dao bei xiao xue	道北小学	122
+dao xiang xin cun	稻香新村	119
+dao gu cang	稻谷仓	117
+dao xi	倒西	117
+dao xian yue yan lin chang	道县月岩林场	117
+dao kou pu jie dao	道口铺街道	115
+dao xiang hu jing	稻香湖景	115
+dao gan lin chang	道干林场	110
+dao jiao cun	道教村	110
+dao tian cun nan kou	稻田村南口	105
+dao bei she qu	稻北社区	102
+dao nan xiao xue	道南小学	102
+dao xian qiao tou lin chang	道县桥头林场	98
+dao nan she qu	稻南社区	93
+dao shi fu	道士袱	93
+dao xian da ping pu nong chang	道县大坪铺农场	87
+dao chao hu tong	倒钞胡同	77
+dao gao xiang	刀告乡	77
+dao guan cun	道观村	77
+dao ling jian cun	悼陵监村	77
+dao ping cun	道坪村	77
+dao te nao er zhen	道特淖尔镇	77
+dao tian cun nan	稻田村南	77
+dao wei cang zu xiang	道帏藏族乡	77
+dao xi she qu	稻西社区	77
+dao zhuang cun	道庄村	77

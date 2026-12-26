@@ -1,0 +1,27 @@
+zu sai zhuang tai	阻塞状态	369
+zu he mo shi	组合模式	311
+zu he shu	组合数	306
+zu sai dui lie	阻塞队列	299
+zu bo	组播	298
+zu he cha xun	组合查询	222
+zu he wen ti	组合问题	202
+zu jian kai fa	组件开发	200
+zu he kong jian	组合控件	188
+zu jian dui xiang mo xing	组件对象模型	179
+zu he luo ji	组合逻辑	168
+zu cheng yuan li	组成原理	161
+zu he you xi	组合游戏	147
+zu sai fei zu sai	阻塞非阻塞	132
+zu zhi guo cheng	组织过程	128
+zu he shu qu mo	组合数取模	127
+zu tai ruan jian	组态软件	120
+zu he bo yi	组合博弈	118
+zu sai wang luo	阻塞网络	113
+zu he luo ji dian lu	组合逻辑电路	109
+zu sai yuan yu	阻塞原语	109
+zu yong xian lu	租用线路	88
+zu zhi jie mian	组织界面	84
+zu xiang lian ying she	组相联映射	83
+zu he xing wei	组合行为	82
+zu zhuang ji shu	组装技术	82
+zu jian lan	组件栏	65

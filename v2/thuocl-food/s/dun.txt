@@ -1,0 +1,10 @@
+dun gou	炖狗	162
+dun mei	炖梅	120
+dun cai he	炖菜核	109
+dun lian zi	炖莲子	104
+dun he chong	炖禾虫	95
+dun ji zhi	炖鸡汁	84
+dun ren can tang	炖人参汤	68
+dun kou mo long feng zhu	炖口蘑龙凤珠	56
+dun dou fu zhu ti xiang gu	炖豆腐猪蹄香菇	51
+dun huang yu qian	敦煌榆钱	44

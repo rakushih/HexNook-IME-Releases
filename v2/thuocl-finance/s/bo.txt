@@ -1,0 +1,7 @@
+bo fu	拨付	1866
+bo fu	波幅	959
+bo duan xing	波段性	470
+bo xun	博讯	358
+bo xin	博信	333
+bo hua	渤化	279
+bo ruan	博软	118

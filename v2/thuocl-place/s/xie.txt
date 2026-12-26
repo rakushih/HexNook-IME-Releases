@@ -1,0 +1,66 @@
+xie he yi yuan	协和医院	357
+xie jia wan	谢家湾	232
+xie tu lu	斜土路	212
+xie fei	谢非	180
+xie cun	谢村	178
+xie lin	谢琳	177
+xie jiang	谢江	164
+xie jia ji	谢家集	160
+xie jia zhuang	谢家庄	160
+xie jia cun	谢家村	158
+xie dao du jia cun	蟹岛度假村	156
+xie he lu	协和路	153
+xie zhuang	谢庄	146
+xie zhuang cun	谢庄村	146
+xie le qiao	偕乐桥	144
+xie qi	谢琦	141
+xie sheng	协盛	136
+xie wu zhen	歇武镇	134
+xie jia ba	谢家坝	133
+xie bi nai er bu hu xiang	协比乃尔布呼乡	130
+xie jia qiao	谢家桥	125
+xie jia zhuang cun	歇甲庄村	125
+xie cao ping	协操坪	117
+xie ka	斜卡	117
+xie wu	谢屋	117
+xie de	协德	113
+xie he	谢河	113
+xie jia ping tu jia zu xiang	卸甲坪土家族乡	113
+xie he	斜河	110
+xie jia cun	歇甲村	110
+xie jia ping	谢家坪	110
+xie jia ya xiang	谢家垭乡	110
+xie jia ying	谢家营	110
+xie shan	斜山	108
+xie he hu tong	协和胡同	105
+xie jia tang	谢家塘	105
+xie keng	谢坑	105
+xie jia cun	卸甲村	102
+xie jia shan	谢家山	102
+xie jia zhai	谢家寨	102
+xie zuo hu tong	协作胡同	102
+xie jia shan cun	卸甲山村	98
+xie yang	渫阳	98
+xie jia ci tang	谢家祠堂	93
+xie luo cang zu xiang	蟹螺藏族乡	93
+xie ma dian	歇马店	93
+xie chuan xiang	泄川乡	87
+xie dao du jia cun dong men	蟹岛度假村东门	87
+xie he	挟河	87
+xie lou	谢楼	87
+xie pu lu du kou	歇浦路渡口	87
+xie qiao hang	斜桥巷	87
+xie qiao jie dao	谢桥街道	87
+xie shan lin chang	薤山林场	87
+xie zhuang	斜庄	87
+xie gang	谢港	77
+xie he jian cun	斜河涧村	77
+xie jia bao xiang	谢家堡乡	77
+xie jia gou cun	谢家沟村	77
+xie jia hu tong	谢家胡同	77
+xie jia ying	卸甲营	77
+xie shan cun	斜山村	77
+xie si cun	懈寺村	77
+xie tu lu lu ban lu	斜土路鲁班路	77
+xie xin zhuang	谢辛庄	77
+xie xiong xiang	协雄乡	77

@@ -1,0 +1,34 @@
+hui shu	灰树	193
+hui zhou chou dou fu	徽州臭豆腐	106
+hui bai cai	烩白菜	102
+hui ru lou	惠如楼	99
+hui quan fan dian	汇泉饭店	97
+hui wan dou	烩豌豆	95
+hui xiao chi	烩小吃	95
+hui zhou bing	徽州饼	93
+hui fan shu	烩番薯	89
+hui shui guo	烩水果	87
+hui xiang chun	茴香醇	86
+hui zhou tao zhi shao rou	徽州桃脂烧肉	85
+hui yin er	烩银耳	83
+hui xie rou	烩蟹肉	81
+hui fei chang	烩肥肠	79
+hui suan lei	烩酸蕾	79
+hui you fa bao zi	会友发包子	78
+hui xiang zhou	茴香粥	76
+hui qi du	烩脐肚	75
+hui jie zi	烩节子	74
+hui san si yu chi	烩三丝鱼翅	73
+hui ji lv dou gao	回记绿豆糕	71
+hui zhou zhuang yuan fan	徽州状元饭	64
+hui zhou zheng ji	徽州蒸鸡	62
+hui zu nian zhuan er	回族碾馔儿	59
+hui wu gui dan	烩乌龟蛋	56
+hui zu mai ya tang	回族麦芽糖	56
+hui jin yin si	烩金银丝	51
+hui shou mian	回手面	51
+hui shu hua bao jian yin liao	灰树花保健饮料	51
+hui shi chao mian	徽式炒面	44
+hui yu du pian	鮰鱼肚片	44
+hui zhou yuan zi	徽州园子	44
+hui zu zheng ai ye	回族蒸艾叶	44

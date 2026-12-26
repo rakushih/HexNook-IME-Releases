@@ -1,0 +1,51 @@
+yao zhui	腰椎	785
+yao zhui gu zhe	腰椎骨折	455
+yao wu bu liang fan ying	药物不良反应	369
+yao pin biao zhun	药品标准	364
+yao wu zhong du	药物中毒	355
+yao shi guan li	药事管理	278
+yao wu xi shou	药物吸收	263
+yao pin zhi liang biao zhun	药品质量标准	238
+yao wu yi lai xing	药物依赖性	227
+yao wu xiang hu zuo yong	药物相互作用	224
+yao zhi jia	咬指甲	215
+yao zhui chuan ci	腰椎穿刺	205
+yao wu xing gan yan	药物性肝炎	203
+yao pin tong yong ming	药品通用名	202
+yao wu fen xi	药物分析	199
+yao min shi yan	药敏试验	197
+yao wu jing ji xue	药物经济学	190
+yao wu xing bi yan	药物性鼻炎	187
+yao pin you xiao qi	药品有效期	185
+yao yong dong wu	药用动物	184
+yao wu he cheng	药物合成	174
+yao wu ji xing	药物剂型	174
+yao wu guo min fan ying	药物过敏反应	171
+yao yuan xing ji bing	药源性疾病	160
+yao tong bing	腰痛病	157
+yao wu xu ji	药物蓄积	153
+yao wu xi tuo zhi jia	药物洗脱支架	145
+yao wu min gan shi yan	药物敏感试验	122
+yao wu dai xie dong li xue	药物代谢动力学	117
+yao zhui bi tong wan	腰椎痹痛丸	117
+yao bi tong jiao nang	腰痹通胶囊	112
+yao wu dong li xue	药物动力学	109
+yao yong zhi wu xue	药用植物学	109
+yao zhui chuan ci shu	腰椎穿刺术	109
+yao ai tiao	药艾条	95
+yao tui tong wan	腰腿痛丸	95
+yao xi tong jiao nang	腰息痛胶囊	95
+yao tong ning jiao nang	腰痛宁胶囊	91
+yao wu xing wei yan	药物性胃炎	87
+yao shan	腰疝	82
+yao shi guan li yu fa gui	药事管理与法规	82
+yao wu yi chuan xue	药物遗传学	76
+yao xiao dong li xue	药效动力学	76
+yao tui tong tie	腰腿痛贴	69
+yao wu du li xue	药物毒理学	69
+yao yong gao fen zi cai liao	药用高分子材料	69
+yao ji jian xi gan ran	咬肌间隙感染	61
+yao shi guan li xue	药事管理学	61
+yao wu he cheng fan ying	药物合成反应	61
+yao ce xin dian tu	遥测心电图	48
+yao qi	腰奇	48

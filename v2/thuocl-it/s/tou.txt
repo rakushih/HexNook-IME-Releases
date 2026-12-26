@@ -1,0 +1,13 @@
+tou jie dian	头结点	390
+tou ying ju zhen	投影矩阵	254
+tou cha fa	头插法	242
+tou ying bian huan	投影变换	217
+tou shi bian huan	透视变换	181
+tou ying ping mian	投影平面	155
+tou ming zhuang tai lan	透明状态栏	146
+tou ming chuang kou	透明窗口	128
+tou ming chuan song	透明传送	103
+tou ming wang guan	透明网关	100
+tou ying zhong xin	投影中心	98
+tou dai shi xian shi qi	头戴式显示器	84
+tou ming qiao jie	透明桥接	56

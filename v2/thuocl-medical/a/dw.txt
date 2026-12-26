@@ -1,0 +1,17 @@
+dwhs	动物化石	339
+dwjb	动物疾病	319
+dwx	毒物学	194
+dwflx	动物分类学	153
+dwjp	动物解剖	150
+dwysp	多维元素片	122
+dwslx	动物生理学	114
+dwstx	动物生态学	114
+dwycx	动物遗传学	106
+dwxlx	动物心理学	91
+dwbcs	骶尾部挫伤	87
+dwswx	动物生物学	87
+dwblx	动物病理学	82
+dwdlx	动物地理学	76
+dwysjn	多维元素胶囊	61
+dwcqt	调胃承气汤	48
+dwsgw	调胃舒肝丸	48

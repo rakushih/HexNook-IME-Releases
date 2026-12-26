@@ -1,0 +1,15 @@
+yfhs	有符号数	269
+yfp	预分配	266
+yfwq	源服务器	238
+yfjx	语法解析	221
+yfxj	语法细节	168
+yfgl	研发管理	150
+yffxcx	语法分析程序	138
+yfxwh	预防性维护	105
+yfgj	研发工具	101
+yfgx	语法关系	97
+yffc	语法范畴	74
+yfsx	语法属性	74
+yfjg	研发架构	71
+yfj	域分解	69
+yfmsyy	语法描述语言	61

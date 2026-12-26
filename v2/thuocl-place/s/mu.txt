@@ -1,0 +1,90 @@
+mu dan jiang shi	牡丹江市	271
+mu pu	木浦	241
+mu cai jia gong chang	木材加工厂	237
+mu lei xian	木垒县	218
+mu cai shi chang	木材市场	216
+mu ka mu	木卡姆	216
+mu ping	牟平	216
+mu xu yuan	苜蓿园	205
+mu fu xi lu	幕府西路	203
+mu leng shi	穆棱市	197
+mu li xian	木里县	194
+mu ma shan	牧马山	184
+mu xi yuan qiao	木樨园桥	183
+mu dan jiang lu	牡丹江路	181
+mu lin sen	木林森	180
+mu dan hua cheng	牡丹花城	176
+mu jia yu	穆家峪	170
+mu dan lu	牡丹路	160
+mu lin	木林	159
+mu tou long	木头龙	158
+mu fu shan zhuang	幕府山庄	151
+mu keng	木坑	149
+mu fu jia yuan	幕府佳园	141
+mu jia	穆家	139
+mu xi yuan qiao nan	木樨园桥南	133
+mu leng xian	穆棱县	132
+mu xi yuan qiao dong	木樨园桥东	131
+mu xi yuan qiao xi	木樨园桥西	130
+mu qiao cun	木桥村	128
+mu cai xin cun	木材新村	125
+mu xi yuan qiao bei	木樨园桥北	125
+mu jiang ping zhen	木江坪镇	123
+mu gua yuan	木瓜园	120
+mu ka xiang	木卡乡	120
+mu ma gong yu	木马公寓	120
+mu dan hua yuan	牡丹花园	119
+mu dan jiang da xue	牡丹江大学	119
+mu dan yuan xiao qu	牡丹园小区	119
+mu jin	木金	119
+mu xi yuan zhang tu qi che zhan	木樨园长途汽车站	119
+mu cun	穆村	113
+mu dan jiang ri bao	牡丹江日报	113
+mu ka la	木卡拉	110
+mu long he	牧龙河	110
+mu dan yuan dong	牡丹园东	108
+mu er xiang	木耳乡	108
+mu tou xiang	木头乡	108
+mu dan yuan bei	牡丹园北	105
+mu tou gou xiang	木头沟乡	105
+mu yin xiang	木引乡	105
+mu cuo	穆厝	102
+mu dan yuan xi	牡丹园西	102
+mu ga la zhen	木尕拉镇	102
+mu gua xiang	木瓜乡	102
+mu kui la xiang	木奎拉乡	102
+mu pi cang zu xiang	木皮藏族乡	102
+mu chang hang she qu	木场巷社区	98
+mu cun xiang	睦村乡	98
+mu dan jiang chen bao	牡丹江晨报	98
+mu li cun	睦里村	98
+mu liu cun	木榴村	98
+mu mian wan cun	木棉湾村	98
+mu san	沐三	98
+mu shu xiang	木树乡	98
+mu dan jiang yi zhong	牡丹江一中	93
+mu lan si	木兰寺	93
+mu lan zhong xue	木兰中学	93
+mu tou yu xiang	木头峪乡	93
+mu xi cun	木溪村	93
+mu cun	幕村	87
+mu dan yuan bei zhan	牡丹园北站	87
+mu er xiang	木尔乡	87
+mu po xiang	木坡乡	87
+mu shu lu	木梳路	87
+mu xia lu	沐霞路	87
+mu ya zhen	木桠镇	87
+mu cheng yi zu li su zu xiang	木城彝族傈僳族乡	77
+mu er zong xiang	木尔宗乡	77
+mu fu xiang	木府乡	77
+mu lao ping xiang	木老坪乡	77
+mu rong xiang	木绒乡	77
+mu shi yuan	牡师院	77
+mu xi he xiang	木西合乡	77
+mu xi yuan di er she qu	木樨园第二社区	77
+mu xi yuan di yi she qu	木樨园第一社区	77
+mu xi yuan nan li she qu	木樨园南里社区	77
+mu xu xiang	木许乡	77
+mu yuan zhen	牧原镇	77
+mu yuan zi cun	穆园子村	77
+mu zi shu xia	木子树下	77

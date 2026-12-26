@@ -1,0 +1,50 @@
+che zhan lu	车站路	248
+che gong zhuang	车公庄	246
+che gong miao	车公庙	232
+che zhan bei lu	车站北路	232
+che lu	车路	221
+che liang chang	车辆厂	212
+che zhan nan lu	车站南路	204
+che zhan da dao	车站大道	203
+che guai	扯拐	178
+che dan	扯蛋	175
+che nian dian hu tong	车辇店胡同	153
+che zhan she qu	车站社区	151
+che tian	车添	148
+che dao xiang	车道乡	144
+che zhan xi lu	车站西路	139
+che jia ling	车家岭	137
+che bei lu kou	车陂路口	135
+che jia cun	车家村	131
+che gong miao gong ye qu	车公庙工业区	127
+che gu	车谷	126
+che zhan xin cun	车站新村	123
+che jin	扯筋	119
+che liu cun	车刘村	117
+che gan xiang	车赶乡	113
+che zhang cun	车张村	113
+che zhan dong lu	车站东路	108
+che jia bao	车家堡	105
+che tang	车塘	105
+che zhuang	车庄	105
+che dao gou qiao dong	车道沟桥东	102
+che quan zi	车圈子	102
+che nian hu tong	车辇胡同	98
+che dao gou qiao xi	车道沟桥西	93
+che wu xiang	车坞乡	93
+che cheng nan jie	车城南街	87
+che hang	车巷	87
+che ta cun	车塔村	87
+che zi ying	车子营	87
+che cuo she qu	车厝社区	77
+che he guan li qu	车河管理区	77
+che la xiang	车拉乡	77
+che li fen cun	车里坟村	77
+che liu zhuang	车留庄	77
+che ming yu xiang	车鸣峪乡	77
+che nan li she qu	车南里社区	77
+che ren xiang	车仁乡	77
+che xiu xiang	扯休乡	77
+che zhan bei li she qu	车站北里社区	77
+che zhan zhong li she qu	车站中里社区	77
+che zhou cun	车轴村	77

@@ -1,0 +1,24 @@
+huo qu tu pian	获取图片	395
+huo qu jiao dian	获取焦点	335
+huo qu can shu	获取参数	321
+huo qu dang qian shi jian	获取当前时间	292
+huo qu shi jian	获取时间	287
+huo hu liu lan qi	火狐浏览器	272
+huo qu lu jing	获取路径	246
+huo qu yong hu xin xi	获取用户信息	240
+huo qu zhi	获取值	240
+huo dong tu	活动图	231
+huo qu biao qian	获取标签	195
+huo qu lian xi ren	获取联系人	195
+huo dong jin cheng	活动进程	190
+huo qu xi tong shi jian	获取系统时间	190
+huo qu ban ben hao	获取版本号	172
+huo dong mu lu	活动目录	171
+huo qu wang luo tu pian	获取网络图片	171
+huo dong fen qu	活动分区	166
+huo qu guo cheng	获取过程	163
+huo fu man bian ma	霍夫曼编码	150
+huo xing zuo biao	火星坐标	134
+huo dong wen jian	活动文件	125
+huo dong mo ban ku	活动模板库	101
+huo dong qu dong qi	活动驱动器	53

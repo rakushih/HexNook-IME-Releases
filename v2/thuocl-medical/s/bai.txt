@@ -1,0 +1,74 @@
+bai hou	白喉	432
+bai wen yi wen	白纹伊蚊	378
+bai xi bao jian shao	白细胞减少	292
+bai bai po yi miao	百白破疫苗	259
+bai fu ning	百服宁	235
+bai bai po	百白破	220
+bai hu tang	白虎汤	219
+bai xi bao ji shu	白细胞计数	219
+bai po yi miao	白破疫苗	205
+bai zi ren	柏子仁	197
+bai ji	白芨	196
+bai jie zi	白芥子	187
+bai se nian zhu jun	白色念珠菌	183
+bai xian pi	白鲜皮	183
+bai wei	白薇	180
+bai ni	白腻	175
+bai xi bao zeng duo	白细胞增多	170
+bai hua zheng	白化症	165
+bai gou	白垢	163
+bai qian	白前	159
+bai hua you	白花油	157
+bai ying	白英	156
+bai hua she she cao	白花蛇舌草	155
+bai jiang cao	败酱草	155
+bai xi bao jie su	白细胞介素	155
+bai bing bu sheng	百病不生	152
+bai yi chao	白蚁巢	152
+bai xin tong	拜新同	147
+bai po	白破	142
+bai xue bing bing du	白血病病毒	142
+bai bai po san lian yi miao	百白破三联疫苗	117
+bai bai po lian he yi miao	百白破联合疫苗	109
+bai dian feng jiao nang	白癜风胶囊	109
+bai e tu	白垩土	109
+bai hua you ma teng	白花油麻藤	106
+bai ri hai gan jun	百日咳杆菌	106
+bai he gu jin tang	百合固金汤	103
+bai ge chao gong yuan	白鸽巢公园	95
+bai lian dong gong yuan	白莲洞公园	95
+bai shi ying	白石英	95
+bai jiang dan	白降丹	91
+bai guo nei zhi	白果内酯	87
+bai mao she	白毛舌	87
+bai nei zhang nang nei zhai chu shu	白内障囊内摘除术	87
+bai tou weng tang	白头翁汤	87
+bai a si pi ling	拜阿司匹灵	82
+bai nei zhang nang wai zhai chu shu	白内障囊外摘除术	82
+bai xian shan	白线疝	82
+bai zi yang xin wan	柏子养心丸	82
+bai hou kang du su	白喉抗毒素	76
+bai le mian jiao nang	百乐眠胶囊	76
+bai ri hai jun miao	百日咳菌苗	76
+bai tong tang	白通汤	76
+bai xiao dan	百消丹	76
+bai he gu jin wan	百合固金丸	69
+bai hou bang zhuang gan jun	白喉棒状杆菌	61
+bai hou lei du su	白喉类毒素	61
+bai hu jia ren can tang	白虎加人参汤	61
+bai nian zhu jun	白念珠菌	61
+bai shao zong gan jiao nang	白芍总苷胶囊	61
+bai xi bao ning ji su	白细胞凝集素	61
+bai xuan xia ta re pian	百癣夏塔热片	61
+bai yun	白晕	61
+bai dai jing jiao nang	白带净胶囊	48
+bai hai jing tang jiang	百咳静糖浆	48
+bai jing yu yan yao	白敬宇眼药	48
+bai lao	百劳	48
+bai mai ruan gao	白脉软膏	48
+bai qiu li chun	百秋李醇	48
+bai rui jiao nang	百蕊胶囊	48
+bai shi qing re ke li	白石清热颗粒	48
+bai shu san	白术散	48
+bai xuan xia ta re jiao nang	百癣夏塔热胶囊	48
+bai zi ren wan	柏子仁丸	48

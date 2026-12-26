@@ -1,0 +1,8 @@
+hyjm	欢迎界面	262
+hyjjx	画圆角矩形	150
+hyxt	会议系统	135
+hyccq	后援存储器	82
+hyzdfc	汉语自动分词	80
+hyfx	汉语分析	65
+hylj	会议连接	60
+hyyysb	汉语语音识别	56

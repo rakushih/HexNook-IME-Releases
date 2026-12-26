@@ -1,0 +1,5 @@
+qb	全保	691
+qbxgxb	前保险杠下部	97
+qbss	前部受损	86
+qbxgmb	前保险杠面板	43
+qbxggj	前保险杠骨架	37

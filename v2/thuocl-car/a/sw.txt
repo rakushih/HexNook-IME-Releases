@@ -1,0 +1,6 @@
+swb	水温表	186
+swcgq	水温传感器	150
+swzsd	水温指示灯	67
+swgys	水温感应塞	66
+swgyq	水位感应器	41
+swtz	缩微图纸	23

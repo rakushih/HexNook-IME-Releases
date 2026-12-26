@@ -1,0 +1,20 @@
+zao xue gan xi bao	造血干细胞	768
+zao yun	早孕	404
+zao lao xing chi dai	早老性痴呆	237
+zao shi hua tan	燥湿化痰	178
+zao ying shu	造影术	159
+zao sheng long	噪声聋	153
+zao tu	早秃	145
+zao ci	皂刺	109
+zao ren an shen ye	枣仁安神液	99
+zao ren an shen ke li	枣仁安神颗粒	91
+zao suan shuang zhi na pian	藻酸双脂钠片	82
+zao suan shuang zhi na	藻酸双酯钠	76
+zao chan er pin xue	早产儿贫血	69
+zao ding yao	蚤叮咬	61
+zao xue zu xi bao	造血祖细胞	61
+zao hong dan bai	藻红蛋白	48
+zao kuang yi yu xing jing shen bing	躁狂抑郁性精神病	48
+zao suan shuang zhi na	藻酸双脂钠	48
+zao suan shuang zhi na pian	藻酸双酯钠片	48
+zao you xi bao liu	造釉细胞瘤	48

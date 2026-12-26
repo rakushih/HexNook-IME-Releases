@@ -1,0 +1,25 @@
+guang pu kang sheng su	广谱抗生素	257
+guang dong liang cha	广东凉茶	232
+guang xue xian wei jing	光学显微镜	213
+guang gu hua	光固化	205
+guang an suan	胱氨酸	164
+guang min xing pi yan	光敏性皮炎	145
+guang jin qian cao	广金钱草	140
+guang dong li liao fa	光动力疗法	133
+guang fang ji	广防己	124
+guang du xing fan ying	光毒性反应	117
+guang dong liang cha ke li	广东凉茶颗粒	106
+guang fan xing jiao lv zhang ai	广泛性焦虑障碍	87
+guang huo xiang you	广藿香油	87
+guang guo gan cao	光果甘草	82
+guang du xing pi yan	光毒性皮炎	76
+guang gu hua shu zhi	光固化树脂	76
+guang hua xing jiao hua bing	光化性角化病	76
+guang an suan zhu ji zheng	胱氨酸贮积症	69
+guang dong li xue liao fa	光动力学疗法	69
+guang xian xing chun yan	光线性唇炎	61
+guang xian xing jiao hua bing	光线性角化病	61
+guang an suan niao zheng	胱氨酸尿症	48
+guang hua xing chun yan	光化性唇炎	48
+guang hui mei su	光辉霉素	48
+guang jie chu xing pi yan	光接触性皮炎	48

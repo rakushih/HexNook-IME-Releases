@@ -1,0 +1,52 @@
+lian jie shu ju ku	连接数据库	479
+lian jie jian li	连接建立	364
+lian jie shi bai	连接失败	355
+lian jie chao shi	连接超时	353
+lian jie zi fu chuan	连接字符串	350
+lian tong tu	连通图	284
+lian he cha xun	联合查询	268
+lian tong fen liang	连通分量	267
+lian jie cuo wu	链接错误	264
+lian shi cun chu jie gou	链式存储结构	241
+lian tong kuai	连通块	241
+lian wang	连网	232
+lian shi cun chu	链式存储	231
+lian he suo yin	联合索引	222
+lian jie fu wu qi	链接服务器	215
+lian jie biao	链接表	205
+lian biao cao zuo	链表操作	204
+lian jie shi fang	连接释放	202
+lian jie jiao ben	链接脚本	197
+lian tong fen zhi	连通分支	185
+lian biao pai xu	链表排序	182
+lian shi bian cheng	链式编程	181
+lian ji shi wu chu li	联机事务处理	178
+lian ji fen xi chu li	联机分析处理	166
+lian pou	链剖	165
+lian tong yu	连通域	164
+lian jie ji zhi	连接机制	156
+lian biao fan zhuan	链表反转	155
+lian shi dui lie	链式队列	154
+lian biao he bing	链表合并	153
+lian biao shan chu	链表删除	149
+lian shi qian xiang xing	链式前向星	145
+lian bu shi bie	脸部识别	133
+lian jia ci pan	廉价磁盘	124
+lian tong xing wen ti	连通性问题	120
+lian lu guan li	链路管理	118
+lian xu yu yin shi bie	连续语音识别	101
+lian jie duan dian	连接端点	93
+lian xiang shu ru	联想输入	92
+lian lu jia mi	链路加密	84
+lian xiang cun chu qi	联想存储器	83
+lian xu wen ben	连续文本	83
+lian tong qu yu biao ji	连通区域标记	82
+lian zhong you xi	联众游戏	79
+lian xu kong zhi	连续控制	74
+lian xiang wang luo	联想网络	71
+lian bang shu ju ku	联邦数据库	69
+lian jie dan yuan jie kou	连接单元接口	65
+lian jie tu ceng	链接图层	64
+lian ji fen xi wa jue	联机分析挖掘	56
+lian shi zuo ye	链式作业	56
+lian jie bian ji cheng xu	连接编辑程序	55

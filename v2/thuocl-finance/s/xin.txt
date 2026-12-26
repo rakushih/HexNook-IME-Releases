@@ -1,0 +1,46 @@
+xin tai jie	新台阶	1866
+xin dai zi jin	信贷资金	1664
+xin cheng shi	新城市	1023
+xin dai yuan	信贷员	1009
+xin yong du	信用度	914
+xin hong ji	新鸿基	900
+xin cai	新材	758
+xin gao dian	新高点	661
+xin tian	新天	646
+xin da zhou	新大洲	601
+xin nuo	信诺	567
+xin huang pu	新黄浦	546
+xin hong ji de chan	新鸿基地产	521
+xin li tai	信立泰	420
+xin ye	锌业	410
+xin lian	信联	406
+xin da zi chan	信达资产	398
+xin han yin hang	新韩银行	373
+xin hua bai huo	新华百货	354
+xin zhong ji	新中基	345
+xin dou jiu dian	新都酒店	309
+xin guang	鑫光	289
+xin da zheng quan	信达证券	279
+xin cai jing	新财经	269
+xin xi zao bao	信息早报	254
+xin jiang tian hong	新疆天宏	233
+xin kai pu	新开普	224
+xin da zi chan guan li gong si	信达资产管理公司	219
+xin ying xiao	新营销	191
+xin hong ji gong si	新鸿基公司	170
+xin hua yin xing	新华银行	170
+xin xin	鑫新	170
+xin ao ran qi	新奥燃气	162
+xin jin hua	新锦华	153
+xin tai	新太	153
+xin long guo ji	新龙国际	143
+xin da qi huo	信达期货	131
+xin jiang tian ye	新疆天业	131
+xin wei guo ji	新威国际	131
+xin xi pi lou zhi du	信息披露制度	131
+xin cheng si ji hong	信诚四季红	118
+xin hua cai jing	新华财经	118
+xin da de chan	信达地产	102
+xin jiang tun he	新疆屯河	102
+xin tuo he tong	信托合同	102
+xin hong xin	新宏信	79

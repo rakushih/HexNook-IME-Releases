@@ -1,0 +1,68 @@
+wei ding yi	未定义	468
+wei huo	位或	384
+wei xin gong zhong hao	微信公众号	377
+wei yun suan fu	位运算符	305
+wei qu fan	位取反	294
+wei yu	位与	293
+wei xin gong zhong ping tai	微信公众平台	275
+wei yu	位域	246
+wei xin kai fa	微信开发	242
+wei fen bu shi	伪分布式	240
+wei xin peng you quan	微信朋友圈	231
+wei xin gong zhong zhang hao	微信公众账号	230
+wei cha fa	尾插法	229
+wei jing tai	伪静态	229
+wei mu biao	伪目标	224
+wei tuo ji zhi	委托机制	217
+wei xin gong gong ping tai	微信公共平台	214
+wei di gui	尾递归	209
+wei lei xuan ze qi	伪类选择器	206
+wei xin kai fang ping tai	微信开放平台	206
+wei lie	伪列	205
+wei yi huo	位异或	203
+wei fei	位非	198
+wei tuo mo shi	委托模式	197
+wei xin jie kou	微信接口	193
+wei xiang ying	未响应	192
+wei hu guo cheng	维护过程	191
+wei biao shi	位标识	184
+wei yi dong hua	位移动画	184
+wei bo ke hu duan	微博客户端	175
+wei xing ji suan ji	微型计算机	171
+wei hu jie duan	维护阶段	170
+wei fen bu mo shi	伪分布模式	167
+wei tuo shi jian	委托事件	158
+wei te bi suan fa	维特比算法	150
+wei hu shi jian	维护时间	148
+wei hu cheng xu	维护程序	144
+wei zuo fu bo yi	威佐夫博弈	144
+wei xin qi ye hao	微信企业号	141
+wei yi fen jie ding li	唯一分解定理	140
+wei hu ji hua	维护计划	139
+wei xin fu wu hao	微信服务号	135
+wei lai wang luo	未来网络	132
+wei yi xu lie hao	唯一序列号	129
+wei xin qian ming	微信签名	121
+wei xin deng liu	微信登陆	116
+wei zhi tou ming xing	位置透明性	113
+wei xin gong gong hao	微信公共号	111
+wei xing cai dan	卫星菜单	111
+wei xin gong gong zhang hao	微信公共账号	110
+wei zhi chuan gan qi	位置传感器	98
+wei ruan qi ye ku	微软企业库	97
+wei xie qing bao	威胁情报	96
+wei xin you xi	微信游戏	94
+wei ruan bi shi ti	微软笔试题	93
+wei ruan kai fang ji shu	微软开放技术	91
+wei xin ying jian ping tai	微信硬件平台	89
+wei xie fen xi	威胁分析	85
+wei xin ping tai kai fa	微信平台开发	85
+wei cheng xu kong zhi	微程序控制	79
+wei ming ling	微命令	77
+wei xing zhi bo	卫星直播	74
+wei hu ping mu	维护屏幕	67
+wei xiang	伪像	67
+wei ruan niu jin	微软牛津	66
+wei cheng xu she ji	微程序设计	62
+wei yi chuan gan qi	位移传感器	59
+wei ti jiao	位提交	56

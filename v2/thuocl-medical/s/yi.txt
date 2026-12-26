@@ -1,0 +1,271 @@
+yi xue guan cha	医学观察	829
+yi si bing li	疑似病例	822
+yi qing jian ce	疫情监测	635
+yi liao she shi	医疗设施	631
+yi feng	医风	608
+yi yuan gan ran	医院感染	599
+yi xue mei rong	医学美容	529
+yi lei chuan ran bing	乙类传染病	498
+yi yong hao cai	医用耗材	491
+yi an	医案	455
+yi chuan xing ji bing	遗传性疾病	445
+yi wen	伊蚊	418
+yi gan biao mian kang yuan	乙肝表面抗原	414
+yi miao zhu she	疫苗注射	404
+yi xing	异型	382
+yi zhi	异质	380
+yi dian	疫点	379
+yi xue ge li	医学隔离	371
+yi xing gan yan yi miao	乙型肝炎疫苗	370
+yi yan	义眼	347
+yi chun zhong du	乙醇中毒	344
+yi wei	易位	336
+yi ci xing kou zhao	一次性口罩	314
+yi xing bing du xing gan yan	乙型病毒性肝炎	297
+yi nao yi miao	乙脑疫苗	291
+yi he	医和	288
+yi xing gan yan bing du	乙型肝炎病毒	281
+yi xue ying xiang xue	医学影像学	270
+yi chuan zi xun	遗传咨询	266
+yi chuan bei jing	遗传背景	251
+yi yuan xing gan ran	医源性感染	249
+yi zhuang jie chang	乙状结肠	245
+yi xian zhong liu	胰腺肿瘤	241
+yi yuan di	疫源地	239
+yi gan liang dui ban	乙肝两对半	238
+yi qi jian pi	益气健脾	237
+yi xue yi chuan xue	医学遗传学	235
+yi gan mian yi qiu dan bai	乙肝免疫球蛋白	233
+yi yuan nei gan ran	医院内感染	233
+yi bing fen	异丙酚	228
+yi qi cong ming wan	益气聪明丸	227
+yi wei ren shen	异位妊娠	227
+yi shi	医士	223
+yi gan zhe	易感者	221
+yi li shen	蚁力神	218
+yi zhi huang hua	一枝黄花	217
+yi qi sheng jin	益气生津	210
+yi nao jian du huo yi miao	乙脑减毒活疫苗	204
+yi chuan biao ji	遗传标记	203
+yi ci xing shu ye qi	一次性输液器	203
+yi xue lun li xue	医学伦理学	200
+yi xue xin li xue	医学心理学	197
+yi ji yin	异基因	194
+yi zhi xi bao	抑制细胞	194
+yi xue mei xue	医学美学	192
+yi xue sheng wu xue	医学生物学	192
+yi shui	疫水	191
+yi bing chun	异丙醇	190
+yi zhi ren	益智仁	190
+yi nao bing du	乙脑病毒	189
+yi zhi wu	移植物	182
+yi zhi xiao ying	抑制效应	181
+yi xue kang fu	医学康复	180
+yi xiang zheng	臆想症	179
+yi mi ren	薏米仁	178
+yi yong mian qian	医用棉签	177
+yi mei	胰酶	173
+yi liao ti yu	医疗体育	170
+yi xue mei rong ji shu	医学美容技术	170
+yi dao yi zhi	胰岛移植	165
+yi zhi wu kang su zhu bing	移植物抗宿主病	165
+yi xian an ji fen	乙酰氨基酚	164
+yi bing qin	异丙嗪	163
+yi shi er zhi chang qie chu shu	胰十二指肠切除术	160
+yi dao su yang sheng zhang yin zi	胰岛素样生长因子	156
+yi bing tong zhi	异病同治	155
+yi gu wen	医古文	155
+yi gan biao mian kang ti	乙肝表面抗体	145
+yi dao xi bao liu	胰岛细胞瘤	144
+yi qi an shen	益气安神	144
+yi luan shuang sheng	异卵双生	142
+yi ci xing shi yong dao niao guan	一次性使用导尿管	140
+yi na pu li	依那普利	140
+yi zhi pai chi	移植排斥	140
+yi xing nao yan mie huo yi miao	乙型脑炎灭活疫苗	138
+yi yuan yao shi guan li	医院药事管理	138
+yi yuan xing chuan bo	医源性传播	137
+yi dao su zhu she ye	胰岛素注射液	135
+yi chuan xing gong ji shi diao	遗传性共济失调	133
+yi nian sheng zhi wu	一年生植物	133
+yi chi xing kou yan	义齿性口炎	131
+yi gao xue tang su	胰高血糖素	131
+yi guo xing nao que xue	一过性脑缺血	131
+yi xian luo xuan mei su	乙酰螺旋霉素	127
+yi xue mian yi xue	医学免疫学	127
+yi zhi wu kang su zhu fan ying	移植物抗宿主反应	127
+yi mu cao ke li	益母草颗粒	124
+yi xue zhong zhong can xi lu	医学衷中参西录	124
+yi yuan de xiao du	疫源地消毒	124
+yi xue shen jing sheng wu xue	医学神经生物学	122
+yi zheng xing jing shen bing	癔症性精神病	122
+yi xian ban guang an suan	乙酰半胱氨酸	120
+yi ji yin gu sui yi zhi	异基因骨髓移植	117
+yi bing shen shang xian su	异丙肾上腺素	114
+yi wu rou ya zhong	异物肉芽肿	114
+yi chuan yao li xue	遗传药理学	112
+yi qi cong ming tang	益气聪明汤	112
+yi xue tong ji xue	医学统计学	112
+yi chuan liu xing bing xue	遗传流行病学	109
+yi xian dan jian zhi mei	乙酰胆碱酯酶	109
+yi xin chu shi zhi tong jiao nang	薏辛除湿止痛胶囊	109
+yi meng ting	易蒙停	106
+yi teng zhi	伊藤痣	106
+yi xue wu li xue	医学物理学	106
+yi chuan xing shen yan	遗传性肾炎	103
+yi lou	胰瘘	103
+yi xian luo xuan mei su pian	乙酰螺旋霉素片	103
+yi yuan guan li xue	医院管理学	103
+yi chuan xing jing luan xing jie tan	遗传性痉挛性截瘫	99
+yi chuan yu you sheng	遗传与优生	99
+yi qi yang xue kou fu ye	益气养血口服液	99
+yi wang zong he zheng	遗忘综合征	99
+yi gan he xin kang ti	乙肝核心抗体	95
+yi shu li su	异鼠李素	95
+yi chuan yi zhi xing	遗传异质性	91
+yi gan ming mu kou fu ye	益肝明目口服液	91
+yi ming	医明	91
+yi qing ke li	一清颗粒	91
+yi qu kang zuo jiao nang	伊曲康唑胶囊	91
+yi shen zhuang yang gao	益肾壮阳膏	91
+yi su	依苏	91
+yi xue fen zi sheng wu xue	医学分子生物学	91
+yi xue wen xian jian suo	医学文献检索	91
+yi zhuang jie chang jing jian cha	乙状结肠镜检查	91
+yi gan jie du cha	益肝解毒茶	87
+yi gan ling jiao nang	乙肝灵胶囊	87
+yi guan jian	一贯煎	87
+yi qi xiao ke ke li	益气消渴颗粒	87
+yi wei shen	异位肾	87
+yi xian bing qin	乙酰丙嗪	87
+yi zhi kang nao wan	益智康脑丸	87
+yi zhi wen shen shi wei wan	益智温肾十味丸	87
+yi chang nao dian tu	异常脑电图	82
+yi jian xian chong bing	异尖线虫病	82
+yi shen ling wan	益身灵丸	82
+yi shuang ma lin	乙双吗啉	82
+yi xian an zhu she ye	乙酰胺注射液	82
+yi xian ke dai yin	乙酰可待因	82
+yi xiang xing zhen chan	意向性震颤	82
+yi xing nao yan chun hua yi miao	乙型脑炎纯化疫苗	82
+yi ai	胰癌	76
+yi dao su kang ti	胰岛素抗体	76
+yi huan lin xian an	异环磷酰胺	76
+yi ji tai yuan mei	胰激肽原酶	76
+yi ji xian wei su	乙基纤维素	76
+yi jie shi	胰结石	76
+yi jin jiang tang jiao nang	益津降糖胶囊	76
+yi shen jian gu pian	益肾健骨片	76
+yi xian ban guang an suan ke li	乙酰半胱氨酸颗粒	76
+yi xue wei sheng wu xue	医学微生物学	76
+yi xue xi bao sheng wu xue	医学细胞生物学	76
+yi xue zhuan ye ying yu	医学专业英语	76
+yi yu xing shen jing zheng	抑郁性神经症	76
+yi yuan san	益元散	76
+yi zhi wu pai chi	移植物排斥	76
+yi chang xue hong dan bai	异常血红蛋白	69
+yi da bi xing	伊达比星	69
+yi dan bai mei yuan	胰蛋白酶原	69
+yi fu wan	异氟烷	69
+yi gan cao suan mei	异甘草酸镁	69
+yi huang zhang su	异黄樟素	69
+yi ke tie	意可贴	69
+yi ling lin	异龄林	69
+yi mu cao jian	益母草碱	69
+yi qing jiao nang	一清胶囊	69
+yi qing ruan jiao nang	一清软胶囊	69
+yi shen juan bi wan	益肾蠲痹丸	69
+yi tuo hong mei su ke li	依托红霉素颗粒	69
+yi wu ba bi tuo	异戊巴比妥	69
+yi xue ying xiang jian cha ji shu	医学影像检查技术	69
+yi xue ying yang xue	医学营养学	69
+yi zhuang jie chang xi mo	乙状结肠系膜	69
+yi bo ding	异博定	61
+yi chuan tu	遗传图	61
+yi dao su hun mi	胰岛素昏迷	61
+yi dao su shi fang shi yan	胰岛素释放试验	61
+yi de suan gai na	依地酸钙钠	61
+yi de suan gai na zhu she ye	依地酸钙钠注射液	61
+yi fu mi	异氟醚	61
+yi gan ling wan	乙肝灵丸	61
+yi gan shu kang jiao nang	乙肝舒康胶囊	61
+yi gong san	异功散	61
+yi hu an	乙琥胺	61
+yi kang huai xue suan	异抗坏血酸	61
+yi lai xing ren ge zhang ai	依赖型人格障碍	61
+yi mai kang jiao nang	益脉康胶囊	61
+yi mu cao chong ji	益母草冲剂	61
+yi mu cao jiao nang	益母草胶囊	61
+yi mu cao liu jin gao	益母草流浸膏	61
+yi mu cao ruan jiao nang	益母草软胶囊	61
+yi nao fu jian jiao nang	益脑复健胶囊	61
+yi nao jiao nang	益脑胶囊	61
+yi nian jin jiao nang	一捻金胶囊	61
+yi shen an shen kou fu ye	益肾安神口服液	61
+yi shen qiang shen wan	益肾强身丸	61
+yi shen shi qi wei wan	益肾十七味丸	61
+yi xian mai di mei su	乙酰麦迪霉素	61
+yi xin shu jiao nang	益心舒胶囊	61
+yi xue dao lun	医学导论	61
+yi xue hua xue	医学化学	61
+yi xue shi yan dong wu xue	医学实验动物学	61
+yi xue ying xiang zhen duan xue	医学影像诊断学	61
+yi ya an	乙亚胺	61
+yi yi ren tang	薏苡仁汤	61
+yi yong yang chang xian	医用羊肠线	61
+yi zhong yi zhi wu	异种移植物	61
+yi zhuang nu rou qie chu shu	翼状胬肉切除术	61
+yi an mi ding pian	乙胺嘧啶片	48
+yi ba si ting pian	依巴斯汀片	48
+yi ban lin suan na zhu she ye	伊班膦酸钠注射液	48
+yi bing an ti bi lin	异丙安替比林	48
+yi bing qin dan zhi pian	异丙嗪胆汁片	48
+yi bing tuo xiu an	异丙托溴铵	48
+yi bing tuo xiu an qi wu ji	异丙托溴铵气雾剂	48
+yi chen gu se kou fu ye	蚁陈固涩口服液	48
+yi chuan xing xue guan xing shui zhong	遗传性血管性水肿	48
+yi dong yi zhi yin zi	移动抑制因子	48
+yi gan qing re jie du jiao nang	乙肝清热解毒胶囊	48
+yi huan	医缓	48
+yi ji tai yuan mei chang rong pian	胰激肽原酶肠溶片	48
+yi ka bo jing	异卡波肼	48
+yi kun ning ke li	益坤宁颗粒	48
+yi lai xi an pian	伊来西胺片	48
+yi lv er fu yi wan	一氯二氟乙烷	48
+yi ma da zheng hong hua you	依马打正红花油	48
+yi mei chang rong jiao nang	胰酶肠溶胶囊	48
+yi mei chang rong pian	胰酶肠溶片	48
+yi meng ting jiao nang	易蒙停胶囊	48
+yi ming	翳明	48
+yi na pu li la	依那普利拉	48
+yi niao ting jiao nang	遗尿停胶囊	48
+yi nuo sha xing di yan ye	依诺沙星滴眼液	48
+yi nuo sha xing ru gao	依诺沙星乳膏	48
+yi qi run chang gao	益气润肠膏	48
+yi shan li chun	异山梨醇	48
+yi shen tang jiang	益肾糖浆	48
+yi shou da bu jiu	益寿大补酒	48
+yi shui yang an pian	乙水杨胺片	48
+yi tuo du suan pian	依托度酸片	48
+yi tuo po gan zhu she ye	依托泊苷注射液	48
+yi wu ba bi tuo na	异戊巴比妥钠	48
+yi xian gu xian an	乙酰谷酰胺	48
+yi xian zuo an pian	乙酰唑胺片	48
+yi xin shu pian	益心舒片	48
+yi xin tong fen san pian	益心酮分散片	48
+yi xin tong pian	益心酮片	48
+yi xing xi bao ai	移行细胞癌	48
+yi xue sheng jiao nang	益血生胶囊	48
+yi xue ying xiang she bei guan li	医学影像设备管理	48
+yi xue ying xiang wu li xue	医学影像物理学	48
+yi xue zhen jun xue	医学真菌学	48
+yi yan jing zhu she ye	异烟肼注射液	48
+yi yang ben liu an	乙氧苯柳胺	48
+yi yi fu zi bai jiang san	薏苡附子败酱散	48
+yi yong feng he zhen	医用缝合针	48
+yi yong gao deng shu xue	医用高等数学	48
+yi yuan duo bei ti	异源多倍体	48
+yi zhang	胰胀	48
+yi zhi mian yi xue	移植免疫学	48
+yi zhuang jie chang niu zhuan	乙状结肠扭转	48
+yi zhuang jie chang zao lou shu	乙状结肠造瘘术	48

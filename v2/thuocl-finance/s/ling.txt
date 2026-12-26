@@ -1,0 +1,6 @@
+ling piao	领票	1347
+ling xing tong zhi	另行通知	1345
+ling die	领跌	1046
+ling shou fu	零首付	506
+ling xi	零息	338
+ling shou	零手	79

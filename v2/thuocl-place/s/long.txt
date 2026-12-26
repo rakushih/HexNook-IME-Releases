@@ -1,0 +1,345 @@
+long yan shi	龙岩市	317
+long wan	龙湾	304
+long hui	隆回	302
+long nan shi	陇南市	291
+long deng	龙灯	273
+long men shan	龙门山	266
+long men shi ku	龙门石窟	249
+long gang qu zheng fu	龙岗区政府	248
+long ya xue xiao	聋哑学校	244
+long tan gong yuan	龙潭公园	243
+long dong	陇东	241
+long tou shan	龙头山	240
+long kou shi	龙口市	232
+long ling	龙陵	231
+long ping gao ke	隆平高科	231
+long quan cun	龙泉村	225
+long tan hu	龙潭湖	223
+long xiang da dao	龙翔大道	223
+long hua yi yuan	龙华医院	222
+long yang lu	龙阳路	222
+long he	龙和	221
+long quan shi	龙泉市	220
+long quan si	龙泉寺	218
+long tou si huo che zhan	龙头寺火车站	217
+long tan si	龙潭寺	215
+long jing cun	龙井村	214
+long qing xia	龙庆峡	214
+long tian	龙田	211
+long jing lu	龙井路	209
+long shui	龙水	207
+long men cun	龙门村	203
+long jiang lu	龙江路	202
+long shan si	龙山寺	200
+long chuan	陇川	198
+long shou cun	龙首村	197
+long shan lu	龙山路	195
+long hua ren min yi yuan	龙华人民医院	194
+long dong da dao	龙东大道	193
+long fa	龙发	189
+long hua qi che zhan	龙华汽车站	185
+long sheng xian	龙胜县	185
+long tan hu gong yuan	龙潭湖公园	184
+long hua dong lu	龙华东路	182
+long yao	龙腰	182
+long ta	龙塔	178
+long xing si	龙兴寺	178
+long chang lu	隆昌路	177
+long lu	龙路	176
+long ma tan	龙马潭	174
+long pan	龙盘	174
+long lin xian	隆林县	173
+long shou bei lu	龙首北路	173
+long tan he	龙潭河	173
+long xi	龙西	173
+long hua xi lu	龙华西路	172
+long feng cun	龙凤村	171
+long quan guan zhen	龙泉关镇	169
+long hua ji chang	龙华机场	168
+long kou cun	龙口村	168
+long xi cun	龙溪村	167
+long yang lu de tie zhan	龙阳路地铁站	167
+long cheng da dao	龙城大道	166
+long gang cun	龙岗村	165
+long zhu da dao	龙珠大道	163
+long jiang xiao qu	龙江小区	162
+long ju si	龙居寺	162
+long an cun	龙安村	161
+long quan hua yuan	龙泉花园	161
+long zhao huai	龙爪槐	161
+long dong bao ji chang	龙洞堡机场	160
+long ze yuan	龙泽苑	160
+long hua she qu	龙华社区	159
+long wang miao cun	龙王庙村	159
+long ba	龙坝	158
+long han	龙翰	158
+long jia ying	龙家营	158
+long ling	龙岭	158
+long shan zhong xue	龙山中学	158
+long shui nan lu	龙水南路	158
+long yu	龙玉	158
+long fu	龙福	157
+long mai wen quan	龙脉温泉	155
+long cao lu	龙漕路	154
+long hu she qu	龙湖社区	153
+long men jian	龙门涧	153
+long ming lu	龙茗路	153
+long fu	龙伏	152
+long tan shui ku	龙潭水库	152
+long hai lu	龙海路	151
+long hua shi chang	龙华市场	151
+long ma cun	龙马村	151
+long quan shan zhuang	龙泉山庄	151
+long an	龙岸	149
+long feng hua yuan	龙凤花园	149
+long jiang zhen zheng fu	龙江镇政府	149
+long wo	龙窝	149
+long hu cun	龙湖村	148
+long feng jie dao	龙丰街道	147
+long zhu hua yuan	龙珠花园	147
+long chuan bei lu	龙川北路	145
+long tou an xiang	龙头庵乡	145
+long fang	龙方	143
+long mei	龙美	143
+long tan zhong xue	龙潭中学	143
+long shan she qu	龙山社区	142
+long deng xiang	龙灯乡	141
+long tan shan	龙潭山	141
+long zha yao zu xiang	龙渣瑶族乡	141
+long fei lu	龙飞路	140
+long tan qiao	龙潭桥	139
+long yan cun	龙眼村	139
+long xing yuan	龙兴园	138
+long bai xin cun	龙柏新村	137
+long fu lu	龙福路	137
+long pan hu	龙盘湖	137
+long shan da dao	龙山大道	137
+long hua zhong xin xiao xue	龙华中心小学	136
+long huang	龙黄	136
+long ji	龙集	136
+long xing cun	龙兴村	136
+long zi hu jie dao	龙子湖街道	136
+long juan	龙涓	135
+long wang gang lu	龙王港路	135
+long xia	龙下	135
+long ping cun	龙坪村	133
+long quan xiao xue	龙泉小学	133
+long tai shan ling yuan	龙台山陵园	133
+long wang zhuang	龙旺庄	133
+long he cun	龙河村	132
+long hua	陇华	132
+long quan bin guan	龙泉宾馆	132
+long di	笼底	131
+long jing shan yuan	龙井山园	130
+long sheng cun	龙胜村	127
+long tou zhen	隆头镇	127
+long fang	龙房	126
+long jin cun	龙津村	126
+long xia cun	龙下村	126
+long bai lu	龙柏路	125
+long ju shan zhuang	龙聚山庄	125
+long shui cun	龙水村	125
+long tong	龙通	125
+long fa gong si	龙发公司	123
+long feng mei gui yuan	龙凤玫瑰园	123
+long mei cun	龙美村	123
+long zhua huai hu tong	龙爪槐胡同	123
+long de cun	龙地村	122
+long ju cun	龙居村	122
+long tan da	龙潭大	122
+long tan gong ye qu	龙潭工业区	122
+long cang si	龙藏寺	120
+long de	龙地	120
+long jing lu	龙景路	120
+long xu tang jie dao	龙须塘街道	120
+long yang cun	龙阳村	120
+long hua tian qiao	龙华天桥	119
+long jiang lu kou	龙江路口	119
+long ma fu tu si	龙马负图寺	119
+long shan xue xiao	龙山学校	119
+long zhou lu	龙州路	119
+long en si	隆恩寺	117
+long xi cun	龙西村	117
+long feng	龙风	115
+long jin yuan gong jiao chang zhan	龙锦苑公交场站	115
+long jing si	龙井寺	115
+long quan xian	龙泉县	115
+long tan yi yuan	龙潭医院	115
+long yong	龙涌	115
+long bao yu	龙宝峪	113
+long jin yuan er qu	龙锦苑二区	113
+long jing cha shi	龙井茶室	113
+long men lin chang	龙门林场	113
+long ri xiang	龙日乡	113
+long wang zhuang xiao qu	龙旺庄小区	113
+long xi xiang	垄溪乡	113
+long yan lu kou	龙眼路口	113
+long yue yuan er qu	龙跃苑二区	113
+long chi kai fa qu	龙池开发区	110
+long ding jia yuan	龙鼎家园	110
+long hai xian	龙海县	110
+long shan shu yuan	龙山书院	110
+long shen	龙申	110
+long xi cun	陇西村	110
+long xia	垄下	110
+long xun	龙浔	110
+long zi zhen	隆子镇	110
+long ban	龙板	108
+long feng xiao qu	龙凤小区	108
+long hua yuan dong qu	龙华园东区	108
+long shan gong mu	龙山公墓	108
+long shan lu kou	龙山路口	108
+long tan si long xing lu	龙潭寺隆兴路	108
+long wan qu fu	龙湾区府	108
+long yang lu li jiao	龙阳路立交	108
+long yin lu	龙隐路	108
+long yin lu kou	龙吟路口	108
+long yuan xiang	龙源乡	108
+long zhou gong lu	龙洲公路	108
+long hu tai cun	龙虎台村	105
+long hu xin cun she qu	龙湖新村社区	105
+long jin yuan yi qu	龙锦苑一区	105
+long jing jie dao	龙景街道	105
+long li lu	龙里路	105
+long lin lu	龙临路	105
+long ling she qu	龙岭社区	105
+long shan gong ye yuan	龙山工业园	105
+long shan xin cun	龙山新村	105
+long ting lu	龙庭路	105
+long tou zhai	龙头寨	105
+long wang ge	龙王阁	105
+long wei lu	龙尾路	105
+long wo xiang	龙窝乡	105
+long xi da qiao	龙溪大桥	105
+long xia	垅下	105
+long xue cun	龙穴村	105
+long en xiang	龙恩乡	102
+long feng san	龙峰三	102
+long feng yuan yi chang	龙凤园艺场	102
+long jin yuan si qu	龙锦苑四区	102
+long jing er lu	龙井二路	102
+long pu	龙埔	102
+long quan hu tong	龙泉胡同	102
+long sheng zhuang zhen	隆盛庄镇	102
+long tan ba	龙潭坝	102
+long tan shi chang	龙潭市场	102
+long tan zi jie dao	龙滩子街道	102
+long xing yuan bei qu	龙兴园北区	102
+long you he	龙游河	102
+long zhou xiang	龙洲乡	102
+long cang gou xiang	龙苍沟乡	98
+long feng cun	龙风村	98
+long feng lu	龙峰路	98
+long gu	龙堌	98
+long jin yuan liu qu	龙锦苑六区	98
+long ju shan zhuang cun	龙聚山庄村	98
+long ju wu	龙驹坞	98
+long mei cun	龙眉村	98
+long sheng zhuang cun	隆盛庄村	98
+long tou shan cun	龙头山村	98
+long xi	隆西	98
+long xiang she qu	龙翔社区	98
+long bai er cun	龙柏二村	93
+long bai qi cun	龙柏七村	93
+long gu zhen	龙堌镇	93
+long hua dian xiang	龙华店乡	93
+long hua ju wei hui	龙华居委会	93
+long hua shang chang	隆华商场	93
+long jia bao xiang	隆家堡乡	93
+long jia ping	龙家坪	93
+long jiang bi shu yuan	龙江碧树园	93
+long men dao	龙门道	93
+long men tai	龙门台	93
+long qing	龙卿	93
+long qu cun	龙渠村	93
+long shi cun	龙石村	93
+long ta cun	龙塔村	93
+long tang cun	陇塘村	93
+long teng yuan si qu dong men	龙腾苑四区东门	93
+long wan cun wei hui	龙湾村委会	93
+long wan xiang	龙万乡	93
+long wang shan lu	龙王山路	93
+long xi da dao dong	龙溪大道东	93
+long xi yuan	龙禧园	93
+long xiang ming cui yuan	龙翔鸣翠苑	93
+long xing yuan bei men	龙兴园北门	93
+long yin guang chang	龙吟广场	93
+long yuan cun	龙园村	93
+long zheng zhen	隆政镇	93
+long zhou dao	龙洲道	93
+long zhua cun	龙爪村	93
+long an qiao zhen	龙安桥镇	87
+long chang ying zhen	龙场营镇	87
+long cong cun	龙从村	87
+long fang cun	龙房村	87
+long hua yuan nan qu	龙华园南区	87
+long hui yuan	龙回苑	87
+long jia ci	龙家祠	87
+long jian cun	龙涧村	87
+long jiang jiao tong zhong xin	龙江交通中心	87
+long li lu hu tong	隆礼路胡同	87
+long shan hua gong chang	龙山化工厂	87
+long shan nan lu	龙山南路	87
+long sheng gong ye yuan	隆盛工业园	87
+long shou dong lu	龙首东路	87
+long tai lu	龙台路	87
+long tan bei li she qu	龙潭北里社区	87
+long wan kai fa qu	龙湾开发区	87
+long wan ya	龙湾崖	87
+long wang jiang xiang	龙王江乡	87
+long xi yuan er qu	龙禧苑二区	87
+long xia xiang	龙下乡	87
+long xiang she qu	龙乡社区	87
+long xin	笼新	87
+long xin lu	龙欣路	87
+long yu cun	龙玉村	87
+long yu jia you zhan	龙禹加油站	87
+long yu lu	龙宇路	87
+long yue shan zhuang	龙悦山庄	87
+long zhou hua yuan	龙洲花园	87
+long zhuang wan xiang	龙庄湾乡	87
+long can zhen	龙蚕镇	77
+long cang xiang	龙藏乡	77
+long chang nan lu	隆昌南路	77
+long cheng hua yuan she qu	龙城花园社区	77
+long deng lu kou	龙灯路口	77
+long dong lu kou	龙东路口	77
+long en si she qu	隆恩寺社区	77
+long gang shang chang	龙岗商场	77
+long ge er xiang	隆格尔乡	77
+long gui xiang	龙桂乡	77
+long hai lu jie dao	陇海路街道	77
+long han dao	龙涵道	77
+long hui yuan she qu	龙回苑社区	77
+long ji xiang	龙集乡	77
+long jia ba	龙家坝	77
+long jia wu cun	龙家务村	77
+long jiang guo ji she qu	龙江国际社区	77
+long jiao xiang	龙交乡	77
+long jing xin cun	龙井新村	77
+long jing yi lu	龙井一路	77
+long keng she qu	龙坑社区	77
+long lin zhen	龙临镇	77
+long men he tan she qu	龙门河滩社区	77
+long nan xin cun	龙南新村	77
+long pu cun	龙埔村	77
+long que cun	龙阙村	77
+long sang zhen	隆桑镇	77
+long shan xian ceng jia jie lin chang	龙山县曾家界林场	77
+long sheng zhen	隆胜镇	77
+long tan hu you yong chi	龙潭湖游泳池	77
+long tan si lu	龙潭寺路	77
+long teng yuan san qu xi men	龙腾苑三区西门	77
+long teng yuan si qu bei men	龙腾苑四区北门	77
+long tong cun	龙通村	77
+long wang tang jie dao	龙王塘街道	77
+long wang xiang	龙旺乡	77
+long wang ya cha chang	龙王垭茶场	77
+long wo cun wei hui	龙卧村委会	77
+long xi xiao qu	龙溪小区	77
+long xi yuan	龙溪苑	77
+long xing jie dao	龙兴街道	77
+long xing yuan she qu	龙兴园社区	77
+long yan dao	龙岩道	77
+long yue yuan san qu dong men	龙跃苑三区东门	77
+long yue yuan san qu xi men	龙跃苑三区西门	77

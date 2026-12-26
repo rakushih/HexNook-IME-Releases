@@ -1,0 +1,159 @@
+yu da fu	郁达夫	948
+yu dan	于丹	617
+yu qiu yu	余秋雨	589
+yu hua	余华	552
+yu you ren	于右任	527
+yu cheng qing	庾澄庆	520
+yu guang zhong	余光中	496
+yu su fu	玉素甫	486
+yu wen le	余文乐	445
+yu jia	俞佳	427
+yu shu	余姝	419
+yu guang yuan	于光远	364
+yu ping bo	俞平伯	351
+yu bin	俞斌	345
+yu na	于娜	336
+yu wen hua	于文华	336
+yu en tai	喻恩泰	333
+yu ji	余集	326
+yu shun	虞舜	323
+yu ping	余平	315
+yu shi zhi	于是之	314
+yu zhen fei	俞振飞	313
+yu jing	余靖	312
+yu peng	余鹏	307
+yu fei hong	俞飞鸿	303
+yu ying	俞莹	298
+yu lin xiang	喻林祥	296
+yu mao	御猫	291
+yu hong	喻红	287
+yu xiao wei	于小伟	286
+yu chuan	于川	268
+yu shu yan	余叔岩	264
+yu xin	庾信	263
+yu pei lun	喻培伦	261
+yu han mou	余汉谋	260
+yu shi wei	余世维	260
+yu yue	俞樾	258
+yu wen hua ji	宇文化及	256
+yu qia qing	虞洽卿	249
+yu xin chun	于新春	241
+yu peng	宇鹏	239
+yu qian	于潜	236
+yu ling	于伶	234
+yu he	俞和	230
+yu da you	俞大猷	228
+yu hong jun	俞鸿钧	228
+yu hao	宇豪	226
+yu wen tai	宇文泰	219
+yu zhi yong	于志勇	219
+yu san sheng	余三胜	217
+yu lu	裕禄	212
+yu qing fang	余清芳	212
+yu shao lei	余少镭	212
+yu ji shi	俞济时	209
+yu duo tian guang	宇多田光	201
+yu yang	虞洋	201
+yu zhang jun	豫章郡	201
+yu qing	余青	198
+yu tong	于彤	198
+yu hao	于皓	195
+yu yun wen	虞允文	195
+yu cheng wan	余程万	191
+yu wen yong	宇文邕	191
+yu zhi ding	禹之鼎	191
+yu ren	虞人	188
+yu yuan	于渊	188
+yu cui zhi	余翠芝	184
+yu huai	余怀	184
+yu an	余安	176
+yu gong ying	雨宫萤	176
+yu min zhong	于敏中	176
+yu mu hong	玉木宏	176
+yu shao song	余绍宋	176
+yu wen hu	宇文护	176
+yu fu	鱼夫	171
+yu hao	于灏	171
+yu ji	于吉	171
+yu jin jing jian	宇津井健	171
+yu li gong	俞力工	171
+yu xi man	于西蔓	171
+yu you hua	于幼华	171
+yu shang yuan	余上沅	166
+yu song	俞松	166
+yu gui ren	玉贵人	161
+yu ji cheng	余既成	161
+yu ming zhen	俞明震	161
+yu fei peng	俞飞鹏	155
+yu shao	余韶	155
+yu shu de	于树德	155
+yu tai yan	于台烟	155
+yu wen cheng dou	宇文成都	155
+yu zhao	于照	155
+yu zhi	余治	155
+yu tan zhen	余谈阵	148
+yu wen yu	宇文毓	148
+yu xiao ping	余晓平	148
+yu yin	雨音	148
+yu zheng xie	俞正燮	148
+yu zuo mei	宇佐美	148
+yu de ji	于德基	140
+yu jue	余觉	140
+yu qin	于钦	140
+yu shan	俞山	140
+yu shu guang	于曙光	140
+yu tong	余彤	140
+yu bo quan	余伯泉	130
+yu fan	虞翻	130
+yu gang	余纲	130
+yu han	遇晗	130
+yu hong yuan	余洪元	130
+yu mei	虞梅	130
+yu shan qing	于善庆	130
+yu shen xing	于慎行	130
+yu xi duo xiu jia	宇喜多秀家	130
+yu zhang wang	豫章王	130
+yu bian	俞弁	117
+yu gen zhi shu	羽根直树	117
+yu gui mei zi	余贵美子	117
+yu ji	虞集	117
+yu jiao	俞蛟	117
+yu le xing	余乐醒	117
+yu ling	于陵	117
+yu ri zhang	余日章	117
+yu si hai	余四海	117
+yu wan	俞琬	117
+yu wan chun	俞万春	117
+yu wen jue	宇文觉	117
+yu wen yun	宇文赟	117
+yu yuan da jie	羽原大介	117
+yu yun	俞云	117
+yu zhao sheng	俞兆晟	117
+yu zhen huan	于震环	117
+yu ben min	余贲民	98
+yu chang	喻昌	98
+yu dong chen	余栋臣	98
+yu fei	瑜妃	98
+yu gen tai zheng	羽根泰正	98
+yu heng	玉恒	98
+yu hui	逾辉	98
+yu ji deng	余继登	98
+yu jin	于禁	98
+yu kan	虞堪	98
+yu pei	俞培	98
+yu qian	裕谦	98
+yu qiong	郁琼	98
+yu que	余阙	98
+yu song	虞松	98
+yu wei gang shi	宇梶刚士	98
+yu wen bo	郁文博	98
+yu wen chan	宇文阐	98
+yu wen xian	宇文宪	98
+yu wen xu zhong	宇文虚中	98
+yu xiao ke	余萧客	98
+yu xuan lang	余轩朗	98
+yu yi	鱼翼	98
+yu yi yuan	余一元	98
+yu yong	虞泳	98
+yu yuan chan	宇垣缠	98
+yu zhang wang xiao dong	豫章王萧栋	98

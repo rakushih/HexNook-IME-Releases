@@ -1,0 +1,9 @@
+drsj	读入数据	318
+drxm	导入项目	306
+dryh	读入一行	222
+drwcl	多任务处理	204
+drwgl	多任务管理	104
+drw	读任务	102
+drlccq	大容量存储器	101
+drscmp	电容式触摸屏	100
+drwbc	多任务编程	85

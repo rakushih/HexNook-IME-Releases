@@ -1,0 +1,69 @@
+cui wei lu	翠微路	215
+cui hua lu	翠华路	203
+cui ge zhuang	崔各庄	188
+cui jun	崔军	183
+cui jia dian lu	崔家店路	177
+cui zhu yuan	翠竹园	175
+cui jia dian	崔家店	169
+cui jia zhuang	崔家庄	163
+cui hu shan zhuang	翠湖山庄	155
+cui lin xiao qu	翠林小区	155
+cui yuan yi qu	翠苑一区	155
+cui zhu yuan xiao qu	翠竹园小区	150
+cui dao hua cheng	翠岛花城	148
+cui yuan si qu	翠苑四区	148
+cui zhu yuan	翠竹苑	148
+cui yuan san qu	翠苑三区	147
+cui zhuang cun	崔庄村	144
+cui ge zhuang xiang zheng fu	崔各庄乡政府	141
+cui wei	翠薇	141
+cui yuan er qu	翠苑二区	140
+cui lin san li she qu	翠林三里社区	139
+cui yuan xiao qu	翠苑小区	138
+cui zhu xin cun	翠竹新村	135
+cui wei nan li	翠微南里	134
+cui yuan xin cun	翠苑新村	132
+cui ting yuan xiao qu	翠庭园小区	131
+cui wei xin cun	翠微新村	131
+cui bei xiao xue	翠北小学	128
+cui hua hu tong	翠花胡同	128
+cui yuan wu qu	翠苑五区	128
+cui fu yuan xiao qu	翠福园小区	122
+cui zhu xiao qu	翠竹小区	120
+cui gou cun	崔沟村	119
+cui feng xiang	翠峰乡	117
+cui ping xiao qu	翠屏小区	117
+cui wei lu kou	翠微路口	117
+cui wei xi li	翠微西里	117
+cui ping bei li xiao qu	翠屏北里小区	115
+cui bei lin chang	翠北林场	110
+cui ping guo ji cheng	翠屏国际城	110
+cui hua yuan	翠花苑	108
+cui wei shi chang	翠微市场	108
+cui lin yi li she qu	翠林一里社区	105
+cui mu	崔母	105
+cui ping dong nan	翠屏东南	102
+cui ping wan hua yuan cheng	翠屏湾花园城	102
+cui ting hua yuan	翠庭花园	102
+cui xi lu	翠溪路	102
+cui yuan san qu xi	翠苑三区西	98
+cui zhi hui ying cun	崔指挥营村	98
+cui gu yu jing yuan she qu	翠谷玉景苑社区	93
+cui huang kou	崔黄口	93
+cui keng cun	翠坑村	93
+cui ping nan li	翠屏南里	93
+cui qiao	崔桥	93
+cui yang	翠阳	93
+cui jing gong ye qu	翠景工业区	87
+cui keng	翠坑	87
+cui lin er li she qu	翠林二里社区	87
+cui yao cun	崔窑村	87
+cui yuan xiang mu	翠苑项目	87
+cui cun er li she qu	崔村二里社区	77
+cui qian xin cun	翠前新村	77
+cui rong yuan	翠榕苑	77
+cui shan hu guan li wei yuan hui	翠山湖管理委员会	77
+cui wei lu she qu	翠微路社区	77
+cui wei nan li she qu	翠微南里社区	77
+cui zhuang cun wei hui	崔庄村委会	77
+cui zhuang zi	崔庄子	77

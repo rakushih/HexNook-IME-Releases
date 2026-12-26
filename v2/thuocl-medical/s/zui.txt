@@ -1,0 +1,9 @@
+zui da xiao neng	最大效能	309
+zui hou zhen duan	最后诊断	237
+zui xiao zhi si liang	最小致死量	117
+zui da nai shou ji liang	最大耐受剂量	69
+zui fan gai zao xin li xue	罪犯改造心理学	61
+zui da wu zuo yong ji liang	最大无作用剂量	48
+zui di zhuang liang jian cha fa	最低装量检查法	48
+zui xiao zhi si ji liang	最小致死剂量	48
+zui you hua fang fa	最优化方法	48

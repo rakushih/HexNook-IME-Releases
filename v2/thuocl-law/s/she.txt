@@ -1,0 +1,42 @@
+she hui zhi an zong he zhi li	社会治安综合治理	460
+she hui wei hai xing	社会危害性	317
+she hui zhu yi fa zhi guo jia	社会主义法治国家	286
+she bei li yong	设备利用	277
+she hui zhu yi gong you zhi	社会主义公有制	221
+she hui zai zhi ren yuan	社会在职人员	208
+she fa she su	涉法涉诉	199
+she hui hu zhu	社会互助	181
+she bao zheng ce	社保政策	142
+she qiang fan zui	涉枪犯罪	137
+she zhong xing jing ji fan zui	涉众型经济犯罪	124
+she wai jing ji he tong fa	涉外经济合同法	121
+she bei guan li zhi du	设备管理制度	119
+she wai min shi guan xi	涉外民事关系	117
+she hui ji tuan gou mai li	社会集团购买力	104
+she li zi zhi ji guan	设立自治机关	99
+she hui gong zuo zhe xie hui	社会工作者协会	97
+she fa she su an jian	涉法涉诉案件	95
+she wai min shang shi an jian	涉外民商事案件	95
+she bei zu lin he tong	设备租赁合同	80
+she wai min shi su song cheng xu	涉外民事诉讼程序	78
+she ding xin tuo	设定信托	77
+she wai shui shou you hui	涉外税收优惠	73
+she hui fu li fa	社会福利法	66
+she bao gong ji jin	社保公积金	64
+she hui zhu yi shi chang ji zhi	社会主义市场机制	56
+she hui hua yong gong	社会化用工	53
+she hui bao xian ji he ban fa	社会保险稽核办法	44
+she hui zhu yi fa lv zhi ding	社会主义法律制定	43
+she hui hu zhu zhi du	社会互助制度	42
+she wai ren yuan shou ze	涉外人员守则	40
+she tuan chan quan	社团产权	35
+she xing he tong	射倖合同	33
+she hui wen jiao zhi chu	社会文教支出	30
+she bei run hua guan li zhi du	设备润滑管理制度	24
+she hui gong zhi ji shu	社会公知技术	20
+she wai fa lv zhi du an li	涉外法律制度案例	16
+she zhan yang pi juan	舌战羊皮卷	16
+she bao zhuan chu cheng xu	社保转出程序	12
+she chi pin zhi zhan	奢侈品之战	12
+she hui gong zuo an li jing xuan	社会工作案例精选	12
+she wai jing mao fa lv ying yu	涉外经贸法律英语	12

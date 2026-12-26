@@ -1,0 +1,365 @@
+liu yang shi	浏阳市	347
+liu zhou shi	柳州市	341
+liu an shi	六安市	326
+liu yang he	浏阳河	314
+liu feng shi	陆丰市	285
+liu pan shui shi	六盘水市	284
+liu zhong	六中	283
+liu da dui	六大队	275
+liu jian chao	刘建超	265
+liu gong dao	刘公岛	246
+liu yang	刘杨	236
+liu zhuang	刘庄	234
+liu dou	六都	232
+liu li he	琉璃河	231
+liu cun	刘村	222
+liu sha he	流沙河	222
+liu li tun	六里屯	217
+liu xing hua yuan	流星花园	215
+liu he ta	六和塔	212
+liu jia bao	刘家堡	209
+liu jia yao	刘家窑	209
+liu nan	柳南	203
+liu zhi	六枝	202
+liu er san lu	六二三路	200
+liu tian	柳田	199
+liu jia cun	刘家村	195
+liu he	陆河	193
+liu yi lu	六一路	193
+liu cun bao	六村堡	192
+liu suan chang	硫酸厂	191
+liu wei ping	刘卫平	189
+liu jia zhuang	刘家庄	186
+liu xue sheng gong yu	留学生公寓	184
+liu xing	刘行	183
+liu tuan	六团	182
+liu gong yuan	六公园	181
+liu an lu	六安路	180
+liu shou chu	留守处	180
+liu wan	刘湾	180
+liu yong fu	刘永福	180
+liu zhong	刘中	180
+liu an de qu	六安地区	179
+liu jia ping	刘家坪	179
+liu lang zhuang	六郎庄	179
+liu quan	六圈	179
+liu zhou lu	柳州路	179
+liu guo ping	刘国平	177
+liu yang xian	浏阳县	177
+liu yi bu	留医部	177
+liu li qiao bei li	六里桥北里	176
+liu pan shui shi zhong shan qu	六盘水市钟山区	174
+liu qin xi	柳琴戏	174
+liu li chang	琉璃场	172
+liu quan	柳泉	171
+liu feng xian	陆丰县	170
+liu wu	刘屋	169
+liu li qiao dong	六里桥东	168
+liu lin lu	柳林路	167
+liu qiao	刘桥	167
+liu li qiao zhang tu ke yun zhan	六里桥长途客运站	165
+liu li miao	琉璃庙	164
+liu xing	柳行	164
+liu jia ba	刘家坝	162
+liu da shi chang	六大市场	161
+liu yan xia	刘艳霞	161
+liu he	流河	159
+liu shu wan	柳树湾	159
+liu lou cun	刘楼村	158
+liu quan lu	柳泉路	158
+liu yin jie	柳荫街	158
+liu dao kou	六道口	155
+liu yuan	榴园	155
+liu jia cun	陆家村	154
+liu xi he lin chang	流溪河林场	154
+liu li qiao nan	六里桥南	153
+liu yang sheng wu yi yao yuan	浏阳生物医药园	153
+liu jia zui de tie zhan	陆家嘴地铁站	152
+liu jiang	六江	152
+liu ying lu	柳影路	152
+liu zao	六灶	150
+liu ye	刘叶	149
+liu yang he lu	浏阳河路	148
+liu nan	刘南	146
+liu shan cun	柳山村	145
+liu fu sheng	刘福生	144
+liu huan	刘环	144
+liu jia yuan zi	刘家院子	144
+liu li he shui ni chang	琉璃河水泥厂	144
+liu pu kang	六铺炕	144
+liu gang	流港	143
+liu hua yi yuan	流花医院	143
+liu jia chong	刘家冲	143
+liu hua bin guan	流花宾馆	142
+liu jia chang	刘家场	142
+liu jia ying	刘家营	142
+liu jia he	刘家河	141
+liu jia hua yuan	刘家花园	141
+liu qiao	柳桥	141
+liu tiao gou	柳条沟	141
+liu yuan	流源	141
+liu he cun	刘河村	140
+liu jia cun	六甲村	140
+liu li tun cun	六里屯村	140
+liu yu zhen	留誉镇	140
+liu jiang lu	柳江路	139
+liu lou	刘楼	139
+liu jia shan	刘家山	138
+liu lang zhuang cun	六郎庄村	138
+liu min ying	留民营	138
+liu shi wu zhong xue	六十五中学	138
+liu zhuang zi	刘庄子	138
+liu jia ping bai zu xiang	刘家坪白族乡	137
+liu jia po	刘家坡	137
+liu dian cun	刘店村	136
+liu li qiao zhang tu zhan	六里桥长途站	136
+liu ying men	六营门	136
+liu jia pu cun	刘家铺村	135
+liu gou cun	刘沟村	134
+liu jia qiao	刘家桥	134
+liu li yi jie	琉璃一街	134
+liu shu jing	柳树井	134
+liu an xian	六安县	133
+liu bin bao	刘斌堡	133
+liu shui yuan	流水苑	133
+liu dao wan jie dao	六道湾街道	132
+liu fang bei jie	柳芳北街	132
+liu jia zui hua yuan	陆家嘴花园	132
+liu shan	柳山	132
+liu xi	刘西	132
+liu hou zhen	留侯镇	131
+liu mao wan zhen	柳毛湾镇	131
+liu wen cun	刘文村	131
+liu xi cun	柳溪村	131
+liu yi huan dao	六一环岛	131
+liu fang bei li	柳芳北里	130
+liu jia yao qiao dong	刘家窑桥东	130
+liu qing lu	柳青路	130
+liu xing	陆行	130
+liu jia lin	刘家林	128
+liu shui dong yuan	流水东苑	128
+liu fen chang	六分场	127
+liu hong	陆洪	127
+liu ji	刘季	127
+liu li he de qu	琉璃河地区	127
+liu qian	柳倩	127
+liu bao xiang	柳薄乡	126
+liu bu qiao	六部桥	126
+liu jia ci tang	刘家祠堂	126
+liu li qiao bei	六里桥北	126
+liu sha dong jie dao	流沙东街道	126
+liu su	刘素	126
+liu tian	留田	126
+liu wan jie dao	刘湾街道	126
+liu jia da men	刘家大门	125
+liu jia ping cun	刘家坪村	125
+liu jia yao qiao xi	刘家窑桥西	125
+liu jia zhai	陆家宅	125
+liu yue cun	六约村	125
+liu zhuang	陆庄	125
+liu fang nan li	柳芳南里	123
+liu li he jian cha zhan	琉璃河检查站	123
+liu qian jin	刘前进	123
+liu cun bao gong ye yuan	六村堡工业园	122
+liu feng hua qiao nong chang	陆丰华侨农场	122
+liu gong zhu fen	六公主坟	122
+liu he lu bei kou	留和路北口	122
+liu jia wa	刘家洼	122
+liu li qiao cun	六里桥村	122
+liu li si zhen	琉璃寺镇	120
+liu hai hu tong	刘海胡同	119
+liu jia zhai	陆家寨	119
+liu jing cun	刘井村	119
+liu li qiao xi	六里桥西	119
+liu lian cun	六联村	119
+liu shan	留山	119
+liu xi xiao xue	流溪小学	119
+liu gui jiang	刘桂江	117
+liu jia ling	刘家岭	117
+liu lin qiao	柳林桥	117
+liu shi er zhong xue	六十二中学	117
+liu zhou nan lu	柳州南路	117
+liu cun cun wei hui	刘村村委会	115
+liu he qiao	六和桥	115
+liu huang xiang	柳黄乡	115
+liu jia hang	陆家巷	115
+liu shi ba tuan	六十八团	115
+liu xing zhen	刘行镇	115
+liu zhuang bei zhan	刘庄北站	115
+liu zhuang cun	柳庄村	115
+liu cang qiao jie dao	流仓桥街道	113
+liu dong cun	陆东村	113
+liu gong hang	刘公巷	113
+liu jia nian	刘家碾	113
+liu jia yao qiao bei	刘家窑桥北	113
+liu shan xiang	刘山乡	113
+liu shu gou xiang	柳树沟乡	113
+liu shui bei yuan	流水北苑	113
+liu yang cun	刘杨村	113
+liu ao	六岙	110
+liu dao kou she qu	六道口社区	110
+liu fang zi zhen	刘房子镇	110
+liu hong xiang	柳洪乡	110
+liu jiang	溜江	110
+liu kou	陆口	110
+liu lin cun	刘林村	110
+liu sha nan jie dao	流沙南街道	110
+liu shang	柳上	110
+liu tiao lu	柳条路	110
+liu ying jie dao	柳影街道	110
+liu ying she qu	柳营社区	110
+liu yong fu gu ju	刘永福故居	110
+liu bei	刘北	108
+liu chuan jin	刘传金	108
+liu huang cun	刘黄村	108
+liu jia tang cun	刘家塘村	108
+liu jia tun	刘家屯	108
+liu ma xiang	六马乡	108
+liu shi gang cun	溜石港村	108
+liu ting	柳亭	108
+liu wei	刘圩	108
+liu bang cun	刘邦村	105
+liu jia dian zi	刘家店子	105
+liu ti ji hu tong	留题迹胡同	105
+liu tuan zhen	柳疃镇	105
+liu yin lu	柳荫路	105
+liu zhuang cun wei hui	刘庄村委会	105
+liu dong zhen	刘洞镇	102
+liu hang	柳杭	102
+liu he xiang	六河乡	102
+liu lin guan	柳林馆	102
+liu sha bei jie dao	流沙北街道	102
+liu ting li jiao qiao	柳汀立交桥	102
+liu xing zhong xue	陆行中学	102
+liu zhi jie dao	六指街道	102
+liu zhuang cun cun wei hui	刘庄村村委会	102
+liu bin xiang	留宾乡	98
+liu chuan xiang	流川乡	98
+liu dao wan yi yuan	六道湾医院	98
+liu dou cun	六都村	98
+liu ge zhuang	柳各庄	98
+liu gu dao	六股道	98
+liu guo ju xiang	刘国具乡	98
+liu hao da jie san hao lu kou	六号大街三号路口	98
+liu jia bian	刘家边	98
+liu jia hui zhen	刘家会镇	98
+liu li chang she qu	琉璃厂社区	98
+liu qian he xiang	刘千河乡	98
+liu qiao	流桥	98
+liu sheng dao	柳盛道	98
+liu shu tun	柳树屯	98
+liu shun jie dao	六顺街道	98
+liu tang gong yu	六塘公寓	98
+liu xia cun	留下村	98
+liu xian jun	刘先俊	98
+liu ying men she qu	六营门社区	98
+liu zao	留早	98
+liu an de	六安地	93
+liu bao cun	柳堡村	93
+liu bu	刘埠	93
+liu dao men	六道门	93
+liu dian ji xiang	刘店集乡	93
+liu guan hu tong	柳罐胡同	93
+liu he qiang	刘和强	93
+liu jia du cun	刘家渡村	93
+liu jia ta	刘家塔	93
+liu jia tai xiang	刘家台乡	93
+liu jia yu	刘家峪	93
+liu jia zhan ken zhi chang	刘家站垦殖场	93
+liu jie fang xi she qu	六街坊西社区	93
+liu keng cun	刘坑村	93
+liu li dian	刘李店	93
+liu li si hu tong	琉璃寺胡同	93
+liu sheng xiang	柳圣乡	93
+liu shi er tuan chang	六十二团场	93
+liu shi san tuan chang	六十三团场	93
+liu xin zhuang	刘辛庄	93
+liu yan suo	流研所	93
+liu yang	流洋	93
+liu zhi miao zhen	留智庙镇	93
+liu an	留安	87
+liu bei zhai xiang	刘备寨乡	87
+liu biao	留标	87
+liu cang jie	柳仓街	87
+liu dian xiang zheng fu	刘店乡政府	87
+liu ge zhuang	刘各庄	87
+liu gu xiang	溜姑乡	87
+liu han xiang	刘汉乡	87
+liu he gou cun	流河沟村	87
+liu he lu xin sheng lu kou	六和路新生路口	87
+liu he yuan nong chang	六合垸农场	87
+liu jia cun cun wei hui	刘家村村委会	87
+liu jia da tang	刘家大塘	87
+liu jia hu tong	刘家胡同	87
+liu jia qu	刘家渠	87
+liu jia wan cun	陆家湾村	87
+liu jia yao	刘家尧	87
+liu jia yao di san she qu	刘家窑第三社区	87
+liu jia yuan	陆家苑	87
+liu jia yuan zi	陆家院子	87
+liu lang you yong chang	柳浪游泳场	87
+liu min zhuang cun	留民庄村	87
+liu mu zhen	陆慕镇	87
+liu qu	陆渠	87
+liu quan pu xiang	柳泉铺乡	87
+liu sha xi jie dao	流沙西街道	87
+liu shan jie dao	刘山街道	87
+liu shi cun	溜石村	87
+liu shun xiang	流顺乡	87
+liu tang	留塘	87
+liu tie xiang	六铁乡	87
+liu xing gang	流行港	87
+liu xing lu	柳兴路	87
+liu zhai cun cun wei hui	刘寨村村委会	87
+liu zhen yang	刘振阳	87
+liu zi he	柳子河	87
+liu an cun	留安村	77
+liu ba	刘坝	77
+liu bu cun	六步村	77
+liu chong he	流冲河	77
+liu cun bao ban shi chu	六村堡办事处	77
+liu cuo cun	柳厝村	77
+liu dao kou jie dao	六道口街道	77
+liu feng xiang	柳峰乡	77
+liu ge zhang cun	刘各长村	77
+liu guan ying zi zhen	六官营子镇	77
+liu he yi zu xiang	六合彝族乡	77
+liu he yuan nan she qu	六合园南社区	77
+liu ji xiang	柳集乡	77
+liu jia guan zi zhen	刘家馆子镇	77
+liu jia he	柳家河	77
+liu jia shan xiang	刘家山乡	77
+liu jia yao	陆家窑	77
+liu jia yao di er she qu	刘家窑第二社区	77
+liu jia zhuang xiang	留家庄乡	77
+liu jia zhuang zi	陆家庄子	77
+liu jiang cun	溜江村	77
+liu jie fang dong she qu	六街坊东社区	77
+liu keng	刘坑	77
+liu keng guan li ju	流坑管理局	77
+liu lan su hu tong	刘兰塑胡同	77
+liu li he jian ce zhan	琉璃河检测站	77
+liu li jing she qu	琉璃井社区	77
+liu lin chi cun	刘林池村	77
+liu men xiang	六门乡	77
+liu min xiang	六民乡	77
+liu nong chang	六农场	77
+liu pu jie	六铺街	77
+liu qiao jie dao	刘桥街道	77
+liu qie xiang	柳且乡	77
+liu sha nan jie	流沙南街	77
+liu shan cun	留山村	77
+liu shi liu tuan chang	六十六团场	77
+liu shi si tuan chang	六十四团场	77
+liu shu hu tong	柳树胡同	77
+liu shu quan zhen	柳树酄镇	77
+liu suo xiang	六所乡	77
+liu tang cun	流塘村	77
+liu xi xin cun	柳西新村	77
+liu xian zhen	六硍镇	77
+liu xing hua yuan xi men	流星花园西门	77
+liu yang dao	浏阳道	77
+liu ying hua yuan	柳营花园	77
+liu yuan xiao qu	榴园小区	77
+liu zhen zheng fu	流镇政府	77
+liu zhuang cun	六庄村	77

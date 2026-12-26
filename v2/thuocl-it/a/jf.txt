@@ -1,0 +1,11 @@
+jfsfxt	机房收费系统	262
+jfcg	机房重构	189
+jfyl	加法原理	173
+jffx	句法分析	170
+jfgz	句法规则	162
+jfsf	机房收费	150
+jfjg	句法结构	123
+jfgl	机房管理	120
+jfgx	句法关系	66
+jfwh	机房维护	62
+jfmssb	句法模式识别	53

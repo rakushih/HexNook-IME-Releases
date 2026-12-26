@@ -1,0 +1,37 @@
+lou di shi	娄底市	355
+lou cun	楼村	195
+lou qiao	娄桥	184
+lou shan guan lu	娄山关路	176
+lou xia cun	楼下村	172
+lou zi zhuang	楼梓庄	162
+lou bei	楼背	161
+lou dian	楼店	152
+lou gang	楼岗	151
+lou he zhen	剅河镇	137
+lou qiao zhen	娄桥镇	137
+lou jiao	楼脚	136
+lou tian	楼田	134
+lou she	楼社	122
+lou zai	楼仔	117
+lou zi zhuang	楼自庄	113
+lou zi zhuang cun	楼梓庄村	113
+lou ping	楼坪	110
+lou shan dao	娄山道	110
+lou xia chen	楼下陈	108
+lou ge tai	楼阁台	105
+lou qiao zhong xue	娄桥中学	102
+lou jia zhuang	娄家庄	98
+lou gang	楼冈	93
+lou jiang	露江	93
+lou jiao	露礁	93
+lou yu cun	娄峪村	93
+lou feng	楼冯	87
+lou shan lu	娄山路	87
+lou zhang cun	楼张村	87
+lou zi zhuang cun	楼自庄村	87
+lou cun man zu xiang	娄村满族乡	77
+lou jiao cun	楼脚村	77
+lou liang cun	楼梁村	77
+lou tang	楼塘	77
+lou yao	楼窑	77
+lou yuan	娄园	77

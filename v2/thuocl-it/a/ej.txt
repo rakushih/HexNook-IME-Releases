@@ -1,0 +1,13 @@
+ejzwj	二进制文件	499
+ejzl	二进制流	289
+ejzrz	二进制日志	265
+ejym	二级域名	260
+ejzz	二级指针	255
+ejzsz	二进制数字	253
+ejzzf	二进制字符	238
+ejzddx	二进制大对象	173
+ejzys	二进制运算	151
+ejzyh	二进制优化	148
+ejzmj	二进制枚举	136
+ejgshc	二级高速缓存	84
+ejzdy	二进制单元	56

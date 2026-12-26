@@ -1,0 +1,17 @@
+du qu wen jian	读取文件	504
+du wen jian	读文件	363
+du xie wen jian	读写文件	349
+du xie fen li	读写分离	328
+du qu pei zhi wen jian	读取配置文件	327
+du ru shu ju	读入数据	318
+du qu tu xiang	读取图像	222
+du ru yi hang	读入一行	222
+du li kai fa zhe	独立开发者	176
+du wen ben	读文本	172
+du li cheng xu	独立程序	148
+du hou xie	读后写	143
+du shu xing	读属性	131
+du xie ci tou	读写磁头	128
+du ren wu	读任务	102
+du xie zhou qi	读写周期	102
+du xie kong zhi dian lu	读写控制电路	53

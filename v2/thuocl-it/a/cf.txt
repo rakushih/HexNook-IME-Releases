@@ -1,0 +1,7 @@
+cfysxt	差分约束系统	200
+cfys	差分约束	194
+cffxq	词法分析器	189
+cfny	乘法逆元	178
+cffg	重复覆盖	163
+cfkjb	乘法口诀表	150
+cfys	查分约束	98

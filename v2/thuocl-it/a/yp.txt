@@ -1,0 +1,13 @@
+ypl	音频流	296
+ypfq	硬盘分区	292
+ypbm	音频编码	243
+ypqdq	硬盘驱动器	208
+yphc	音频合成	164
+ypqd	音频驱动	162
+ypjk	硬盘接口	157
+ypbjm	音频编解码	136
+ypcljs	音频处理技术	113
+ypsjk	音频数据库	75
+ypdk	硬盘对拷	74
+ypxh	硬盘序号	56
+ypycl	音频预处理	56

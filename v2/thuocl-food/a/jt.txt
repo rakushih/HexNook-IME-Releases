@@ -1,0 +1,13 @@
+jtc	碣滩茶	143
+jtf	卷筒粉	141
+jtthb	鸡汤氽海蚌	107
+jtlxc	敬亭绿雪茶	105
+jtzqs	鸡汤煮千丝	78
+jth	鸡蹄花	71
+jtgsb	姜太公柿饼	70
+jtsxht	鸡汤三鲜馄饨	66
+jtdg	卷筒蛋糕	64
+jtr	酱桃仁	62
+jtsyy	金腿烧圆鱼	59
+jtjy	金腿鲫鱼	51
+jtjss	鸡汤浸时蔬	44

@@ -1,0 +1,13 @@
+su shu da biao	素数打表	166
+su yin zi fen jie	素因子分解	163
+su shu pan ding	素数判定	161
+su shu pan duan	素数判断	149
+su shu shai	素数筛	149
+su shu shai fa	素数筛法	138
+su lv kong zhi	速率控制	136
+su shu shai xuan	素数筛选	135
+su zhu xi tong	宿主系统	128
+su shu shai xuan fa	素数筛选法	120
+su shu fen jie	素数分解	118
+su zhu ying yong cheng xu	宿主应用程序	106
+su du chuan gan qi	速度传感器	97

@@ -1,0 +1,60 @@
+jiang shui	浆水	286
+jiang ban ya	酱板鸭	195
+jiang rou si	酱肉丝	190
+jiang su cai	江苏菜	176
+jiang mi tiao	江米条	161
+jiang huang gua	酱黄瓜	160
+jiang yang rou	酱羊肉	157
+jiang mian tiao	浆面条	155
+jiang huang fen	姜黄粉	154
+jiang nai	姜奶	137
+jiang jiao yu tou	酱椒鱼头	133
+jiang jin mi hua tang	江津米花糖	126
+jiang zhi bing	姜汁饼	116
+jiang shao qie zi	酱烧茄子	108
+jiang yu gua	酱玉瓜	107
+jiang mi niang ya zi	江米酿鸭子	104
+jiang shui yu yu	浆水鱼鱼	103
+jiang zhi pai cha er	姜汁排叉儿	100
+jiang bao niu rou	酱爆牛肉	96
+jiang zhi pai gu	酱汁排骨	95
+jiang chao luo bo gao	酱炒萝卜糕	92
+jiang zhi re wo ji	姜汁热窝鸡	91
+jiang zhi wa kuai yu	酱汁瓦块鱼	88
+jiang shan lv mu dan cha	江山绿牡丹茶	84
+jiang hei cai	酱黑菜	83
+jiang shui tang	浆水汤	83
+jiang bei xiong ya zi	江北熊鸭子	82
+jiang cai si pin	酱菜四品	79
+jiang luo si	酱螺蛳	77
+jiang dou gao	豇豆糕	76
+jiang mi zao	江米枣	74
+jiang su tao ren	酱酥桃仁	74
+jiang zhi re wei ji	姜汁热味鸡	74
+jiang dou shao rou	豇豆烧肉	73
+jiang he tao	酱核桃	70
+jiang hong mu su	降红木素	70
+jiang kou dou fu gan	江口豆腐干	70
+jiang tai gong shi bing	姜太公柿饼	70
+jiang zhi yi shou cha	降脂益寿茶	70
+jiang bao qing xie	酱爆青蟹	68
+jiang shao jiao bai	酱烧茭白	68
+jiang si rou xie	姜丝肉蟹	68
+jiang cong xian jie zheng yu yun	姜葱蚬芥蒸鱼云	64
+jiang rong ning meng ju ji tui	姜茸柠檬锔鸡腿	62
+jiang tao ren	酱桃仁	62
+jiang ban ou	姜拌藕	59
+jiang bao rou su bing	酱爆肉酥饼	59
+jiang mi zhi kao ya pu	酱蜜汁烤鸭脯	59
+jiang zhi bian dou	姜汁扁豆	59
+jiang si niu rou	姜丝牛肉	56
+jiang zi hong you bai ye	疆字红油百叶	56
+jiang bao luo pian	酱爆螺片	51
+jiang nan wan	江南丸	51
+jiang shao dong gua tiao	酱烧冬瓜条	51
+jiang si ju rou xie	姜丝焗肉蟹	51
+jiang you nen ji	酱油嫩鸡	51
+jiang cha wu mei zhou	姜茶乌梅粥	44
+jiang xiang luo bo pi	酱香萝卜皮	44
+jiang yan su bing	姜堰酥饼	44
+jiang zhi ban bo cai	姜汁拌菠菜	44

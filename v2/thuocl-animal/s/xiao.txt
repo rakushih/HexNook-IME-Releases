@@ -1,0 +1,110 @@
+xiao wei han yang	小尾寒羊	198
+xiao que	小雀	190
+xiao li	小鲤	167
+xiao wei han yang yang zhi	小尾寒羊养殖	125
+xiao mo	小膜	124
+xiao gua chong bing	小瓜虫病	118
+xiao bi si	小鸊鷉	114
+xiao ying jie duan	效应阶段	110
+xiao mo xiang jing	小抹香鲸	107
+xiao ou	笑鸥	105
+xiao ming	效鸣	103
+xiao yan wei	小燕尾	100
+xiao zhua shui ta	小爪水獭	100
+xiao dou niu quan	小斗牛犬	98
+xiao ling gou	小灵狗	98
+xiao xing su ge lan mu yang quan	小型苏格兰牧羊犬	98
+xiao jin qian gui	小金钱龟	97
+xiao yin bao zi chong	小隐孢子虫	95
+xiao bian fu ya mu	小蝙蝠亚目	94
+xiao xing mu	鸮形目	94
+xiao que ying	小雀鹰	92
+xiao xiao	小鸮	91
+xiao zao qiao chong	小造桥虫	91
+xiao mei shan zhu	小梅山猪	90
+xiao ye ying	小夜鹰	89
+xiao si jiao she	小四脚蛇	86
+xiao huang ban nong die	小黄斑弄蝶	85
+xiao xing xue na rui quan	小型雪纳瑞犬	84
+xiao zi ban die	小紫斑蝶	84
+xiao fu xi zong	硝呋烯腙	83
+xiao kou hei lu	小口黑鲈	83
+xiao wei ling	小苇羚	83
+xiao yao zhu ke	逍遥蛛科	83
+xiao hua xun huan qiang	消化循环腔	82
+xiao mao zu shu	小毛足鼠	82
+xiao mo xiang jing shu	小抹香鲸属	81
+xiao che lun chong shu	小车轮虫属	80
+xiao ke dong wu qun	小壳动物群	80
+xiao lie tu gou	小猎兔狗	80
+xiao mai nian chong	小麦粘虫	80
+xiao ye jia	肖叶甲	79
+xiao gua chong shu	小瓜虫属	78
+xiao hong piao chong	小红瓢虫	78
+xiao mao wei	小毛猬	78
+xiao yi zhi	小翼指	78
+xiao ying e	小硬鳄	78
+xiao ye jia ke	肖叶甲科	76
+xiao ying nong du	效应浓度	76
+xiao ban mao	小斑猫	75
+xiao chi ling mao	小齿灵猫	75
+xiao mao hu zi	小猫虎子	75
+xiao ni long	肖尼龙	75
+xiao xian jiao mu du e	小线角木蠹蛾	75
+xiao zhao chao xie	小招潮蟹	75
+xiao huang juan ye e	小黄卷叶蛾	73
+xiao lou wei jia	小露尾甲	73
+xiao man yue ha	小满月蛤	73
+xiao pi ti	小鷿鷈	73
+xiao shao	肖蛸	73
+xiao she ying shui mu	小舌硬水母	73
+xiao xing tou zhuo mu niao	小星头啄木鸟	73
+xiao yuan ha	小圆蛤	73
+xiao zui bei mu	小嘴贝目	73
+xiao lou ji jing	小露脊鲸	70
+xiao mao tou ying	笑猫头鹰	70
+xiao mo xiang jing ya ke	小抹香鲸亚科	70
+xiao nong die	小弄蝶	70
+xiao wan zui hua mei	小弯嘴画眉	70
+xiao wu	孝乌	70
+xiao ye rong mu shi	小叶榕木虱	70
+xiao ban ji wei	小斑几维	67
+xiao bi si shu	小鸊鷉属	67
+xiao chi ri ben yin yu	小齿日本银鱼	67
+xiao chi ye zi mao	小齿椰子猫	67
+xiao er quan	小耳犬	67
+xiao huang fen die	小黄粉蝶	67
+xiao hui	小鮰	67
+xiao hui die ke	小灰蝶科	67
+xiao lu jiao shan hu	小鹿角珊瑚	67
+xiao mai hui fei shi	小麦灰飞虱	67
+xiao tu po	小兔猼	67
+xiao ya	啸鸭	67
+xiao ye mao	小叶猫	67
+xiao zao qiao ye e	小造桥夜蛾	67
+xiao ban ji wei niao	小斑几维鸟	62
+xiao ban ji weng	小斑姬鹟	62
+xiao cui niao shu	笑翠鸟属	62
+xiao die ke	绡蝶科	62
+xiao du fu yu	小杜父鱼	62
+xiao er da ying hou	小耳大婴猴	62
+xiao er si yan wei feng die	肖尔斯燕尾凤蝶	62
+xiao feng tou yan ou	小凤头燕鸥	62
+xiao hui zhang jiao tian niu	小灰长角天牛	62
+xiao lan hui die	小蓝灰蝶	62
+xiao li jia bu long	小力加布龙	62
+xiao mao luo	小帽螺	62
+xiao mao piao chong	小毛瓢虫	62
+xiao qi	小鮨	62
+xiao she xing bei	小舌形贝	62
+xiao sun	笑隼	62
+xiao xiao	笑鸮	62
+xiao xing hong qian bi	小型红铅笔	62
+xiao xiong mao ya ke	小熊猫亚科	62
+xiao yan jin xian ba	小眼金线鲃	62
+xiao ying bai yi	小楹白蚁	62
+xiao ying wu	鴞鹦鹉	62
+xiao yu xie	小玉蟹	62
+xiao yuan ye jia	小猿叶甲	62
+xiao yue mu jin zhu	小悦目金蛛	62
+xiao zhi yuan tiao jia	小直缘跳甲	62

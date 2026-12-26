@@ -1,0 +1,52 @@
+yu yun suan	与运算	310
+yu ming fu wu qi	域名服务器	272
+yu fen pei	预分配	266
+yu chu li zhi ling	预处理指令	262
+yu ming xi tong	域名系统	250
+yu fa jie xi	语法解析	221
+yu chu li cheng xu	预处理程序	216
+yu bian yi tou wen jian	预编译头文件	211
+yu bian yi zhi ling	预编译指令	211
+yu chu li ming ling	预处理命令	204
+yu ming fu wu	域名服务	203
+yu ding yi bian liang	预定义变量	191
+yu yan biao zhun	语言标准	185
+yu yan cheng xu	语言程序	182
+yu yin xin hao	语音信号	182
+yu yin chu li	语音处理	172
+yu yi jian cha	语义检查	170
+yu fa xi jie	语法细节	168
+yu yan xin xi	语言信息	163
+yu ce bian ma	预测编码	162
+yu yan shi bie	语言识别	160
+yu bian yi wen jian	预编译文件	153
+yu yin tong xin	语音通信	143
+yu yan cheng xu she ji	语言程序设计	140
+yu fa fen xi cheng xu	语法分析程序	138
+yu bian yi cheng xu	预编译程序	131
+yu yan sheng cheng	语言生成	128
+yu xian xiang si du	余弦相似度	123
+yu yan ji cheng cha xun	语言集成查询	122
+yu yin xin hao chu li	语音信号处理	118
+yu fang xing wei hu	预防性维护	105
+yu qing fen xi	舆情分析	105
+yu yi wang luo	语义网络	103
+yu fa guan xi	语法关系	97
+yu yan chu li cheng xu	语言处理程序	97
+yu yin zeng qiang	语音增强	91
+yu yi ju li	语义距离	88
+yu yi shu xing	语义属性	87
+yu yan huo qu	语言获取	80
+yu yi xiang guan xing	语义相关性	79
+yu fa fan chou	语法范畴	74
+yu fa shu xing	语法属性	74
+yu ming kong zhi qi	域名控制器	74
+yu yin shu ru fa	语音输入法	70
+yu fen jie	域分解	69
+yu ce kong zhi	预测控制	66
+yu ju ding yi fu	语句定义符	64
+yu fa miao shu yu yan	语法描述语言	61
+yu yi ci dian	语义词典	61
+yu yi shu	语义树	59
+yu yan xue li lun	语言学理论	58
+yu she guan li qi	预设管理器	55

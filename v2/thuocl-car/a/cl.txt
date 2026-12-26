@@ -1,0 +1,7 @@
+clk	出炉口	62
+clsg	车轮饰盖	60
+clwd	出炉温度	59
+clqd	残留强度	56
+cldphj	车轮动平衡机	54
+clwq	车辆外迁	41
+clwbz	车辆外摆值	23

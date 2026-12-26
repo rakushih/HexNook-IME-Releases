@@ -1,0 +1,12 @@
+chan qian zhen duan	产前诊断	446
+chan luan chang	产卵场	337
+chan su	蟾酥	174
+chan ru qi gan ran	产褥期感染	117
+chan chu du	蟾蜍毒	87
+chan hou jia zhuang xian yan	产后甲状腺炎	87
+chan bao	产宝	82
+chan bing	颤病	61
+chan hou jing shen bing	产后精神病	61
+chan she jiu xin wan	蟾麝救心丸	61
+chan hou zi gong fu jiu bu quan	产后子宫复旧不全	48
+chan pi bing	蟾皮病	48

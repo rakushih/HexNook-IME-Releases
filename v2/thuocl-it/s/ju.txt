@@ -1,0 +1,54 @@
+ju zhong xian shi	居中显示	322
+ju he han shu	聚合函数	301
+ju lei suan fa	聚类算法	292
+ju zhen xiang cheng	矩阵相乘	291
+ju jue fang wen	拒绝访问	281
+ju zhen yun suan	矩阵运算	271
+ju zhen kuai su mi	矩阵快速幂	266
+ju he guan xi	聚合关系	256
+ju jue fu wu	拒绝服务	248
+ju bu nei bu lei	局部内部类	246
+ju zhen bian huan	矩阵变换	246
+ju li ji suan	距离计算	243
+ju zhen fen jie	矩阵分解	237
+ju jue fu wu gong ji	拒绝服务攻击	230
+ju bu shua xin	局部刷新	227
+ju bu te zheng	局部特征	219
+ju li du liang	距离度量	216
+ju zhen cao zuo	矩阵操作	211
+ju zhen zhuan zhi	矩阵转置	188
+ju he shu ju	聚合数据	182
+ju bu cun chu	局部存储	177
+ju fa fen xi	句法分析	170
+ju fa gui ze	句法规则	162
+ju xing fu gai	矩形覆盖	161
+ju li xiang liang	距离向量	155
+ju bu zuo biao xi	局部坐标系	154
+ju xing mian ji bing	矩形面积并	151
+ju zhen xuan zhuan	矩阵旋转	139
+ju bing lei	句柄类	135
+ju zhen gou zao	矩阵构造	135
+ju yu wang ji shu	局域网技术	125
+ju fa jie gou	句法结构	123
+ju zhen ying yong	矩阵应用	123
+ju zhen jia su	矩阵加速	122
+ju zhen qiu dao	矩阵求导	117
+ju bu min gan ha xi	局部敏感哈希	114
+ju zhen you hua	矩阵优化	114
+ju bu mo shi	局部模式	107
+ju bu zong xian	局部总线	105
+ju yu wang fu wu qi	局域网服务器	102
+ju zhen lian cheng fa	矩阵链乘法	102
+ju bu ying yong	局部应用	100
+ju yu wang jiao huan ji	局域网交换机	95
+ju bu guang zhao mo xing	局部光照模型	92
+ju xing ji suan ji	巨型计算机	87
+ju zhen shi yan shi	矩阵实验室	87
+ju yu wang guang bo	局域网广播	86
+ju zhen shu ding li	矩阵树定理	82
+ju yu wang wang guan	局域网网关	81
+ju zi pian duan	句子片段	71
+ju fa guan xi	句法关系	66
+ju zhen qie huan qi	矩阵切换器	64
+ju yu wang duo bo	局域网多播	59
+ju fa mo shi shi bie	句法模式识别	53

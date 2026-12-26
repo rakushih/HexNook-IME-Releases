@@ -1,0 +1,31 @@
+niu tou quan	牛头犬	141
+niu mu	牛目	140
+niu fen lan quan	纽芬兰犬	131
+niu ying	牛蝇	126
+niu sha	牛鲨	124
+niu jiao feng	牛角蜂	108
+niu chong	纽虫	106
+niu dai tao chong	牛带绦虫	105
+niu luo	扭螺	103
+niu bi huang diao yu	牛鼻黄貂鱼	101
+niu pi ying	牛皮蝇	100
+niu xing dong wu	纽形动物	88
+niu ya ke	牛亚科	88
+niu bo li dun quan	纽波利顿犬	87
+niu jiao sai	牛角腮	87
+niu xing dong wu men	纽形动物门	84
+niu shou can	牛手参	83
+niu liu xing re bing du	牛流行热病毒	82
+niu nang wei you	牛囊尾蚴	81
+niu bo li dun ao quan	纽波利顿獒犬	80
+niu yue bei	扭月贝	78
+niu mao jia fei	牛猫加菲	76
+niu liu wei peng zhang	牛瘤胃膨胀	75
+niu fen lan bai lang	纽芬兰白狼	73
+niu bo li dun quan	扭玻利顿犬	70
+niu chi mu	纽齿目	70
+niu tou ao quan	牛头獒犬	70
+niu yue bei mu	扭月贝目	70
+niu bang gen jie xian chong	牛蒡根结线虫	62
+niu bing du fu xie	牛病毒腹泻	62
+niu jiao hua chi ji ma	牛角花齿蓟马	62

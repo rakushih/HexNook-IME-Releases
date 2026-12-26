@@ -1,0 +1,5 @@
+cdpzc	从动盘总成	100
+cdyzc	从动圆柱齿	37
+cdyzcl	从动圆柱齿轮	37
+cdzty	传动轴凸缘	35
+cdkz	充电卡子	27

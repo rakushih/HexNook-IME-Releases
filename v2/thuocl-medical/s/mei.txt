@@ -1,0 +1,39 @@
+mei sha tong	美沙酮	419
+mei chen	煤尘	380
+mei rong bao jian	美容保健	329
+mei du luo xuan ti	梅毒螺旋体	240
+mei jun gan ran	霉菌感染	232
+mei rong shu	美容术	221
+mei rong yi xue	美容医学	199
+mei guo yao dian	美国药典	196
+mei gong chen fei	煤工尘肺	190
+mei rong xue	美容学	185
+mei xue ji chu	美学基础	145
+mei ni ai bing	梅尼埃病	140
+mei ni er zong he zheng	美尼尔综合征	127
+mei jun xing wai er dao yan	霉菌性外耳道炎	114
+mei ta huan su	美他环素	109
+mei lian mian yi xi fu shi yan	酶联免疫吸附试验	106
+mei min wei ma rong ye	美敏伪麻溶液	91
+mei pu wei ma pian	美扑伪麻片	91
+mei jia ming	美加明	87
+mei jun xing fei yan	霉菌性肺炎	87
+mei rong wai ke xue	美容外科学	87
+mei bo shu chu liang	每搏输出量	82
+mei luo xi lin na	美洛西林钠	82
+mei ke er qi shi	梅克尔憩室	76
+mei rong xin li xue	美容心理学	76
+mei rong pi fu ke xue	美容皮肤科学	69
+mei jun xing jiao mo yan	霉菌性角膜炎	61
+mei luo xi kang zhu she ye	美洛昔康注射液	61
+mei bi da	美吡哒	48
+mei du xing xin zang bing	梅毒性心脏病	48
+mei fei kang	美菲康	48
+mei fu wei	美复威	48
+mei lian mian yi xi fu ce ding	酶联免疫吸附测定	48
+mei luo pei nan	美洛培南	48
+mei rong hua zhuang pin xue	美容化妆品学	48
+mei rong yao wu xue	美容药物学	48
+mei si na	美司钠	48
+mei ta duo xin jiao nang	美他多辛胶囊	48
+mei yu wei ma jiao nang	美愈伪麻胶囊	48

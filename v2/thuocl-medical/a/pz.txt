@@ -1,0 +1,17 @@
+pzxyxy	疱疹性咽峡炎	212
+pzzt	偏执状态	195
+pzxnz	皮脂腺囊肿	122
+pzhblc	盘状红斑狼疮	114
+pzm	皮质盲	91
+pzsx	帕珠沙星	91
+pzxsz	膨胀性生长	91
+pzss	脾脏损伤	87
+pz	蹼趾	76
+pzjn	平痔胶囊	61
+pzxbnz	皮质性白内障	61
+pzgxwj	偏振光显微镜	48
+pzqfz	皮脂缺乏症	48
+pzxjmy	疱疹性结膜炎	48
+pzxnmy	疱疹性脑膜炎	48
+pzxzs	皮脂腺增生	48
+pzypy	疱疹样皮炎	48

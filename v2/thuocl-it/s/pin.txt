@@ -1,0 +1,5 @@
+pin jie zi fu chuan	拼接字符串	272
+pin xie jian cha	拼写检查	251
+pin fan mo shi	频繁模式	150
+pin yu lv bo	频域滤波	118
+pin yin bian ma	拼音编码	65

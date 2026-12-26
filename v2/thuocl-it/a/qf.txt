@@ -1,0 +1,12 @@
+qfz	浅复制	277
+qfsss	启发式搜索	189
+qfssf	启发式算法	178
+qfsff	启发式方法	168
+qfshb	启发式合并	160
+qfw	千分位	141
+qfshs	启发式函数	126
+qfsgz	启发式规则	122
+qfsjs	启发式技术	111
+qfzwx	签发者无效	84
+qfsxx	启发式信息	70
+qfszs	启发式知识	60

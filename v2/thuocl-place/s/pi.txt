@@ -1,0 +1,32 @@
+pi shan	皮山	227
+pi cun	皮村	178
+pi cai hu tong	辟才胡同	155
+pi xi na xiang	皮西那乡	144
+pi jiu lu	啤酒路	134
+pi kou zhen	皮口镇	132
+pi la li xiang	皮拉力乡	128
+pi pa tang	枇杷塘	125
+pi xian ke yun zhong xin	郫县客运中心	125
+pi he nu zu xiang	匹河怒族乡	123
+pi cai hu tong xi kou	辟才胡同西口	122
+pi ya le ma xiang	皮亚勒玛乡	119
+pi pa cun	琵琶村	117
+pi ku hu tong	皮库胡同	115
+pi wo xiang	皮窝乡	115
+pi te kai en	皮特凯恩	102
+pi chai hu tong	劈柴胡同	98
+pi ge zhuang	皮各庄	98
+pi hua lu kou	郫花路口	98
+pi te kai en dao	皮特凯恩岛	98
+pi xian yi yuan	郫县医院	98
+pi ca xiang	皮擦乡	93
+pi jiu hua gong si	啤酒花公司	93
+pi pa jie dao	琵琶街道	93
+pi xian bei da jie	郫县北大街	93
+pi cai hu tong dong kou	辟才胡同东口	87
+pi cun xi kou	皮村西口	87
+pi ge zhuang er cun	皮各庄二村	87
+pi qia ke song de zhen	皮恰克松地镇	87
+pi shan	毗山	87
+pi zhou shi li kou xiao xue	邳州市李口小学	77
+pi zhou shi shi yan xiao xue	邳州市实验小学	77

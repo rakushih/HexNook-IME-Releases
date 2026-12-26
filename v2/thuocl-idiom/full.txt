@@ -1,0 +1,1016 @@
+# hexnook-scale: system
+ai men ai hu	挨门挨户	1400
+an bang ding guo	安邦定国	1221
+an bu wang wei	安不忘危	1618
+an jian shang ren	暗箭伤人	1186
+ao geng shou ye	熬更守夜	1179
+ao ran ting li	傲然挺立	1866
+ao ran yi li	傲然屹立	1400
+ba chu luo bo dai chu ni	拔出萝卜带出泥	1866
+ba shan ye yu	巴山夜雨	1281
+bai dao zi jin hong dao zi chu	白刀子进红刀子出	757
+bai fa ren song hei fa ren	白发人送黑发人	1866
+bai hua qi fang bai jia zheng ming	百花齐放百家争鸣	713
+bai hua zheng yan	百花争妍	1241
+bai hua zheng yan	百花争艳	1866
+bai kong qian chuang	百孔千疮	1172
+bai mian shu sheng	白面书生	1326
+bai nian da ye	百年大业	1650
+bai shou fang hui du shu chi	白首方悔读书迟	604
+bai si bu jie	百思不解	1866
+bai wan xiong shi	百万雄师	1447
+bai wu yi yong shi shu sheng	百无一用是书生	667
+bai xing er gui	败兴而归	1866
+bai zhe bu hui	百折不回	1866
+bai zu zhi chong si er bu jiang	百足之虫死而不僵	724
+ban bo lu li	斑驳陆离	1465
+ban jin dui ba liang	半斤对八两	724
+bao ban dai ti	包办代替	1866
+bao luo wan you	包罗万有	1151
+bao shi zhong ri	饱食终日	1214
+bao tou da ku	抱头大哭	1261
+bao yu zhi si	鲍鱼之肆	1255
+bei er bu yong	备而不用	1543
+bei jing li xiang	背井离乡	1866
+ben gu bang ning	本固邦宁	1866
+bi jian er li	比肩而立	1866
+bi jian jie zhong	比肩接踵	1521
+bi jue feng qing	弊绝风清	1866
+bi kong ru xi	碧空如洗	1866
+bi kong wan li	碧空万里	1136
+bi lei fen ming	壁垒分明	1660
+bi li qian ren	壁立千仞	1798
+bi men si guo	闭门思过	1532
+bi ren er mu	避人耳目	1866
+bi shang bu zu bi xia you yu	比上不足比下有余	1570
+bi shui qing shan	碧水青山	1866
+bi yi qi fei	比翼齐飞	1866
+bi zou long she	笔走龙蛇	1769
+bian dong bu ju	变动不居	1774
+bian huan wu qiong	变幻无穷	1720
+bie you zi wei	别有滋味	1307
+bin ke ying men	宾客盈门	1850
+bin peng man zuo	宾朋满座	1465
+bing gong ban li	秉公办理	1228
+bing lai jiang dang shui lai tu yan	兵来将挡水来土掩	997
+bing lai ru shan dao	病来如山倒	1798
+bing ma wei dong liang cao xian xing	兵马未动粮草先行	885
+bing mo chan shen	病魔缠身	1866
+bo jian chou si	剥茧抽丝	1554
+bo le xiang ma	伯乐相马	1866
+bu bu deng gao	步步登高	1482
+bu ce feng yun	不测风云	1326
+bu cheng fang yuan	不成方圆	1866
+bu gan wen jin	不敢问津	1300
+bu jian tu zi bu sa ying	不见兔子不撒鹰	981
+bu jiao er zhu	不教而诛	1255
+bu pa yi wan jiu pa wan yi	不怕一万就怕万一	1235
+bu ping ze ming	不平则鸣	1504
+bu qiu you gong dan qiu wu guo	不求有功但求无过	1634
+bu rong fen shuo	不容分说	1841
+bu ru hu xue yan de hu zi	不入虎穴焉得虎子	724
+bu shi ren jian yan huo	不食人间烟火	1866
+bu xi gong ben	不惜工本	1866
+bu xun si qing	不徇私情	1866
+bu yao er yu	不药而愈	1186
+bu yi gui ju	不以规矩	1866
+bu yue lei chi	不越雷池	1866
+bu zai qi wei bu mou qi zheng	不在其位不谋其政	679
+bu zhi jiu li	不知就里	1207
+bu zhi xia luo	不知下落	1866
+bu zhi you han	不知有汉	1136
+bu zi you wu ning si	不自由毋宁死	617
+cai yun heng tong	财运亨通	1376
+can ruo fan xing	灿若繁星	1122
+cang cui yu di	苍翠欲滴	1613
+cang song cui bai	苍松翠柏	1866
+ce mu er shi	侧目而视	1158
+cen ci bu yi	参差不一	1144
+cen ci cuo luo	参差错落	1207
+cha chi nan tao	插翅难逃	1803
+cha wu shi ju	查无实据	1866
+cha zhi hao li miu yi qian li	差之毫厘谬以千里	564
+chai dong bu xi	拆东补西	1122
+chang bei bu xie	常备不懈	1866
+chang dui tai xi	唱对台戏	1866
+chang jiang tian qian	长江天堑	1274
+chang jue yi shi	猖獗一时	1268
+chang zu jin zhan	长足进展	1866
+che di cheng qing	彻底澄清	1122
+che ru liu shui ma ru long	车如流水马如龙	604
+chen gui lou xi	陈规陋习	1866
+chen xin jing qi	沉心静气	1241
+chen zha fan qi	沉渣泛起	1866
+cheng huan xi xia	承欢膝下	1376
+cheng long kuai xu	乘龙快婿	1122
+cheng men shi huo	城门失火	1866
+cheng men shi huo yang ji chi yu	城门失火殃及池鱼	1186
+cheng qi bu bei	乘其不备	1866
+cheng qun jie huo	成群结伙	1186
+cheng shi bu zu	成事不足	1186
+cheng shi bu zu bai shi you yu	成事不足败事有余	885
+cheng xian qi hou	承先启后	1774
+cheng xin shi yi	诚心实意	1745
+cheng xing er lai	乘兴而来	1866
+cheng xing er lai bai xing er gui	乘兴而来败兴而归	604
+cheng ye xiao he bai ye xiao he	成也萧何败也萧何	1022
+cheng you qin jian bai you she	成由勤俭败由奢	1794
+chi cheng jiang chang	驰骋疆场	1412
+chi ming shi jie	驰名世界	1510
+chi mu zhi nian	迟暮之年	1307
+chi you suo duan	尺有所短	1560
+chi yu zhi yang	池鱼之殃	1740
+chong guan yi nu wei hong yan	冲冠一怒为红颜	604
+chong kou er chu	冲口而出	1186
+chong luan die zhang	重峦叠嶂	1730
+chong qi lu zao	重起炉灶	1629
+chou chang bai jie	愁肠百结	1441
+chou mei jin suo	愁眉紧锁	1532
+chou ren xiang jian fen wai yan hong	仇人相见分外眼红	679
+chou yun can wu	愁云惨雾	1866
+chu e wu jin	除恶务尽	1866
+chu jing shang qing	触景伤情	1406
+chu jiu bu xin	除旧布新	1866
+chu kou shang ren	出口伤人	1603
+chu mou xian ce	出谋献策	1866
+chu mu jie shi	触目皆是	1430
+chu shi ti sheng	初试啼声	1603
+chu tou de chuan zi xian lan	出头的椽子先烂	679
+chu ying zhan chi	雏鹰展翅	1228
+chuan dao qiao tou zi ran zhi	船到桥头自然直	1046
+chuan jing song bao	传经送宝	1866
+chui kang jian mi	吹糠见米	1313
+chun feng man mian	春风满面	1400
+chun he jing ming	春和景明	1711
+chun hua qiu shi	春华秋实	1866
+chun hui da di	春回大地	1866
+chun se man yuan	春色满园	1866
+chun sheng xia zhang qiu shou dong cang	春生夏长秋收冬藏	655
+chun wu qiu dong	春捂秋冻	1866
+ci fu bi qi	此伏彼起	1294
+ci qi bi luo	此起彼落	1866
+cong e ru beng	从恶如崩	1769
+cong jian ru liu	从谏如流	1755
+cong rong jiu yi	从容就义	1465
+cong rong zi ru	从容自如	1357
+cong shan ru deng	从善如登	1730
+cong zhong yu li	从中渔利	1866
+cu xi tan xin	促膝谈心	1866
+cun bu nan yi	寸步难移	1235
+cun tu bu rang	寸土不让	1866
+cun you suo chang	寸有所长	1560
+da di hui chun	大地回春	1866
+da luo shui gou	打落水狗	1418
+da men bu chu er men bu mai	大门不出二门不迈	972
+da ru ling ce	打入另册	1576
+da shi hua xiao xiao shi hua le	大事化小小事化了	1866
+da si hui huo	大肆挥霍	1866
+da tie xian de zi shen ying	打铁先得自身硬	847
+da tou xiao wei	大头小尾	1186
+da xiao suan pan	打小算盘	1675
+da you qi se	大有起色	1345
+da yu ru zhu	大雨如注	1866
+da ze jian ji tian xia	达则兼济天下	1866
+da zhi da yong	大智大勇	1866
+dai ren shou guo	代人受过	1836
+dan feng chao yang	丹凤朝阳	1351
+dan po yi ming zhi	淡泊以明志	903
+dang er bian feng	当耳边风	1307
+dang mian luo dui mian gu	当面锣对面鼓	1022
+dao de wen zhang	道德文章	1493
+dao gao yi chi mo gao yi zhang	道高一尺魔高一丈	1866
+dao gao yi zhang	道高一丈	1866
+dao zi zui dou fu xin	刀子嘴豆腐心	1248
+de li bu ru ren he	地利不如人和	912
+de shi cheng bai	得失成败	1521
+de yi zhi bi	得意之笔	1179
+deng mi xia guo	等米下锅	1866
+deng xian shi zhi	等闲视之	1866
+di zhu zhi yi	地主之谊	1866
+di zhu zhong liu	砥柱中流	1618
+dian tie cheng jin	点铁成金	1482
+diao long hua feng	雕龙画凤	1345
+ding guo an bang	定国安邦	1779
+ding shi ding mao shi mao	丁是丁卯是卯	757
+ding zu er li	鼎足而立	1144
+diu zu bao ju	丢卒保车	1725
+dong dang bu ding	动荡不定	1864
+dong feng hao dang	东风浩荡	1281
+dong nuo xi cou	东挪西凑	1866
+dong nuo xi jie	东挪西借	1866
+dong pao xi dian	东跑西颠	1151
+dong tian fu di	洞天福地	1388
+dong zhe de jiu	动辄得咎	1866
+du chu xin cai	独出心裁	1538
+du duan du xing	独断独行	1158
+du jue hou huan	杜绝后患	1382
+duan jin shao liang	短斤少两	1866
+duan yuan can bi	断垣残壁	1624
+duo mou shan duan	多谋善断	1228
+duo nan xing bang	多难兴邦	1866
+e wan chang tan	扼腕长叹	1307
+e yu feng ying	阿谀逢迎	1570
+e yu zhong shang	恶语中伤	1363
+er gen qing jing	耳根清净	1214
+er long xi zhu	二龙戏珠	1866
+er shun zhi nian	耳顺之年	1581
+er sun zi you er sun fu	儿孙自有儿孙福	1228
+er zhe bi ju qi yi	二者必居其一	564
+fan gong zi wen	反躬自问	1650
+fan rong xing wang	繁荣兴旺	1866
+fan shou wei yun	翻手为云	1294
+fan shou wei yun fu shou wei yu	翻手为云覆手为雨	1332
+fang huan wei ran	防患未然	1866
+fang min zhi kou shen yu fang chuan	防民之口甚于防川	857
+fang xia tu dao li de cheng fo	放下屠刀立地成佛	578
+fei dan po wu yi ming zhi	非淡泊无以明志	1382
+fei ning jing wu yi zhi yuan	非宁静无以致远	1516
+fei xue wu yi guang cai	非学无以广才	757
+fei zhen zou xian	飞针走线	1859
+fei zhi wu yi cheng xue	非志无以成学	591
+fen fa you wei	奋发有为	1866
+fen jia xi chan	分家析产	1565
+fen shen wu shu	分身无术	1326
+fen wai yao rao	分外妖娆	1866
+fen wen wei qu	分文未取	1779
+fen yong dang xian	奋勇当先	1730
+feng chui lang da	风吹浪打	1639
+feng guan xu yuan	封官许愿	1866
+feng ji lang gao	风急浪高	1696
+feng qing qi shuang	风清气爽	1235
+feng shan kai lu yu shui da qiao	逢山开路遇水搭桥	679
+feng sheng he li cao mu jie bing	风声鹤唳草木皆兵	578
+feng su ren qing	风俗人情	1866
+feng yu bu gai	风雨不改	1866
+fu chao zhi xia wu wan luan	覆巢之下无完卵	930
+fu gui ji xiang	富贵吉祥	1866
+fu guo qiang min	富国强民	1465
+fu jin zhui xi	抚今追昔	1866
+fu lao xie you	扶老携幼	1866
+fu lu shou xi	福禄寿喜	1813
+fu qi fan mu	夫妻反目	1587
+fu wei jiu kun	扶危救困	1186
+fu xing gao zhao	福星高照	1294
+fu yan tang se	敷衍搪塞	1363
+fu zhai zi huan	父债子还	1400
+fu zhu yi ju	付诸一炬	1339
+gai e cong shan	改恶从善	1200
+gan da lei bu xia yu	干打雷不下雨	1294
+gan kai wan duan	感慨万端	1745
+gan ku yu gong	甘苦与共	1779
+gan xin qing yuan	甘心情愿	1274
+gang zhi bu e	刚直不阿	1866
+gao lao huan xiang	告老还乡	1866
+gao shan jun ling	高山峻岭	1845
+ge bu xiang rang	各不相让	1866
+gen gu wei you	亘古未有	1363
+gen shen ye mao	根深叶茂	1866
+gong er wang si	公而忘私	1866
+gong fu zhi wang	功夫之王	1866
+gong he xin xi	恭贺新禧	1376
+gong qi yi dian bu ji qi yu	攻其一点不及其余	788
+gong shang guo shi	共商国是	1866
+gong si jian gu	公私兼顾	1363
+gong zheng lian jie	公正廉洁	1866
+gong zheng lian ming	公正廉明	1532
+gu li wu zhu	孤立无助	1618
+gu mu can tian	古木参天	1866
+gu sheng xian xian	古圣先贤	1750
+gu tai fu meng	故态复萌	1866
+gu tu nan li	故土难离	1866
+gu xi yang jian	姑息养奸	1866
+gu yue xuan tian	鼓乐喧天	1866
+gu zu gan jin	鼓足干劲	1866
+gua mian zhan pai	挂免战牌	1769
+guan gua gu du	鳏寡孤独	1866
+guan men bi hu	关门闭户	1866
+guang fu jiu wu	光复旧物	1158
+guang rong sui yue	光荣岁月	1228
+guang zhong bo shou	广种薄收	1866
+gui jue duo bian	诡谲多变	1351
+guo jia xing wang pi fu you ze	国家兴亡匹夫有责	767
+guo jiang zhi ji	过江之鲫	1866
+hai di lao zhen	海底捞针	1172
+hai kuo tian gao	海阔天高	1151
+han bao yu fang	含苞欲放	1866
+han liu man mian	汗流满面	1345
+han sheng ru lei	鼾声如雷	1493
+han yuan jiao qu	喊冤叫屈	1221
+hao bu li ji zhuan men li ren	毫不利己专门利人	912
+hao qi chang cun	浩气长存	1866
+hao ren nan zuo	好人难做	1774
+hao wu yi yi	毫无疑义	1866
+he fa tong yan	鹤发童颜	1866
+he yi er wo	和衣而卧	1248
+heng chong zhi chuang	横冲直闯	1603
+heng sheng zhi jie	横生枝节	1866
+hu shu bu du	户枢不蠹	1510
+hua hua xing jing	花花型警	724
+hua zhong you hua	话中有话	1644
+huan beng luan tiao	欢蹦乱跳	1441
+huan bu ji ji	缓不济急	1499
+huan fa qing chun	焕发青春	1866
+huan nan fu qi	患难夫妻	1866
+huan nan zhi jiao	患难之交	1866
+huan wo he shan	还我河山	1281
+huang dan wu ji	荒诞无稽	1288
+huang fa chui tiao	黄发垂髫	1281
+huang liang mei meng	黄粱美梦	1560
+huang zuo yi tuan	慌作一团	1300
+hui cui yi tang	荟萃一堂	1376
+hui feng he chang	惠风和畅	1866
+hui guo zi xin	悔过自新	1866
+hui hen jiao jia	悔恨交加	1866
+hui jia shu nan	毁家纾难	1300
+hui tian zhi li	回天之力	1376
+hui yu yi xue	毁于蚁穴	1351
+huo cong tian jiang	祸从天降	1866
+huo dao lao xue dao lao	活到老学到老	1866
+huo qi xiao qiang	祸起萧墙	1376
+huo shang jia you	火上加油	1866
+ji bu ke shi shi bu zai lai	机不可失时不再来	578
+ji e ru chou	嫉恶如仇	1866
+ji e ru chou	疾恶如仇	1866
+ji fei cheng shi	积非成是	1300
+ji feng bao yu	疾风暴雨	1866
+ji ji wu wen	寂寂无闻	1288
+ji ji yi tang	济济一堂	1866
+ji ji zhong liu	击楫中流	1235
+ji lai zhi ze an zhi	既来之则安之	1655
+ji qing ji zhong	畸轻畸重	1866
+ji sha cheng ta	积沙成塔	1720
+ji shan cheng de	积善成德	1680
+ji shan zhi jia bi you yu qing	积善之家必有余庆	713
+ji shi jiu ren	济世救人	1179
+ji shui cheng yuan	积水成渊	1592
+ji suo bu yu wu shi yu ren	己所不欲勿施于人	1866
+ji tu cheng shan	积土成山	1855
+ji xi nan gai	积习难改	1608
+ji xing gao zhao	吉星高照	1400
+ji zhuo yang qing	激浊扬清	1866
+jia huo yu ren	嫁祸于人	1859
+jia ji sui ji	嫁鸡随鸡	1294
+jia ji sui ji jia gou sui gou	嫁鸡随鸡嫁狗随狗	735
+jia yan yi xing	嘉言懿行	1261
+jia you er nv	家有儿女	1866
+jia zei nan fang	家贼难防	1644
+jian dan qin xin	剑胆琴心	1129
+jian guan bu jing	见惯不惊	1527
+jian le zhi ma diu le xi gua	拣了芝麻丢了西瓜	788
+jian lie xin xi	见猎心喜	1608
+jian long xie jia	见龙卸甲	1006
+jian nan qu zhe	艰难曲折	1866
+jian qiang bu qu	坚强不屈	1866
+jian shan tian xia	兼善天下	1376
+jian wang zhi lai	鉴往知来	1866
+jian yi yang de	俭以养德	1866
+jian zai xian shang bu de bu fa	箭在弦上不得不发	1136
+jian zhen bu yu	坚贞不渝	1745
+jiang fa fen ming	奖罚分明	1866
+jiang jing shuo fa	讲经说法	1214
+jiang shan yi gai ben xing nan yi	江山易改本性难移	788
+jiang shi lao de la	姜是老的辣	956
+jiang xin xiu mu	讲信修睦	1866
+jiang xiong xiong yi wo	将熊熊一窝	875
+jiao zhuo bu an	焦灼不安	1382
+jie fa fu qi	结发夫妻	1136
+jie gu yu jin	借古喻今	1339
+jie ji yong ren	戒急用忍	1711
+jie jin xin li	竭尽心力	1300
+jie nang xiang zhu	解囊相助	1866
+jie tan xiang yi	街谈巷议	1866
+jie yi shi huo	解疑释惑	1866
+jin feng song shuang	金风送爽	1866
+jin huai tan bai	襟怀坦白	1866
+jin ma bi ji	金马碧鸡	828
+jin sheng yu zhen	金声玉振	1320
+jin xiang qing qie	近乡情怯	1441
+jin xiu he shan	锦绣河山	1866
+jin xiu qian cheng	锦绣前程	1866
+jin yu liang yuan	金玉良缘	1543
+jin yu qi wai bai xu qi zhong	金玉其外败絮其中	981
+jing cha mo ming	惊诧莫名	1294
+jing cheng suo zhi jin shi wei kai	精诚所至金石为开	642
+jing chu sui shi ji	荆楚岁时记	1061
+jing hun bu ding	惊魂不定	1235
+jing que miao zhun	精确瞄准	1476
+jing xi jiao jia	惊喜交加	1221
+jing ye le qun	敬业乐群	1313
+jing ying can dan	经营惨淡	1866
+jiu di chong you	旧地重游	1808
+jiu hou shi yan	酒后失言	1165
+jiu hua chong ti	旧话重提	1866
+jiu ji bu jiu qiong	救急不救穷	1465
+jiu tian lan yue	九天揽月	1866
+ju bu jian nan	举步艰难	1193
+ju da bu yi	居大不易	1151
+ju gong jin cui si er hou yi	鞠躬尽瘁死而后已	1129
+ju guo yi zhi	举国一致	1339
+ju ren qian li zhi wai	拒人千里之外	1054
+ju shao cheng duo	聚少成多	1418
+ju shi jie zhi	举世皆知	1680
+ju zhi da fang	举止大方	1281
+ju zhong zi shi	聚众滋事	1866
+juan qi qian xian	捐弃前嫌	1465
+jue kou bu tan	绝口不谈	1186
+jun ling ru shan	军令如山	1412
+kai gong mei you hui tou jian	开弓没有回头箭	1866
+kan ke bu ping	坎坷不平	1554
+kang kai jiu yi	慷慨就义	1685
+kao shan chi shan kao shui chi shui	靠山吃山靠水吃水	1281
+ke ji feng gong	克己奉公	1866
+ke ku nai lao	刻苦耐劳	1827
+ke qin ke jian	克勤克俭	1866
+ke sui zhu bian	客随主便	1207
+kong hua lian pian	空话连篇	1172
+kong kong dao ren	空空道人	591
+kou fu xin fu	口服心服	1822
+ku kou liang yao	苦口良药	1527
+ku le bu jun	苦乐不均	1765
+ku nan shen zhong	苦难深重	1866
+kuai ren kuai yu	快人快语	1866
+kui yu yi xue	溃于蚁穴	1866
+lao da tu shang bei	老大徒伤悲	1326
+lao ma shi tu	老马识途	1351
+lao sao tai sheng fang chang duan	牢骚太盛防肠断	757
+lao shi dong zhong	劳师动众	1866
+lao shu guo jie	老鼠过街	1459
+lao shu guo jie ren ren han da	老鼠过街人人喊打	1054
+lao you suo zhong	老有所终	1235
+lao zi ying xiong er hao han	老子英雄儿好汉	1114
+le er wang fan	乐而忘返	1394
+lei sheng da yu dian xiao	雷声大雨点小	1866
+li hai xiang guan	利害相关	1424
+li hai you guan	利害攸关	1193
+li jiu mi jian	历久弥坚	1866
+li qi gu guai	离奇古怪	1179
+li shen chu shi	立身处世	1549
+li xiang bei jing	离乡背井	1866
+li xing jie yue	厉行节约	1866
+li yi jun zhan	利益均沾	1866
+lian zhong san yuan	连中三元	1281
+liang qin ze mu	良禽择木	1288
+liang shang jun zi	梁上君子	1822
+liang you bu fen	良莠不分	1307
+liao ruo chen xing	寥若晨星	1866
+liao yuan zhi huo	燎原之火	1400
+lin bie zeng yan	临别赠言	1670
+lin ji chu zhi	临机处置	1613
+ling da sui qiao	零打碎敲	1755
+ling yan kan dai	另眼看待	1618
+ling yun zhuang zhi	凌云壮志	1499
+liu chu xing wang	六畜兴旺	1543
+liu luo ta xiang	流落他乡	1435
+long ma jing shen	龙马精神	1866
+long sheng long feng sheng feng	龙生龙凤生凤	702
+long teng hu yue	龙腾虎跃	1866
+lu jian bu ping ba dao xiang zhu	路见不平拔刀相助	1459
+luo hua you yi liu shui wu qing	落花有意流水无情	564
+ma dao gong cheng	马到功成	1476
+ma que sui xiao wu zang ju quan	麻雀虽小五脏俱全	1866
+mai mai gong ping	买卖公平	1172
+man fu hu yi	满腹狐疑	1866
+man qiang re chen	满腔热忱	1866
+man yuan chun se	满园春色	1866
+mao lin xiu zhu	茂林修竹	1866
+mei you bu tou feng de qiang	没有不透风的墙	1866
+men hu dong kai	门户洞开	1307
+men hu kai fang	门户开放	1866
+men jin sen yan	门禁森严	1504
+mi luo jin gu	密锣紧鼓	1866
+mian bu gai se xin bu tiao	面不改色心不跳	1151
+mian mian bu duan	绵绵不断	1603
+mian mu yi xin	面目一新	1680
+mian shou ji yi	面授机宜	1866
+mian you nan se	面有难色	1538
+miao wu ren yan	渺无人烟	1538
+miao wu yin xun	渺无音讯	1158
+miao yu ru zhu	妙语如珠	1453
+min ban gong zhu	民办公助	1866
+min fu guo qiang	民富国强	1866
+min wei bang ben	民为邦本	1760
+ming bu zheng yan bu shun	名不正言不顺	1866
+ming cha an fang	明察暗访	1866
+ming de wei xin	明德惟馨	1357
+ming jing gao xuan	明镜高悬	1129
+ming luo kai dao	鸣锣开道	1866
+ming qiang yi duo an jian nan fang	明枪易躲暗箭难防	564
+ming wen xia er	名闻遐迩	1866
+ming xin ke gu	铭心刻骨	1228
+ming xiu zhan dao an du chen cang	明修栈道暗度陈仓	1144
+ming yuan jiao qu	鸣冤叫屈	1866
+ming zai dan xi	命在旦夕	1808
+miu zhong liu chuan	谬种流传	1172
+mo chi nan wang	没齿难忘	1214
+mo ci wei shen	莫此为甚	1172
+mo gao yi chi	魔高一尺	1866
+mo gao yi chi dao gao yi zhang	魔高一尺道高一丈	1597
+mo ji wei gan	墨迹未干	1634
+mo jian ca zhong	摩肩擦踵	1339
+mo ma li bing	秣马厉兵	1248
+mo ran zhi zhi	漠然置之	1554
+mu bu ren du	目不忍睹	1186
+mu bu xia ji	目不暇给	1516
+mu gu chen zhong	暮鼓晨钟	1363
+nan da dang hun	男大当婚	1730
+nan da dang hun nv da dang jia	男大当婚女大当嫁	956
+nan deng da ya zhi tang	难登大雅之堂	1866
+nan er xi xia you huang jin	男儿膝下有黄金	1570
+nan guo xian sheng	南郭先生	1866
+nan ju bei zhi	南橘北枳	1866
+nan yi li yu	难以理喻	1129
+nei cha wai diao	内查外调	1845
+nei wai jia gong	内外夹攻	1499
+ni er zhi yan	逆耳之言	1798
+nian qing pa zhong	拈轻怕重	1866
+nian shen ri jiu	年深日久	1345
+nian yu gu xi	年逾古稀	1866
+nian yu hua jia	年逾花甲	1866
+ning wei yu sui bu wei wa quan	宁为玉碎不为瓦全	655
+nong jia cheng zhen	弄假成真	1866
+nong yin bi ri	浓荫蔽日	1294
+nong zhuang dan mo	浓妆淡抹	1307
+nu huo chong tian	怒火冲天	1200
+pai ban ding an	拍板定案	1866
+pai chi yi ji	排斥异己	1784
+pan long fu feng	攀龙附凤	1406
+pen bo yu chu	喷薄欲出	1720
+pen yun tu wu	喷云吐雾	1261
+peng cheng wan li	鹏程万里	1376
+peng peng bo bo	蓬蓬勃勃	1831
+peng you qi bu ke qi	朋友妻不可欺	564
+pi gan li dan	披肝沥胆	1634
+pi hong dai hua	披红戴花	1406
+pi zhi bu cun mao jiang yan fu	皮之不存毛将焉附	1136
+pian shou zhi zu	胼手胝足	1750
+pian yan zhi yu	片言只语	1412
+pin jian bu neng yi	贫贱不能移	1866
+ping shi bu shao xiang	平时不烧香	798
+ping tou pin zu	评头品足	1831
+po ge lu yong	破格录用	1320
+po zhu zhi shi	破竹之势	1459
+qi bi cong rong	弃笔从戎	1493
+qi bu shan zhe er gai zhi	其不善者而改之	1006
+qi e cong shan	弃恶从善	1339
+qi feng leng yu	凄风冷雨	1866
+qi guan chang hong	气贯长虹	1864
+qi hei yi tuan	漆黑一团	1482
+qi ren zhi you	杞人之忧	1214
+qi shi er hang	七十二行	1172
+qi wan ba guai	七弯八拐	1345
+qi wei xiang tou	气味相投	1221
+qi yan ye shan	其言也善	1214
+qian bu zhe cun hou bu zhe dian	前不着村后不着店	1866
+qian du hou zhui	前堵后追	1122
+qian jin zhong dan	千斤重担	1866
+qian li zhi di hui yu yi xue	千里之堤毁于蚁穴	1400
+qian li zhi di kui yu yi xue	千里之堤溃于蚁穴	1255
+qian li zhi xing shi yu zu xia	千里之行始于足下	1725
+qian ren zai shu hou ren cheng liang	前人栽树后人乘凉	1400
+qian ren zhong shu hou ren cheng liang	前人种树后人乘凉	617
+qian shi bu wang hou shi zhi shi	前事不忘后事之师	1665
+qian si hou xiang	前思后想	1435
+qian wu gu ren hou wu lai zhe	前无古人后无来者	1430
+qiang guo fu min	强国富民	1866
+qiang li kai hua qiang wai xiang	墙里开花墙外香	1268
+qiao qian zhi xi	乔迁之喜	1866
+qiao zhuang gai ban	乔装改扮	1549
+qie chi tong hen	切齿痛恨	1207
+qie zhong shi bi	切中时弊	1866
+qin jin zhi hao	秦晋之好	1441
+qin lin qi jing	亲临其境	1597
+qin ren fei fu	沁人肺腑	1165
+qin ru shou zu	亲如手足	1172
+qin shi bu an	寝食不安	1866
+qin tong chou kuai	亲痛仇快	1400
+qin zhe tong chou zhe kuai	亲者痛仇者快	1241
+qing che jian cong	轻车简从	1866
+qing chu yu lan sheng yu lan	青出于蓝胜于蓝	1084
+qing ge man wu	轻歌曼舞	1735
+qing hua dong men	清华东门	724
+qing lian zheng zhi	清廉正直	1179
+qing nang xiang zhu	倾囊相助	1866
+qing shen si hai	情深似海	1307
+qing yan xi yu	轻言细语	1866
+qing zhuang qian jin	轻装前进	1866
+qiong jiang yu ye	琼浆玉液	1313
+qiong ze du shan qi shen	穷则独善其身	1866
+qiu da tong cun xiao yi	求大同存小异	1294
+qiu shui yi ren	秋水伊人	1158
+qu li guai wan	曲里拐弯	1193
+qu qi jing hua qu qi zao po	取其精华去其糟粕	1268
+qu xin yu min	取信于民	1866
+qu xin yu ren	取信于人	1866
+qu zhi bu jin yong zhi bu jie	取之不尽用之不竭	1866
+quan yi zhi ce	权宜之策	1482
+que chi shao chuan	缺吃少穿	1587
+re huo shao shen	惹火烧身	1696
+ren bu fan wo wo bu fan ren	人不犯我我不犯人	757
+ren bu wei ji tian zhu de mie	人不为己天诛地灭	655
+ren bu zhi gui bu jue	人不知鬼不觉	972
+ren cai liang shi	人财两失	1760
+ren di sheng shu	人地生疏	1351
+ren er wu xin	人而无信	1841
+ren fei sheng xian shu neng wu guo	人非圣贤孰能无过	930
+ren huo yi zhang lian	人活一张脸	956
+ren jian zheng dao shi cang sang	人间正道是沧桑	1866
+ren qiong zhi bu duan	人穷志不短	1077
+ren shan bei ren qi	人善被人欺	578
+ren shi bu xing	人事不省	1866
+ren wang zheng xi	人亡政息	1866
+ren wei dao zu wo wei yu rou	人为刀俎我为鱼肉	778
+ren wen hui cui	人文荟萃	1866
+ren wu yuan lv bi you jin you	人无远虑必有近忧	875
+ren xiao gui da	人小鬼大	1521
+ren xin qi tai shan yi	人心齐泰山移	724
+ren xin ren shu	仁心仁术	1339
+ren yan chou mi	人烟稠密	1370
+ren zhe jian ren zhi zhe jian zhi	仁者见仁智者见智	1866
+ren zhe le shan	仁者乐山	1866
+ren zhi jiang si qi yan ye shan	人之将死其言也善	578
+ri chu er zuo ri ru er xi	日出而作日入而息	617
+ri shen yi ri	日甚一日	1459
+rong ma sheng ya	戎马生涯	1866
+rong yu yi lu	熔于一炉	1307
+ru chi ru kuang	如痴如狂	1172
+ru jian zai xian	如箭在弦	1618
+ru lin shen yuan ru lv bao bing	如临深渊如履薄冰	578
+ru peng xiao xian	如烹小鲜	1597
+ru qing ru li	入情入理	1866
+ru ren yin shui leng nuan zi zhi	如人饮水冷暖自知	746
+ru zui ru chi	如醉如痴	1866
+ruo peng xiao xian	若烹小鲜	1560
+san qian li jiang shan	三千里江山	702
+san ren xing bi you wo shi	三人行必有我师	1332
+san yang kai tai	三阳开泰	1803
+se dan bao tian	色胆包天	1789
+shan guang shui se	山光水色	1382
+shan shui xiang lian	山水相连	1261
+shang qing xia da	上情下达	1866
+shang xia tong xin	上下同心	1866
+shang xia tong yu	上下同欲	1822
+shang xin le shi	赏心乐事	1357
+shang you tian tang xia you su hang	上有天堂下有苏杭	702
+shang zhi tian wen xia zhi de li	上知天文下知地理	921
+shao nian fu qi lao lai ban	少年夫妻老来伴	1172
+she de yi shen gua	舍得一身剐	1144
+she ji jiu ren	舍己救人	1866
+she ming pei jun zi	舍命陪君子	746
+shen dan li bo	身单力薄	1685
+shen jia bai bei	身价百倍	1516
+shen jiao zhong yu yan jiao	身教重于言教	1538
+shen qi huo xian	神气活现	1650
+shen qi shi zu	神气十足	1376
+shen qing hou yi	深情厚谊	1866
+shen qing zi ruo	神情自若	1866
+shen se zi ruo	神色自若	1288
+shen shan mi lin	深山密林	1866
+shen zai fu zhong bu zhi fu	身在福中不知福	1538
+shen zheng bu pa ying zi xie	身正不怕影子斜	1866
+sheng bu jiao bai bu nei	胜不骄败不馁	746
+sheng cai you dao	生财有道	1866
+sheng hua miao bi	生花妙笔	1570
+sheng ming zhi xia qi shi nan fu	盛名之下其实难副	642
+sheng yu que qi	声誉鹊起	1320
+sheng yu you huan si yu an le	生于忧患死于安乐	667
+shi bai shi cheng gong zhi mu	失败是成功之母	1388
+shi bu gan wei	食不甘味	1560
+shi bu guan ji gao gao gua qi	事不关己高高挂起	1866
+shi bu xia yan	食不下咽	1193
+shi bu zai lai	时不再来	1866
+shi du qing shen	舐犊情深	1745
+shi er bu jian ting er bu wen	视而不见听而不闻	847
+shi er jin chai	十二金钗	1172
+shi fei dian dao	是非颠倒	1345
+shi feng qi shi	适逢其时	1866
+shi ke ren shu bu ke ren	是可忍孰不可忍	1866
+shi nian shu mu bai nian shu ren	十年树木百年树人	1038
+shi ru shui huo	势如水火	1221
+shi ru zhen bao	视如珍宝	1136
+shi tong er xi	视同儿戏	1122
+shi wei wei tu	视为畏途	1624
+shi wu da xiao	事无大小	1382
+shi xin shi yi	实心实意	1639
+shi zhi bu yi	矢志不移	1866
+shi zhi dong yu shou zhi sang yu	失之东隅收之桑榆	591
+shou dao bing chu	手到病除	1765
+shou si de luo tuo bi ma da	瘦死的骆驼比马大	1730
+shou tu you ze	守土有责	1866
+shu bei li zhuan	树碑立传	1866
+shu sheng lang lang	书声琅琅	1866
+shu zhong wu da jiang	蜀中无大将	735
+shuai xian chui fan	率先垂范	1866
+shui guo di pi shi	水过地皮湿	894
+shui huo wu qing	水火无情	1866
+shui huo zhi zhong	水火之中	1587
+shui ke zai zhou	水可载舟	1129
+shui ke zai zhou yi ke fu zhou	水可载舟亦可覆舟	591
+shui neng zai zhou yi neng fu zhou	水能载舟亦能覆舟	1200
+shui zhong lao yue	水中捞月	1172
+shun wo zhe chang ni wo zhe wang	顺我者昌逆我者亡	713
+shuo chang dao duan	说长道短	1158
+si ma nan zhui	驷马难追	1482
+si ti bu qin wu gu bu fen	四体不勤五谷不分	591
+si yi heng xing	肆意横行	1560
+song he yan nian	松鹤延年	1165
+sui yue zheng rong	岁月峥嵘	1624
+sun ren hai ji	损人害己	1320
+suo da fei suo wen	所答非所问	788
+ta po tie xie	踏破铁鞋	1193
+ta po tie xie wu mi chu	踏破铁鞋无觅处	1581
+ta shan zhi shi ke yi gong yu	它山之石可以攻玉	702
+tai ping wu shi	太平无事	1435
+tai shan ya ding bu wan yao	泰山压顶不弯腰	1179
+tan wu fu hua	贪污腐化	1866
+tang lang bu chan huang que zai hou	螳螂捕蝉黄雀在后	1129
+tao li bu yan xia zi cheng qi	桃李不言下自成蹊	564
+tian bu pa de bu pa	天不怕地不怕	1866
+tian hai zao di	填海造地	1866
+tian ren zhi ji	天人之际	1394
+tian shi bu ru de li	天时不如地利	921
+tian suan ku la	甜酸苦辣	1521
+tian wai fei lai	天外飞来	1207
+tian wang hui hui shu er bu lou	天网恢恢疏而不漏	1866
+tian xia ben wu shi	天下本无事	938
+tian xia xing wang pi fu you ze	天下兴亡匹夫有责	757
+tian yao di dong	天摇地动	1388
+tian zhi di zhi	天知地知	1613
+tian zhi jia ye	添枝加叶	1207
+tiao he ding nai	调和鼎鼐	1370
+tong sheng tong qi	同声同气	1760
+tong xin he li	同心合力	1866
+tou hun mu xuan	头昏目眩	1179
+tou tong nao re	头痛脑热	1855
+tou tong yi tou jiao tong yi jiao	头痛医头脚痛医脚	1866
+tou xuan liang zhui ci gu	头悬梁锥刺股	912
+tu cai hai ming	图财害命	1740
+tu yang jie he	土洋结合	1597
+tu you qi ming	徒有其名	1665
+tui hua bian zhi	蜕化变质	1866
+tuo jiang zhi ma	脱缰之马	1326
+wan shi ju bei zhi qian dong feng	万事俱备只欠东风	1370
+wang fei xin ji	枉费心机	1193
+wang zhan bi wei	忘战必危	1866
+wei cheng feng qi	蔚成风气	1701
+wei ding zhi tian	未定之天	1400
+wei fei zuo e	为非作恶	1866
+wei qi bu yuan	为期不远	1866
+wei ran yi li	巍然屹立	1866
+wei wei dong ting	娓娓动听	1179
+wei wei er tan	娓娓而谈	1357
+wei wu bu neng qu	威武不能屈	1866
+wei wu bu qu	威武不屈	1592
+wei xi bu qian	畏葸不前	1493
+wei xie li you	威胁利诱	1499
+wei xin sao di	威信扫地	1193
+wen chang wen duan	问长问短	1866
+wen feng er tao	闻风而逃	1866
+wen feng er zhi	闻风而至	1822
+wen guo ze xi	闻过则喜	1866
+wen han wen nuan	问寒问暖	1866
+wen ren xue shi	文人学士	1207
+wen wu zhi dao	文武之道	1274
+wen zhe zu jie	闻者足戒	1603
+weng zhong zhi bie	瓮中之鳖	1836
+wo shou yan huan	握手言欢	1866
+wu fu lin men	五福临门	1235
+wu guan hong zhi	无关宏旨	1214
+wu ji ke cheng	无机可乘	1866
+wu li zu zhi de	无立足之地	1866
+wu suo bu ji	无所不及	1357
+wu suo ji dan	无所忌惮	1412
+wu suo yong xin	无所用心	1241
+wu wei ju quan	五味俱全	1288
+wu yi lei ju ren yi qun fen	物以类聚人以群分	604
+wu yi shan xiao er bu wei	勿以善小而不为	1866
+wu ying wu xing	无影无形	1424
+wu yuan zhi shui wu ben zhi mu	无源之水无本之木	818
+wu zi deng ke	五子登科	1685
+xi cong tian jiang	喜从天降	1866
+xi lai rang wang	熙来攘往	1866
+xi xi xiang tong	息息相通	1866
+xi xiao nu ma jie cheng wen zhang	嬉笑怒骂皆成文章	604
+xi yan bu cha	习焉不察	1376
+xia bi ru you shen	下笔如有神	1332
+xia chong bu ke yu bing	夏虫不可语冰	564
+xia er wen ming	遐迩闻名	1255
+xia lu xiang feng yong zhe sheng	狭路相逢勇者胜	1866
+xia qing shang da	下情上达	1866
+xia zhu ke ling	下逐客令	1307
+xian gong hou si	先公后私	1866
+xian ren hou ji	先人后己	1740
+xian xiao ren hou jun zi	先小人后君子	903
+xian yan xian yu	闲言闲语	1228
+xiang fu er xing	相辅而行	1165
+xiang yan cheng xi	相沿成习	1165
+xiang zhuang wu jian yi zai pei gong	项庄舞剑意在沛公	798
+xiao ti zhong xin	孝悌忠信	1665
+xiao yi da yi	晓以大义	1288
+xiao yi gan shi	宵衣旰食	1122
+xiao yi li hai	晓以利害	1850
+xin dong bu ru xing dong	心动不如行动	1866
+xin ji chi bu le re dou fu	心急吃不了热豆腐	1581
+xin jing dan han	心惊胆寒	1382
+xin zhong wu shu	心中无数	1765
+xing li chu bi	兴利除弊	1866
+xing li chu hai	兴利除害	1307
+xing rong qiao cui	形容憔悴	1122
+xing shi bi ren	形势逼人	1866
+xing xing zhi huo ke yi liao yuan	星星之火可以燎原	1866
+xing ying xiang sui	形影相随	1570
+xiong jiu jiu qi ang ang	雄赳赳气昂昂	1745
+xiong zhong you shu	胸中有数	1570
+xiu cai bu chu men	秀才不出门	828
+xiu qiao bu lu	修桥补路	1274
+xiu xin yang xing	修心养性	1241
+xu wei yi dai	虚位以待	1866
+xu ying gu shi	虚应故事	1228
+xuan xian ju neng	选贤与能	1543
+xuan xian ren neng	选贤任能	1866
+xuan ya jue bi	悬崖绝壁	1866
+xue er bu yan	学而不厌	1453
+xue fei suo yong	学非所用	1613
+xue rou xiang lian	血肉相连	1866
+xue xing nan er	血性男儿	1221
+xun gen jiu di	寻根究底	1268
+xun qing wang fa	徇情枉法	1388
+yan bi er guo	掩鼻而过	1866
+yan bi xin xing bi guo	言必信行必果	808
+yan bu jian xin bu fan	眼不见心不烦	1300
+yan guan liu lu er ting ba fang	眼观六路耳听八方	1193
+yan gui yu hao	言归于好	1554
+yan guo liu sheng	雁过留声	1382
+yan mo wu wen	湮没无闻	1608
+yan wei xin sheng	言为心声	1866
+yan zhe wu zui	言者无罪	1549
+yan zhong ding rou zhong ci	眼中钉肉中刺	667
+yang bing qian ri	养兵千日	1866
+yang bing qian ri yong bing yi shi	养兵千日用兵一时	938
+yang guan da dao	阳关大道	1326
+yang wei zhong yong	洋为中用	1866
+yang yang da guan	洋洋大观	1313
+yao wu zong ji	杳无踪迹	1274
+yao wu zong ying	杳无踪影	1186
+yao yan bu fan	要言不烦	1363
+yao yao xiang dui	遥遥相对	1193
+ye jing yu qin	业精于勤	1459
+ye jing yu qin huang yu xi	业精于勤荒于嬉	655
+yi bi zi hui	一鼻子灰	1866
+yi bo wei ping	一波未平	1866
+yi bo wei ping yi bo you qi	一波未平一波又起	1866
+yi bu zuo er bu xiu	一不做二不休	1866
+yi chao quan zai shou	一朝权在手	1144
+yi chuan shi shi chuan bai	一传十十传百	1866
+yi er zai zai er san	一而再再而三	1866
+yi fen geng yun yi fen shou huo	一分耕耘一分收获	1866
+yi fu dang guan wan fu mo kai	一夫当关万夫莫开	981
+yi gao dan da	艺高胆大	1172
+yi hong er qi	一哄而起	1866
+yi hua du fang	一花独放	1866
+yi huan wu qiong	遗患无穷	1248
+yi hui sheng liang hui shu	一回生两回熟	604
+yi ke fu zhou	亦可覆舟	1248
+yi kou chi ge pang zi	一口吃个胖子	1046
+yi lai shen shou fan lai zhang kou	衣来伸手饭来张口	1357
+yi lu feng chen	一路风尘	1576
+yi lun feng sheng	议论风生	1866
+yi mai xiang tong	一脉相通	1400
+yi mian zhi jiao	一面之交	1755
+yi ni feng guang	旖旎风光	1866
+yi pian dan xin	一片丹心	1624
+yi qi hun hun	以其昏昏	1151
+yi qi hun hun shi ren zhao zhao	以其昏昏使人昭昭	679
+yi qi ren zhi dao	以其人之道	1307
+yi qing yang xing	怡情养性	1470
+yi ran zi le	怡然自乐	1701
+yi ren de dao ji quan sheng tian	一人得道鸡犬升天	1241
+yi ren zhi xia wan ren zhi shang	一人之下万人之上	746
+yi ren zuo shi yi ren dang	一人做事一人当	1274
+yi ri bu jian ru ge san qiu	一日不见如隔三秋	617
+yi ri fu qi bai ri en	一日夫妻百日恩	1779
+yi ri zhi ji zai yu chen	一日之计在于晨	1499
+yi shen xu guo	以身许国	1281
+yi shen xun zhi	以身殉职	1866
+yi shi yi er shi er	一是一二是二	798
+yi shi zhi xuan	一时之选	1228
+yi shou bao lan	一手包揽	1165
+yi shou yan nian	益寿延年	1866
+yi shou yi jiao	一手一脚	1499
+yi tai wan fang	仪态万方	1370
+yi tai wan qian	仪态万千	1241
+yi tian yi di	一天一地	1179
+yi tiao dao zou dao hei	一条道走到黑	1866
+yi tuan qi hei	一团漆黑	1701
+yi wang wu bian	一望无边	1307
+yi wang zhi qian	一往直前	1268
+yi wen hui you	以文会友	1866
+yi wen qu shi	逸闻趣事	1655
+yi xiang bin ying	衣香鬓影	1307
+yi yan ji chu	一言既出	1382
+yi ye zhang mu bu jian tai shan	一叶障目不见泰山	1129
+yi yong er ru	一拥而入	1866
+yi yuan bao de	以怨报德	1570
+yi yuan fu shi	一元复始	1866
+yi zhe bu shen man pan jie shu	一着不慎满盘皆输	667
+yi zi zhi mao gong zi zhi dun	以子之矛攻子之盾	938
+yin che mai jiang	引车卖浆	1248
+yin lou jiu jian	因陋就简	1866
+yin ren zhi yi	因人制宜	1866
+yin yang la qiang tou	银样镴枪头	735
+yin you qi sheng	殷忧启圣	1221
+ying fei cao zhang	莺飞草长	1696
+ying si wu bi	营私舞弊	1866
+ying tou xiao kai	蝇头小楷	1592
+yong qi suo chang	用其所长	1339
+yong rong da du	雍容大度	1357
+yong zhi bu wang	永志不忘	1866
+you an ke cha	有案可查	1866
+you dan you shi	有胆有识	1850
+you fu tong xiang you nan tong dang	有福同享有难同当	690
+you jian yi lian you meng	又见一帘幽梦	630
+you ping you ju	有凭有据	1798
+you tou wu wei	有头无尾	1400
+you xin ru fen	忧心如焚	1866
+you yuan qian li lai xiang hui	有缘千里来相会	1430
+you yue zai xian	有约在先	1200
+you ze gai zhi wu ze jia mian	有则改之无则加勉	1701
+you zei xin mei zei dan	有贼心没贼胆	667
+yu bo wei ping	余波未平	1866
+yu bu jing ren	语不惊人	1288
+yu bu zuo bu cheng qi	玉不琢不成器	956
+yu jia zhi zui he huan wu ci	欲加之罪何患无辞	997
+yu mi zhi xiang	鱼米之乡	1866
+yu ren fang bian zi ji fang bian	与人方便自己方便	702
+yu shu qiong zhi	玉树琼枝	1207
+yu su bu da	欲速不达	1487
+yu weng zhi li	渔翁之利	1866
+yu xin he ren	于心何忍	1866
+yu yi shen yuan	寓意深远	1866
+yuan feng wei dong	原封未动	1665
+yuan jia dui tou	冤家对头	1504
+yuan she chong yang	远涉重洋	1866
+yuan you tou zhai you zhu	冤有头债有主	1268
+yuan yuan er lai	源源而来	1179
+yue ma yang bian	跃马扬鞭	1200
+yue xia lao ren	月下老人	1136
+yun jue bo gui	云谲波诡	1158
+yun zheng xia wei	云蒸霞蔚	1866
+zan kou bu jue	赞口不绝	1538
+zang shen yu fu	葬身鱼腹	1326
+zao yao huo zhong	造谣惑众	1866
+zao zhi jin ri	早知今日	1866
+zao zhi jin ri he bi dang chu	早知今日何必当初	1214
+ze lin er ju	择邻而居	1165
+ze pi hou shi	泽被后世	1521
+ze qi shan zhe er cong zhi	择其善者而从之	1859
+ze shan er cong	择善而从	1866
+ze you fan yan	啧有烦言	1866
+zhang jiang qi hao	长江七号	1760
+zhao cai jin bao	招财进宝	1866
+zhao fa xi zhi	朝发夕至	1866
+zhe ren er mu	遮人耳目	1650
+zhen tian dong di	震天动地	1634
+zhen tou xian nao	针头线脑	1866
+zheng chu duo men	政出多门	1866
+zheng ning mian mu	狰狞面目	1866
+zheng qian kong hou	争前恐后	1122
+zheng yi yan bi yi yan	睁一眼闭一眼	1866
+zhi ai nan xing	窒碍难行	1499
+zhi ci yi jia bie wu fen dian	只此一家别无分店	655
+zhi fa ru shan	执法如山	1866
+zhi jian shu mu bu jian sen lin	只见树木不见森林	1516
+zhi ke yi hui bu ke yan chuan	只可意会不可言传	1351
+zhi li bao bu zhu huo	纸里包不住火	1521
+zhi nan er jin	知难而进	1866
+zhi shang de lai zhong jue qian	纸上得来终觉浅	1866
+zhi sheng xian shi	至圣先师	1866
+zhi shi ren ren	志士仁人	1866
+zhi shu ji jian	直抒己见	1363
+zhi wo zui wo	知我罪我	1400
+zhi wu bu yan yan wu bu jin	知无不言言无不尽	778
+zhi zai si fang	志在四方	1866
+zhi zhi bu gu	置之不顾	1592
+zhi zhi nao hou	置之脑后	1603
+zhi zhi qi yi bu zhi qi er	只知其一不知其二	866
+zhi zu zhe chang le	知足者常乐	735
+zhong gua de gua zhong dou de dou	种瓜得瓜种豆得豆	604
+zhong shang zhi xia bi you yong fu	重赏之下必有勇夫	1418
+zhong xiao jie yi	忠孝节义	1459
+zhou guan fang huo	州官放火	1866
+zhou ye jian cheng	昼夜兼程	1866
+zhu jian wei li	铸剑为犁	1755
+zhuan heng ba hu	专横跋扈	1864
+zhuan men li ren	专门利人	1193
+zhuan wan mo jiao	转弯抹角	1200
+zhuang zhi hao qing	壮志豪情	1866
+zhun zhun gao jie	谆谆告诫	1866
+zhuo you cheng jiu	卓有成就	1866
+zi shi qi yan	自食其言	1560
+zi tai wan qian	姿态万千	1581
+zou ma kan hua	走马看花	1370
+zui ze nan tao	罪责难逃	1730
+zuo lin you li	左邻右里	1866
+zuo ru shi guan	作如是观	1543
+zuo shi liang ji	坐失良机	1755
+zuo shou yu ren zhi li	坐收渔人之利	778
+zuo wo bu ning	坐卧不宁	1521

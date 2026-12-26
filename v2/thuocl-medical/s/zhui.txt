@@ -1,0 +1,15 @@
+zhui luo shang	坠落伤	210
+zhui dong mai xing jing zhui bing	椎动脉型颈椎病	144
+zhui ji xing fei yan	坠积性肺炎	137
+zhui jian pan tuo chu	椎间盘脱出	112
+zhui ji di dong mai	椎基底动脉	103
+zhui feng yao jiu	追风药酒	99
+zhui ti wai xi fan ying	锥体外系反应	95
+zhui feng tou gu wan	追风透骨丸	91
+zhui guan nei ma zui	椎管内麻醉	91
+zhui jian pan bian xing	椎间盘变性	91
+zhui guan nei zhong liu qie chu shu	椎管内肿瘤切除术	87
+zhui ti wai xi ji bing	锥体外系疾病	76
+zhui feng tou gu pian	追风透骨片	61
+zhui jian pan zao ying	椎间盘造影	61
+zhui kong	椎孔	61

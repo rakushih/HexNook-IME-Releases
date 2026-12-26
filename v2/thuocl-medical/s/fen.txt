@@ -1,0 +1,42 @@
+fen sui xing gu zhe	粉碎性骨折	779
+fen zi sheng wu xue	分子生物学	484
+fen nie	分蘖	379
+fen zi yi chuan xue	分子遗传学	265
+fen lie zheng	分裂症	244
+fen san pian	分散片	201
+fen guang guang du ji	分光光度计	199
+fen mi xing zhong er yan	分泌性中耳炎	195
+fen zhen ji	粉针剂	182
+fen ceng chou yang	分层抽样	181
+fen zhi gan jun	分枝杆菌	181
+fen shui xian	分水线	174
+fen zi bing du xue	分子病毒学	171
+fen mi xing	分泌型	164
+fen zi shi bie	分子识别	156
+fen lei qun	分类群	147
+fen liu shu	分流术	145
+fen zi mian yi xue	分子免疫学	135
+fen guang guang du fa	分光光度法	131
+fen bu fen jiao nang	芬布芬胶囊	127
+fen fu la ming	芬氟拉明	127
+fen ka ma min jiao nang	酚咖麻敏胶囊	117
+fen ma mei min pian	酚麻美敏片	117
+fen lie qing gan xing jing shen bing	分裂情感性精神病	103
+fen zi yao li xue	分子药理学	95
+fen zi bing li xue	分子病理学	91
+fen zi ying xiang xue	分子影像学	82
+fen bu fen	芬布芬	76
+fen chen cai yang qi	粉尘采样器	69
+fen huang yi an zhu she ye	酚磺乙胺注射液	69
+fen lie xing ren ge zhang ai	分裂型人格障碍	69
+fen lou	粪瘘	69
+fen bian ming	酚苄明	61
+fen ci li xiao jing	粉刺立消净	61
+fen mi xing fu xie	分泌性腹泻	61
+fen tai ni tou pi tie ji	芬太尼透皮贴剂	61
+fen zi xi bao yi chuan xue	分子细胞遗传学	61
+fen an ka min pian	酚氨咖敏片	48
+fen chan jian gan jun	粪产碱杆菌	48
+fen qing wu lin wan	分清五淋丸	48
+fen xi xi bao xue	分析细胞学	48
+fen zhong du	酚中毒	48

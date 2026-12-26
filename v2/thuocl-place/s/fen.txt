@@ -1,0 +1,29 @@
+fen yang shi	汾阳市	232
+fen ling	粉岭	226
+fen xiang	粉巷	186
+fen zhong si	分钟寺	182
+fen tang	粉汤	177
+fen si ting	分司厅	149
+fen yang xian	汾阳县	136
+fen jiang nan	汾江南	134
+fen si ting hu tong	分司厅胡同	132
+fen shui cun	汾水村	130
+fen pu	粉铺	123
+fen zhuang	汾庄	122
+fen shui xiao qu	汾水小区	115
+fen dong gong yu	汾东公寓	110
+fen shang cun	坟上村	110
+fen jin jie	分金街	105
+fen zhang hu tong	奋章胡同	105
+fen zhong si qiao xi	分钟寺桥西	105
+fen zi hu tong	粉子胡同	105
+fen chang hu tong	粉厂胡同	102
+fen fang liu li jie she qu	粉房琉璃街社区	102
+fen he dao	汾河道	102
+fen shui xiao qu zong zhan	汾水小区总站	102
+fen chang	粪厂	98
+fen dou jing ying suo	奋斗经营所	98
+fen jiang li jiao	汾江立交	98
+fen dou zhen	奋斗镇	93
+fen chen cun	汾陈村	77
+fen zhou hu tong	汾州胡同	77

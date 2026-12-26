@@ -1,0 +1,10 @@
+lpz	零配置	237
+lph	令牌环	180
+lplssz	拉普拉斯算子	166
+lp	链剖	165
+lpxr	离屏渲染	165
+lphw	令牌环网	161
+lpcd	令牌传递	116
+lpzx	令牌总线	99
+lpzxw	令牌总线网	59
+lpcdxy	令牌传递协议	56

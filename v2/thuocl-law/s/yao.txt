@@ -1,0 +1,21 @@
+yao pin jian du guan li	药品监督管理	752
+yao pin jian du guan li ju	药品监督管理局	682
+yao pin guan li fa	药品管理法	320
+yao pin guang gao shen cha ban fa	药品广告审查办法	131
+yao shi guan li yu fa gui	药事管理与法规	131
+yao shi guan li xue	药事管理学	113
+yao pin zhao hui guan li ban fa	药品召回管理办法	100
+yao pin cha bi jia gui ze	药品差比价规则	98
+yao pin guan zhi	药品管制	93
+yao pin shi yong dan wei	药品使用单位	92
+yao pin xing zheng bao hu	药品行政保护	90
+yao shi fa lv xing wei	要式法律行为	76
+yao hui	窑灰	75
+yao pin jia cheng lv	药品加成率	60
+yao pin yu yi liao qi xie	药品与医疗器械	58
+yao shi min shi fa lv xing wei	要式民事法律行为	42
+yao yue xiao li	要约效力	38
+yao zheng guan li tiao li	药政管理条例	30
+yao jian zhan	药检站	24
+yao shi fa xue	药事法学	20
+yao wei yun	尧蔚云	12

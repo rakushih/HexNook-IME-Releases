@@ -1,0 +1,33 @@
+kui tun shi	奎屯市	263
+kui wen	奎文	187
+kui shan	奎山	170
+kui qi	魁岐	146
+kui xing lou jie	奎星楼街	141
+kui hang	葵巷	140
+kui hua qiao	葵花桥	115
+kui zhao lu	奎照路	115
+kui ju	奎聚	113
+kui bi	奎壁	110
+kui su cun	奎素村	110
+kui ying jie	葵英街	110
+kui jia chang hu tong	盔甲厂胡同	105
+kui fu gu si	奎福古寺	98
+kui hang jian guo lu kou	葵巷建国路口	98
+kui shan	葵山	98
+kui xia	奎霞	98
+kui dou	魁斗	93
+kui duo	魁多	93
+kui le he zhen	奎勒河镇	93
+kui shan cun	葵山村	93
+kui de su zhen	奎德素镇	87
+kui duo xiang	魁多乡	87
+kui qi zhou	魁岐洲	87
+kui ting	葵亭	87
+kui xia cun	奎霞村	87
+kui bi cun	奎壁村	77
+kui men cun	奎门村	77
+kui shan gong yuan	奎山公园	77
+kui xi ping cun	奎溪坪村	77
+kui xing cun	葵星村	77
+kui yi ba ge zhen	奎依巴格镇	77
+kui yuan xiao qu	奎园小区	77

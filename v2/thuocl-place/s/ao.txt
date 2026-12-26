@@ -1,0 +1,61 @@
+ao men te bie xing zheng qu	澳门特别行政区	368
+ao men te qu	澳门特区	350
+ao ti zhong xin	奥体中心	325
+ao de sa	敖德萨	239
+ao lin pi ke ti yu zhong xin	奥林匹克体育中心	238
+ao men lu	澳门路	235
+ao lin pi ke hua yuan	奥林匹克花园	229
+ao men li shi cheng qu	澳门历史城区	185
+ao ti xin cheng	奥体新城	177
+ao lin hua yuan	奥林花园	167
+ao zi	凹子	161
+ao li	坳里	160
+ao shang	坳上	159
+ao ti dong men	奥体东门	156
+ao lin pi ke guang chang	奥林匹克广场	154
+ao bei	坳背	144
+ao qiao	凹桥	144
+ao di	岙底	141
+ao yun cun de qu	奥运村地区	141
+ao xia	坳下	137
+ao yi tuo ge la ke xiang	奥依托格拉克乡	137
+ao tou cun	坳头村	135
+ao tou jie dao	澳头街道	131
+ao xin xian	澳新线	131
+ao hui	奥辉	130
+ao yun cun xiang	奥运村乡	127
+ao lin pi ke cun	奥林匹克村	125
+ao bei	凹背	122
+ao ti xi men	奥体西门	119
+ao lun bu la ge	敖伦布拉格	117
+ao men shan zhuang	澳门山庄	115
+ao jia wan xiang	奥家湾乡	108
+ao lan duo xiao zhen	奥兰多小镇	108
+ao li cun	凹里村	108
+ao tou	凹头	108
+ao lin chun tian xiao qu	澳林春天小区	105
+ao lin pi ke zhong xin bei men	奥林匹克中心北门	105
+ao lin xiao qu	奥林小区	105
+ao an cun	岙岸村	102
+ao er hu si	奥尔胡斯	102
+ao ti bei men	奥体北门	102
+ao zhou hua yuan	澳洲花园	102
+ao qi zhen	敖其镇	98
+ao shi xiang	鳌石乡	98
+ao wai	岙外	98
+ao ling xiang	鳌陵乡	93
+ao er jin mu chang	敖尔金牧场	87
+ao li xiang	坳里乡	87
+ao si bo en zhuang yuan	奥斯博恩庄园	87
+ao yi ya yi la ke xiang	奥依亚依拉克乡	87
+ao feng zhou da qiao	鳌峰洲大桥	77
+ao lai feng	傲徕峰	77
+ao li jia yuan	澳丽家园	77
+ao lin pi ke hua yuan bei men	奥林匹克花园北门	77
+ao lin pi ke hua yuan dong men	奥林匹克花园东门	77
+ao suo bo shen shu lin	奥索博神树林	77
+ao yang zhen	敖阳镇	77
+ao yuan hua ting	奥园华庭	77
+ao yun jia yuan	奥韵家园	77
+ao zai gou	澳仔沟	77
+ao zhou jia ri	澳洲假日	77

@@ -1,0 +1,25 @@
+cui pi ru ge	脆皮乳鸽	137
+cui pi zha ji	脆皮炸鸡	123
+cui mei suan la yu	翠梅酸辣鱼	117
+cui yun shui zhu yu	翠云水煮鱼	114
+cui ping yin zhen cha	翠坪银针茶	103
+cui song tang	脆松糖	103
+cui pi da chang	脆皮大肠	99
+cui pi xian nai	脆皮鲜奶	99
+cui pi juan	脆皮卷	87
+cui pi zha xian nai	脆皮炸鲜奶	82
+cui pi shi yu juan	脆皮石鱼卷	81
+cui pi ma ti gao	脆皮马蹄糕	62
+cui pi gui yu	脆皮桂鱼	59
+cui zhu fen zheng hui yu	翠竹粉蒸鮰鱼	59
+cui zhu fen zheng yu	翠竹粉蒸鱼	59
+cui shu bing	脆署饼	56
+cui pi gu lu rou	脆皮咕噜肉	51
+cui qing mei	脆青梅	51
+cui liu feng si	翠柳凤丝	44
+cui lv yu mi	翠绿玉米	44
+cui nen wei la chao you yu si	脆嫩味辣炒鱿鱼丝	44
+cui pi guo kui	脆皮锅魁	44
+cui pi yu xiang niu rou	脆皮鱼香牛肉	44
+cui pi yuan yang gao	脆皮鸳鸯糕	44
+cui zha huo long guo	脆炸火龙果	44

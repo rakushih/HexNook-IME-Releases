@@ -1,0 +1,17 @@
+can shu chuan di	参数传递	569
+can shu lei xing	参数类型	555
+can shu shuo ming	参数说明	464
+can kao wen dang	参考文档	382
+can shu xin xi	参数信息	359
+can shu wen jian	参数文件	303
+can shu bang ding	参数绑定	241
+can shu jie xi	参数解析	237
+can shu hua lei xing	参数化类型	233
+can shu xiang jie	参数详解	227
+can zhao wan zheng xing	参照完整性	217
+can kao zi yuan	参考资源	208
+can shu you hua	参数优化	206
+can kao zhen	参考帧	191
+can liu shu ju	残留数据	166
+can shu yue shu	参数约束	103
+can shu hua she ji	参数化设计	83

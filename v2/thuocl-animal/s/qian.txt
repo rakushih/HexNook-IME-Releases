@@ -1,0 +1,29 @@
+qian shu	钱鼠	149
+qian tai	乾泰	134
+qian jiao chong	千脚虫	101
+qian shui ting yu	潜水艇鱼	91
+qian wu ruan gu ling	乾务软骨鲮	91
+qian fen die	迁粉蝶	86
+qian chi xiang	嵌齿象	85
+qian e	黔鳄	84
+qian xi zhong guo niao long	千禧中国鸟龙	84
+qian ying ke	潜蝇科	84
+qian bi she	褰鼻蛇	83
+qian sai ya gang	前鳃亚纲	83
+qian ye ling zhi	千叶灵芝	83
+qian ying jian feng	潜蝇茧蜂	78
+qian ji mu	钳棘目	75
+qian dong nan xiao xiang ji	黔东南小香鸡	73
+qian li	浅蜊	73
+qian se huang gu yu	浅色黄姑鱼	73
+qian ya shu	潜鸭属	73
+qian ying ji xiao feng	潜蝇姬小蜂	73
+qian dian dong fang tun	铅点东方鲀	70
+qian ban bi yu	钱斑躄鱼	62
+qian hui zhu ji	浅灰珠鸡	62
+qian mao chong	前毛虫	62
+qian niao mu	潜鸟目	62
+qian shou fo shan hu	千手佛珊瑚	62
+qian tun zhao	前臀鮡	62
+qian wu jue yan die	前雾矍眼蝶	62
+qian ye e ke	潜叶蛾科	62

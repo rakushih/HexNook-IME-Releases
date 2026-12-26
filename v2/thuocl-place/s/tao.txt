@@ -1,0 +1,101 @@
+tao ran ting gong yuan	陶然亭公园	250
+tao yuan lu	桃园路	243
+tao hua jiang	桃花江	223
+tao yuan cun	桃源村	218
+tao ci bo wu guan	陶瓷博物馆	210
+tao ci shi chang	陶瓷市场	206
+tao yuan ju	桃源居	200
+tao yuan lu	桃源路	197
+tao hua cun	桃花村	195
+tao yuan bei lu	桃园北路	194
+tao nan shi	洮南市	191
+tao li	陶力	178
+tao le	陶乐	177
+tao zi hu	桃子湖	176
+tao yuan xiao qu	桃园小区	175
+tao yuan dong	桃源洞	172
+tao an	洮安	164
+tao an xian	洮安县	164
+tao li yuan	桃李园	159
+tao dou	陶豆	158
+tao cun	桃村	156
+tao yuan	陶园	156
+tao zhi yue	陶峙岳	153
+tao jia ling	陶家岭	151
+tao qian	陶前	151
+tao yuan xin cun	桃园新村	151
+tao qi lu jie dao	桃蹊路街道	150
+tao bei	桃北	148
+tao pu xin cun	桃浦新村	148
+tao jiang lu	桃江路	147
+tao jia shan	陶家山	142
+tao yuan ju	桃园居	142
+tao yuan yi hang	桃园一巷	140
+tao pu xi lu	桃浦西路	139
+tao ran ting gong yuan bei men	陶然亭公园北门	135
+tao yan xiang	洮砚乡	135
+tao lang a	陶朗阿	134
+tao jia cun	陶家村	130
+tao san	桃三	130
+tao jia wan	陶家湾	127
+tao hua xiao xue	桃花小学	126
+tao quan xiang	陶泉乡	126
+tao xi zhen	滔溪镇	125
+tao gu xin cun	陶谷新村	123
+tao hua jing	桃花井	122
+tao ping cun	桃坪村	122
+tao hong po zhen	桃红坡镇	117
+tao hua shan zhuang	桃花山庄	117
+tao zi ping	桃子坪	117
+tao kuang jie dao	桃矿街道	113
+tao wan	桃湾	113
+tao yuan cun wei hui	桃园村委会	113
+tao li zhuang xiang	套里庄乡	110
+tao pu qi cun	桃浦七村	110
+tao pu shi cun	桃浦十村	110
+tao yuan shan zhuang	桃源山庄	110
+tao zhou	桃舟	110
+tao yu kou	桃峪口	108
+tao hao ban xin cun	讨号板新村	105
+tao lian	桃莲	105
+tao long cang zu xiang	桃龙藏族乡	105
+tao xi	洮西	105
+tao jin chu	陶晋初	102
+tao li cun	桃李村	102
+tao pu liu cun	桃浦六村	102
+tao wa	桃洼	102
+tao yan	陶堰	102
+tao dong	桃东	98
+tao gou cun	桃沟村	98
+tao jia da yuan	陶家大院	98
+tao jia wan cun	陶家湾村	98
+tao keng	陶坑	98
+tao pu gong lu	桃浦公路	98
+tao ran qiao bei	陶然桥北	98
+tao ran qiao dong	陶然桥东	98
+tao yuan ju wei hui	桃园居委会	98
+tao deng xiang	陶邓乡	93
+tao du lu	桃渡路	93
+tao hao tai xiang	套浩太乡	93
+tao peng cun	桃棚村	93
+tao wu lu	桃坞路	93
+tao xia	陶下	93
+tao yuan bao	桃园堡	93
+tao zi keng	桃子坑	93
+tao cheng she qu	桃城社区	87
+tao cun lin chang	陶村林场	87
+tao jia zhai	陶家宅	87
+tao tiao hu tong	桃条胡同	87
+tao xi she qu	桃溪社区	87
+tao yu shan zhuang	桃峪山庄	87
+tao yuan cun da jie	桃园村大街	87
+tao dong xiang	洮东乡	77
+tao er hu tong	绦儿胡同	77
+tao fu xiang	洮府乡	77
+tao hua chong lin chang	桃花冲林场	77
+tao jin keng	桃金坑	77
+tao mei cun	桃美村	77
+tao nan jie dao	桃南街道	77
+tao tang yu xiang	陶唐峪乡	77
+tao tun xiang	陶屯乡	77
+tao zhou cun	桃舟村	77

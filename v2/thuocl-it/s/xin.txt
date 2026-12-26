@@ -1,0 +1,52 @@
+xin xi bao cun	信息保存	383
+xin jian xiang mu	新建项目	381
+xin chuang kou	新窗口	353
+xin jian gong cheng	新建工程	328
+xin jian yong hu	新建用户	258
+xin xi yin cang	信息隐藏	247
+xin xi zeng yi	信息增益	244
+xin tiao bao	心跳包	232
+xin xi jie gou	信息结构	223
+xin xi jia mi	信息加密	211
+xin shi tu	新视图	202
+xin hao he cao	信号和槽	201
+xin wen ke hu duan	新闻客户端	201
+xin xi guan li xi tong	信息管理系统	200
+xin xi xie yi	信息协议	194
+xin xi xue jing sai	信息学竞赛	185
+xin jian chuang kou	新建窗口	184
+xin xi bian ma	信息编码	182
+xin xi du qu	信息读取	172
+xin jian biao qian	新建标签	171
+xin jian an niu	新建按钮	167
+xin xi zi duan	信息字段	167
+xin jian wen dang	新建文档	152
+xin wen fa bu xi tong	新闻发布系统	152
+xin xi fen lei	信息分类	150
+xin xi yin bi	信息隐蔽	149
+xin ren lie biao	信任列表	148
+xin xi zhai yao suan fa	信息摘要算法	147
+xin jian wen ben	新建文本	144
+xin xi mo xing	信息模型	144
+xin xi ge shi	信息格式	136
+xin hao wan zheng xing	信号完整性	135
+xin xi chu li xi tong	信息处理系统	132
+xin xi fu wu qi	信息服务器	127
+xin xi liu lan	信息浏览	122
+xin xi zi yuan guan li	信息资源管理	113
+xin xi kong jian	信息空间	111
+xin hao jiao huan	信号交换	103
+xin xi liu lan fu wu	信息浏览服务	100
+xin xi liu mo xing	信息流模型	94
+xin xi gu ji	信息估计	91
+xin xi jing sai	信息竞赛	88
+xin xi wu zhang ai	信息无障碍	86
+xin jian kuai jie fang shi	新建快捷方式	81
+xin xi ji shu ji chu	信息技术基础	77
+xin jian gong zuo biao	新建工作表	74
+xin xi zhu guan	信息主管	67
+xin hao zhong gou	信号重构	64
+xin hao yuan zu kang	信号源阻抗	59
+xin yuan tou	信元头	59
+xin hao qing bao	信号情报	58
+xin xi chu li yu yan	信息处理语言	55

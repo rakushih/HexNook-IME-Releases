@@ -1,0 +1,81 @@
+yu lan pian	玉兰片	256
+yu huo guo	鱼火锅	239
+yu mi huang	玉米黄	218
+yu tou huo guo	鱼头火锅	215
+yu bao	鱼包	206
+yu song	鱼松	204
+yu mi tang	玉米汤	173
+yu lou dong	玉楼东	170
+yu pi hua sheng	鱼皮花生	166
+yu tou dou fu tang	鱼头豆腐汤	165
+yu xiang	鱼鲞	160
+yu tou gao	芋头糕	158
+yu mi fan	玉米饭	146
+yu mi man tou	玉米馒头	146
+yu ye quan	玉液泉	128
+yu mi re gou	玉米热狗	127
+yu mi zhi yin liao	玉米汁饮料	123
+yu zhen	御珍	123
+yu rou han bao	鱼肉汉堡	117
+yu lin niu ba	玉林牛巴	116
+yu lin dou fu	榆林豆腐	112
+yu mi se la	玉米色拉	111
+yu lin cha pao	玉林茶泡	108
+yu si mian	鱼丝面	107
+yu mi pai gu tang	玉米排骨汤	104
+yu lou dong jiu jia	玉楼东酒家	101
+yu mi li guan tou	玉米粒罐头	99
+yu san wei	鱼三味	99
+yu shan zhou	御膳粥	98
+yu tang jiang cai	玉堂酱菜	96
+yu tou dou fu bao	鱼头豆腐煲	95
+yu rong ru shan juan	鱼茸乳扇卷	89
+yu xiang niu rou si	鱼香牛肉丝	89
+yu nan bao	鱼腩煲	88
+yu tou wo	鱼头窝	88
+yu er	豫尔	87
+yu er fen	鱼儿粉	87
+yu cheng ba ji	禹城扒鸡	85
+yu fu fang	御福坊	82
+yu yao pu bu cha	余姚瀑布茶	81
+yu chi si da jian	鱼翅四大件	80
+yu gui ye	玉桂叶	79
+yu pian zheng shui dan	鱼片蒸水蛋	78
+yu tu hai can	玉兔海参	78
+yu xiang he bao dan	鱼香荷包蛋	77
+yu rui cha	玉蕊茶	76
+yu xing cao bao zhu fei	鱼腥草煲猪肺	75
+yu shan dou huang	御扇豆黄	73
+yu sun jue cai	玉笋蕨菜	71
+yu pi zi	鱼匹子	70
+yu ban xie	玉板蟹	68
+yu er ji huo guo	芋儿鸡火锅	68
+yu tu bai cai	玉兔白菜	68
+yu dai su	玉带酥	66
+yu zi ke lai	郁滋客来	66
+yu pi mian he lo	榆皮面饸咯	64
+yu er shao pai gu	芋儿烧排骨	62
+yu quan xing ren lou	御泉杏仁露	62
+yu tou suan sun tang	鱼头酸笋汤	62
+yu xiang yuan	御香源	62
+yu jiao yuan rou dun shui ya	鱼胶圆肉炖水鸭	59
+yu mi geng	鱼米羹	59
+yu xiang niu nan	鱼香牛腩	59
+yu lin niu nan mi fen	玉林牛腩米粉	56
+yu lin rou dan	玉林肉蛋	56
+yu tou fen si bao	鱼头粉丝煲	56
+yu xiang you cai tai	鱼香油菜苔	56
+yu yun su	鱼云酥	56
+yu zhu xin zi	玉竹心子	56
+yu lan hua gao	玉兰花糕	51
+yu lin su	鱼鳞酥	51
+yu xi shui jing mi jian	玉溪水晶蜜饯	51
+yu xiang su qing dou	鱼香酥青豆	51
+yu xing cao zheng ji	鱼腥草蒸鸡	51
+yu zhu bai he zhu shou rou tang	玉竹百合猪瘦肉汤	51
+yu liu hui za hai xian	鱼柳烩杂海鲜	44
+yu xian su	玉馅酥	44
+yu xiang cai xin	鱼香菜心	44
+yu yang dun shi shu	鱼羊炖时蔬	44
+yu zhan long yan	玉盏龙眼	44
+yu zhu sha can zhe gu tang	玉竹沙参鹧鸪汤	44

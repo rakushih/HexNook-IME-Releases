@@ -1,0 +1,14 @@
+lrt	鹿肉汤	113
+lrp	鹿肉片	106
+lrhg	腊肉火锅	99
+lrjgk	卤肉夹锅魁	85
+lrzmq	莲蓉芝麻球	73
+lrsb	莲蓉酥饼	70
+lrcct	腊肉炒菜苔	68
+lrgls	莲蓉甘露酥	64
+lrnrj	鹿茸牛肉卷	62
+lrxj	莲蓉小鸡	59
+lryj	临汝药酒	56
+lrccs	莲茸层层酥	51
+lrdys	鹿茸炖羊肾	51
+lrzyg	榄仁猪油糕	51

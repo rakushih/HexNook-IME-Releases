@@ -1,0 +1,44 @@
+ye mao niu	野牦牛	165
+ye sheng da xiong mao	野生大熊猫	157
+ye xing xing dong wu	夜行性动物	134
+ye xin ye jia	椰心叶甲	132
+ye ti dan an suan	液体蛋氨酸	116
+ye sheng long mao	野生龙猫	104
+ye tu mao	野兔毛	103
+ye lu	叶鹿	101
+ye jia ke	叶甲科	93
+ye luo dao da xi yi	耶罗岛大蜥蜴	90
+ye sheng xi niu	野生犀牛	90
+ye niao	冶鸟	89
+ye wei bi hu	叶尾壁虎	88
+ye ying mu	夜鹰目	86
+ye zu dong wu	叶足动物	85
+ye cao yu	野草鱼	84
+ye zi chong	叶子虫	84
+ye zhuang wei zu	叶状伪足	82
+ye zu dong wu men	叶足动物门	80
+ye feng hu	夜蜂虎	79
+ye ling ya ke	野鲮亚科	79
+ye lu shu	夜鹭属	79
+ye weng	蠮螉	79
+ye si	曳丝	78
+ye zi luo	椰子螺	76
+ye cao ban qian ying	叶草斑潜蝇	75
+ye xie	椰蟹	75
+ye mi xiong	耶米熊	73
+ye sheng dong wu si yang ye	野生动物饲养业	73
+ye zi yi xiong ye jia	椰子缢胸叶甲	73
+ye guang mao	夜光猫	70
+ye xin ye jia nie xiao feng	椰心叶甲啮小蜂	70
+ye xing hu	夜行虎	70
+ye ying ke	夜鹰科	70
+ye yuan jie	椰圆蚧	70
+ye tu re tu la gan jun	野兔热土拉杆菌	67
+ye bei ke	叶鹎科	62
+ye cun shui mu	野村水母	62
+ye he tao sheng mao guan ya	野核桃声毛管蚜	62
+ye mi	叶麋	62
+ye pian	腋片	62
+ye xia mu	叶虾目	62
+ye xing hai long	叶形海龙	62
+ye zhuang luo tou tao chong	叶状裸头绦虫	62

@@ -1,0 +1,10 @@
+ping liu	平流	288
+ping heng qi	平衡器	276
+ping chuan yao	平喘药	184
+ping hua ji liu	平滑肌瘤	176
+ping jun qian fu qi	平均潜伏期	168
+ping heng yun dong	平衡运动	129
+ping hua ji rou liu	平滑肌肉瘤	112
+ping xiao jiao nang	平消胶囊	82
+ping zhi jiao nang	平痔胶囊	61
+ping feng sheng mai jiao nang	屏风生脉胶囊	48

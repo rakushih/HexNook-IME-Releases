@@ -1,0 +1,47 @@
+tian ran shi pin	天然食品	358
+tian se	填塞	354
+tian zhu	天柱	340
+tian ting	天听	323
+tian quan	天泉	265
+tian ran wei sheng su	天然维生素	260
+tian tan sheng wu	天坛生物	251
+tian ye ju	甜叶菊	245
+tian dong	天冬	236
+tian cha	甜茶	233
+tian nan xing	天南星	221
+tian hua bing du	天花病毒	211
+tian hua fen	天花粉	207
+tian qi tu	天气图	198
+tian hua ban xiao ying	天花板效应	196
+tian ren guan xi	天人关系	152
+tian ran yao wu hua xue	天然药物化学	131
+tian ma wan	天麻丸	124
+tian ma zhui feng gao	天麻追风膏	112
+tian wang bu xin dan	天王补心丹	112
+tian ma su zhu she ye	天麻素注射液	109
+tian ma xing nao jiao nang	天麻醒脑胶囊	103
+tian ma pian	天麻片	95
+tian wang bu xin wan	天王补心丸	91
+tian ma gou teng yin	天麻钩藤饮	87
+tian yi zhi hai tang jiang	天一止咳糖浆	87
+tian qi bu wan	田七补丸	82
+tian de ding	甜地丁	76
+tian hu sui yu gan pian	天胡荽愈肝片	76
+tian he gu tong tie gao	天和骨通贴膏	69
+tian hua fen dan bai	天花粉蛋白	69
+tian mu jiang ya pian	天母降压片	69
+tian bao ning	天保宁	61
+tian ma gou teng ke li	天麻钩藤颗粒	61
+tian ma tou tong pian	天麻头痛片	61
+tian ran yao wu xue	天然药物学	61
+tian he zhui feng gao	天和追风膏	48
+tian ju gan	甜菊苷	48
+tian ma shou wu jiao nang	天麻首乌胶囊	48
+tian ma shou wu pian	天麻首乌片	48
+tian ma tou feng ling jiao nang	天麻头风灵胶囊	48
+tian mai xiao ke pian	天麦消渴片	48
+tian pu luo an	天普洛安	48
+tian qi bu shen jiao nang	天杞补肾胶囊	48
+tian qi hua ye ke li	田七花叶颗粒	48
+tian qi jiang tang jiao nang	天芪降糖胶囊	48
+tian qi tong jing jiao nang	田七痛经胶囊	48

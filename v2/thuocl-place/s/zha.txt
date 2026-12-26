@@ -1,0 +1,43 @@
+zha lan tun shi	扎兰屯市	231
+zha shui	柞水	231
+zha zhan	闸站	212
+zha yao ku	炸药库	202
+zha gang chang	轧钢厂	198
+zha yi er	扎伊尔	186
+zha bei gong yuan	闸北公园	171
+zha nong kou xin cun	闸弄口新村	163
+zha pu lu	乍浦路	159
+zha qiao	闸桥	156
+zha bei shui chang	闸北水厂	143
+zha cao	渣草	132
+zha tou	闸头	123
+zha xi	闸西	120
+zha bu xiang	鲊埠乡	119
+zha tuo xiang	扎拖乡	117
+zha qing xiang	扎青乡	115
+zha bei dian chang	闸北电厂	113
+zha dong	闸东	113
+zha duo zhen	扎朵镇	113
+zha zi jie	栅子街	110
+zha ma shen xiang	扎麻什乡	108
+zha mao xiang	扎毛乡	108
+zha xue xiang	扎雪乡	102
+zha cun	柞村	98
+zha ping xiang	渣坪乡	98
+zha ga si tai zhen	扎嘎斯台镇	93
+zha kou jie dao	闸口街道	93
+zha la xiang	扎拉乡	93
+zha pu	栅浦	93
+zha xia	栅下	93
+zha gu xiang	榨鼓乡	87
+zha qian jie	闸前街	87
+zha bu hui zu xiang	蚱埠回族乡	77
+zha he xiang	扎河乡	77
+zha ke xiang	扎科乡	77
+zha ping	渣坪	77
+zha qiao	栅桥	77
+zha se zhen	扎色镇	77
+zha tang zhen	扎塘镇	77
+zha wo xiang	扎窝乡	77
+zha yan xin cun	栅堰新村	77
+zha yang cun	渣洋村	77

@@ -1,0 +1,11 @@
+gpy	共培养	376
+gpgz	骨盆骨折	364
+gpzd	肝脾肿大	272
+gpkss	广谱抗生素	257
+gpz	骨皮质	140
+gpg	狗皮膏	133
+gpxcb	肝片吸虫病	69
+gpsqjn	桂蒲肾清胶囊	61
+gpq	桂皮醛	48
+gpqxd	骨盆倾斜度	48
+gpsn	过硼酸钠	48

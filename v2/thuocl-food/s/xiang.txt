@@ -1,0 +1,114 @@
+xiang la xie	香辣蟹	261
+xiang suan	香蒜	227
+xiang la ji	香辣鸡	197
+xiang cao dan gao	香草蛋糕	188
+xiang feng cao	香蜂草	172
+xiang la ji chi	香辣鸡翅	168
+xiang su bing	香酥饼	159
+xiang ling er	响铃儿	148
+xiang tian jiu	香甜酒	147
+xiang la ji tui bao	香辣鸡腿堡	144
+xiang mao cao kao yu	香茅草烤鱼	143
+xiang you shan hu	响油鳝糊	143
+xiang jiao dan gao	香蕉蛋糕	137
+xiang suan mian bao	香蒜面包	126
+xiang gu ji rou zhou	香菇鸡肉粥	122
+xiang cao nai xi	香草奶昔	112
+xiang gu rou si	香菇肉丝	109
+xiang gu rou jiang	香菇肉酱	106
+xiang la rou si	香辣肉丝	102
+xiang la ti hua	香辣蹄花	102
+xiang de li	香德利	94
+xiang la pen pen xia	香辣盆盆虾	94
+xiang qin tong	香芹酮	93
+xiang tian ye	香天液	93
+xiang cao feng wei xia	香草凤尾虾	89
+xiang jian niu zai gu	香煎牛仔骨	89
+xiang su gao	香酥糕	85
+xiang you feng mi cha	香柚蜂蜜茶	83
+xiang wan	镶碗	82
+xiang xin cai	香心菜	82
+xiang lou ping guo	香露苹果	81
+xiang tian su mi bang	香甜粟米棒	81
+xiang xing pin pan	象形拼盘	80
+xiang ling hai can	响铃海参	79
+xiang gu rou jiang guan tou	香菇肉酱罐头	77
+xiang gu shou rou zhou	香菇瘦肉粥	76
+xiang gu bao zi	香菇包子	73
+xiang gu xi lan hua	香菇西兰花	73
+xiang hua lu yu qiu	香滑鲈鱼球	73
+xiang la ba wang zhou	香辣霸王肘	73
+xiang shui li gan	香水梨干	73
+xiang gu zui ji	香菇醉鸡	71
+xiang qin pian	香芹片	71
+xiang jiang yu tou wang	湘江鱼头王	70
+xiang jiao ruan tang	香蕉软糖	70
+xiang la huang gua tiao	香辣黄瓜条	70
+xiang zha yun wu	香炸云雾	70
+xiang zao tian luo	香糟田螺	68
+xiang jian nan gua bing	香煎南瓜饼	66
+xiang yu you ya bao	香芋油鸭煲	66
+xiang gu shao cai xin	香菇烧菜心	64
+xiang jian tu dou bing	香煎土豆饼	64
+xiang you mi hua tang	香油米花糖	64
+xiang cui guo ba	香脆锅巴	62
+xiang hua ye zhi gao	香滑椰汁糕	62
+xiang jiao dan nai bing	香蕉蛋奶饼	62
+xiang jiao guo zha	香蕉锅炸	62
+xiang ling qiu	响铃球	62
+xiang xi wai po cai	湘西外婆菜	62
+xiang zha xue li	香炸雪梨	62
+xiang bao luo zhan	香爆螺盏	59
+xiang bei he tao ta	香焙核桃挞	59
+xiang cai xin	香菜芯	59
+xiang gu su ji	香菇素鸡	59
+xiang su feng tui	香酥凤腿	59
+xiang yan ge dan	象眼鸽蛋	59
+xiang cao lv dou gao	香草绿豆糕	56
+xiang jian ning meng ya	香煎柠檬鸭	56
+xiang mang bing qing	香芒冰情	56
+xiang mang xin tai ruan	香芒心太软	56
+xiang shi su dian	湘式酥点	56
+xiang su zhu sun yu	香酥竹荪鱼	56
+xiang zhi cu feng wei kao ji	香脂醋风味烤鸡	56
+xiang cao hua mei	香草话梅	51
+xiang chang jie lan	香肠芥兰	51
+xiang chang shao cai hua	香肠烧菜花	51
+xiang cheng gao	香橙糕	51
+xiang cun xiao chao ji	乡村小炒鸡	51
+xiang gu dou jiao	香菇豆角	51
+xiang gu jiao bai tang	香菇茭白汤	51
+xiang jiao guo zha	香蕉果炸	51
+xiang jiao zhi shi dan gao	香蕉芝士蛋糕	51
+xiang la a zhi liao	香辣腌制料	51
+xiang mo dun ji	香蘑炖鸡	51
+xiang sheng xue li	象生雪梨	51
+xiang su dan ta zhong	香酥蛋塔盅	51
+xiang xi la jiao	湘西辣椒	51
+xiang you shan hu	香油膳糊	51
+xiang bo xue nuo fan	香菠血糯饭	44
+xiang chang chao you cai	香肠炒油菜	44
+xiang cong ka li mian bao	香葱咖喱面包	44
+xiang cong su da bing gan	香葱苏打饼干	44
+xiang cui pu tao ta	香脆葡萄塔	44
+xiang cun yu mi bing	乡村玉米饼	44
+xiang gu rou mo shao mai	香菇肉末烧卖	44
+xiang jian cai pu dan	香煎菜脯蛋	44
+xiang jian huang gao ba	香煎黄糕粑	44
+xiang jian lian ou bing	香煎莲藕饼	44
+xiang jian qiao yu	香煎翘鱼	44
+xiang la cui pi ming xia	香辣脆皮明虾	44
+xiang la ka li mian bao	香辣咖哩面包	44
+xiang la mao dou	香辣毛豆	44
+xiang lu zhu zhou	香卤猪肘	44
+xiang ning bai mian you gao	乡宁白面油糕	44
+xiang ning you gao	乡宁油糕	44
+xiang nong hei qiao ke li dan gao	香浓黑巧克力蛋糕	44
+xiang pian bian zi bao	香片辫子包	44
+xiang su dan mai qu qi	香酥丹麦曲奇	44
+xiang su niu liu juan	香酥牛柳卷	44
+xiang tian zi run bo li rou fan	香甜滋润玻璃肉饭	44
+xiang wei fang rou	湘味方肉	44
+xiang zha nan gua bing	香炸南瓜饼	44
+xiang zhu sun	镶竹荪	44
+xiang zong shao pai gu	香粽烧排骨	44

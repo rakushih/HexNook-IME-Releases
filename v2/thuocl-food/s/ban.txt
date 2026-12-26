@@ -1,0 +1,16 @@
+ban ta	班他	223
+ban huang gua	拌黄瓜	217
+ban hai zhe	拌海蜇	159
+ban guang an suan yan suan yan	半胱氨酸盐酸盐	107
+ban yu tang	斑鱼汤	102
+ban yin er	拌银耳	100
+ban ya zhang	拌鸭掌	97
+ban li hong shao rou	板栗红烧肉	94
+ban ji kuai	拌鸡块	91
+ban su shao ji	板粟烧鸡	76
+ban lang zi	拌稂子	75
+ban li men zai ji	板栗焖仔鸡	62
+ban li zai ji	板栗仔鸡	59
+ban li yue bing	板栗月饼	51
+ban dou fu gan si	拌豆腐干丝	44
+ban li bao lao ji	板栗煲老鸡	44

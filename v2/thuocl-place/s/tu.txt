@@ -1,0 +1,64 @@
+tu di hou	土地后	257
+tu lu fan shi	吐鲁番市	256
+tu qiao	土桥	247
+tu chang	土场	233
+tu mu shu ke shi	图木舒克市	211
+tu hai he	徒骇河	190
+tu wan	土湾	183
+tu cheng tou	土城头	173
+tu er hu te	土尔扈特	169
+tu jia chong	涂家冲	168
+tu cheng zi	土城子	151
+tu huo luo wen	吐火罗文	151
+tu yang	土羊	147
+tu long lu kou	土龙路口	146
+tu men jie	涂门街	142
+tu jia ling	涂家岭	133
+tu cheng zi cun	土城子村	132
+tu men xin shi chang	土门新市场	131
+tu shan cun	土山村	128
+tu ba zi	土坝子	123
+tu wai te xiang	吐外特乡	119
+tu keng cun	土坑村	117
+tu long shan zhen	土龙山镇	117
+tu yang cun	土洋村	117
+tu xing	土型	115
+tu zhai	涂寨	115
+tu zhuang	土庄	115
+tu men	涂门	113
+tu bu jia xiang	土布加乡	110
+tu er hu tong	土儿胡同	110
+tu men lu	图门路	110
+tu zhi	土直	110
+tu men guan xiang	土门关乡	108
+tu te chan pin shi chang	土特产品市场	108
+tu de po	土地坡	105
+tu de wei	土地围	105
+tu men shang xia	土门商厦	105
+tu zha xiang	涂乍乡	105
+tu lu fan xian	吐鲁番县	102
+tu jing cun xi kou	土井村西口	98
+tu lao fei	土老肥	98
+tu ba zi jie dao	土坝孜街道	93
+tu bu xin su mu	图布信苏木	93
+tu di cun	土堤村	93
+tu jia xiang	涂家乡	93
+tu jie zhen	兔街镇	93
+tu mu shu ke shi qu	图木舒克市区	93
+tu zhai cun	涂寨村	93
+tu ba zi	土坝孜	87
+tu cheng zi jie dao	土城子街道	87
+tu mu ji zhen	图牧吉镇	87
+tu mu shu ke shi yong an ba	图木舒克市永安坝	87
+tu qiao xin cun	土桥新村	87
+tu shan cun	涂山村	87
+tu shan xiang	涂山乡	87
+tu de liang	土地梁	77
+tu gou xiang	土沟乡	77
+tu gu dong cun	土古洞村	77
+tu gui wu la xiang	土贵乌拉乡	77
+tu men da qiao	土门大桥	77
+tu miao zi cun	土庙子村	77
+tu qiao	涂桥	77
+tu xing cun	土型村	77
+tu yuan	土园	77

@@ -1,0 +1,71 @@
+li si te jun	李斯特菌	266
+li ming liang	李明亮	245
+li chen	李辰	227
+li xin beng	离心泵	220
+li guo zhang	李国章	216
+li pu tuo	立普妥	209
+li xue ping	利血平	198
+li shui shen shi	利水渗湿	192
+li gao	李杲	184
+li shu fen	李树芬	176
+li san cheng du	离散程度	152
+li ba wei lin zhu she ye	利巴韦林注射液	149
+li nao xin pian	利脑心片	147
+li ti ding xiang shou shu	立体定向手术	145
+li zhi he	荔枝核	145
+li dong yuan	李东垣	140
+li zi jiao huan fa	离子交换法	131
+li ke ci shi ti	立克次氏体	124
+li shen man bing	利什曼病	109
+li ba wei lin ke li	利巴韦林颗粒	106
+li zhuang ji zong he zheng	梨状肌综合征	106
+li si te jun bing	李斯特菌病	103
+li ti xian wei jing	立体显微镜	103
+li zhong li	李中立	103
+li qi shu xin pian	理气舒心片	99
+li qing yun	李清云	99
+li ba wei lin di yan ye	利巴韦林滴眼液	87
+li lu zuo pian	利鲁唑片	87
+li ke shu	力克舒	82
+li yue xi	力月西	82
+li zhong zi	李中梓	82
+li ba wei lin qi wu ji	利巴韦林气雾剂	76
+li fu pen ding	利福喷丁	76
+li xi bao rou liu	粒细胞肉瘤	76
+li xing qing xu liao fa	理性情绪疗法	76
+li zhong wan	理中丸	76
+li bao fang ning	力保肪宁	69
+li dan pai shi pian	利胆排石片	69
+li dan shi ke li	利胆石颗粒	69
+li fu mei su	利福霉素	69
+li gu	犁骨	69
+li ke ci ti gan ran	立克次体感染	69
+li lun xin li xue	理论心理学	69
+li zi jiao huan zhu	离子交换柱	69
+li ba wei lin pao teng ke li	利巴韦林泡腾颗粒	61
+li ba wei lin pian	利巴韦林片	61
+li lun sheng wu xue	理论生物学	61
+li pei tong kou qiang beng jie pian	利培酮口腔崩解片	61
+li xin zhu zao ji	离心铸造机	61
+li ba wei lin han pian	利巴韦林含片	48
+li ba wei lin jiao nang	利巴韦林胶囊	48
+li ba wei lin pen ji	利巴韦林喷剂	48
+li ba wei lin pen wu ji	利巴韦林喷雾剂	48
+li bu jin qiu jiao nang	力补金秋胶囊	48
+li duo ka yin zhu she ye	利多卡因注射液	48
+li fei jiao nang	利肺胶囊	48
+li fu kang xi ji	利夫康洗剂	48
+li fu ping di yan ye	利福平滴眼液	48
+li fu xi ming	利福昔明	48
+li hua bi dou yan pian	荔花鼻窦炎片	48
+li jia shou pian	力加寿片	48
+li ke ci shi ti bing	立克次氏体病	48
+li ke jun pian	利可君片	48
+li la nai zhi ru gao	利拉萘酯乳膏	48
+li shan qing	李善庆	48
+li shen man yuan chong	利什曼原虫	48
+li ting	李梃	48
+li xue sheng	利血生	48
+li yan jie du ke li	利咽解毒颗粒	48
+li zhen yuan	李镇源	48
+li zhu you ke	丽珠优可	48

@@ -1,0 +1,33 @@
+mo gu guan tou	蘑菇罐头	196
+mo xi ge ji rou juan	墨西哥鸡肉卷	152
+mo cha bing qi lin	抹茶冰淇淋	125
+mo gen si te	摩根斯特	114
+mo ka bao he ka fei	摩卡薄荷咖啡	110
+mo cha xing bing le	抹茶星冰乐	107
+mo cha mu si	抹茶慕斯	106
+mo ka bing ka fei	摩卡冰咖啡	101
+mo cha ka fei	抹茶咖啡	97
+mo ka dan gao	摩卡蛋糕	94
+mo gan huang ya cha	莫干黄芽茶	92
+mo yu gao	魔芋糕	87
+mo li jin gao	茉莉浸膏	85
+mo xi ge yu mi pian	墨西哥玉米片	85
+mo li bing qi lin ka fei	魔力冰淇淋咖啡	84
+mo li que she hao	茉莉雀舌毫	78
+mo si ke hong cai tang	莫斯科红菜汤	76
+mo cha hong dou qi feng	抹茶红豆戚风	74
+mo ji duo	莫基多	74
+mo ka nai you dan gao	摩卡奶油蛋糕	66
+mo yu guo ba chao rou si	魔芋锅巴炒肉丝	66
+mo jiang guo	磨浆果	64
+mo yu geng	墨鱼羹	62
+mo cha qing ru lao dan gao	抹茶轻乳酪蛋糕	59
+mo gu wo wo mian	蘑菇窝窝面	59
+mo yu xiang gu dong sun zhou	墨鱼香菇冬笋粥	59
+mo cha bing qi lin dan gao	抹茶冰淇淋蛋糕	56
+mo cha ye nai liang gao	抹茶椰奶凉糕	56
+mo li jun	摩利菌	51
+mo cha qi si dan gao	抹茶起司蛋糕	44
+mo xi ge ji rou yu mi tang	墨西哥鸡肉玉米汤	44
+mo xi ge liang mian	墨西哥凉面	44
+mo yu shao yu	魔芋烧鱼	44

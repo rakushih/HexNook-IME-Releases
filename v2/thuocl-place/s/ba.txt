@@ -1,0 +1,276 @@
+ba zhou	巴州	330
+ba shi hai xia	巴士海峡	329
+ba nan	巴南	327
+ba bao shan	八宝山	306
+ba yan nao er shi	巴彦淖尔市	298
+ba zhong shi	巴中市	297
+ba yi lu	八一路	288
+ba li zhuang	八里庄	252
+ba xia	坝下	241
+ba li qiao	八里桥	232
+ba li kun xian	巴里坤县	226
+ba gua zhou	八卦洲	225
+ba gua ling	八卦岭	224
+ba zhou shi	霸州市	219
+ba gui	八桂	217
+ba li kun	巴里坤	213
+ba da chu gong yuan	八大处公园	211
+ba jiao lou	八角楼	202
+ba ma xian	巴马县	201
+ba lu jun ban shi chu	八路军办事处	200
+ba bao jie	八宝街	197
+ba wang fen	八王坟	185
+ba yi xiao xue	八一小学	184
+ba yi cun	八一村	180
+ba zhou ren min yi yuan	巴州人民医院	179
+ba shi yi qi	巴士一汽	178
+ba dou	八都	177
+ba gua tian	八卦田	177
+ba li cun	八里村	177
+ba shou	坝首	174
+ba dao wan	八道湾	173
+ba xiang	八乡	171
+ba yi shui ku	八一水库	171
+ba li xiao qu	八里小区	168
+ba da ling ling yuan	八达岭陵园	167
+ba li	坝里	165
+ba yi hu	八一湖	165
+ba gua er lu	八卦二路	164
+ba li tai	八里台	164
+ba jiao cun	八角村	163
+ba yi lu kou	八一路口	162
+ba bao	八堡	161
+ba li he	八里河	161
+ba shi zhong xue	八十中学	161
+ba yi nong chang	八一农场	160
+ba yin guo leng zhou	巴音郭楞州	159
+ba gua san lu	八卦三路	157
+ba qiao qu zheng fu	灞桥区政府	157
+ba xian an	八仙庵	157
+ba fu zhuang	八府庄	156
+ba shen	巴什	155
+ba yan nao er meng	巴彦淖尔盟	155
+ba gua yi lu	八卦一路	153
+ba yan ta la	巴彦塔拉	153
+ba yi zong chang	八一总场	153
+ba yi qi bei lu	八一七北路	152
+ba du	八渡	149
+ba gou cun	巴沟村	149
+ba hao qiao	八号桥	148
+ba bai hu	八百户	147
+ba bao shan de tie	八宝山地铁	146
+ba tou cun	坝头村	146
+ba jia hu nong chang	八家户农场	145
+ba yi qi zhong lu	八一七中路	144
+ba ba zhang	巴巴掌	141
+ba bao qian jie	八宝前街	141
+ba ge ai ri ke xiang	巴格艾日克乡	141
+ba li zhuang bei li	八里庄北里	141
+ba xi xiang	巴西乡	141
+ba xian	霸县	141
+ba zhong de qu	巴中地区	141
+ba qiao	坝桥	139
+ba qiao re dian chang	灞桥热电厂	137
+ba yan mu ren su mu	巴彦木仁苏木	137
+ba nan	坝南	135
+ba zhou shi zheng fu	霸州市政府	133
+ba zhou er zhong	巴州二中	132
+ba ha er lu	巴哈尔路	131
+ba dou	八陡	130
+ba xian ling gong yuan	八仙岭公园	130
+ba zhong xian	巴中县	130
+ba zi cun	坝子村	128
+ba dao wan hu tong	八道湾胡同	127
+ba li tai li jiao qiao	八里台立交桥	127
+ba ke yu suo	巴克寓所	126
+ba yan zha la ga xiang	巴彦扎拉嘎乡	126
+ba jiao lou xiang	八角楼乡	125
+ba jiao xi jie	八角西街	125
+ba ya er tu	巴雅尔图	125
+ba yi jia ju cheng	八一家具城	125
+ba yin ku lu ti xiang	巴音库鲁提乡	125
+ba yin xiao qu	巴音小区	125
+ba jiao lu	八角路	123
+ba wang	巴旺	123
+ba yan de li ge er ga cha	巴彦德力格尔嘎查	123
+ba dong	坝东	122
+ba pu jie	八铺街	122
+ba xiang shan zhen	八乡山镇	122
+ba zhou yi yuan	巴州医院	122
+ba bao zhuang	八宝庄	120
+ba tiao hang	八条巷	120
+ba tuan xiang	八团乡	120
+ba ga xiang	巴嘎乡	119
+ba ke yang she qu	八棵杨社区	119
+ba qiang zi xiang	八墙子乡	119
+ba zai	坝仔	119
+ba zhou gong shang ju	巴州工商局	119
+ba zhou huo che zhan	霸州火车站	119
+ba da chu zhong xue	八大处中学	117
+ba li zhuang nan li	八里庄南里	117
+ba xian zhuang	八仙庄	117
+ba yi a wa ti xiang	巴依阿瓦提乡	117
+ba zi qiao cun	八字桥村	117
+ba bu xiang	八步乡	115
+ba li zhuang dong li she qu	八里庄东里社区	115
+ba yi qi nan lu	八一七南路	115
+ba yin ao wa xiang	巴音傲瓦乡	115
+ba zhou bin guan	巴州宾馆	115
+ba zhu xiang	八珠乡	115
+ba da gong shan xiang	八大公山乡	113
+ba jiao ting cun	八角亭村	113
+ba lin lu	巴林路	113
+ba ling qiao jie dao	坝陵桥街道	113
+ba yin cun	巴音村	113
+ba chi li shui ku	耙齿沥水库	110
+ba la ge dai xiang	巴拉格歹乡	110
+ba li miao	八里庙	110
+ba qing xiang	巴青乡	110
+ba yan ta la zhen	巴彦塔拉镇	110
+ba yi wu zhong lu	八一五中路	110
+ba yin wen dou er	巴音温都尔	110
+ba zhou dian shi tai	巴州电视台	110
+ba dao wan jie dao	八道湾街道	108
+ba jia lu	八家路	108
+ba jiao bei lu te gang she qu	八角北路特钢社区	108
+ba li bao jie dao	八里堡街道	108
+ba qiao huo che zhan	灞桥火车站	108
+ba tian	坝田	108
+ba wang xiang	巴旺乡	108
+ba xian cun	八仙村	108
+ba zhou yi zhong	巴州一中	108
+ba da ling wen quan du jia cun	八达岭温泉度假村	105
+ba dao gou cun	八道沟村	105
+ba er zhen	八耳镇	105
+ba la yao zu xiang	八腊瑶族乡	105
+ba liang	坝梁	105
+ba xin	坝心	105
+ba yan wu la	巴彦乌拉	105
+ba zhou jian she ju	巴州建设局	105
+ba zhou qi xiang ju	巴州气象局	105
+ba gua hua yuan	八卦花园	102
+ba li zhuang xi li she qu	八里庄西里社区	102
+ba miao zhen	巴庙镇	102
+ba xia cun	坝下村	102
+ba yan cha gan xiang	巴彦查干乡	102
+ba yi nong da	八一农大	102
+ba yi she ji chang	八一射击场	102
+ba yin wu lu xiang	巴音乌鲁乡	102
+ba zhou fu li yuan	巴州福利院	102
+ba zhou ke yun zhan	巴州客运站	102
+ba zhou nong ke suo	巴州农科所	102
+ba zong	八总	102
+ba bang	八邦	98
+ba da er hu zhen	巴达尔胡镇	98
+ba di	巴底	98
+ba jia she qu	八家社区	98
+ba li tun	八里屯	98
+ba ling jie dao	坝陵街道	98
+ba ri xiang	八日乡	98
+ba xing tan	八兴滩	98
+ba yan ao bao ga cha	巴彦敖包嘎查	98
+ba yan tao hai nong chang	巴彦套海农场	98
+ba zhou guo shui ju	巴州国税局	98
+ba zhou te jiao xue xiao	巴州特教学校	98
+ba da shi	八大石	93
+ba dao jie dao	八道街道	93
+ba di cun	坝底村	93
+ba du yao zu xiang	八渡瑶族乡	93
+ba gai xiang	八盖乡	93
+ba gan xiang	巴干乡	93
+ba gua gong ye qu	八卦工业区	93
+ba gua xin cun	八卦新村	93
+ba ji xiang	巴集乡	93
+ba jiao xi jie bei kou	八角西街北口	93
+ba jing lu	八经路	93
+ba lan ji li ya	巴兰基利亚	93
+ba lang hu nong chang	巴浪湖农场	93
+ba li zhuang bei li dong zhan	八里庄北里东站	93
+ba li zhuang lu bei	八里庄路北	93
+ba ling mu yuan	灞陵墓园	93
+ba long xiang	巴隆乡	93
+ba men cheng zhen	八门城镇	93
+ba na na	巴纳纳	93
+ba shen lan gan xiang	巴什兰干乡	93
+ba song xiang	八松乡	93
+ba wei yao zu xiang	八圩瑶族乡	93
+ba yan cuo gang su mu	巴彦嵯岗苏木	93
+ba zhou ti yu guan	巴州体育馆	93
+ba bao hu tong	八宝胡同	87
+ba bu kou hu tong	八步口胡同	87
+ba cuo cun	巴厝村	87
+ba da da xia	八达大厦	87
+ba fang da xia	八方大厦	87
+ba gou xiang	巴沟乡	87
+ba gu xiang	巴古乡	87
+ba gui da xia	八桂大厦	87
+ba jiao bei lu dong kou	八角北路东口	87
+ba jiao nan lu	八角南路	87
+ba kuo jie dao	八廓街道	87
+ba li kun ma	巴里坤马	87
+ba li qiao she qu	八里桥社区	87
+ba ling xiang	巴岭乡	87
+ba miao xiang	拔妙乡	87
+ba qiao fa dian chang	灞桥发电厂	87
+ba qiao gong an fen ju	灞桥公安分局	87
+ba rao xiang	岜饶乡	87
+ba wu ling nong chang	八五零农场	87
+ba xiang cun	八乡村	87
+ba yan hu shuo zhen	巴彦胡硕镇	87
+ba yan nuo ri gong su mu	巴彦诺日公苏木	87
+ba yan tao lai nong chang	巴彦陶来农场	87
+ba yan wu la zhen	巴彦乌拉镇	87
+ba yi fan dian	八一饭店	87
+ba yi qiao jie dao	八一桥街道	87
+ba yin sai jie dao	巴音赛街道	87
+ba yin xi le zhen	巴音锡勒镇	87
+ba yu xiang	八于乡	87
+ba zhe xiang	巴折乡	87
+ba zhou cai xiao	巴州财校	87
+ba zhou mei kuang	巴州煤矿	87
+ba zhou si fa ju	巴州司法局	87
+ba ba hu tong	巴巴胡同	77
+ba bao keng hu tong	八宝坑胡同	77
+ba bao zhuang she qu	八宝庄社区	77
+ba cang gou hui zu xiang	巴藏沟回族乡	77
+ba da ren hu tong	八大人胡同	77
+ba fang jie dao	八坊街道	77
+ba fang wan	八房湾	77
+ba gong zhen	拔贡镇	77
+ba gou cun xi kou	巴沟村西口	77
+ba gou nan lu	巴沟南路	77
+ba jia xiang	巴家乡	77
+ba jiao nan li she qu	八角南里社区	77
+ba jie fang dong she qu	八街坊东社区	77
+ba jie fang xi she qu	八街坊西社区	77
+ba jie qiao	坝接桥	77
+ba jie xiang	坝街乡	77
+ba jiu xiang	巴久乡	77
+ba leng xiang	八楞乡	77
+ba li miao cun wei hui	八里庙村委会	77
+ba li qiao bei zhan	八里桥北站	77
+ba li zhuang cun cun wei hui	八里庄村村委会	77
+ba ma lu jie dao	八马路街道	77
+ba mao zhou	芭茅洲	77
+ba men cun	八门村	77
+ba mu xiang	岜暮乡	77
+ba nan she qu	八南社区	77
+ba nong chang	八农场	77
+ba qi lu dong duan	八七路东段	77
+ba qian ping she qu	八千平社区	77
+ba ru xiang	巴汝乡	77
+ba tian cun	坝田村	77
+ba wei zhen	八圩镇	77
+ba wo long xiang	八窝龙乡	77
+ba ya er tu hu shuo zhen	巴雅尔吐胡硕镇	77
+ba yan e wen ke min zu xiang	巴彦鄂温克民族乡	77
+ba yi fen chang	八一分场	77
+ba yi rong xiang	八衣绒乡	77
+ba yi ting che chang	八一停车场	77
+ba yin ji shu xue yuan	巴音技术学院	77
+ba ying zhen	坝营镇	77
+ba zhou nong xiao	巴州农校	77
+ba zhou tao ci chang	巴州陶瓷厂	77
+ba zhou xiao fang ju	巴州消防局	77
+ba zi jie	坝子街	77
+ba zong xiang	八总乡	77

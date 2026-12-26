@@ -1,0 +1,7 @@
+ltl	驴头狼	106
+ltweq	罗特韦尔犬	106
+lth	骆驼黄	101
+ltfgxc	裸体方格星虫	80
+ltz	隆头蛛	67
+lthz	蓝田花猪	62
+ltkdw	骆驼科动物	62

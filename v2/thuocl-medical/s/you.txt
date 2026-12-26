@@ -1,0 +1,36 @@
+you men luo gan jun	幽门螺杆菌	357
+you ji lin	有机磷	333
+you ji lin nong yao	有机磷农药	283
+you zhi	釉质	259
+you ti lei	有蹄类	244
+you ji	油剂	234
+you bian yu zhong	诱变育种	204
+you fa dian wei	诱发电位	183
+you ban	油斑	175
+you men geng zu	幽门梗阻	161
+you bing yang fen	右丙氧芬	157
+you xi liao fa	游戏疗法	137
+you li er yang hua gui	游离二氧化硅	131
+you ban jie chang qie chu shu	右半结肠切除术	109
+you men kuo yue ji	幽门括约肌	109
+you pi gan	柚皮苷	109
+you zhi fa yu bu quan	釉质发育不全	99
+you fen fu la ming	右芬氟拉明	91
+you xin shi shuang chu kou	右心室双出口	91
+you zhuang biao pi fa yu bu liang	疣状表皮发育不良	91
+you ji xi zhong du	有机锡中毒	76
+you mei sha fen pian	右美沙芬片	76
+you shu zhi chuan dao zu zhi	右束支传导阻滞	76
+you dong bao zi	游动孢子	61
+you li jia zhuang xian su	游离甲状腺素	61
+you li pi pian yi zhi shu	游离皮片移植术	61
+you xuan tang gan tie	右旋糖酐铁	61
+you yi	尤怡	61
+you yong zu	游泳足	61
+you zhuang zhi	疣状痣	61
+you zhuo er ruan gao	尤卓尔软膏	61
+you xiao lv guo ya	有效滤过压	48
+you xie ning ke li	幼泻宁颗粒	48
+you xuan bu luo fen shuan	右旋布洛芬栓	48
+you xuan tang gan tie zhu she ye	右旋糖酐铁注射液	48
+you zhi xing zi gong	幼稚型子宫	48

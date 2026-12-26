@@ -1,0 +1,214 @@
+ji lei	基类	639
+ji ben shu ju lei xing	基本数据类型	554
+ji he lei	集合类	413
+ji suan ji xi tong	计算机系统	409
+ji suan ji ke xue	计算机科学	394
+ji suan ji shi jue	计算机视觉	358
+ji lu ri zhi	记录日志	355
+ji cheng kai fa huan jing	集成开发环境	351
+ji qi xue xi suan fa	机器学习算法	333
+ji he lei xing	集合类型	326
+ji yi hua sou suo	记忆化搜索	308
+ji qi zhi ling	机器指令	307
+ji ben ming ling	基本命令	306
+ji suan ji zhuan ye	计算机专业	306
+ji suan ji yu yan	计算机语言	303
+ji he kuang jia	集合框架	301
+ji suan ji cheng xu	计算机程序	297
+ji he cao zuo	集合操作	296
+ji suan biao da shi	计算表达式	288
+ji ben zu jian	基本组件	285
+ji qun huan jing	集群环境	281
+ji qun guan li	集群管理	277
+ji suan ji ming	计算机名	277
+ji cheng fang shi	继承方式	276
+ji suan ji ying jian	计算机硬件	276
+ji suan ji ji shu	计算机技术	273
+ji suan ji tu xing xue	计算机图形学	269
+ji suan fu za du	计算复杂度	267
+ji suan ji ruan jian	计算机软件	266
+ji qun pei zhi	集群配置	264
+ji fang shou fei xi tong	机房收费系统	262
+ji huo han shu	激活函数	256
+ji suan ji guan li	计算机管理	247
+ji ben shu ju jie gou	基本数据结构	246
+ji yi hua	记忆化	245
+ji chu shu ju lei xing	基础数据类型	244
+ji lian shan chu	级联删除	236
+ji lu lu jing	记录路径	235
+ji zhu mi ma	记住密码	233
+ji suan ji bian cheng	计算机编程	230
+ji shu kuang jia	技术框架	229
+ji he yun suan	集合运算	228
+ji shu nei mu	技术内幕	226
+ji guang tui song	极光推送	225
+ji qun bu shu	集群部署	224
+ji shi bian yi qi	即时编译器	223
+ji suan xing neng	计算性能	219
+ji suan ji ji chu	计算机基础	216
+ji chu lei ku	基础类库	213
+ji suan ji ying yong	计算机应用	213
+ji lian cao zuo	级联操作	211
+ji shu tao lun	技术讨论	209
+ji qi yun xing	机器运行	207
+ji suan cheng xu	计算程序	207
+ji qun da jian	集群搭建	204
+ji chu dai ma	基础代码	203
+ji he bian huan	几何变换	203
+ji suan ji zi yuan	计算机资源	202
+ji chu suan fa	基础算法	201
+ji suan ji tu xing	计算机图形	201
+ji suan luo ji	计算逻辑	199
+ji suan ji xing neng	计算机性能	198
+ji suan ji pei zhi	计算机配置	197
+ji xian bian cheng	极限编程	191
+ji shu wang zhan	技术网站	190
+ji chu gong ju	基础工具	189
+ji fang chong gou	机房重构	189
+ji suan ji an quan	计算机安全	188
+ji chu shu ju jie gou	基础数据结构	187
+ji zhi ji cun qi	基址寄存器	187
+ji suan ji shi jie	计算机世界	186
+ji suan ji suan fa	计算机算法	186
+ji qun ji shu	集群技术	185
+ji suan ji zu cheng	计算机组成	185
+ji suan shi yong	计算使用	184
+ji suan fu za xing	计算复杂性	182
+ji suan ji shu ju	计算机数据	182
+ji shu jie shao	技术介绍	179
+ji zhong kong zhi	集中控制	179
+ji chu ying yong	基础应用	175
+ji chu ming ling	基础命令	174
+ji suan yin qing	计算引擎	174
+ji suan ji yuan li	计算机原理	173
+ji yu te zheng	基于特征	173
+ji lian fen lei qi	级联分类器	172
+ji lu fang shi	记录方式	172
+ji xing han shu	积性函数	172
+ji chu she zhi	基础设置	171
+ji suan ji tu xiang	计算机图像	171
+ji shi tong xun ruan jian	即时通讯软件	169
+ji chu yuan li	基础原理	168
+ji suan ji cao zuo	计算机操作	168
+ji chu han shu	基础函数	165
+ji yu gui ze	基于规则	163
+ji jiao pai xu	极角排序	162
+ji suan ji gong cheng	计算机工程	162
+ji cheng mo shi	集成模式	161
+ji suan ji shu ji	计算机书籍	160
+ji qi zhou qi	机器周期	159
+ji cheng xue xi	集成学习	157
+ji shu wu guan	技术无关	157
+ji qi ren shi jue	机器人视觉	156
+ji suan ji shi xian	计算机实现	156
+ji shu shen du	技术深度	155
+ji suan ji ti xi	计算机体系	155
+ji cheng ying she	继承映射	154
+ji da si ran gu ji	极大似然估计	152
+ji qun jian kong	集群监控	152
+ji suan ji jie gou	计算机结构	152
+ji suan ji li lun	计算机理论	152
+ji fang shou fei	机房收费	150
+ji ben shu ru shu chu	基本输入输出	148
+ji ou jian zhi	奇偶剪枝	146
+ji lian cha xun	级联查询	145
+ji shu ke xing xing	技术可行性	144
+ji ben kuai	基本块	143
+ji jia gan zhi	机架感知	143
+ji suan guang gao xue	计算广告学	141
+ji shu jiao cheng	技术教程	140
+ji su liu lan qi	极速浏览器	140
+ji ben yun suan fu	基本运算符	139
+ji qi xue xi li lun	机器学习理论	138
+ji huo ji zhi	激活机制	135
+ji suan ji xian shi	计算机显示	135
+ji shu can kao	技术参考	134
+ji wei jiu pai xu	鸡尾酒排序	133
+ji chu yu yan	基础语言	132
+ji suan ji li jie	计算机理解	130
+ji suan yu yan xue	计算语言学	130
+ji xu chang tong gong cheng	继续畅通工程	130
+ji qi xue xi ji shi	机器学习基石	129
+ji suan ji kong zhi	计算机控制	128
+ji suan ji tu shu	计算机图书	126
+ji shu gai nian	技术概念	123
+ji lian cai dan	级联菜单	122
+ji shu zhuan ti	技术专题	122
+ji suan ce lve	计算策略	121
+ji fang guan li	机房管理	120
+ji shu qian yan	技术前沿	120
+ji shi ya suo	即时压缩	119
+ji he hua ban	几何画板	117
+ji shi tong xun ping tai	即时通讯平台	117
+ji shu tan tao	技术探讨	116
+ji suan ji dong hua	计算机动画	113
+ji suan ji lei xing	计算机类型	113
+ji suan ji wen hua	计算机文化	113
+ji shu diao yan	技术调研	112
+ji shu zhou bao	技术周报	112
+ji lu suo ding	记录锁定	111
+ji suan shi jue	计算视觉	110
+ji kong	级控	105
+ji qi xue xi ji fa	机器学习技法	104
+ji shi ben kai fa	记事本开发	104
+ji suan ji hui tu	计算机绘图	104
+ji cun qi zhang du	寄存器长度	103
+ji ben pai xu suan fa	基本排序算法	102
+ji suan ji wen ti	计算机问题	102
+ji ben ping tai	基本平台	101
+ji qi ren kai fa	机器人开发	101
+ji neng leng que	技能冷却	100
+ji suan ji chan ye	计算机产业	100
+ji dian yi ti hua	机电一体化	98
+ji he dai ma	集合代码	96
+ji ben you xian ji	基本优先级	95
+ji shu tuo zhan	技术拓展	95
+ji suan ji gai lun	计算机概论	94
+ji suan ji he ji chu	计算几何基础	94
+ji er huo fu ju zhen	基尔霍夫矩阵	93
+ji qi ci dian	机器词典	93
+ji suan ji ying yu	计算机英语	92
+ji bi te yi tai wang	吉比特以太网	91
+ji shi tong xun kai fa	即时通讯开发	91
+ji shu zong he	技术综合	91
+ji qi shi jue suan fa	机器视觉算法	89
+ji suan ji shu xue	计算机数学	89
+ji chu bei fen	基础备份	88
+ji suan ji ji neng	计算机技能	88
+ji chu bu jian	基础部件	87
+ji shu dai ma	技术代码	84
+ji suan ji fan zui	计算机犯罪	84
+ji he hua ban jiao cheng	几何画板教程	83
+ji cun qi zhong ming ming	寄存器重命名	81
+ji ci xun huan shou	计次循环首	80
+ji qi ren fang zhen	机器人仿真	79
+ji shi lei	计时类	78
+ji ci xun huan wei	计次循环尾	77
+ji chu hang shi	基础夯实	76
+ji shu bian ma	技术编码	76
+ji suan ji wei hu	计算机维护	74
+ji suan ji yi shu	计算机艺术	74
+ji shi jie ya suo	即时解压缩	72
+ji shu zheng li	技术整理	72
+ji chu wang	基础网	71
+ji shu wen zhai	技术文摘	71
+ji suan ji chang shi	计算机常识	69
+ji shu yuan chuang	技术原创	67
+ji shu wen dang fan yi	技术文档翻译	64
+ji suan gou jia	计算构架	64
+ji suan ji xia qi	计算机下棋	64
+ji shi tong xun liao tian	即时通讯聊天	63
+ji suan ji he zhi shi	计算几何知识	63
+ji fang wei hu	机房维护	62
+ji suan ji ke pu	计算机科普	62
+ji cheng fu lei cheng yuan	继承父类成员	60
+ji yu jie shi	基于解释	60
+ji lu ce liang	记录测量	59
+ji yin shu ju chu li	基因数据处理	59
+ji he yu yan	集合语言	58
+ji suan ji ji chu ke	计算机基础课	58
+ji suan ji wei xiu	计算机维修	58
+ji he hua ban xia zai	几何画板下载	56
+ji zhang ma	记账码	56
+ji suan dan dao	计算弹道	55
+ji yu jiao se shou quan	基于角色授权	55

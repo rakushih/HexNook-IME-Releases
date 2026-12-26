@@ -1,0 +1,12 @@
+nrg	牛肉羹	166
+nrxb	牛肉馅饼	146
+nr	纳仁	139
+nrcf	牛肉炒粉	104
+nrdhz	牛肉蛋花粥	104
+nrjm	牛肉夹馍	99
+nrqm	牛肉荞面	78
+nrmcqc	牛肉末炒芹菜	64
+nrxp	南乳小排	56
+nrscqc	牛肉丝炒芹菜	51
+nrscnt	牛肉蔬菜浓汤	44
+nrxfb	南乳小凤饼	44

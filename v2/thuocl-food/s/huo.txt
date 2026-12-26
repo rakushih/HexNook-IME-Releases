@@ -1,0 +1,38 @@
+huo gong dian	火宫殿	232
+huo xing gai	活性钙	204
+huo bao yao hua	火爆腰花	148
+huo tui yue bing	火腿月饼	146
+huo jing shi zi	火晶柿子	142
+huo bian zi niu rou	火边子牛肉	134
+huo ju ji	火局鸡	118
+huo ji san ming zhi	火鸡三明治	116
+huo gong dian chou dou fu	火宫殿臭豆腐	112
+huo tui dun jia yu	火腿炖甲鱼	111
+huo lian jin shen	火炼金身	109
+huo tui dou men fan	火腿豆焖饭	108
+huo shao zhu rou	火烧猪肉	98
+huo tui bing	火腿饼	98
+huo tui da tou cai su	火腿大头菜酥	89
+huo tui bai cai	火腿白菜	88
+huo shan ming	火山鸣	87
+huo shao dong sun	火烧冬笋	84
+huo tui ji si juan	火腿鸡丝卷	82
+huo tui ji za er si	火腿鸡杂饵丝	82
+huo bei dou fu	火焙豆腐	79
+huo tui yu	火腿鱼	76
+huo guo niu rou fen	火锅牛肉粉	75
+huo zuan li yu	活钻鲤鱼	73
+huo tui da bai bing	火腿大白饼	71
+huo bao li zhi yao	火爆荔枝腰	68
+huo tui chao qie gua	火腿炒茄瓜	66
+huo tui luo bo si su bing	火腿萝卜丝酥饼	66
+huo bao yao kuai	火爆腰块	62
+huo tui su yao	火腿酥腰	59
+huo xue yao jiu	活血药酒	59
+huo bao zhu gan	火爆猪肝	51
+huo bian niu rou	火鞭牛肉	51
+huo zhi gao	火炙糕	51
+huo bao zhu du	火爆猪肚	44
+huo shao tou wei	火烧头尾	44
+huo tui dou chi	火腿豆豉	44
+huo tui luo bo si tang	火腿萝卜丝汤	44

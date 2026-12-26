@@ -1,0 +1,7 @@
+zch	支持环	267
+zcjlbj	整车及零部件	172
+zcjc	长城轿车	164
+zcjlqc	长城精灵汽车	70
+zccbl	左侧窗玻璃	49
+zcdzsb	总成吊装设备	23
+zcpbc	植草喷播车	23

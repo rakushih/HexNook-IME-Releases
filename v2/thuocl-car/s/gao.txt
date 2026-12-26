@@ -1,0 +1,8 @@
+gao dang jiao che	高档轿车	359
+gao wei sha che	高位刹车	254
+gao wei sha che deng	高位刹车灯	253
+gao wei zhi dong deng	高位制动灯	152
+gao pin zhi yin xiang	高品质音响	129
+gao jing du zhi pen xi tong	高精度直喷系统	72
+gao nong du gu hua ji	高浓度固化剂	27
+gao yin dao mo	高音倒模	23

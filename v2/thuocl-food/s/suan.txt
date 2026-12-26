@@ -1,0 +1,61 @@
+suan dou	酸豆	221
+suan la tu dou si	酸辣土豆丝	181
+suan bai cai	酸白菜	176
+suan ni bai rou	蒜泥白肉	175
+suan niu ru	酸牛乳	170
+suan la yu	酸辣鱼	167
+suan xing hong	酸性红	152
+suan la mian	酸辣面	148
+suan du diao jie ji	酸度调节剂	147
+suan la bai cai	酸辣白菜	140
+suan la dou hua	酸辣豆花	139
+suan cai niu	酸菜牛	132
+suan cai niu rou	酸菜牛肉	132
+suan cai chao mi	酸菜炒米	129
+suan ni huang gua	蒜泥黄瓜	118
+suan luo bo lao ya tang	酸萝卜老鸭汤	113
+suan cai fen si tang	酸菜粉丝汤	112
+suan ni qie zi	蒜泥茄子	110
+suan la feng zhua	酸辣凤爪	106
+suan cai zhu rou dun fen tiao	酸菜猪肉炖粉条	105
+suan cai huo guo	酸菜火锅	101
+suan dou jiao chao rou mo	酸豆角炒肉末	100
+suan la niu rou	酸辣牛肉	100
+suan la du si tang	酸辣肚丝汤	99
+suan la ti jin	酸辣蹄筋	97
+suan la ji za	酸辣鸡杂	93
+suan la jue gen fen	酸辣蕨根粉	93
+suan nai huang gua	酸奶黄瓜	93
+suan la da bai cai	酸辣大白菜	89
+suan la gou rou	酸辣狗肉	88
+suan rong fen si zheng shan bei	蒜蓉粉丝蒸扇贝	88
+suan huang cai	酸黄菜	85
+suan zi yao zhu pu	蒜子瑶柱脯	84
+suan tang mi xian	酸汤米线	83
+suan cai hei ge tiao	酸菜黑圪条	78
+suan dou jiao rou mo	酸豆角肉沫	78
+suan bao rou	蒜爆肉	77
+suan la geng	酸辣羹	75
+suan la ji ding	酸辣鸡丁	74
+suan zao lou	酸枣露	73
+suan nai guo dong	酸奶果冻	71
+suan cai xiao dou tang	酸菜小豆汤	66
+suan xiang nian yu	蒜香鲶鱼	66
+suan la zhou zi	酸辣肘子	64
+suan la you yu si	酸辣鱿鱼丝	62
+suan bao cai chao fen pi	酸包菜炒粉皮	59
+suan la luo bo gan	酸辣萝卜干	59
+suan la yan shui dou hua	酸辣岩水豆花	59
+suan sun men yu	酸笋焖鱼	59
+suan zao se	酸枣色	59
+suan a cai chao ou	酸腌菜炒藕	56
+suan tang long gu mian	酸汤龙骨面	56
+suan nai zhi shi dan gao	酸奶芝士蛋糕	51
+suan ban kong xin cai	蒜拌空心菜	44
+suan cai er kuai ba	酸菜饵块粑	44
+suan la hai can guo ba	酸辣海参锅巴	44
+suan la sao zi ti jin	酸辣臊子蹄筋	44
+suan la zhu du	酸辣猪肚	44
+suan xiang jian hai xia	蒜香煎海虾	44
+suan xiang yan rou zheng shan bei	蒜香烟肉蒸扇贝	44
+suan zao ren gou qi cha	酸枣仁枸杞茶	44

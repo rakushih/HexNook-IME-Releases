@@ -1,0 +1,46 @@
+sha zao	沙枣	244
+sha tian you	沙田柚	240
+sha guo yu	砂锅鱼	209
+sha he fen	沙河粉	192
+sha guo yu tou	砂锅鱼头	188
+sha weng	沙翁	169
+sha lang niu pai	沙朗牛排	144
+sha ji huang	沙棘黄	137
+sha mi fen	沙米粉	134
+sha cha niu rou	沙茶牛肉	133
+sha xi liang cha	沙溪凉茶	116
+sha ren yang rou tang	砂仁羊肉汤	99
+sha wan jiang zhuang nai	沙湾姜撞奶	99
+sha wan da pan ji	沙湾大盘鸡	93
+sha xian hun tun	沙县馄饨	93
+sha guo yang rou	砂锅羊肉	89
+sha zi bing	砂子饼	89
+sha cha kao rou chuan	沙茶烤肉串	88
+sha guo gou rou	砂锅狗肉	83
+sha guo yu tou dou fu	沙锅鱼头豆腐	82
+sha can yu zhu lao ya tang	沙参玉竹老鸭汤	80
+sha lv hai xian juan	沙律海鲜卷	80
+sha bo gou rou	砂钵狗肉	77
+sha wan bai bing	沙湾白饼	77
+sha guo wei lu jin	砂锅煨鹿筋	71
+sha huang dan jiao su	沙黄蛋角酥	64
+sha la chuan	沙拉船	64
+sha shi tian du suan tou	沙市甜独蒜头	64
+sha guo dun lv rou	砂锅炖驴肉	62
+sha hao jiao	沙蒿胶	62
+sha he dan gao	沙河蛋糕	62
+sha cha guo	沙茶粿	59
+sha si niu wei	沙司牛尾	59
+sha wei kang	沙维康	59
+sha xian dou fu wan	沙县豆腐丸	59
+sha bo huang bei san he	砂钵黄陂三合	56
+sha bao yu tou	砂煲鱼头	51
+sha can xin fei tang	沙参心肺汤	51
+sha guo san dan	沙锅散丹	51
+sha guo shan hai	砂锅山海	51
+sha ren gao	砂仁糕	51
+sha dia yang rou chuan	沙嗲羊肉串	44
+sha guo pang xie	砂锅螃蟹	44
+sha la hai xian juan	沙拉海鲜卷	44
+sha wo jiao zhi da yu tou	沙窝椒汁大鱼头	44
+sha wu lai	沙勿来	44

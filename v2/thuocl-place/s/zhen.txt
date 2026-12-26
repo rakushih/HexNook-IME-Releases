@@ -1,0 +1,91 @@
+zhen jiang shi	镇江市	318
+zhen xing lu	振兴路	246
+zhen an	镇安	229
+zhen hua lu	振华路	224
+zhen ning	镇宁	217
+zhen ping	镇坪	211
+zhen zhi chang	针织厂	210
+zhen ping	镇平	205
+zhen jiang lu	镇江路	203
+zhen wu miao	真武庙	192
+zhen ping lu	镇坪路	184
+zhen kang	镇康	181
+zhen dou	真都	171
+zhen hua lu	真华路	170
+zhen ning lu	镇宁路	168
+zhen yuan xian	镇沅县	166
+zhen an	振安	161
+zhen xing jie jie dao	振兴街街道	151
+zhen xing bei lu	振兴北路	147
+zhen jiang fa yuan	浈江法院	142
+zhen jin lu	真金路	141
+zhen da	真达	138
+zhen dong cun	镇东村	133
+zhen hua lu kou	振华路口	132
+zhen tou	圳头	128
+zhen wu miao er tiao	真武庙二条	127
+zhen fu	振富	125
+zhen jiao cun	镇郊村	125
+zhen zhong cun	镇中村	123
+zhen jiang ge	镇江阁	122
+zhen xin xin cun	真新新村	120
+zhen xi cun	镇西村	119
+zhen feng	枕峰	117
+zhen he	振河	117
+zhen tou jie dao	振头街道	117
+zhen bei xin cun	真北新村	113
+zhen ming	镇明	113
+zhen zhu le yuan	珍珠乐园	113
+zhen hai shui ku	镇海水库	110
+zhen he	畛河	110
+zhen jiang qu zheng fu	浈江区政府	110
+zhen xing ju wei hui	振兴居委会	110
+zhen hai ceng lou	镇海层楼	108
+zhen hai xian	镇海县	108
+zhen hua lu dong kou	振华路东口	105
+zhen li dao	真理到	105
+zhen jing xiang	镇靖乡	102
+zhen ru xi cun	真如西村	102
+zhen xia	圳下	102
+zhen shan cun	镇山村	98
+zhen wei yao zu xiang	镇圩瑶族乡	98
+zhen wu miao si li	真武庙四里	98
+zhen ya zhuang	振亚庄	98
+zhen bei lu tao pu xi lu	真北路桃浦西路	93
+zhen chen lu	真陈路	93
+zhen guang xin cun	真光新村	93
+zhen li gu xiang	镇里固乡	93
+zhen ru zhong xue	真如中学	93
+zhen xia cun	圳下村	93
+zhen zi liang xiang	镇子梁乡	93
+zhen de cun	珍地村	87
+zhen hua you er yuan	振华幼儿园	87
+zhen jiang she qu	镇江社区	87
+zhen lin jie dao	振林街道	87
+zhen qin xiang	珍秦乡	87
+zhen ru xin cun	真如新村	87
+zhen tian cun	珍田村	87
+zhen xi xiang	镇西乡	87
+zhen zhu hu lu kou	珍珠湖路口	87
+zhen bei cun	真北村	77
+zhen dong jie dao ban	镇东街道办	77
+zhen gang ta lu	镇岗塔路	77
+zhen hai shi	镇海石	77
+zhen hang li	珍巷里	77
+zhen he lu	真合路	77
+zhen hua jie dao	振华街道	77
+zhen hua nan jie jie dao	振华南街街道	77
+zhen jiang hu tong	镇江胡同	77
+zhen jiang si jie dao	镇江寺街道	77
+zhen li dao hua tai li	真理道华泰里	77
+zhen nan lu er hao qiao	真南路二号桥	77
+zhen ping xiang	镇坪乡	77
+zhen qing cun	珍卿村	77
+zhen shan	珍山	77
+zhen shan cun	珍山村	77
+zhen shang cun	圳上村	77
+zhen xiao lu	镇小路	77
+zhen yang cun	贞洋村	77
+zhen yang xiang	镇阳乡	77
+zhen ze xin cun	震泽新村	77
+zhen zi chang	镇子场	77

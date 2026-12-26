@@ -1,0 +1,44 @@
+da bai tu nai tang	大白兔奶糖	231
+da ma hua	大麻花	206
+da dou lin zhi	大豆磷脂	200
+da ye wu long	大叶乌龙	138
+da ye qin	大叶芹	135
+da li shi dan gao	大理石蛋糕	127
+da xue zao	大雪枣	124
+da li sha guo yu	大理砂锅鱼	117
+da li san dao cha	大理三道茶	106
+da fu lai guo ba cai	大福来锅巴菜	105
+da hu yu	大湖鱼	99
+da shan pai	大山牌	97
+da mai cha yin liao	大麦茶饮料	91
+da pan du	大盘肚	91
+da bian lu	大边炉	90
+da mian bai	大面白	87
+da jiu jia	大救架	85
+da jing guo	大京果	81
+da hui xiang quan	大茴香醛	80
+da li dai ba zhou zi	大荔带把肘子	78
+da fo bai long jing	大佛白龙井	76
+da fang dou fu	大方豆腐	75
+da fu guo	大福果	75
+da li shi zhi shi dan gao	大理石芝士蛋糕	73
+da yu tou dou fu tang	大鱼头豆腐汤	73
+da shan he pai	大山合牌	68
+da bai cai shui jiao	大白菜水饺	66
+da kuai zhu yang rou	大块煮羊肉	62
+da li xue cha	大理雪茶	62
+da ye ku cha	大叶苦茶	62
+da xi yang zhen gui bi sa	大西洋珍鲑比萨	59
+da li cui mei suan la yu	大理翠梅酸辣鱼	56
+da mi dan gao	大米蛋糕	56
+da shi si ji zai	大石四季仔	56
+da chu lai dou ban jiang	大厨来豆瓣酱	51
+da chu lai suan rong la jiao jiang	大厨来蒜蓉辣椒酱	51
+da dan san	大蛋散	51
+da hua dan gao	大花蛋糕	51
+da shun zhai gao dian chang	大顺斋糕点厂	51
+da tou dao	打头道	51
+da zao bai he tang	大枣百合汤	51
+da chu lai gui lin la jiao jiang	大厨来桂林辣椒酱	44
+da chu lai hai xian jiang	大厨来海鲜酱	44
+da jing shi lian hu	大荆石莲糊	44

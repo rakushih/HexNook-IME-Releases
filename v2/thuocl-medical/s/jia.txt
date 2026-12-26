@@ -1,0 +1,121 @@
+jia de	嘉德	517
+jia lei chuan ran bing	甲类传染病	424
+jia an lin	甲胺磷	326
+jia zhuang xian jie jie	甲状腺结节	315
+jia zhuang xian ji su	甲状腺激素	306
+jia gan yi miao	甲肝疫苗	293
+jia zhuang xian gong neng jian tui	甲状腺功能减退	287
+jia zhuang xian su	甲状腺素	287
+jia quan rong ye	甲醛溶液	248
+jia ka xi tong	甲卡西酮	243
+jia xing xing zao shu	假性性早熟	236
+jia qiu mi zuo	甲巯咪唑	226
+jia ji mi zuo	甲基咪唑	215
+jia quan zhong du	甲醛中毒	214
+jia xing bing du xing gan yan	甲型病毒性肝炎	210
+jia zhuang xian bing	甲状腺病	208
+jia gan jian du huo yi miao	甲肝减毒活疫苗	189
+jia qiu mi zuo pian	甲巯咪唑片	185
+jia chun zhong du	甲醇中毒	184
+jia ti sha xing	加替沙星	171
+jia dan bao jun	假单胞菌	165
+jia xing dong mai liu	假性动脉瘤	152
+jia liang xing ji xing	假两性畸形	147
+jia xing gan yan mie huo yi miao	甲型肝炎灭活疫苗	147
+jia zhuang xian e xing zhong liu	甲状腺恶性肿瘤	144
+jia xiao zuo pian	甲硝唑片	142
+jia zhuang xian xian liu	甲状腺腺瘤	138
+jia zhuang pang xian ji su	甲状旁腺激素	137
+jia zhuang xian nang zhong	甲状腺囊肿	137
+jia zhuang pang xian gong neng kang jin	甲状旁腺功能亢进	135
+jia ji xian wei su	甲基纤维素	133
+jia xing fu shang han	甲型副伤寒	133
+jia xing gan yan bing du	甲型肝炎病毒	129
+jia huang suan yi ma ti ni	甲磺酸伊马替尼	127
+jia feng mei su jiao nang	甲砜霉素胶囊	124
+jia zhuang xian du zheng	甲状腺毒症	122
+jia zhuang xian qie chu shu	甲状腺切除术	117
+jia ji ma huang jian	甲基麻黄碱	103
+jia zhuang xian pian	甲状腺片	103
+jia bo le ti du jie	贾伯乐提督街	99
+jia ji gao wan su	甲基睾丸素	99
+jia ji gao wan tong	甲基睾丸酮	99
+jia wei xiao yao wan	加味逍遥丸	99
+jia zhuang xian wei xiang	甲状腺危象	99
+jia an die ling pian	甲氨蝶呤片	95
+jia wei ba zhen yi mu gao	加味八珍益母膏	95
+jia zhuang xian qiu dan bai	甲状腺球蛋白	95
+jia zu xing jie chang xi rou	家族性结肠息肉	95
+jia wei huo xiang zheng qi wan	加味藿香正气丸	91
+jia zhuang xian ci quan qie chu shu	甲状腺次全切除术	91
+jia an die ling	甲氨喋呤	87
+jia huang suan pa zhu sha xing	甲磺酸帕珠沙星	87
+jia ji zhuan yi mei	甲基转移酶	87
+jia xiao zuo zhu she ye	甲硝唑注射液	87
+jia fen na suan	甲芬那酸	82
+jia fu kui	甲氟喹	82
+jia fu ming	甲福明	82
+jia ji huang piao ling	甲基黄嘌呤	82
+jia lan ta min	加兰他敏	82
+jia ben huang ding niao	甲苯磺丁脲	76
+jia ben zhong du	甲苯中毒	76
+jia feng mei su chang rong pian	甲砜霉素肠溶片	76
+jia he bai fu ning	加合百服宁	76
+jia ji liu yang mi ding	甲基硫氧嘧啶	76
+jia ji yin duo	甲基吲哚	76
+jia jian xi	颊间隙	76
+jia wei xiang lian wan	加味香连丸	76
+jia xiao zuo yin dao pao teng pian	甲硝唑阴道泡腾片	76
+jia zhuang xian qiu dan bai kang ti	甲状腺球蛋白抗体	76
+jia feng mei su	甲砜霉素	69
+jia gao tong	甲睾酮	69
+jia gen	假根	69
+jia gu an jiao nang	甲钴胺胶囊	69
+jia ji bing er suan niao zheng	甲基丙二酸尿症	69
+jia ji bing xi suan zhi	甲基丙烯酸酯	69
+jia ji ji an	甲基己胺	69
+jia mo duo tang	荚膜多糖	69
+jia xiao zuo bang	甲硝唑棒	69
+jia xing qiu ma bi	假性球麻痹	69
+jia zhu tao zhong du	夹竹桃中毒	69
+jia zhuang xian gai hua	甲状腺钙化	69
+jia zu xing de zhong hai re	家族性地中海热	69
+jia ben huang ding niao pian	甲苯磺丁脲片	61
+jia ben mi zuo ju jue pian	甲苯咪唑咀嚼片	61
+jia fen zao rong ye	甲酚皂溶液	61
+jia huang suan fen tuo la ming	甲磺酸酚妥拉明	61
+jia huang suan pei fu sha xing	甲磺酸培氟沙星	61
+jia ji bian jing	甲基苄肼	61
+jia ji duo ba pian	甲基多巴片	61
+jia qiang yun tong pian	甲羟孕酮片	61
+jia ti sha xing jiao nang	加替沙星胶囊	61
+jia ti sha xing zhu she ye	加替沙星注射液	61
+jia wei bao he wan	加味保和丸	61
+jia wei huo xiang zheng qi wan	加味霍香正气丸	61
+jia wei xiao yao san	加味逍遥散	61
+jia xiao zuo fen bu fen jiao nang	甲硝唑芬布芬胶囊	61
+jia xiao zuo huan shi pian	甲硝唑缓释片	61
+jia xiao zuo jiao nang	甲硝唑胶囊	61
+jia xiao zuo rong ye	甲硝唑溶液	61
+jia xing yan sui ma bi	假性延髓麻痹	61
+jia ying yang bu liang	甲营养不良	61
+jia zhuang pang xian ji neng jian tui	甲状旁腺机能减退	61
+jia zhuang she guan nang zhong	甲状舌管囊肿	61
+jia zhuang xian fen	甲状腺粉	61
+jia zhuang xian shang dong mai	甲状腺上动脉	61
+jia gao tong pian	甲睾酮片	48
+jia ji ben bing an suan	甲基苯丙氨酸	48
+jia ji bi lo wan tong	甲基吡咯烷酮	48
+jia ji zu an suan	甲基组氨酸	48
+jia jian fu mai tang	加减复脉汤	48
+jia ke lan dan bai	甲壳蓝蛋白	48
+jia liang xing tong ti	假两性同体	48
+jia nu	假怒	48
+jia po ni long pian	甲泼尼龙片	48
+jia ti sha xing pian	加替沙星片	48
+jia wei zuo jin wan	加味左金丸	48
+jia xiao zuo han shu ye	甲硝唑含漱液	48
+jia xiao zuo kou jia pian	甲硝唑口颊片	48
+jia xiao zuo shuang	甲硝唑霜	48
+jia yang lv pu an pian	甲氧氯普胺片	48
+jia zhou yan	甲周炎	48

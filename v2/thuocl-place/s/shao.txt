@@ -1,0 +1,57 @@
+shao yang	邵阳	412
+shao yang shi	邵阳市	367
+shao guan shi	韶关市	343
+shao xing shi	绍兴市	298
+shao xing lu	绍兴路	230
+shao yao ju	芍药居	221
+shao ti xiao	少体校	181
+shao nian lu	少年路	159
+shao xing yi zhong	绍兴一中	156
+shao cheng jie dao	少城街道	154
+shao fang	烧坊	151
+shao zhuang	邵庄	151
+shao guan huo che zhan	韶关火车站	141
+shao guan da xue	韶关大学	126
+shao xing lu kou	绍兴路口	126
+shao cuo	烧厝	125
+shao xing er	绍兴二	119
+shao xing ri bao she	绍兴日报社	115
+shao yao gou	芍药沟	115
+shao guan guo jia sen lin gong yuan	韶关国家森林公园	113
+shao jia zhuang	邵家庄	113
+shao yao yu cun	烧窑峪村	113
+shao xing dao	绍兴道	110
+shao xing zhong	绍兴中	110
+shao ji tu	筲箕涂	108
+shao jia po	绍家坡	108
+shao guan ju yuan	韶关剧院	102
+shao guan ri bao she	韶关日报社	102
+shao guan shi wei dang xiao	韶关市委党校	102
+shao guo zhen xiang	烧锅镇乡	102
+shao ping dian	邵平店	102
+shao wu xian	邵武县	102
+shao xing tu shu guan	绍兴图书馆	102
+shao di lu	少帝路	98
+shao guan shi di yi zhong xue	韶关市第一中学	98
+shao hui cun	烧灰村	98
+shao ma ying cun	哨马营村	98
+shao xing lu bei kou	绍兴路北口	98
+shao gong zhuang	邵公庄	93
+shao hu ying zi zhen	稍户营子镇	93
+shao jiu hu tong	烧酒胡同	93
+shao jiu hu tong	韶九胡同	93
+shao xi lu	苕溪路	93
+shao xing zhong zhuan	绍兴中专	93
+shao cuo she qu	烧厝社区	87
+shao fu si	邵福寺	87
+shao keng	少坑	87
+shao lin she qu	少林社区	87
+shao yang ping	邵阳坪	87
+shao zhuang cun wei hui	邵庄村委会	87
+shao gong zhuang da jie	邵公庄大街	77
+shao gong zhuang hou da dao	邵公庄后大道	77
+shao guan shi di jiu zhong xue	韶关市第九中学	77
+shao guo ying zi xiang	烧锅营子乡	77
+shao jin quan	邵金泉	77
+shao kang cun	稍康村	77
+shao xing ju yuan	绍兴剧院	77

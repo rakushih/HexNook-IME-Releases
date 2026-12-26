@@ -1,0 +1,171 @@
+yong zhou shi	永州市	361
+yong shun	永顺	283
+yong kang shi	永康市	264
+yong ding men	永定门	256
+yong cheng shi	永城市	249
+yong an lu	永安路	241
+yong xiu	永修	233
+yong xing cun	永兴村	231
+yong an shi	永安市	222
+yong an li	永安里	220
+yong long	永隆	212
+yong hong	永红	207
+yong an cun	永安村	197
+yong an jie	永安街	195
+yong feng cun	永丰村	193
+yong feng li jiao	永丰立交	193
+yong fu lu	永福路	187
+yong yang	永阳	187
+yong feng li jiao qiao	永丰立交桥	186
+yong lian cun	永联村	182
+yong song lu	永松路	176
+yong ding men nei	永定门内	175
+yong he cun	永和村	173
+yong sheng cun	永胜村	173
+yong ding xin he	永定新河	172
+yong xing jie	永兴街	169
+yong ning lu	永宁路	166
+yong jin men	涌金门	164
+yong xing zhan	永兴站	164
+yong ding men dong jie	永定门东街	160
+yong zhuang	永庄	160
+yong ding zhen zheng fu	永定镇政府	159
+yong hong cun	永红村	159
+yong feng chan ye ji de	永丰产业基地	158
+yong chuan xian	永川县	156
+yong ning she qu	永宁社区	156
+yong he shi	永和市	155
+yong feng zhan	永丰站	154
+yong jin li jiao	涌金立交	153
+yong ning si	永宁寺	146
+yong an xiao qu	永安小区	144
+yong ding jie dao	永定街道	144
+yong he zhuang	永合庄	143
+yong chuan shi	永川市	141
+yong chuan lu	永川路	140
+yong ning zhong xue	永宁中学	139
+yong an xian	永安县	137
+yong an yuan	永安园	137
+yong xing si	永兴寺	137
+yong quan cun	永泉村	136
+yong kang xian	永康县	134
+yong le xi xiao qu	永乐西小区	134
+yong hong jie dao	永红街道	131
+yong quan si	涌泉寺	131
+yong tai xiao qu	永泰小区	131
+yong gu cun	永固村	130
+yong gui	永桂	130
+yong ning xian	邕宁县	130
+yong cheng xian	永城县	128
+yong li cun	永利村	128
+yong shu jiao	永署礁	128
+yong sheng cun	永生村	127
+yong shui	永水	127
+yong an guang chang	永安广场	125
+yong he xiao qu	永和小区	125
+yong ji xian	永济县	125
+yong tie yuan she qu	永铁苑社区	122
+yong feng ke ji yuan	永丰科技园	120
+yong quan lu	永全路	120
+yong chang cun	永昌村	119
+yong feng tun cun	永丰屯村	119
+yong ming cun	永明村	119
+yong zhong zhen	永中镇	119
+yong fu cun	永福村	117
+yong heng hu tong	永恒胡同	117
+yong hu	永护	117
+yong le yuan	永乐苑	117
+yong ning nan guan	永宁南关	117
+yong ning zhai	永宁寨	117
+yong jia cun	雍家村	115
+yong kang cun	永康村	115
+yong xi	涌溪	115
+yong yuan jie	永远街	115
+yong an jie dao ban shi chu	永安街道办事处	113
+yong ding men huo che zhan	永定门火车站	113
+yong fa cun	永发村	113
+yong kang hu tong	永康胡同	113
+yong qing jing ying suo	永青经营所	113
+yong an da jie	永安大街	110
+yong ding zhong xue	永定中学	110
+yong dong xiang	永东乡	110
+yong feng lu kou	永丰路口	110
+yong hong lin chang	永红林场	110
+yong jiang xiang	永江乡	110
+yong ling lu dong	永陵路东	110
+yong ning cheng huang miao	永宁城隍庙	110
+yong tai si	永泰寺	110
+yong feng shi chang	永丰市场	108
+yong fu xi da jie	永福西大街	108
+yong jin xiang	永进乡	108
+yong qiao qu	墉桥区	108
+yong he zhuang	永和庄	105
+yong qing hang	永清巷	105
+yong chang zhong lu	永昌中路	102
+yong he xin cun	永和新村	102
+yong ning hu tong	永宁胡同	102
+yong qiang cun	永强村	102
+yong qing xiang	永清乡	102
+yong xin xian gong ye yuan qu	永新县工业园区	102
+yong hu cun	永湖村	98
+yong ju jie dao	永巨街道	98
+yong ling lu kou	永陵路口	98
+yong ming da dao	永明大道	98
+yong nan zhong xue	永南中学	98
+yong xiang dong hang	永祥东巷	98
+yong ye lu	永业路	98
+yong gu zhen	永堌镇	93
+yong he zhuang cun	永和庄村	93
+yong jian li she qu	永建里社区	93
+yong qing er cun	永清二村	93
+yong sheng xiang	永盛乡	93
+yong tai xiang	永泰乡	93
+yong xiang	永响	93
+yong an hua yuan	永安花园	87
+yong da da xia	勇达大厦	87
+yong ding lu kou nan	永定路口南	87
+yong feng bao	永丰堡	87
+yong feng zhong lu	永丰中路	87
+yong fu zhuang xiang	永福庄乡	87
+yong he zhi lu	永和支路	87
+yong lang zhen	永郎镇	87
+yong le dong xiao qu bei she qu	永乐东小区北社区	87
+yong le ju wei hui	永乐居委会	87
+yong le xin cun	永乐新村	87
+yong mao quan cun	永茂泉村	87
+yong nan lu	永楠路	87
+yong ning zhen she qu	永宁镇社区	87
+yong qing lou	永庆楼	87
+yong qing xiang	永青乡	87
+yong san cun	永三村	87
+yong sheng xiang	咏生乡	87
+yong sheng xiang	永升乡	87
+yong shu jie dao	永叔街道	87
+yong shun xi jie	永顺西街	87
+yong an tai jie dao	永安台街道	77
+yong chang cun	永常村	77
+yong cheng bei lu nan kou	永澄北路南口	77
+yong cun	庸村	77
+yong ding dao	永定道	77
+yong ding lu kou bei	永定路口北	77
+yong ding lu kou dong	永定路口东	77
+yong ding lu nan kou	永定路南口	77
+yong ding si	永定寺	77
+yong feng tun xi kou	永丰屯西口	77
+yong feng xian gong ye yuan qu	永丰县工业园区	77
+yong fu da dao	永福大道	77
+yong fu dong da jie	永福东大街	77
+yong jia bei lu	永嘉北路	77
+yong jia xiang	永嘉乡	77
+yong jing jie	拥警街	77
+yong jiu xiang	永久乡	77
+yong kang shui zu xiang	永康水族乡	77
+yong ning ping xiang	永宁坪乡	77
+yong ning wei sheng yuan	永宁卫生院	77
+yong qiao qu	甬桥区	77
+yong shun xi li ju wei hui	永顺西里居委会	77
+yong tai hu tong	永泰胡同	77
+yong tai xiang	永太乡	77
+yong tai yuan di er she qu	永泰园第二社区	77
+yong tai yuan di yi she qu	永泰园第一社区	77
+yong tai zhuang she qu	永泰庄社区	77

@@ -1,0 +1,8 @@
+qs	钱鼠	149
+qsy	泉水鱼	110
+qsty	潜水艇鱼	91
+qsyg	前鳃亚纲	83
+qsxbd	亲水性病毒	79
+qshb	青梢红鲌	78
+qshgy	浅色黄姑鱼	73
+qsfsh	千手佛珊瑚	62

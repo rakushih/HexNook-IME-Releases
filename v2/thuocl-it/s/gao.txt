@@ -1,0 +1,43 @@
+gao liang xian shi	高亮显示	372
+gao ji te xing	高级特性	291
+gao ji xuan xiang	高级选项	252
+gao si xiao yuan	高斯消元	234
+gao xing neng ji suan	高性能计算	229
+gao ji cha xun	高级查询	221
+gao xiao suan fa	高效算法	205
+gao ji cheng xu she ji	高级程序设计	196
+gao jing du ji suan	高精度计算	194
+gao du zi shi ying	高度自适应	193
+gao fang wei xin	高仿微信	187
+gao si xiao yuan fa	高斯消元法	186
+gao ji ji qiao	高级技巧	183
+gao xing neng fu wu qi	高性能服务器	183
+gao si hun he mo xing	高斯混合模型	180
+gao xiao kai fa	高效开发	177
+gao ke yong jia gou	高可用架构	165
+gao si jin zi ta	高斯金字塔	165
+gao xiao bian cheng	高效编程	165
+gao jing du jia fa	高精度加法	164
+gao jing du cheng fa	高精度乘法	157
+gao ji suan fa	高级算法	152
+gao xing neng ji suan ji	高性能计算机	152
+gao zhi liang dai ma	高质量代码	145
+gao jing du suan fa	高精度算法	140
+gao xing neng wang zhan	高性能网站	140
+gao xiao cha zhao fa	高效查找法	138
+gao shou fei dian hua	高收费电话	130
+gao jing du yun suan	高精度运算	129
+gao xing neng gao bing fa	高性能高并发	124
+gao you xian ji zhong duan	高优先级中断	116
+gao qing xi du dian shi	高清晰度电视	110
+gao du ping heng shu	高度平衡树	104
+gao guang qu yu	高光区域	88
+gao jing du wen ti	高精度问题	87
+gao wei suo yin	高维索引	82
+gao fang ping guo	高仿苹果	76
+gao ceng diao du	高层调度	75
+gao su huan cun kuai	高速缓存块	69
+gao ji an zhuo	高级安卓	66
+gao xiao suan fa she ji	高效算法设计	65
+gao ji kai fa ji qiao	高级开发技巧	60
+gao su huan cun que shi	高速缓存缺失	58

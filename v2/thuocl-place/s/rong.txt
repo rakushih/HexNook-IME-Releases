@@ -1,0 +1,55 @@
+rong gui	容桂	283
+rong cheng	榕城	261
+rong cheng shi	荣成市	248
+rong cheng	容城	216
+rong cheng	荣城	197
+rong shui xian	融水县	191
+rong xia xiang	绒辖乡	171
+rong shan zhong xue	荣山中学	164
+rong xiao	荣校	161
+rong long	荣隆	155
+rong li	容里	150
+rong qiao jin jiang	融侨锦江	149
+rong zhong cun	蓉中村	146
+rong gui zhong xue	容桂中学	134
+rong cheng guang chang	榕城广场	133
+rong qiao zhong yang hua yuan	融侨中央花园	131
+rong an xiang	茸安乡	130
+rong bian	容边	130
+rong shan	容山	130
+rong zhong	蓉中	126
+rong ye da jie	荣业大街	123
+rong zhuang xin cun	绒庄新村	122
+rong chuang shang cheng	融创上城	120
+rong wan zhen	荣湾镇	119
+rong yuan lu	蓉园路	119
+rong xian hu tong	绒线胡同	115
+rong hu	蓉湖	113
+rong hu fan dian	榕湖饭店	113
+rong ke wei cheng	融科蔚城	113
+rong xin	容新	110
+rong cheng shi	荣城市	108
+rong shan shu yuan	容山书院	108
+rong xing cun	荣星村	108
+rong jia zhai	荣家寨	105
+rong li xiao xue	容里小学	105
+rong gai	绒盖	102
+rong gui fa ting	容桂法庭	102
+rong mu da xiang	茸木达乡	102
+rong yuan	戎苑	102
+rong feng cun	荣丰村	98
+rong hua jie	榕华街	98
+rong li zhong xue	容里中学	98
+rong qiao	榕桥	98
+rong ma xiang	荣玛乡	93
+rong shan shang chang	容山商场	93
+rong cheng xian	荣城县	87
+rong qiao dong qu	融侨东区	87
+rong shu ping	榕树坪	87
+rong yu jia yuan	融域嘉园	87
+rong an da jie	荣安大街	77
+rong cheng wan	荣城湾	77
+rong dong jie dao	榕东街道	77
+rong gai xiang	绒盖乡	77
+rong hua jie dao	榕华街道	77
+rong qiao san qu	融侨三区	77

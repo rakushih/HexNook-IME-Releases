@@ -1,0 +1,4 @@
+ling zhang lei dong wu	灵长类动物	172
+ling zhang mu dong wu	灵长目动物	137
+ling long ju hua ji	玲珑菊花鸡	85
+ling shan xiang ji	灵山香鸡	70

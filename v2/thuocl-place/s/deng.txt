@@ -1,0 +1,63 @@
+deng zhou shi	邓州市	262
+deng ta shi	灯塔市	206
+deng zhou lu	登州路	198
+deng shi kou	灯市口	197
+deng kou	磴口	190
+deng pao chang	灯泡厂	188
+deng jia cun	邓家村	177
+deng ling	邓玲	177
+deng zhuang	邓庄	161
+deng ta cun	灯塔村	156
+deng yun lu kou	登云路口	150
+deng ren qiao	登仁桥	145
+deng fu shan	邓府山	141
+deng san	灯三	138
+deng yang	邓杨	137
+deng zhou	登洲	135
+deng feng xian	登封县	133
+deng jia zhuang	邓家庄	130
+deng san	邓三	126
+deng gao	邓高	125
+deng cao	磴槽	123
+deng gan ba	灯杆坝	119
+deng long jie	登隆街	119
+deng shan cun	登山村	119
+deng shi dong kou	灯市东口	117
+deng zhi jun	邓志军	117
+deng yun lu xiao he lu kou	登云路小河路口	115
+deng long shi chang	灯笼市场	113
+deng shi xi kou	灯市西口	113
+deng yuan	邓园	113
+deng cao hu tong	灯草胡同	110
+deng jia tu jia zu xiang	邓家土家族乡	110
+deng jia yuan zi	邓家院子	110
+deng ta xian	灯塔县	110
+deng xing she qu	灯星社区	110
+deng ge zhuang	邓各庄	108
+deng shi pi fa shi chang	灯饰批发市场	108
+deng yun xin cun	登云新村	105
+deng long lu kou	灯笼路口	102
+deng guang cun	灯光村	98
+deng ta xin cun	灯塔新村	98
+deng you fang zhen	邓油坊镇	98
+deng guan	登冠	93
+deng ming zhong	邓明忠	93
+deng tai xiang	灯台乡	93
+deng wen xue	邓文学	93
+deng xin tang	灯心塘	93
+deng feng she qu	登峰社区	87
+deng jia bu shui dao yuan zhong chang	邓家埠水稻原种场	87
+deng ke xiang	邓柯乡	87
+deng long ku hu tong	灯笼库胡同	87
+deng shan lou	登山楼	87
+deng ta lu jie dao	灯塔路街道	87
+deng ying fang	登瀛坊	87
+deng zhai xiang	凳寨乡	87
+deng feng da jiu dian	登峰大酒店	77
+deng jia lao yuan zi	邓家老院子	77
+deng jia ping	邓家坪	77
+deng jia tun	邓家屯	77
+deng long xiang	登龙乡	77
+deng zhou	灯洲	77
+deng zhou she qu	灯洲社区	77
+deng zhuang zi	邓庄子	77

@@ -1,0 +1,51 @@
+jun shi ke xue yuan	军事科学院	314
+jun shi bo wu guan	军事博物馆	284
+jun qu zong yi yuan	军区总医院	248
+jun qu zong yuan	军区总院	202
+jun ma chang	军马场	179
+jun xun ji de	军训基地	178
+jun lan	君兰	164
+jun ping jie	君平街	160
+jun pu	军埔	159
+jun zhuang	军庄	158
+jun de ping jie dao	军地坪街道	156
+jun an jiao tong zhong xin	均安交通中心	155
+jun qu da yuan	军区大院	152
+jun an niu zai	均安牛仔	141
+jun lin guo ji	君临国际	141
+jun tian	军田	141
+jun qiao	军桥	138
+jun qu zhao dai suo	军区招待所	138
+jun xian	均县	134
+jun shan jie dao	军山街道	132
+jun cheng zhen	军城镇	123
+jun cheng	骏城	122
+jun an zhen zheng fu	均安镇政府	119
+jun an yi yuan	均安医院	117
+jun xiang	军响	117
+jun yue da jiu dian	君悦大酒店	117
+jun li guang chang	均利广场	115
+jun zi lan gong yuan	君子兰公园	115
+jun bian	浚边	110
+jun dou du jia cun	军都度假村	105
+jun gong da xia	军供大厦	105
+jun an zhong xue	均安中学	102
+jun ba	君坝	102
+jun hua	军话	102
+jun ma xiang	骏马乡	102
+jun lin zi jin	君临紫金	98
+jun liu zhuang	军留庄	98
+jun tian lu	军田路	98
+jun chang	均昌	93
+jun yue cheng shi hua yuan	君悦城市花园	93
+jun zhuang xiao xue	军庄小学	93
+jun zhuang zhen zheng fu	军庄镇政府	93
+jun ba xiang	君坝乡	87
+jun bian cun	菌边村	87
+jun chuan tou	军船头	87
+jun liao	军寮	87
+jun tian ba	军田坝	87
+jun zhang cun	军张村	87
+jun zhuang zhen xin cun	军庄镇新村	87
+jun cang xiang	军仓乡	77
+jun liang cheng zhen yong xing cun	军粮城镇永兴村	77

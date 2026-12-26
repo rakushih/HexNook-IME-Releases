@@ -1,0 +1,53 @@
+jia mao wei lie chan pin	假冒伪劣产品	413
+jia ge fa	价格法	361
+jia ge qi zha	价格欺诈	331
+jia ge xing cheng ji zhi	价格形成机制	321
+jia ge wei fa xing wei	价格违法行为	316
+jia zhi mu biao	价值目标	253
+jia ge jian du jian cha	价格监督检查	250
+jia mao shang pin	假冒商品	213
+jia ge fang kai	价格放开	207
+jia ge cheng nuo	价格承诺	203
+jia gong he tong	加工合同	198
+jia mao shang biao	假冒商标	197
+jia mao ta ren zhuan li	假冒他人专利	176
+jia gong cheng lan he tong	加工承揽合同	156
+jia da jie gou diao zheng li du	加大结构调整力度	154
+jia quan ping jun zhi	加权平均值	151
+jia zhi li xing	价值理性	145
+jia mao zhu ce shang biao zui	假冒注册商标罪	140
+jia qiang lao dong bao hu	加强劳动保护	132
+jia ge zhi biao	价格指标	131
+jia na da fa lv	加拿大法律	122
+jia quan zhong du	甲醛中毒	105
+jia na da zui gao fa yuan	加拿大最高法院	104
+jia yong qi che chan pin xiu li	家用汽车产品修理	94
+jia zhi xing cheng guo cheng	价值形成过程	89
+jia qiang zheng ju	加强证据	72
+jia shi dai li quan	家事代理权	69
+jia mao zhuan li zui	假冒专利罪	67
+jia fu quan	家父权	66
+jia mao ta ren xing ming	假冒他人姓名	58
+jia ge guan li ji gou	价格管理机构	55
+jia dong ming	贾东明	51
+jia mao shang biao zui	假冒商标罪	51
+jia ge jian ce gui ding	价格监测规定	50
+jia ting cheng bao jing ying quan	家庭承包经营权	48
+jia gong cheng lan he tong tiao li	加工承揽合同条例	39
+jia mao ta ren zhuan li zui	假冒他人专利罪	36
+jia ge tong ji zhi du	价格统计制度	34
+jia na da xing shi fa dian	加拿大刑事法典	34
+jia ting ze ren guan	家庭责任观	33
+jia zhi fen xi ye wu	价值分析业务	33
+jia ge ping gu guan li ban fa	价格评估管理办法	29
+jia zhi wei jie yuan ze	价值位阶原则	27
+jia ju ding zuo he tong	家具定作合同	25
+jia ting bi bei fa lv shou ce	家庭必备法律手册	24
+jia quan guan li tiao li	家犬管理条例	23
+jia qiang shui shou zheng guan ji cha	加强税收征管稽查	22
+jia ting bi bei fa lv quan shu	家庭必备法律全书	20
+jia ting cai chan fen ge xie yi	家庭财产分割协议	20
+jia ming mao pai xing wei	假名冒牌行为	18
+jia na da huan jing fa	加拿大环境法	18
+jia na da jia ting fa hui bian	加拿大家庭法汇编	18
+jia ting cheng bao quan li	家庭承包权利	16

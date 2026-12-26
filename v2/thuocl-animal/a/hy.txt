@@ -1,0 +1,17 @@
+hyl	河源龙	119
+hyhg	黄缘盒龟	117
+hyrtdw	海洋软体动物	116
+hybkg	黄缘闭壳龟	104
+hy	海萤	99
+hyfydw	海洋浮游动物	92
+hyb	火焰贝	87
+hytn	红缘天牛	84
+hyc	红眼蝉	76
+hyldj	花叶勒杜鹃	75
+hyde	红缘灯蛾	73
+hysssl	火焰山鄯善龙	73
+hyyj	褐叶圆蚧	70
+hyl	鮰鱼料	67
+hyy	华缨鱼	67
+hyy	黄缘萤	67
+hyzjs	海洋中间兽	62

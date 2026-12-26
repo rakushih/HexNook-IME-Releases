@@ -1,0 +1,29 @@
+hou tou shui zhong	喉头水肿	276
+hou fan fan	侯凡凡	271
+hou niao dao	后尿道	191
+hou ding	后顶	190
+hou jing luan	喉痉挛	182
+hou shui zhong	喉水肿	180
+hou shuang	喉爽	122
+hou ji	喉肌	117
+hou fa xing bai nei zhang	后发性白内障	114
+hou fan shen jing sun shang	喉返神经损伤	109
+hou tou jun pian	猴头菌片	95
+hou shi	喉室	87
+hou dou	猴痘	76
+hou xi rou	喉息肉	76
+hou xin	后囟	76
+hou jiao tong dong mai	后交通动脉	69
+hou pi xing gu mo bing	厚皮性骨膜病	69
+hou gu jun pian	猴菇菌片	61
+hou ji ling jiao nang	喉疾灵胶囊	61
+hou liu	喉瘤	61
+hou nang zhong	喉囊肿	61
+hou piao wen zhong tang	厚朴温中汤	61
+hou er huan xiao yan jiao nang	猴耳环消炎胶囊	48
+hou er huan xiao yan pian	猴耳环消炎片	48
+hou guan	喉关	48
+hou jia	后颊	48
+hou piao fen	厚朴酚	48
+hou tong ling pian	喉痛灵片	48
+hou yan qing kou fu ye	喉咽清口服液	48

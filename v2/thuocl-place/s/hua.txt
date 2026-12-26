@@ -1,0 +1,372 @@
+hua zhong ke ji da xue	华中科技大学	370
+hua long	华龙	363
+hua yuan xiao qu	花园小区	339
+hua sheng dun zhou	华盛顿州	322
+hua shi	花市	322
+hua zhong nong ye da xue	华中农业大学	297
+hua shan yi yuan	华山医院	285
+hua hui shi chang	花卉市场	281
+hua dong shi da	华东师大	279
+hua dong li gong da xue	华东理工大学	272
+hua qiao zhong xue	华侨中学	270
+hua feng	华丰	264
+hua yuan	花垣	258
+hua cheng	华城	251
+hua yin shi	华阴市	246
+hua yuan	华源	245
+hua zhong ke da	华中科大	245
+hua yuan	华苑	238
+hua qiao yi yuan	华侨医院	237
+hua qiao lu	华侨路	234
+hua ke da	华科大	232
+hua gong lu	化工路	231
+hua lian shi	花莲市	231
+hua qing	华清	228
+hua yan	华岩	227
+hua ying shi	华蓥市	226
+hua yuan jie	花园街	226
+hua wen xue yuan	华文学院	224
+hua feng	华峰	223
+hua lian shang xia	华联商厦	220
+hua ming lou	花明楼	217
+hua gang	花岗	216
+hua li	华立	214
+hua qiao xin cun	华侨新村	214
+hua lin lu	华林路	213
+hua xia lu	华夏路	213
+hua yuan cheng	花园城	212
+hua yuan guang chang	花园广场	212
+hua hui shi jie	花卉世界	210
+hua da	华达	208
+hua dong li gong	华东理工	202
+hua yan si	华严寺	202
+hua shen miao	花神庙	201
+hua mu lu	花木路	200
+hua yuan xin cun	花园新村	199
+hua shi	花石	198
+hua xian chang	化纤厂	197
+hua ling shi chang	华凌市场	194
+hua jiang	华江	192
+hua long xiang	化龙巷	192
+hua yan si	华岩寺	192
+hua zhong li gong da xue	华中理工大学	189
+hua qiao da xia	华侨大厦	188
+hua jia di	花家地	186
+hua fa xin cheng	华发新城	185
+hua gong zong chang	化工总厂	184
+hua qiao fan dian	华侨饭店	184
+hua ping	华坪	183
+hua zhong gong xue yuan	华中工学院	182
+hua long chi	化龙池	180
+hua yan	花艳	180
+hua feng cun	华丰村	179
+hua bei shi chang	华北市场	178
+hua cao	华漕	178
+hua di wan	花地湾	178
+hua kou	华口	176
+hua qiao tou zi qu	华侨投资区	176
+hua lian ji mai sheng	华联吉买盛	174
+hua zhou	华洲	174
+hua yuan	华元	173
+hua qiao cun	花桥村	172
+hua yuan bei lu	花园北路	171
+hua yuan qiao	花园桥	171
+hua zhong da	华中大	171
+hua ban qiao	花板桥	170
+hua jia chi	华家池	170
+hua run gong si	华润公司	170
+hua hong	华鸿	169
+hua ting bin guan	华亭宾馆	167
+hua cun	华村	165
+hua qiao cheng yi yuan	华侨城医院	164
+hua shan cun	华山村	163
+hua shan zhong xue	华山中学	163
+hua xin lu	华新路	162
+hua yang zhong xue	华阳中学	162
+hua ping	花坪	161
+hua fei	华飞	160
+hua wei nan lu	华威南路	159
+hua tang	花塘	157
+hua tang jie dao	华塘街道	157
+hua xi gong yuan	花溪公园	157
+hua guo cha	花果茶	156
+hua guo cun	花果村	156
+hua lian da xia	华联大厦	153
+hua pai fang	花牌坊	153
+hua xin cun	华新村	152
+hua ba	花坝	151
+hua zhuang	花庄	150
+hua an li	华安里	149
+hua gong er chang	化工二厂	149
+hua xin she qu	华新社区	149
+hua yuan gang	花园岗	149
+hua qiao yi cun	花桥一村	148
+hua xing jie dao	华兴街道	148
+hua zhe	华浙	148
+hua gong xue xiao	化工学校	147
+hua hong yuan	花红园	147
+hua pai fang jie	花牌坊街	146
+hua jia de bei li	花家地北里	144
+hua yan bei li	华严北里	144
+hua yang ke yun zhan	华阳客运站	144
+hua ben	花本	143
+hua ye da xia	华业大厦	143
+hua dong jia ju shi chang	华东家具市场	142
+hua mei cun	华美村	142
+hua shu xia	花树下	142
+hua qing yuan	华清园	141
+hua shi cun	花石村	141
+hua cheng guang chang	华城广场	140
+hua kou ju wei hui	华口居委会	140
+hua xian xin cun	化纤新村	140
+hua xing zheng jie	华兴正街	140
+hua tu gu la zhen	花吐古拉镇	139
+hua yuan xiao qu	华园小区	139
+hua an gong si	华安公司	137
+hua feng she qu	华丰社区	137
+hua guang hang	华光巷	137
+hua ke tou	化客头	137
+hua xiang zheng fu	花乡政府	137
+hua yu gou wu guang chang	华宇购物广场	137
+hua qing yuan xiao qu	华清园小区	136
+hua wei xi li	华威西里	136
+hua nan lin ye ju	桦南林业局	135
+hua pao guang chang	花炮广场	135
+hua qiao bin guan	华侨宾馆	135
+hua yin xian	华阴县	135
+hua guang cun	华光村	134
+hua shi xia zhen	花石峡镇	132
+hua jia hu tong	华嘉胡同	131
+hua gou cun	花沟村	130
+hua jia de xi li	花家地西里	130
+hua yuan qiao nan	花园桥南	130
+hua yuan zhong xue	花园中学	128
+hua jia de nan jie	花家地南街	126
+hua jiang zhi lu	华江支路	126
+hua kou cun	华口村	126
+hua cheng cun	花城村	125
+hua shan long hu yuan	华山龙湖苑	125
+hua yang jia yuan	华阳佳园	125
+hua chuan ju le bu	划船俱乐部	123
+hua feng shi chang	华丰市场	123
+hua gong zhuan qu	化工专区	123
+hua jiao yuan	花椒园	123
+hua le jie dao	华乐街道	123
+hua qiao jiu dian	华侨酒店	123
+hua yuan bei qu	花园北区	123
+hua zhuang	化庄	123
+hua an lu	华安路	122
+hua hai yuan	华海园	122
+hua pao guan li tai	花炮观礼台	122
+hua qing cun	华清村	122
+hua shan jian yu	华山监狱	122
+hua yuan chan ye yuan qu	华苑产业园区	122
+hua dian xian	桦甸县	120
+hua gong san chang	化工三厂	120
+hua guo lu	花果路	120
+hua jia de nan li	花家地南里	120
+hua jing cun	花井村	120
+hua nan guang chang	华南广场	120
+hua nan she qu	华南社区	120
+hua yuan	话园	120
+hua yuan gang cun	花园岗村	120
+hua yuan shi chang	华远市场	120
+hua bian chang	花边厂	119
+hua feng gong jiao zhan	华丰公交站	119
+hua feng xiao qu	华丰小区	119
+hua gong yi chang	化工一厂	119
+hua lun	华仑	119
+hua shan zhen zheng fu	华山镇政府	119
+hua xing she qu	华星社区	119
+hua zhou xian	化州县	119
+hua cai gu wan cheng	华财古玩城	117
+hua cheng xin dou	华城新都	117
+hua feng cun	华峰村	117
+hua jiang xiang	花江乡	117
+hua qiang lu kou	华强路口	117
+hua qiao lu	花桥路	117
+hua yuan nan cun	花园南村	117
+hua guang cheng	华光城	115
+hua keng	华坑	115
+hua lan	花兰	115
+hua long yan zhen	化龙堰镇	115
+hua de jie dao	花地街道	113
+hua feng xin cun	华丰新村	113
+hua mao da xia	华茂大厦	113
+hua yuan bei cun	花园北村	113
+hua yuan hu tong	花园胡同	113
+hua yuan qiao bei	花园桥北	113
+hua yuan xi cun	花园西村	113
+hua dou da jiu dian	华都大酒店	110
+hua fu zhuang yuan	华府庄园	110
+hua hui kang cheng	华汇康城	110
+hua shang shu ma	华商数码	110
+hua ting yun ding	华庭云顶	110
+hua yin lv	华银铝	110
+hua ban xiang	花板乡	108
+hua dou fan dian	华都饭店	108
+hua gui lu kou	华贵路口	108
+hua jing bei yuan	华景北苑	108
+hua jing hua yuan	华景花园	108
+hua su er chang	华塑二厂	108
+hua xiang qiao nan	花乡桥南	108
+hua gao xin cun	华高新村	105
+hua hu gou	花虎沟	105
+hua jia de nan li she qu	花家地南里社区	105
+hua li huan dao	华丽环岛	105
+hua lin si qiao	华林四桥	105
+hua long yuan nan li	华龙苑南里	105
+hua qiang zhong xue	华强中学	105
+hua shan fen chang	华山分厂	105
+hua tai hua yuan	华泰花园	105
+hua tan tou	花坦头	105
+hua tong shang xia	华通商厦	105
+hua xian chang su she	化纤厂宿舍	105
+hua xian ju le bu	化纤俱乐部	105
+hua chang jie dao	华昌街道	102
+hua ke tou jie dao	化客头街道	102
+hua lin yuan	桦林园	102
+hua long fang	华龙坊	102
+hua ping lu	华坪路	102
+hua run xiao qu	华润小区	102
+hua shan zhong xin yi yuan	华山中心医院	102
+hua wei qiao nan	华威桥南	102
+hua yan bei li she qu	华严北里社区	102
+hua yan xi lin chang	花岩溪林场	102
+hua yuan jiu jia	华苑酒家	102
+hua fa de chan	华发地产	98
+hua guan ying xiang	花官营乡	98
+hua hao yue yuan	花好月苑	98
+hua jia de bei li she qu	花家地北里社区	98
+hua jing jia yuan	华静家园	98
+hua long yuan bei li	华龙苑北里	98
+hua mao lu	华茂路	98
+hua nan zhong xue	华南中学	98
+hua pu chao shi hang tian qiao dian	华普超市航天桥店	98
+hua shan si	华山寺	98
+hua yuan bei	花园背	98
+hua yuan cheng she qu	花园城社区	98
+hua yuan dong lu kou	华远东路口	98
+hua zhi hu tong	花枝胡同	98
+hua bao xin cun	华宝新村	93
+hua da she qu	华大社区	93
+hua fei zhan	化肥站	93
+hua feng hu tong	华丰胡同	93
+hua geng hu tong	花梗胡同	93
+hua gong da yuan she qu	化工大院社区	93
+hua hai cun	华海村	93
+hua jia cun	花甲村	93
+hua long qiao	华龙桥	93
+hua lun she qu	华仑社区	93
+hua pi qiang zi lin chang	桦皮羌子林场	93
+hua qiao cun	华桥村	93
+hua qiao jie zhen	花桥街镇	93
+hua xi jie dao	华西街道	93
+hua xiang qiao dong	花乡桥东	93
+hua yang dong lu	华阳东路	93
+hua yi da xia	华艺大厦	93
+hua ying shi	华莹市	93
+hua ying yuan	华英园	93
+hua yuan chan ye yuan	华苑产业园	93
+hua yuan lu bei kou	花园路北口	93
+hua yuan qiao dong	花园桥东	93
+hua yuan shi qiao	花园石桥	93
+hua yuan xin cun	花苑新村	93
+hua bi dao	华碧道	87
+hua cheng jie	化成街	87
+hua dong jia ju guang chang	华东家具广场	87
+hua dong li gong xue yuan	华东理工学院	87
+hua dong wu zi cheng	华东物资城	87
+hua e xiang	花萼乡	87
+hua feng lou	华丰楼	87
+hua feng qiao	华丰桥	87
+hua gong qiao dong	化工桥东	87
+hua gong si cun	化工四村	87
+hua gong yi lu	化工一路	87
+hua jia zhuang	花家庄	87
+hua jie dao	华捷道	87
+hua jin lu	华锦路	87
+hua kou shi chang	华口市场	87
+hua li xi cun	华丽西村	87
+hua lin shan ken zhi chang	华林山垦殖场	87
+hua long she qu	化龙社区	87
+hua lou jie dao	花楼街道	87
+hua mei xin cun	华美新村	87
+hua niu zhong xin xue xiao	花牛中心学校	87
+hua ping xiang	花瓶乡	87
+hua qi zhen	化起镇	87
+hua qiao ci ji gong	花桥慈济宫	87
+hua qiao guan qu	华侨管区	87
+hua qiao jie	华侨街	87
+hua qiao zhi chang	华侨纸厂	87
+hua qing shan zhuang	华清山庄	87
+hua rong chao shi	华荣超市	87
+hua shi dao cun	滑石道村	87
+hua sou ping	花薮坪	87
+hua su she qu	华塑社区	87
+hua tang shang chang da xing dian	华堂商场大兴店	87
+hua ting yuan	华亭苑	87
+hua tou	华投	87
+hua wu	华坞	87
+hua xi xiao qu	华西小区	87
+hua xi yi zu miao zu xiang	花溪彝族苗族乡	87
+hua xing cun	化行村	87
+hua xing da jie	华兴大街	87
+hua xing dao	华兴道	87
+hua yang rao cheng lu kou	华阳绕城路口	87
+hua yuan gong	花园宫	87
+hua yuan gong yu	华苑公寓	87
+hua zhan	华站	87
+hua zhi yuan	花之园	87
+hua zhou cun	华洲村	87
+hua zhuang cun wei hui	花庄村委会	87
+hua an da jie	华安大街	77
+hua bang xin cun	华浜新村	77
+hua chang dao hua xin gong yu	华昌道华馨公寓	77
+hua cheng jia yuan	华城嘉园	77
+hua chi xiang	花池乡	77
+hua de cun	华地村	77
+hua dong tao ci jian cai shi chang	华东陶瓷建材市场	77
+hua dou rou ji chang	华都肉鸡厂	77
+hua feng cun kou	华丰村口	77
+hua gong lu xi kou	化工路西口	77
+hua guang xiang	华光乡	77
+hua guo yuan jie dao	花果园街道	77
+hua hui shang xia	华汇商厦	77
+hua jia si	华嘉寺	77
+hua kou gong ye qu	华口工业区	77
+hua li cun	花篱村	77
+hua li xiao qu	华利小区	77
+hua lian xin cun	华联新村	77
+hua lin cun	花林村	77
+hua long wen quan gong yu	华龙温泉公寓	77
+hua long yuan bei li bei men	华龙苑北里北门	77
+hua lou men	花楼门	77
+hua ma wan xiang	化马湾乡	77
+hua min xiang	华民乡	77
+hua nan guo ji shang cheng	华南国际商城	77
+hua run jun yue jiu dian	华润君悦酒店	77
+hua shan lin chang	花山林场	77
+hua sheng ou zhou cheng	华圣欧洲城	77
+hua shi ge xiang	化石戈乡	77
+hua tai xiang	花台乡	77
+hua tang yuan	华唐苑	77
+hua te gong ye qu	华特工业区	77
+hua tian dao	华天道	77
+hua ting kou cun	花厅口村	77
+hua wei nan lu dong kou	华威南路东口	77
+hua xiang jia xiao	花乡驾校	77
+hua xiang qiao xi	花乡桥西	77
+hua xin hua yuan	华信花园	77
+hua yan cun	华岩村	77
+hua ying shan zhen	华蓥山镇	77
+hua ying xiang	华蓥乡	77
+hua ying xue xiao xi men	华英学校西门	77
+hua yu jia yuan	华宇家园	77
+hua yuan bei lu xi kou	花园北路西口	77
+hua yuan cheng ju wei hui	花园城居委会	77
+hua yue dao	华越道	77
+hua zhi you chao shi	华之友超市	77
+hua zhong jie dao	骅中街道	77
+hua zhou shi chang	华洲市场	77
+hua zi cun	滑子村	77

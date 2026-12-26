@@ -1,0 +1,37 @@
+chuan bei mu	川贝母	249
+chuan ci zhen	穿刺针	233
+chuan ran qi	传染期	233
+chuan xin lian	穿心莲	222
+chuan ran bing bao gao ka	传染病报告卡	193
+chuan niu xi	川牛膝	168
+chuan tong ke xue	传统科学	157
+chuan xiong qin	川芎嗪	147
+chuan dao xing er long	传导性耳聋	145
+chuan lian zi	川楝子	145
+chuan xin lian nei zhi	穿心莲内酯	137
+chuan bei pi pa tang jiang	川贝枇杷糖浆	129
+chuan di han shu	传递函数	129
+chuan wan dan shui hu	船湾淡水湖	109
+chuan ran xing ruan you	传染性软疣	106
+chuan bei zhi hai lou	川贝止咳露	103
+chuan bing	喘病	91
+chuan xin lian jiao nang	穿心莲胶囊	91
+chuan hu ning zhu she ye	穿琥宁注射液	87
+chuan xiong cha diao san	川芎茶调散	87
+chuan xin lian nei zhi di wan	穿心莲内酯滴丸	82
+chuan mu tong	川木通	76
+chuan xiong cha diao ke li	川芎茶调颗粒	76
+chuan bei qing fei tang jiang	川贝清肺糖浆	69
+chuan bei zhi hai tang jiang	川贝止咳糖浆	69
+chuan bei pi pa ke li	川贝枇杷颗粒	61
+chuan luo tong jiao nang	喘络通胶囊	61
+chuan mu xiang	川木香	61
+chuan ran xing hong ban	传染性红斑	61
+chuan she gan	川射干	61
+chuan bai zhi yang xi ji	川百止痒洗剂	48
+chuan bei xue li gao	川贝雪梨膏	48
+chuan xi ling jiao nang	喘息灵胶囊	48
+chuan xi zhang ya cai	川西獐牙菜	48
+chuan xin lian nei zhi ruan jiao nang	穿心莲内酯软胶囊	48
+chuan xin lian zhu she ye	穿心莲注射液	48
+chuan xing wu tou	船形乌头	48

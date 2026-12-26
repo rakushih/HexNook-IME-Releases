@@ -1,0 +1,17 @@
+grwhg	工人文化宫	286
+grtyg	工人体育馆	247
+grss	工人宿舍	246
+grtyc	工人体育场	244
+gr	广饶	235
+grxc	工人新村	233
+grc	工人村	217
+gryy	工人医院	217
+grjlb	工人俱乐部	203
+grlyy	工人疗养院	189
+grs	广仁寺	159
+grc	光荣村	158
+gr	广润	140
+gryj	格瑞雅居	113
+grj	广仁街	98
+gryjxq	格瑞雅居小区	87
+grdx	工人大厦	77

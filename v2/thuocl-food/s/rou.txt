@@ -1,0 +1,36 @@
+rou gu tou	肉骨头	280
+rou lei guan tou	肉类罐头	174
+rou gui quan	肉桂醛	160
+rou song mian bao	肉松面包	160
+rou pian tang	肉片汤	157
+rou nang	肉馕	142
+rou tang yuan	肉汤圆	142
+rou si chao nian gao	肉丝炒年糕	109
+rou wan hu la tang	肉丸胡辣汤	100
+rou si chun juan	肉丝春卷	99
+rou si tang mian	肉丝汤面	96
+rou pian shao qie zi	肉片烧茄子	89
+rou ding la jiang	肉丁辣酱	82
+rou guan rou	肉罐肉	82
+rou gu cha bao ji	肉骨茶煲鸡	76
+rou pian men bian dou	肉片焖扁豆	76
+rou si chao bing	肉丝炒饼	74
+rou jiang qie zi	肉酱茄子	71
+rou mo shao qie zi	肉末烧茄子	71
+rou niang sheng fu yuan	肉酿生麸圆	68
+rou si liang mian huang	肉丝两面黄	68
+rou hua juan	肉花卷	64
+rou mo hu luo bo	肉末胡萝卜	62
+rou pian chao wo sun	肉片炒莴笋	62
+rou rong yu mi geng	肉蓉玉米羹	62
+rou cong rong dun yang rou	肉苁蓉炖羊肉	56
+rou cong rong dun yang shen	肉苁蓉炖羊肾	56
+rou rong bo cai	肉茸菠菜	56
+rou wan dou fu	肉丸豆腐	56
+rou wei shao bing	肉未烧饼	56
+rou mo yang cong	肉末洋葱	51
+rou ding huang gua jiang	肉丁黄瓜酱	44
+rou mo bai cai	肉末白菜	44
+rou mo tu dou si	肉末土豆丝	44
+rou song san wen zhi	肉松三文治	44
+rou sui chi jiao chao jiang dou	肉碎豉椒炒豇豆	44

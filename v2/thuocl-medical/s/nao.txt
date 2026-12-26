@@ -1,0 +1,59 @@
+nao geng se	脑梗塞	620
+nao wei suo	脑萎缩	422
+nao shan	脑疝	366
+nao xue guan yi wai	脑血管意外	343
+nao dong mai	脑动脉	312
+nao dong mai ying hua	脑动脉硬化	309
+nao cuo shang	脑挫伤	296
+nao xue guan po lie	脑血管破裂	285
+nao shuan se	脑栓塞	266
+nao xue guan ji xing	脑血管畸形	266
+nao mo liu	脑膜瘤	265
+nao xing tan huan	脑性瘫痪	265
+nao gan sun shang	脑干损伤	261
+nao xue shuan hou yi zheng	脑血栓后遗症	248
+nao mo nao yan	脑膜脑炎	220
+nao xue guan zao ying	脑血管造影	216
+nao chu xue hou yi zheng	脑出血后遗症	192
+nao xue shuan xing cheng	脑血栓形成	192
+nao yan hou yi zheng	脑炎后遗症	187
+nao kang tai jiao nang	脑康泰胶囊	185
+nao nong zhong	脑脓肿	183
+nao xun huan	脑循环	180
+nao gan nao yan	脑干脑炎	157
+nao lu gu	脑颅骨	145
+nao mo ci ji zheng	脑膜刺激征	142
+nao dong jing mai ji xing	脑动静脉畸形	135
+nao dao	脑岛	131
+nao gong neng cheng xiang	脑功能成像	124
+nao xin tong jiao nang	脑心通胶囊	124
+nao bai zhi ying yang bu liang	脑白质营养不良	120
+nao wai shang hou zong he zheng	脑外伤后综合征	117
+nao xin qing pian	脑心清片	109
+nao sai tong wan	脑塞通丸	106
+nao ji sui mo yan	脑脊髓膜炎	103
+nao shi nei chu xue	脑室内出血	103
+nao qing song	脑轻松	95
+nao luo tong jiao nang	脑络通胶囊	87
+nao qi zhi xing jing shen bing	脑器质性精神病	87
+nao xin shu kou fu ye	脑心舒口服液	87
+nao dan bai shui jie wu	脑蛋白水解物	82
+nao tai jiao nang	脑肽胶囊	82
+nao xue shuan pian	脑血栓片	82
+nao gan ji tai	脑苷肌肽	76
+nao li qing wan	脑立清丸	76
+nao xin an jiao nang	脑心安胶囊	76
+nao li qing	脑立清	69
+nao shuan tong jiao nang	脑栓通胶囊	69
+nao dan bai shui jie wu pian	脑蛋白水解物片	61
+nao ling su jiao nang	脑灵素胶囊	61
+nao mo bai xue bing	脑膜白血病	61
+nao xin shu	脑心舒	61
+nao an ke li	脑安颗粒	48
+nao de sheng pian	脑得生片	48
+nao dong mai jing luan	脑动脉痉挛	48
+nao li bao wan	脑力宝丸	48
+nao li qing jiao nang	脑立清胶囊	48
+nao ling tong	脑灵通	48
+nao xin zong he zheng	脑心综合征	48
+nao zhen dang hou zong he zheng	脑震荡后综合征	48

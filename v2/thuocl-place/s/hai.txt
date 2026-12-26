@@ -1,0 +1,177 @@
+hai kou shi	海口市	410
+hai xin sha	海心沙	289
+hai shui yu chang	海水浴场	278
+hai cang	海沧	270
+hai jun si ling bu	海军司令部	257
+hai ning shi	海宁市	255
+hai men shi	海门市	248
+hai bin gong yuan	海滨公园	246
+hai dian qu zheng fu	海淀区政府	246
+hai zhu guang chang	海珠广场	237
+hai zhu ke yun zhan	海珠客运站	224
+hai nan sheng qiong hai shi	海南省琼海市	221
+hai cheng shi	海城市	218
+hai dong de qu	海东地区	216
+hai shang shi jie	海上世界	216
+hai nan zhou	海南州	215
+hai guan da lou	海关大楼	210
+hai xi zhou	海西州	210
+hai bin lu	海滨路	206
+hai lu feng	海陆丰	203
+hai yun cang	海运仓	203
+hai quan wan	海泉湾	202
+hai bei zhou	海北州	201
+hai dian huang zhuang	海淀黄庄	200
+hai dian jiao tong zhi dui	海淀交通支队	197
+hai dian gong yuan	海淀公园	194
+hai ning lu	海宁路	190
+hai dian nan lu	海淀南路	182
+hai wei	海尾	180
+hai xian jie	海鲜街	180
+hai jun qian ting xue yuan	海军潜艇学院	177
+hai er xiang	孩儿巷	176
+hai bin yong chang	海滨泳场	174
+hai jing hua yuan	海景花园	172
+hai yi jiu dian	海逸酒店	172
+hai tun guan	海豚馆	170
+hai jiao shi	海椒市	165
+hai wai jiao tong shi bo wu guan	海外交通史博物馆	162
+hai dian zhen	海淀镇	159
+hai yu	海渔	157
+hai la er shi	海拉尔市	153
+hai zi yan xiang	海子沿乡	149
+hai shu jiao jing da dui	海曙交警大队	148
+hai yang wen hua jie	海洋文化节	148
+hai yin qiao nan	海印桥南	148
+hai an hua yuan	海岸花园	147
+hai te hua yuan	海特花园	146
+hai yang xian	海阳县	146
+hai yun yuan	海韵园	146
+hai yun cang she qu	海运仓社区	144
+hai kang xian	海康县	143
+hai gang zhong xin	海港中心	141
+hai yue hua yuan	海月花园	141
+hai cheng xian	海城县	140
+hai bin she qu	海滨社区	138
+hai dian zhan	海淀站	138
+hai bin xin cun	海滨新村	137
+hai chan shi chang	海产市场	137
+hai tang gong yuan	海棠公园	137
+hai bin cun	海滨村	135
+hai ning xian	海宁县	135
+hai men cun	海门村	134
+hai ba	海坝	133
+hai gang yi yuan	海港医院	133
+hai tang da dao	海棠大道	133
+hai dian huang zhuang bei	海淀黄庄北	132
+hai dian zhong jie	海淀中街	132
+hai ling	海凌	132
+hai lun xian	海伦县	132
+hai wan da jiu dian	海湾大酒店	132
+hai cang da dao	海沧大道	130
+hai chao si	海潮寺	130
+hai dong she qu	海东社区	130
+hai lin xian	海林县	130
+hai men shi qu	海门市区	130
+hai qing luo cun	海鶄落村	130
+hai men xian	海门县	128
+hai dian qu can lian	海淀区残联	126
+hai tang xue yuan	海棠学院	126
+hai chao lu kou	海潮路口	125
+hai dou gong si	海都公司	125
+hai yuan zhong lu	海源中路	125
+hai zhuang gong yuan	海幢公园	125
+hai ling zhen	海陵镇	123
+hai nan gang tie gong si	海南钢铁公司	123
+hai qing luo	海鶄落	123
+hai run gong si	海润公司	123
+hai wei cun	海尾村	122
+hai hong	海洪	120
+hai lian da xia	海联大厦	120
+hai dong lu jie dao	海东路街道	119
+hai hui si	海慧寺	119
+hai yun cang hu tong	海运仓胡同	119
+hai yuan lu	海员路	117
+hai ze tan xiang	海则滩乡	115
+hai chao she qu	海潮社区	113
+hai shan dao	海山道	113
+hai xia xin cun	海霞新村	113
+hai zi tan zhen	海子滩镇	113
+hai la su zhen	海拉苏镇	110
+hai dian qiao dong	海淀桥东	108
+hai la xiang	海拉乡	108
+hai gang da jiu dian	海港大酒店	105
+hai hu xi li bei she qu	海户西里北社区	105
+hai hua hua yuan	海华花园	105
+hai mao cun	海茂村	105
+hai men shi hai men gang	海门市海门港	105
+hai xia zhi sheng dian tai	海峡之声电台	105
+hai hong xiao qu	海红小区	102
+hai hua xiao xue	海华小学	102
+hai lin lin ye ju	海林林业局	102
+hai long xian	海龙县	102
+hai tai da dao	海泰大道	102
+hai yang da qiao	海阳大桥	102
+hai zi gou xiang	海子沟乡	102
+hai bei jie dao	海北街道	98
+hai bei tou xiang	海北头乡	98
+hai bin dong lu	海滨东路	98
+hai bin wan	海滨湾	98
+hai de bao hua yuan	海德堡花园	98
+hai jiang xin cun	海江新村	98
+hai lu tu zhen	海鲁吐镇	98
+hai rong xin cun	海荣新村	98
+hai tou jie dao	海头街道	98
+hai xian ye pai dang	海鲜夜排档	98
+hai zi jiao dong kou	海子角东口	98
+hai zi jiao xi li	海子角西里	98
+hai bang xi lu	海傍西路	93
+hai bin nan	海滨南	93
+hai dian qiao bei	海淀桥北	93
+hai dian qiao xi	海淀桥西	93
+hai dong a	还懂啊	93
+hai hong cun	海虹村	93
+hai wan xiang	海湾乡	93
+hai yi wan pan	海怡湾畔	93
+hai zi jiao bei kou	海子角北口	93
+hai da guang chang	海达广场	87
+hai lang ji chang	海浪机场	87
+hai ming jie dao	海明街道	87
+hai na er	海那尔	87
+hai shan gong lu	海汕公路	87
+hai shang xin cun	海上新村	87
+hai yan xian xi hai zhen	海晏县西海镇	87
+hai yang xin cun	海阳新村	87
+hai zhi yun guang chang	海之韵广场	87
+hai bo dao	海波道	77
+hai cang nong chang	海沧农场	77
+hai de lu	海地路	77
+hai dian huang zhuang dong	海淀黄庄东	77
+hai dian huang zhuang xi	海淀黄庄西	77
+hai dian nan lu xi kou	海淀南路西口	77
+hai gao lu	海高路	77
+hai guan xi yuan she qu	海关西园社区	77
+hai gui dao	海归道	77
+hai hang lu	海航路	77
+hai hong qiao	海洪桥	77
+hai hu xi li nan she qu	海户西里南社区	77
+hai jun she qu	海军社区	77
+hai ling cun	海陵村	77
+hai na lu	海纳路	77
+hai ning yan cang kai fa qu	海宁盐仓开发区	77
+hai ou jie	海鸥街	77
+hai tai fa zhan er lu	海泰发展二路	77
+hai tai fa zhan liu dao	海泰发展六道	77
+hai tai hua ke jiu lu	海泰华科九路	77
+hai tai hua ke qi lu	海泰华科七路	77
+hai tai xi lu	海泰西路	77
+hai te hua yuan di yi she qu	海特花园第一社区	77
+hai tuo xiang	海坨乡	77
+hai xin lu	海欣路	77
+hai xing zhen	海兴镇	77
+hai you jie	海游街	77
+hai yuan dao	海源道	77
+hai yun xiang	海云乡	77
+hai zhou guan li qu	海州管理区	77
+hai zi jiao cun	海子角村	77
+hai zi jiao she qu	海子角社区	77

@@ -1,0 +1,5 @@
+qgbdh	前钢板弹簧	63
+qggdp	气缸盖垫片	49
+qggj	前杠骨架	31
+qgbhzj	前钢板后支架	27
+qgbqzj	前钢板前支架	27

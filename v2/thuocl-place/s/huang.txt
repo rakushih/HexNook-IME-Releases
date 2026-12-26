@@ -1,0 +1,278 @@
+huang shan shi	黄山市	330
+huang shi shi	黄石市	324
+huang xing	黄兴	314
+huang gang shi	黄冈市	301
+huang gang kou an	皇岗口岸	284
+huang jiang	黄江	282
+huang yao	黄瑶	282
+huang hua ji chang	黄花机场	279
+huang wei yu	黄尾屿	244
+huang xing lu	黄兴路	240
+huang chuan	潢川	235
+huang qiao	黄桥	231
+huang hua yuan da qiao	黄花园大桥	230
+huang long ti yu zhong xin	黄龙体育中心	226
+huang an	黄安	225
+huang bei ling	黄贝岭	219
+huang cheng gen	皇城根	218
+huang he kou	黄河口	217
+huang xing nan lu	黄兴南路	217
+huang ping	黄萍	216
+huang he da jie	黄河大街	214
+huang nan zhou	黄南州	204
+huang tu ling	黄土岭	204
+huang zhuang	黄庄	203
+huang shi gang	黄石港	202
+huang bei nan lu	黄陂南路	199
+huang xing lu bu xing jie	黄兴路步行街	199
+huang xing bei lu	黄兴北路	197
+huang xing	黄星	194
+huang he bei da jie	黄河北大街	193
+huang lou	黄楼	191
+huang yan cun	黄雁村	190
+huang jia cun	黄家村	187
+huang long shan	黄龙山	187
+huang du	黄渡	186
+huang jia	黄甲	184
+huang jin cun	黄金村	184
+huang long cun	黄龙村	184
+huang cai	黄材	179
+huang chen	黄陈	179
+huang chang	磺厂	177
+huang sha ma tou	黄沙码头	177
+huang tian cun	黄田村	175
+huang ji huang	黄记煌	174
+huang sha xi	黄沙溪	174
+huang shan cun	黄山村	174
+huang tang	黄塘	174
+huang pu jie	黄埔街	173
+huang sha cun	黄沙村	172
+huang gang cun	皇岗村	170
+huang bei bei lu	黄陂北路	169
+huang pu hua yuan	黄埔花园	169
+huang zhu keng	黄竹坑	169
+huang zhuang cun	黄庄村	167
+huang shi cun	黄石村	166
+huang cun huo che zhan	黄村火车站	161
+huang cun xi da jie	黄村西大街	161
+huang hua cun	黄花村	161
+huang long zhu zhai qu	黄龙住宅区	161
+huang ni cun	黄泥村	159
+huang ni di	黄泥地	158
+huang wen ping	黄文平	158
+huang dao lun du	黄岛轮渡	156
+huang jin qiao	黄金桥	156
+huang mao cun	黄茅村	156
+huang dong	黄洞	155
+huang bai cun	黄柏村	153
+huang tang cun	黄塘村	153
+huang xiao hong	黄小红	152
+huang ni jie	黄泥街	151
+huang da xian qu	黄大仙区	148
+huang gang cun	黄岗村	148
+huang he cun	黄河村	148
+huang long dong	黄龙东	146
+huang tu dian	黄土店	146
+huang jia zhuang	黄家庄	144
+huang ling cun	黄岭村	144
+huang zhong xiao qu	黄忠小区	144
+huang li xin cun	黄鹂新村	142
+huang zhang	黄长	142
+huang long feng jing ming sheng qu	黄龙风景名胜区	141
+huang shan feng jing ming sheng qu	黄山风景名胜区	141
+huang song yu	黄松峪	140
+huang bei xian	黄陂县	138
+huang jin shang chang	黄金商场	138
+huang yong	黄涌	138
+huang gui qing	黄桂清	137
+huang ke	黄柯	137
+huang ta	黄塔	137
+huang chao hua yuan	皇朝花园	136
+huang ge qi che cheng	黄阁汽车城	136
+huang sang ping miao zu xiang	黄桑坪苗族乡	136
+huang cun huo che zhan bei	黄村火车站北	135
+huang long shang mao cheng	黄龙商贸城	135
+huang qian	黄前	135
+huang ta zui zhen	黄獭嘴镇	135
+huang ce jia yuan	皇册家园	134
+huang cun de qu	黄村地区	134
+huang xiang	黄湘	134
+huang lv qing	黄绿青	133
+huang gang xian	黄冈县	132
+huang jia ling xiang	黄甲岭乡	131
+huang qin yuan	皇亲苑	131
+huang yu	黄屿	131
+huang gang zhen	凰岗镇	128
+huang long ya yuan	黄龙雅苑	128
+huang zhu lin	黄竹林	128
+huang gang shang wu zhong xin	皇岗商务中心	127
+huang shi she qu	黄石社区	127
+huang fu zhen	黄甫镇	126
+huang mei cun	黄梅村	126
+huang mu chang	皇木厂	126
+huang nan yuan xiao qu	黄南苑小区	126
+huang ni ba	黄泥坝	125
+huang sang xiang	黄桑乡	125
+huang ni qiao	黄泥桥	123
+huang yang zhen	黄杨镇	123
+huang sha lu	黄沙路	122
+huang tie hui	黄铁辉	122
+huang yan xian	黄岩县	122
+huang cha ling jie dao	黄茶岭街道	120
+huang he shao	黄合少	120
+huang he xin cun	黄河新村	120
+huang hou xiang	黄后乡	120
+huang ni tan	黄泥潭	120
+huang jing she qu	皇经社区	119
+huang li	荒里	119
+huang su	黄苏	119
+huang chang	黄场	117
+huang fa	黄垡	117
+huang long gang	黄龙岗	117
+huang ru	黄茹	117
+huang ting zi	黄亭子	117
+huang xing	黄行	117
+huang bi xiang	篁碧乡	115
+huang hua hao qi	黄花浩气	115
+huang jiu cheng	黄酒城	115
+huang ni xiang	黄坭乡	115
+huang niu ti xiang	黄牛蹄乡	115
+huang qi zhen	黄磜镇	115
+huang shan xin cun	黄山新村	115
+huang xiao yan	黄小艳	115
+huang zhen cun	黄镇村	115
+huang hua xian	黄骅县	113
+huang tang yao zu xiang	荒塘瑶族乡	113
+huang xin zhuang	黄辛庄	113
+huang chao cun	黄巢村	110
+huang cun lu kou	黄村路口	110
+huang da xian zu gong	黄大仙祖宫	110
+huang lian qiao	黄连桥	110
+huang niu keng	黄牛坑	110
+huang peng	黄蓬	110
+huang ting zi	皇亭子	110
+huang yu xiang	黄榆乡	110
+huang dou guang chang	皇都广场	108
+huang hua hao yue	黄花皓月	108
+huang jia yu	黄家峪	108
+huang qu tou cun	黄渠头村	108
+huang di jiu dian	皇帝酒店	105
+huang dun jie dao	黄墩街道	105
+huang guan	黄管	105
+huang hai xi lu	黄海西路	105
+huang he liu lu	黄河六路	105
+huang hou dian xi zhan	皇后店西站	105
+huang hua	皇华	105
+huang hua men she qu	黄化门社区	105
+huang jin shan cun	黄金山村	105
+huang ni jiang	黄泥江	105
+huang qu qiao zhen	黄渠桥镇	105
+huang sha xi cun	黄沙溪村	105
+huang tian ba	黄天坝	105
+huang cheng meng gu zu xiang	皇城蒙古族乡	102
+huang jia tai	黄家台	102
+huang jia yuan zi	黄家院子	102
+huang jin ku	黄金库	102
+huang jing	黄井	102
+huang long dai shui ku guan li chu	黄龙带水库管理处	102
+huang pi cun	黄皮村	102
+huang qi bao	黄旗堡	102
+huang sha ping cun	黄沙坪村	102
+huang she	黄畲	102
+huang bai si	黄柏寺	98
+huang ban xiang	黄板乡	98
+huang cheng shi fu	皇城食府	98
+huang cun gong yuan	黄村公园	98
+huang cuo cun	黄厝村	98
+huang hao jie xiang	黄蒿界乡	98
+huang he lu jie dao ban shi chu	黄河路街道办事处	98
+huang hua	黄话	98
+huang hua dian zhen	黄花甸镇	98
+huang jia cun	黄甲村	98
+huang jia po	黄家坡	98
+huang jin xia zhen	黄金峡镇	98
+huang jing cun	黄井村	98
+huang lian gang	黄连港	98
+huang lian ju wei hui	黄连居委会	98
+huang liu cun	黄柳村	98
+huang ni tian	黄泥田	98
+huang shan dong shui ku	黄山洞水库	98
+huang shan gong	黄山宫	98
+huang si lu	黄寺路	98
+huang tu tai ju wei hui	黄土台居委会	98
+huang tuo zi	黄坨子	98
+huang xiu qing	黄秀清	98
+huang yan	黄堰	98
+huang yan zhong yi yuan	黄岩中医院	98
+huang cha cun	黄茶村	93
+huang chang	黄厂	93
+huang jia xiang	黄佳祥	93
+huang jin ba	黄金坝	93
+huang jin qiao kai fa qu	黄金桥开发区	93
+huang lian	黄磏	93
+huang liang zhen	黄良镇	93
+huang long che zhan	黄龙车站	93
+huang mao xiang	黄猫乡	93
+huang mu zhen	皇木镇	93
+huang ni qiu	黄泥丘	93
+huang qiang	黄羌	93
+huang shi kou xiang	黄石口乡	93
+huang tu dun	黄土墩	93
+huang tu gui cun	黄土贵村	93
+huang wei cheng	黄维成	93
+huang yu quan xiang	黄鱼圈乡	93
+huang zhu yuan	黄竹园	93
+huang zong dao	黄宗道	93
+huang cang wan	皇仓湾	87
+huang dao dong zu xiang	黄道侗族乡	87
+huang du cun	黄杜村	87
+huang guan tun	黄管屯	87
+huang jia fen	黄家坟	87
+huang jin yi yuan	黄金医院	87
+huang jue ya zhen	黄桷桠镇	87
+huang keng kou	黄坑口	87
+huang lei xiang	黄雷乡	87
+huang long shan cun	黄龙山村	87
+huang pu hua yuan	黄浦花园	87
+huang sha yao zu xiang	黄沙瑶族乡	87
+huang xing lu qiao	黄兴路桥	87
+huang yang cheng cun	黄羊城村	87
+huang yuan si	黄元寺	87
+huang zhou hua yuan	皇洲花园	87
+huang zhu li	黄竹沥	87
+huang zhu ping	黄竹坪	87
+huang zhu po	黄竹坡	87
+huang cao ling xiang	黄草岭乡	77
+huang cun zhong li she qu	黄村中里社区	77
+huang cuo gang	黄厝港	77
+huang dong chong cun	黄洞冲村	77
+huang gang cun kou	皇岗村口	77
+huang gang da jie	黄岗大街	77
+huang gang shan zhen	黄岗山镇	77
+huang he lu nan er hu tong	黄河路南二胡同	77
+huang hou dian bei zhan	皇后店北站	77
+huang hua ta la zhen	黄花塔拉镇	77
+huang jia hua yuan	皇家华园	77
+huang jin di xiang	黄金堤乡	77
+huang jin ping cun	黄金坪村	77
+huang la bu yi zu miao zu xiang	黄腊布依族苗族乡	77
+huang lian cun	黄磏村	77
+huang lian he	黄莲河	77
+huang lian shi chang	黄连市场	77
+huang lian xiang	黄连乡	77
+huang liang gen cun	黄梁根村	77
+huang ling zi zhen	黄岭子镇	77
+huang long dong cun	黄龙洞村	77
+huang ma shan	黄麻山	77
+huang mi hu tong	黄米胡同	77
+huang ni hu xiang	黄泥湖乡	77
+huang shan jia you zhan	黄山加油站	77
+huang shan mu dian cun	黄杉木店村	77
+huang shu cun	黄墅村	77
+huang si da jie xi she qu	黄寺大街西社区	77
+huang si wan jie dao	黄思湾街道	77
+huang si zong zheng da yuan	黄寺总政大院	77
+huang yang gou cun	黄羊沟村	77
+huang yang guan cang zu xiang	黄羊关藏族乡	77
+huang yi xiang	黄舣乡	77
+huang zhuang dong zhan	黄庄东站	77

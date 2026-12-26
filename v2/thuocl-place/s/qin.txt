@@ -1,0 +1,76 @@
+qin huai	秦淮	338
+qin huang dao shi	秦皇岛市	317
+qin zhou shi	钦州市	277
+qin yang shi	沁阳市	246
+qin dou	秦都	235
+qin an	秦安	230
+qin cheng	秦城	217
+qin ling ye sheng dong wu yuan	秦岭野生动物园	211
+qin tai lu	琴台路	207
+qin fen lu	勤奋路	177
+qin zhou nan lu	钦州南路	168
+qin huang si	秦皇寺	167
+qin qin jia yuan	亲亲家园	161
+qin ren lu	亲仁路	161
+qin bei	钦北	159
+qin e pang gong	秦阿房宫	158
+qin nan	钦南	156
+qin ting	琴亭	152
+qin ting gao jia qiao	琴亭高架桥	146
+qin hu feng jing qu	溱湖风景区	144
+qin jiang	钦江	143
+qin shui xin cheng	沁水新城	143
+qin lao zhen	勤劳镇	142
+qin zhou xue yuan	钦州学院	141
+qin dou qiao	秦都桥	138
+qin lao cun	勤劳村	133
+qin lao hu tong	秦老胡同	131
+qin zhou lu	钦州路	131
+qin yuan ju	秦园居	130
+qin zhou bei lu	钦州北路	130
+qin yang xian	沁阳县	128
+qin huang zhong lu	秦皇中路	127
+qin yuan	沁苑	127
+qin hu lu	琴湖路	123
+qin zhou er zhong	钦州二中	122
+qin bei	秦北	120
+qin ya hua yuan	沁雅花园	120
+qin jian cun	勤俭村	119
+qin xue lu	勤学路	119
+qin bao xiao qu	秦宝小区	117
+qin qi xiang	琴棋乡	117
+qin jia he	秦家河	115
+qin xi	秦西	115
+qin yi	秦屹	113
+qin yong	勤勇	113
+qin hu gong yuan	琴湖公园	110
+qin hu lu kou	琴湖路口	110
+qin qiao xiang	秦桥乡	110
+qin ye xin cun	勤业新村	110
+qin zao	秦灶	110
+qin zhou wan guang chang	钦州湾广场	110
+qin zhong	勤中	108
+qin hong qiao	秦洪桥	105
+qin huai lv zhou	秦淮绿洲	105
+qin huang nan lu	秦皇南路	105
+qin zhou wan da dao	钦州湾大道	105
+qin chuan yi fen chang	秦川一分厂	102
+qin meng jie	秦孟街	102
+qin shan	芹山	102
+qin ting	秦婷	102
+qin yuan li	勤远里	102
+qin de jia yuan	勤德家园	98
+qin duan kou jie dao	琴断口街道	93
+qin feng qiao	勤丰桥	93
+qin qi xiang	秦祁乡	93
+qin tun	秦屯	93
+qin zhou xian	钦州县	93
+qin zhou yi zhong	钦州一中	93
+qin dou zhong xue	秦都中学	87
+qin shi cun	芹石村	87
+qin tan gang	秦潭港	87
+qin tuan zhuang xiang	秦团庄乡	87
+qin jia gang cun	秦家港村	77
+qin jian da qiao	勤俭大桥	77
+qin ren xiang	亲仁乡	77
+qin zhou nan lu gui lin lu	钦州南路桂林路	77

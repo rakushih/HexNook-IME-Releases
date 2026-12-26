@@ -1,0 +1,52 @@
+yang guang de dai	阳光地带	219
+yang rou huo guo	羊肉火锅	206
+yang gao rou	羊羔肉	200
+yang mei guan tou	杨梅罐头	193
+yang mei gan	杨梅干	184
+yang yu xing	杨裕兴	180
+yang hua tie hong	氧化铁红	171
+yang cong tang	洋葱汤	169
+yang rou hui mian	羊肉烩面	164
+yang jiao mian bao	羊角面包	158
+yang rou tang guo	羊肉汤锅	144
+yang xing tang	羊腥汤	131
+yang liu	羊柳	130
+yang ma zi	杨麻子	129
+yang hua tie hei	氧化铁黑	128
+yang zhou jiang cai	扬州酱菜	125
+yang zhou gan si	扬州干丝	116
+yang jia diao lu bing	杨家吊炉饼	115
+yang cong chao dan	洋葱炒蛋	113
+yang ling zhan shui mian	杨凌蘸水面	107
+yang zhou dan chao fan	扬州蛋炒饭	106
+yang mo li quan	洋茉莉醛	105
+yang yu bing	洋芋饼	95
+yang jin cai	羊筋菜	93
+yang rou zheng jiao	羊肉蒸饺	93
+yang rou men bing	羊肉焖饼	92
+yang rou song	羊肉松	90
+yang yu xing mian tiao	杨裕兴面条	85
+yang xue an tai tang	养血安胎汤	84
+yang he dun huang	洋河敦煌	79
+yang qian bing	洋钱饼	77
+yang jia diao hu bing	杨家吊沪饼	74
+yang rou huo shao	羊肉火烧	74
+yang ji gao dian	杨记糕点	73
+yang rou chao mian pian	羊肉炒面片	73
+yang xian zao gao mo	洋县枣糕馍	71
+yang cheng rou guan rou	阳城肉罐肉	68
+yang sheng tu si chun juan	养生吐司春卷	68
+yang yu cha cha	洋芋檫檫	68
+yang mei gao	杨梅糕	66
+yang mei xia qiu	杨梅虾球	64
+yang er ji ta	羊耳鸡塔	59
+yang rou he mian	羊肉合面	59
+yang wei tao	羊尾桃	59
+yang rou bian shi	羊肉扁食	56
+yang zhang zi huo tui chang	杨长子火腿肠	56
+yang can xue er dun yan wo	洋参雪耳炖燕窝	51
+yang cong chao shan hu	洋葱炒鳝糊	51
+yang shao pai gu	洋烧排骨	51
+yang mei quan	杨梅醛	44
+yang wei su	养胃酥	44
+yang xian zhu bai xue	洋县猪白血	44

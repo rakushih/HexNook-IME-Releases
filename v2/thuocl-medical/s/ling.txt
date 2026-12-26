@@ -1,0 +1,26 @@
+ling yang jiao	羚羊角	264
+ling zhi bao zi fen	灵芝孢子粉	258
+ling yu xing	领域性	237
+ling yang gan mao jiao nang	羚羊感冒胶囊	218
+ling xiao hua	凌霄花	181
+ling zhi bao zi fen jiao nang	灵芝孢子粉胶囊	137
+ling yang qing fei wan	羚羊清肺丸	131
+ling yang gan mao pian	羚羊感冒片	120
+ling qiao jie du wan	羚翘解毒丸	103
+ling xian die da pian	灵仙跌打片	87
+ling gui shu gan tang	苓桂术甘汤	76
+ling jing jiao nang	灵精胶囊	76
+ling zhi yi shou jiao nang	灵芝益寿胶囊	76
+ling huang bao er wan	羚黄宝儿丸	61
+ling lan mi dian lun	灵兰秘典论	61
+ling yang jiao kou fu ye	羚羊角口服液	61
+ling yang jiao san	羚羊角散	61
+ling bei zhi hai tang jiang	羚贝止咳糖浆	48
+ling dan cao ke li	灵丹草颗粒	48
+ling lu	醽醁	48
+ling qiao jie du pian	羚翘解毒片	48
+ling yang gan mao ruan jiao nang	羚羊感冒软胶囊	48
+ling yang jiao di wan	羚羊角滴丸	48
+ling yang jiao ke li	羚羊角颗粒	48
+ling yang qing fei ke li	羚羊清肺颗粒	48
+ling yi kui	凌一揆	48

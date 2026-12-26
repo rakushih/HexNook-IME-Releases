@@ -1,0 +1,496 @@
+bei jing shi fan da xue	北京师范大学	400
+bei jing xi zhan	北京西站	352
+bei jing lu	北京路	349
+bei jing hang kong hang tian da xue	北京航空航天大学	334
+bei jing nan zhan	北京南站	330
+bei bu xin qu	北部新区	328
+bei jing jiao tong da xue	北京交通大学	311
+bei jing nan	北京南	304
+bei jing er tong yi yuan	北京儿童医院	299
+bei jing gu gong	北京故宫	299
+bei jing lin ye da xue	北京林业大学	284
+bei jing gong ye da xue	北京工业大学	282
+bei hai gong yuan	北海公园	275
+bei chuan xian	北川县	274
+bei jing yu yan da xue	北京语言大学	269
+bei jing dong wu yuan	北京动物园	268
+bei jing ti yu da xue	北京体育大学	266
+bei yi san yuan	北医三院	265
+bei yuan	北园	265
+bei jing xi lu	北京西路	264
+bei jing dong lu	北京东路	260
+bei jing zhi wu yuan	北京植物园	260
+bei jing si zhong	北京四中	259
+bei huan da dao	北环大道	254
+bei yun he	北运河	248
+bei bin lu	北滨路	245
+bei gang	北港	245
+bei jing fu chan yi yuan	北京妇产医院	238
+bei da ke ta zhou	北达科他州	232
+bei guo feng guang	北国风光	232
+bei jing cheng shi xue yuan	北京城市学院	228
+bei liu shi	北流市	226
+bei jing zhan lan guan	北京展览馆	225
+bei men kou	北门口	222
+bei jing nong xue yuan	北京农学院	221
+bei qi jia	北七家	219
+bei gong ye qu	北工业区	218
+bei jing jie	北京街	218
+bei jing tian tan	北京天坛	217
+bei yuan chun	北园春	215
+bei fang gong ye da xue	北方工业大学	214
+bei ma li ya na qun dao	北马里亚纳群岛	212
+bei an he	北安河	211
+bei xin jie	北新街	209
+bei ling da jie	北陵大街	208
+bei shi da fu zhong	北师大附中	207
+bei gong men	北宫门	204
+bei jing shi ji tan yi yuan	北京世纪坛医院	203
+bei jing wu zi xue yuan	北京物资学院	203
+bei jing yi he yuan	北京颐和园	203
+bei ling	北岭	203
+bei chen xi lu	北辰西路	202
+bei di lu	北翟路	200
+bei jing nan lu	北京南路	200
+bei gao	北皋	199
+bei tu cheng	北土城	199
+bei jie	北界	198
+bei da di	北大地	196
+bei jing xi zhan nan guang chang	北京西站南广场	196
+bei hua da xue	北华大学	195
+bei jing lu pai chu suo	北京路派出所	195
+bei tai ping zhuang	北太平庄	195
+bei sha tan	北沙滩	194
+bei jing ye sheng dong wu yuan	北京野生动物园	193
+bei shan cun	北山村	193
+bei cheng qu	北城区	192
+bei da qiao	北大桥	192
+bei hai jie	北海街	189
+bei sheng	北盛	189
+bei chen dong lu	北辰东路	188
+bei jie cun	北街村	187
+bei xiao he	北小河	187
+bei ying	北营	187
+bei zong bu hu tong	北总布胡同	187
+bei hu gong yuan	北湖公园	184
+bei shi	背时	184
+bei jing shi de zhen ju	北京市地震局	182
+bei jing you le yuan	北京游乐园	182
+bei chi zi	北池子	181
+bei jing lu kou	北京路口	180
+bei yuan jia yuan	北苑家园	180
+bei yuan xiao qu	北苑小区	179
+bei men jie	北门街	178
+bei wu cun	北坞村	177
+bei yuan lu	北园路	177
+bei zai jiao	背仔角	177
+bei jing da guan yuan	北京大观园	176
+bei yuan chun shi chang	北园春市场	176
+bei zhuang	北庄	176
+bei jiao ke yun zhan	北郊客运站	174
+bei jing chao yang gong yuan	北京朝阳公园	174
+bei jing dong zhan	北京东站	174
+bei jing nong ye zhi ye xue yuan	北京农业职业学院	174
+bei jing yuan	北景园	174
+bei wei lu	北圩路	174
+bei xin jing	北新泾	174
+bei shan gong yuan	北山公园	173
+bei tou	陂头	173
+bei da lu	北大路	172
+bei di miao	北帝庙	170
+bei jing jiao hua chang	北京焦化厂	169
+bei wu	北务	168
+bei er jie	北二街	166
+bei wei lu	北纬路	166
+bei zhang	北张	166
+bei zhang cun	北张村	166
+bei jiang da qiao	北江大桥	165
+bei yu	北渔	165
+bei gong sen lin gong yuan	北宫森林公园	164
+bei zheng	北正	163
+bei tan	北坦	161
+bei jiao chang	北较场	158
+bei jing ren wen da xue	北京人文大学	158
+bei jing yu yuan tan gong yuan	北京玉渊潭公园	158
+bei jiao yi yuan	北滘医院	157
+bei xiao ying	北小营	157
+bei da ke ji yuan	北大科技园	154
+bei hu jie	北湖街	154
+bei men lu	北门路	154
+bei xia guan	北下关	153
+bei jiao yi yuan	北郊医院	152
+bei jing hua qiao cheng	北京华侨城	152
+bei men she qu	北门社区	152
+bei shi da fu xiao	北师大附小	152
+bei shun cheng jie	北顺城街	152
+bei jing de tan gong yuan	北京地坛公园	151
+bei jing shi jie	北京市界	151
+bei yuan lu bei zhan	北苑路北站	151
+bei ma lu	北马路	150
+bei yuan	北源	150
+bei tou cun	北头村	149
+bei jing shi zhi wu yuan	北京市植物园	148
+bei shi	北石	148
+bei jing da xing qu jiu gong zhen	北京大兴区旧宫镇	147
+bei tu cheng dong lu	北土城东路	147
+bei chang	北场	146
+bei fang jiao da	北方交大	146
+bei hui gui xian biao zhi ta	北回归线标志塔	146
+bei jing tai yang cheng	北京太阳城	146
+bei zhan huo chang	北站货场	146
+bei sha	北沙	145
+bei wei	北围	145
+bei jing shun yi qu ren he zhen	北京顺义区仁和镇	144
+bei shan men	北山门	144
+bei xin zhuang	北辛庄	143
+bei jing jing mao zhi ye xue yuan	北京经贸职业学院	142
+bei jing shi dong wu yuan	北京市动物园	142
+bei chen xi qiao nan	北辰西桥南	141
+bei gang cun	北岗村	141
+bei gang cun	北港村	141
+bei ye	北冶	141
+bei nan xiang	椑南乡	140
+bei jiao zhong xue	北滘中学	139
+bei cun	背村	138
+bei dou xiao xue	北斗小学	138
+bei jing shun yi qu li qiao zhen	北京顺义区李桥镇	138
+bei jing zhan qian jie	北京站前街	138
+bei tian tang cun	北天堂村	138
+bei bi xiang	北壁乡	137
+bei dou	北陡	137
+bei jing shi zhong	北京十中	137
+bei jing zhan kou	北京站口	137
+bei wu dang zhen	北武当镇	137
+bei xiao jie huo kou	北小街豁口	137
+bei yao	北窑	137
+bei jing shi jing shan you le yuan	北京石景山游乐园	136
+bei jing zhi yao chang	北京制药厂	136
+bei keng	北坑	136
+bei ning shi	北宁市	136
+bei ou xiao zhen	北欧小镇	136
+bei ping xiang	北屏乡	136
+bei jing da xing qu huang cun zhen	北京大兴区黄村镇	135
+bei jing zhi wu yuan nan men	北京植物园南门	135
+bei qi jia zhen zheng fu	北七家镇政府	135
+bei xu	北徐	135
+bei cai yuan	北菜园	134
+bei hai bei men	北海北门	134
+bei jian	北涧	134
+bei jiao chang xi lu	北较场西路	134
+bei jing ti yu guan	北京体育馆	134
+bei liu xian	北流县	134
+bei qu qi che zhan	北区汽车站	134
+bei jing xi zhan dong	北京西站东	133
+bei jing zi zhu yuan gong yuan	北京紫竹院公园	133
+bei tai ping qiao xi	北太平桥西	133
+bei yuan cun	北苑村	133
+bei jing guo ji diao su yuan	北京国际雕塑园	132
+bei xu zhuang cun	北徐庄村	132
+bei jing za ji tuan	北京杂技团	131
+bei shan gong ye qu	北山工业区	131
+bei xi cun	北溪村	131
+bei yang	陂洋	131
+bei yan	北堰	130
+bei jing gong dian ju	北京供电局	128
+bei jing tao ran ting gong yuan	北京陶然亭公园	128
+bei yang cun	北杨村	128
+bei zu	北组	128
+bei ao	贝澳	127
+bei bing ma si hu tong	北兵马司胡同	127
+bei guang xiang	北洸乡	126
+bei tan	北潭	126
+bei jing da xue xi men	北京大学西门	125
+bei hu nong chang	北湖农场	123
+bei jiao gang	北滘港	123
+bei jiao zhang tu qi che zhan	北郊长途汽车站	123
+bei jing ao lin pi ke hua yuan	北京奥林匹克花园	123
+bei jing shi jie gong yuan	北京世界公园	123
+bei lun dian chang	北仑电厂	123
+bei tan	北坛	123
+bei dian jia yuan	北店嘉园	122
+bei guo	北果	122
+bei hai yu cun	北海渔村	122
+bei jiang zhong xue	北江中学	122
+bei zang cun zhen zheng fu	北臧村镇政府	122
+bei da fen xiao	北大分校	120
+bei fang	北坊	120
+bei huan tie lu	北环铁路	120
+bei jing shuan yang rou	北京涮羊肉	120
+bei kang cun	北康村	120
+bei xin zhuang	北新庄	120
+bei zhan xi lu jie dao	北站西路街道	120
+bei dou xi xiang	北斗溪乡	119
+bei guan xin cun	北关新村	119
+bei guan zha	北关闸	119
+bei hu qu cun	北湖渠村	119
+bei jing ba da chu gong yuan	北京八大处公园	119
+bei jing dong lu wai tan	北京东路外滩	119
+bei jing lian hua chi gong yuan	北京莲花池公园	119
+bei men qun yi guan	北门群艺馆	119
+bei men yao cai gong si	北门药材公司	119
+bei pu tuo ying shi cheng	北普陀影视城	119
+bei shi qiao	北石桥	119
+bei tai ping zhuang she qu	北太平庄社区	119
+bei tian cun	北田村	119
+bei xin cun	北新村	119
+bei ying huo che zhan	北营火车站	119
+bei an qiao	北安桥	117
+bei chen qiao xi	北辰桥西	117
+bei guo	北郭	117
+bei hu cun	北湖村	117
+bei hua	北花	117
+bei jing she ji chang	北京射击场	117
+bei keng	陂坑	117
+bei ling cun	北岭村	117
+bei liu cun	北刘村	117
+bei ting da dou hu fu	北庭大都护府	117
+bei zha zi cun	北栅子村	117
+bei ao zhen	北岙镇	115
+bei bai	北白	115
+bei bao cun	北堡村	115
+bei cai zhong xue	北蔡中学	115
+bei cheng xiang	北呈乡	115
+bei guo wen quan zhi xiang	北国温泉之乡	115
+bei huan xin cun	北环新村	115
+bei jiao nong chang qiao dong	北郊农场桥东	115
+bei shan lin chang	北山林场	115
+bei shen jia qiao	北沈家桥	115
+bei ta jie dao	北塔街道	115
+bei xing she qu	北星社区	115
+bei bang	北傍	113
+bei gou yan hu tong	北沟沿胡同	113
+bei guan ban shi chu	北关办事处	113
+bei huo shan hu tong	北火扇胡同	113
+bei ji ge hu tong	北极阁胡同	113
+bei ji guang chang	北极广场	113
+bei liu zhi zhen	北留智镇	113
+bei liu zhuang	北刘庄	113
+bei ma cun	北马村	113
+bei wang zhuang cun	北王庄村	113
+bei xin cang hu tong	北新仓胡同	113
+bei yuan lu da tun	北苑路大屯	113
+bei ban jie hu tong	北半截胡同	110
+bei jing da xing qu yu fa zhen	北京大兴区榆垡镇	110
+bei jing er tong yi yuan xi men	北京儿童医院西门	110
+bei jing ren jia xiao qu	北京人家小区	110
+bei jing ri tan gong yuan	北京日坛公园	110
+bei jing tong zhou qu tai hu zhen	北京通州区台湖镇	110
+bei sha tan qiao dong	北沙滩桥东	110
+bei shi jia cun	北石家村	110
+bei xia zhuang xiang	北下庄乡	110
+bei ya	碑垭	110
+bei yao cun	北姚村	110
+bei zhou zhuang	北周庄	110
+bei fang cun	北方村	108
+bei fang ming zhu she qu	北方明珠社区	108
+bei gao zhuang cun	北高庄村	108
+bei gou yan	北沟沿	108
+bei hai hou men	北海后门	108
+bei jing tong zhou qu yong shun zhen	北京通州区永顺镇	108
+bei ju	北咀	108
+bei yang ji xiang	北杨集乡	108
+bei yin hu tong	背阴胡同	108
+bei zhai xiang	北寨乡	108
+bei zhang ke cun	北章客村	108
+bei cha	北岔	105
+bei chen xi qiao bei	北辰西桥北	105
+bei dan che xiang	北耽车乡	105
+bei guan gong ye yuan	北关工业园	105
+bei jiao shi chang	北郊市场	105
+bei jie ju wei hui	北街居委会	105
+bei jing dong zhan bei	北京东站北	105
+bei jing hong ling jin gong yuan	北京红领巾公园	105
+bei jing ke ji da xue bei men	北京科技大学北门	105
+bei jing tong zhou qu song zhuang zhen	北京通州区宋庄镇	105
+bei men wai da jie	北门外大街	105
+bei shen zhou xiang	北什轴乡	105
+bei shun she qu	北顺社区	105
+bei tai ping qiao nan	北太平桥南	105
+bei tu cheng xi lu dong kou	北土城西路东口	105
+bei wa zi cun	北洼子村	105
+bei wang xiang	北汪乡	105
+bei ya hua yuan	北亚花园	105
+bei ye chang	北野场	105
+bei an xian	北安县	102
+bei da wu shan	北大武山	102
+bei gu xiang	北固乡	102
+bei guan fang hu tong	北官房胡同	102
+bei he hu tong	北河胡同	102
+bei jing fang shan qu zhang gou zhen	北京房山区长沟镇	102
+bei jing gong ye da xue nan men	北京工业大学南门	102
+bei jing jin rong xue yuan	北京金融学院	102
+bei jing shi fan da xue nan men	北京师范大学南门	102
+bei jing yue tan gong yuan	北京月坛公园	102
+bei jing zhi xian chang	北京制线厂	102
+bei kong gan xiu suo	北空干休所	102
+bei lin ban shi chu	北林办事处	102
+bei ling nong chang	北陵农场	102
+bei san xiang	北三乡	102
+bei sha gou	北沙沟	102
+bei wei xiang	北位乡	102
+bei wu	北吴	102
+bei xia guan she qu	北下关社区	102
+bei an he xi kou	北安河西口	98
+bei bai dai cun	北白岱村	98
+bei cang dao	北仓道	98
+bei guo cun cun wei hui	北郭村村委会	98
+bei he zhuang zhen	北河庄镇	98
+bei jiao zhen	北窖镇	98
+bei jing lun tai chang	北京轮胎厂	98
+bei jing qing nian hu gong yuan	北京青年湖公园	98
+bei jing shi gong xiao xue xiao	北京市供销学校	98
+bei jing wu zi xue yuan nan zhan	北京物资学院南站	98
+bei luo ping cun	北洛平村	98
+bei sha tan qiao bei	北沙滩桥北	98
+bei shang po cun	北上坡村	98
+bei tang pai wu he	北塘排污河	98
+bei tang zi hu tong	北堂子胡同	98
+bei wa lu bei kou	北洼路北口	98
+bei wang zhuang	北王庄	98
+bei xiang feng hu tong	北翔凤胡同	98
+bei ye cun	北冶村	98
+bei yuan lu da tun bei zhan	北苑路大屯北站	98
+bei yuan zhi xing	北苑之星	98
+bei zhuang tou	北庄头	98
+bei cao	北操	93
+bei cao chang hu tong	北草厂胡同	93
+bei dian	北甸	93
+bei feng gong ye qu	北峰工业区	93
+bei guan cun cun wei hui	北关村村委会	93
+bei guo zhuang	北郭庄	93
+bei hou	北侯	93
+bei jiang xiang	北江乡	93
+bei jing chang pu he gong yuan	北京菖蒲河公园	93
+bei jing dian ji zong chang	北京电机总厂	93
+bei jing hai dian qu shang zhuang zhen	北京海淀区上庄镇	93
+bei jing qing long hu gong yuan	北京青龙湖公园	93
+bei jing ren jia bei men	北京人家北门	93
+bei liang zhuang	北梁庄	93
+bei lu cao yuan hu tong	北芦草园胡同	93
+bei ma zhuang	北马庄	93
+bei shi li pu xi cun	北十里铺西村	93
+bei tai ping lu kou	北太平路口	93
+bei wa lu xi li	北洼路西里	93
+bei wang xiang	北王乡	93
+bei wei gong ye qu	北围工业区	93
+bei xia wa zi hu tong	北下洼子胡同	93
+bei xin tun cun	北辛屯村	93
+bei ya yao zu xiang	北牙瑶族乡	93
+bei yang zhuang cun	北杨庄村	93
+bei zhan li jiao qiao	北站立交桥	93
+bei an lu bei san hu tong	北安路北三胡同	87
+bei cai cun	北彩村	87
+bei chuan cun	北川村	87
+bei da jie dong kou	北大街东口	87
+bei feng xiang	北峰乡	87
+bei guan chang hu tong	北官场胡同	87
+bei hu gong yuan nan	北湖公园南	87
+bei jiao nong chang qiao xi	北郊农场桥西	87
+bei jing cai zheng xue yuan	北京财政学院	87
+bei jing chang ping qu sha he zhen	北京昌平区沙河镇	87
+bei jing da xing qu an ding zhen	北京大兴区安定镇	87
+bei jing long tan hu gong yuan	北京龙潭湖公园	87
+bei jing ren ding hu gong yuan	北京人定湖公园	87
+bei jing tuan jie hu gong yuan	北京团结湖公园	87
+bei ka luo lai zhou	北卡罗来州	87
+bei li jia zhuang	北李家庄	87
+bei liu lu	北留路	87
+bei mu jia yu cun	北穆家峪村	87
+bei pu zhou ying cun	北蒲州营村	87
+bei sha tan qiao nan	北沙滩桥南	87
+bei sha tan qiao xi	北沙滩桥西	87
+bei shan nong chang	北山农场	87
+bei shang zhuang cun	北上庄村	87
+bei tang cun	北汤村	87
+bei tou ying xiang	北头营乡	87
+bei wan zi	北湾子	87
+bei xiao shuan hu tong	北小栓胡同	87
+bei xiao shun hu tong	北孝顺胡同	87
+bei xin hu tong	北新胡同	87
+bei xin ping hu tong	北新平胡同	87
+bei yan fa cun	北研垡村	87
+bei yang jing lu	北洋径路	87
+bei ying fang xi li she qu	北营房西里社区	87
+bei zhang hua bang	北张华浜	87
+bei cheng xin feng	北城新风	77
+bei chu xiang	北褚乡	77
+bei da jie ju wei hui	北大街居委会	77
+bei dao de xiang	北道德乡	77
+bei feng she qu	北峰社区	77
+bei feng wo lu nan kou	北蜂窝路南口	77
+bei gan chi cun	北甘池村	77
+bei gang jie	北岗街	77
+bei guan yuan hu tong	北官园胡同	77
+bei guo zhen	北漍镇	77
+bei han xiang	北韩乡	77
+bei he cun	北何村	77
+bei hong men cun	北红门村	77
+bei hu	背湖	77
+bei ji xiang hu tong	北吉祥胡同	77
+bei jia bi xiang	北贾壁乡	77
+bei jia zao zhen	倍加皂镇	77
+bei jiang da xia	北江大厦	77
+bei jiang xiang	北疆乡	77
+bei jiao mian fen chang	北郊面粉厂	77
+bei jie cun cun wei hui	北街村村委会	77
+bei jie cun wei hui	北街村委会	77
+bei jing chao lai nong yi yuan	北京朝来农艺园	77
+bei jing da xing qu yi zhuang zhen	北京大兴区亦庄镇	77
+bei jing dong yuan	北景东苑	77
+bei jing er hu tong	北井儿胡同	77
+bei jing fang shan qu liang xiang zhen	北京房山区良乡镇	77
+bei jing gong ye da xue bei zhan	北京工业大学北站	77
+bei jing ji xie chang	北京机械厂	77
+bei jing liu yin gong yuan	北京柳荫公园	77
+bei jing shen sha hai gong yuan	北京什刹海公园	77
+bei jing shi shuang he nong chang	北京市双河农场	77
+bei jing shun yi qu nan cai zhen	北京顺义区南彩镇	77
+bei jing tai yang gong gong yuan	北京太阳宫公园	77
+bei jing zhou cheng chang	北京轴承厂	77
+bei la zhen	北拉镇	77
+bei lang zhong jia you zhan	北郎中加油站	77
+bei li qiao	北丽桥	77
+bei li wang dong cun	北里王东村	77
+bei ling gong yuan	北岭公园	77
+bei lu xiang	北炉乡	77
+bei ma qiao	北马桥	77
+bei pao she qu	北炮社区	77
+bei piao xian	北票县	77
+bei qiang wan	北墙湾	77
+bei qu yi lu	北区一路	77
+bei shan dong ying cun	北山东营村	77
+bei shan gen cun	北山根村	77
+bei shen gou	北深沟	77
+bei shen shu dong kou	北神树东口	77
+bei shen shu xi kou	北神树西口	77
+bei shi jie dao	北市街道	77
+bei shi wu jing lu	北十五经路	77
+bei shui jiu cun	北水旧村	77
+bei song zhuang cun	北宋庄村	77
+bei sun ge zhuang	北孙各庄	77
+bei sun zhuang cun	北孙庄村	77
+bei tai ping lu dong kou	北太平路东口	77
+bei tai ping qiao dong	北太平桥东	77
+bei tai xiang	北台乡	77
+bei wa lu nan kou	北洼路南口	77
+bei wan zi hu tong	北湾子胡同	77
+bei wang ping cun	北王平村	77
+bei wu cun xi zhan	北坞村西站	77
+bei xi zhuang	北西庄	77
+bei xiao he xi	北小河西	77
+bei xiao shun hu tong	北晓顺胡同	77
+bei xiao zhuang xiang	北小庄乡	77
+bei xin an da jie she qu	北辛安大街社区	77
+bei xin an jie dao	北辛安街道	77
+bei xin jie bei kou	北新街北口	77
+bei xin ke ji yuan	北新科技园	77
+bei xin zhuang cun cun wei hui	北辛庄村村委会	77
+bei yan li jiao qiao	北延立交桥	77
+bei yang dao	北洋道	77
+bei ye chang cun	北野厂村	77
+bei yuan cun bei zhan	北苑村北站	77
+bei yuan zi cun	北园子村	77
+bei yue cun	北岳村	77
+bei zha kou zhen da lu zhuang cun	北闸口镇大芦庄村	77
+bei zhang lu	北长路	77
+bei zhao tai cun	北照台村	77

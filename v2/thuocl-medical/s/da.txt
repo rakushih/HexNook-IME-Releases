@@ -1,0 +1,73 @@
+da chang gan jun	大肠杆菌	644
+da chang jun qun	大肠菌群	615
+da yi jing cheng	大医精诚	318
+da gu jie bing	大骨节病	307
+da qing ye	大青叶	285
+da xi	达喜	232
+da dong mai zhuan wei	大动脉转位	222
+da liang pei yang	大量培养	212
+da han xian	大汗腺	178
+da ye xing fei yan	大叶性肺炎	178
+da pao xing biao pi song jie zheng	大疱性表皮松解症	177
+da chang ai xi jun	大肠埃希菌	174
+da ju	大巨	167
+da jing mai	大静脉	164
+da ning	达宁	164
+da dou lin zhi	大豆磷脂	152
+da shan zha wan	大山楂丸	147
+da fu pi	大腹皮	144
+da li bu	大力补	142
+da yin jing mai qu zhang	大隐静脉曲张	142
+da suan la su	大蒜辣素	112
+da huang su	大黄素	99
+da xue wu li shi yan	大学物理实验	99
+da nao qian dong mai	大脑前动脉	95
+da qing yan	大青盐	95
+da feng zi	大风子	91
+da huang fen	大黄酚	87
+da bai du jiao nang	大败毒胶囊	82
+da bao xue	大包穴	82
+da huang suan	大黄酸	82
+da feng zi	大枫子	76
+da huang su jia mi	大黄素甲醚	76
+da ming jiao nang	大明胶囊	76
+da nao hou dong mai	大脑后动脉	76
+da pao xing lei tian pao chuang	大疱性类天疱疮	76
+da suan you ruan jiao nang	大蒜油软胶囊	76
+da tui jie zhi shu	大腿截肢术	76
+da xian xiong tang	大陷胸汤	69
+da xue ying yu kou yu	大学英语口语	69
+da yin xiang jian fei cha	大印象减肥茶	69
+da yu tai ling er	大于胎龄儿	69
+da yuan yin	达原饮	69
+da ding feng zhu	大定风珠	61
+da dou gan	大豆苷	61
+da dou gan yuan	大豆苷元	61
+da hua hong jing tian	大花红景天	61
+da huang fu zi tang	大黄附子汤	61
+da huang tan suan qing na pian	大黄碳酸氢钠片	61
+da huang zhe chong wan	大黄蛰虫丸	61
+da ka ba qin	达卡巴嗪	61
+da li tong ke li	达立通颗粒	61
+da pao xing gu mo yan	大疱性鼓膜炎	61
+da qing long tang	大青龙汤	61
+da xi bao xing pin xue	大细胞性贫血	61
+da bu yuan jian	大补元煎	48
+da chang e xing zhong liu	大肠恶性肿瘤	48
+da chang gan jun nei du su	大肠杆菌内毒素	48
+da guo mu jiang zi	大果木姜子	48
+da huang liu jin gao	大黄流浸膏	48
+da huang mu dan tang	大黄牡丹汤	48
+da huang tong bian ke li	大黄通便颗粒	48
+da huo luo jiao nang	大活络胶囊	48
+da ju xue	大巨穴	48
+da ke li lin ba xi bao	大颗粒淋巴细胞	48
+da lie an wen	大劣按蚊	48
+da na zuo jiao nang	达那唑胶囊	48
+da nao da jing mai	大脑大静脉	48
+da pao xing fei qi zhong	大泡性肺气肿	48
+da shi you lei zhuang	大实有羸状	48
+da suan su jiao nang	大蒜素胶囊	48
+da suan su ruan jiao nang	大蒜素软胶囊	48
+da xiao heng chang xing	大小恒常性	48
+da ye zi zhu	大叶紫珠	48

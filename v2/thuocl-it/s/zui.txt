@@ -1,0 +1,87 @@
+zui duan lu	最短路	413
+zui xiao sheng cheng shu	最小生成树	385
+zui da lian jie shu	最大连接数	372
+zui da gong yue shu	最大公约数	353
+zui da liu	最大流	344
+zui jin shi yong	最近使用	325
+zui gao you xian ji	最高优先级	302
+zui xiao gong bei shu	最小公倍数	301
+zui xiao dui	最小堆	298
+zui xiao kuan du	最小宽度	298
+zui da pi pei	最大匹配	294
+zui xiao er cheng fa	最小二乘法	273
+zui xiao ge	最小割	267
+zui zhang gong gong zi chuan	最长公共子串	237
+zui jin gong gong zu xian	最近公共祖先	232
+zui da pi pei shu	最大匹配数	227
+zui jia lu jing	最佳路径	226
+zui xiao lu jing fu gai	最小路径覆盖	225
+zui chang lu	最长路	223
+zui da du li ji	最大独立集	219
+zui duan lu jing suan fa	最短路径算法	219
+zui zhang gong gong qian zhui	最长公共前缀	213
+zui zhang hui wen zi chuan	最长回文子串	213
+zui zhang zi xu lie	最长子序列	212
+zui you lu jing	最优路径	206
+zui chang zi chuan	最长子串	197
+zui xiao dian fu gai	最小点覆盖	191
+zui xiao lu jing	最小路径	190
+zui da zi xu lie	最大子序列	188
+zui xiao shu xing tu	最小树形图	186
+zui xiao fei yong liu	最小费用流	185
+zui da tuan	最大团	183
+zui zhang hui wen chuan	最长回文串	180
+zui da sheng cheng shu	最大生成树	177
+zui da zi duan he	最大子段和	177
+zui da zui xiao zhi	最大最小值	177
+zui xiao huan	最小环	177
+zui duan lu suan fa	最短路算法	176
+zui xiao ge mo xing	最小割模型	173
+zui you pi pei	最优匹配	173
+zui xiao biao shi fa	最小表示法	171
+zui da zi xu lie he	最大子序列和	170
+zui da zi shu zu	最大子数组	169
+zui you er cha shu	最优二叉树	169
+zui you xing	最优性	168
+zui da cheng ji	最大乘积	164
+zui chang hui wen	最长回文	163
+zui da shang mo xing	最大熵模型	163
+zui da zi ju zhen	最大子矩阵	162
+zui you hua suan fa	最优化算法	159
+zui you hua fang fa	最优化方法	157
+zui you suan fa	最优算法	157
+zui jin dian dui	最近点对	156
+zui da gong yin shu	最大公因数	154
+zui da si ran gu ji	最大似然估计	154
+zui xiao yuan fu gai	最小圆覆盖	153
+zui su xia jiang fa	最速下降法	146
+zui you gui bing shu	最优归并树	146
+zui xiao ding dian fu gai	最小顶点覆盖	144
+zui xiao fan wei	最小范围	144
+zui zhang zhong fu zi chuan	最长重复子串	144
+zui da zi shu zu he	最大子数组和	141
+zui da liu zui xiao ge	最大流最小割	140
+zui da quan bi he tu	最大权闭合图	139
+zui da zi duan he	最大字段和	133
+zui shao lan jie xi tong	最少拦截系统	133
+zui xiao quan pi pei	最小权匹配	130
+zui xiao bian ji ju li	最小编辑距离	128
+zui da zi ju zhen he	最大子矩阵和	122
+zui da er fen pi pei	最大二分匹配	121
+zui da zi lie he	最大子列和	119
+zui zhang hui wen zi chuan	最长回文字串	116
+zui you gu ji	最优估计	113
+zui jia you xian sou suo	最佳优先搜索	110
+zui xiao zhi pei ji	最小支配集	104
+zui da zi ju xing	最大子矩形	99
+zui xiao te quan yuan ze	最小特权原则	97
+zui you bian ma	最优编码	94
+zui jia shi pei	最佳适配	88
+zui xiao te quan	最小特权	87
+zui you ju zhen lian cheng	最优矩阵链乘	84
+zui huai qing kuang fen xi	最坏情况分析	83
+zui jia shi pei fa	最佳适配法	78
+zui da zhi zui xiao hua	最大值最小化	76
+zui zhi wen ti	最值问题	72
+zui da hua ping jun zhi	最大化平均值	56
+zui gao you xian shu	最高优先数	56

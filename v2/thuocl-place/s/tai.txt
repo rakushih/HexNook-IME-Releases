@@ -1,0 +1,181 @@
+tai bei shi	台北市	434
+tai wan hai xia	台湾海峡	393
+tai zhong shi	台中市	364
+tai nan shi	台南市	350
+tai zhou shi	泰州市	321
+tai zhou shi	台州市	320
+tai an shi	泰安市	312
+tai bei xian	台北县	274
+tai shun	泰顺	266
+tai xing shi	泰兴市	255
+tai cang shi	太仓市	253
+tai shan lu	泰山路	244
+tai hua lu	太华路	237
+tai ping men	太平门	236
+tai yuan jie	太原街	233
+tai ping lu	太平路	231
+tai bai lu	太白路	221
+tai yang cun	太阳村	218
+tai shan xin cun	泰山新村	211
+tai yuan lu	太原路	207
+tai yang sheng	太阳升	205
+tai yang neng gong si	太阳能公司	203
+tai ping zhuang	太平庄	202
+tai sheng nan lu	太升南路	202
+tai kang lu	泰康路	199
+tai ji chang	台基厂	196
+tai gu cheng	太古城	184
+tai ping yuan	太平园	184
+tai xing lu	泰兴路	181
+tai zi yu ling yuan	太子峪陵园	180
+tai shan	太山	179
+tai dong qu	台东区	177
+tai zi he	太子河	177
+tai bai lu li jiao	太白路立交	171
+tai ran jiu lu	泰然九路	165
+tai sheng bei lu	太升北路	165
+tai cang lu	太仓路	164
+tai yuan lu	太元路	164
+tai hu da dao	太湖大道	162
+tai yang gong gong yuan	太阳宫公园	160
+tai zhou lu	泰州路	159
+tai ping yang qun dao	太平洋群岛	158
+tai shi	台师	158
+tai bai	台百	156
+tai bai xiao qu	太白小区	156
+tai he yi yuan	泰和医院	154
+tai wan fan dian	台湾饭店	153
+tai an dao	泰安道	152
+tai ping wan	太平湾	151
+tai cheng hua yuan	台城花园	146
+tai shan cun	太山村	146
+tai zi mu	太子墓	146
+tai ping qiao lu	太平桥路	145
+tai shan feng jing ming sheng qu	泰山风景名胜区	141
+tai ping xian	太平县	140
+tai yang ji tuan	太阳集团	139
+tai an li	泰安里	137
+tai hu cun	太湖村	137
+tai wan hua yuan	台湾花园	137
+tai jiang qu wei	台江区委	136
+tai shan yi zhong	台山一中	135
+tai ping lu kou	太平路口	134
+tai gang dong men	太钢东门	132
+tai yuan	泰苑	132
+tai zi shan zhuang	太子山庄	132
+tai xing xian	泰兴县	128
+tai bao jie	太堡街	127
+tai yang xin cheng	太阳新城	127
+tai zhou wu cun	太舟坞村	127
+tai hu guang chang	太湖广场	126
+tai ran si lu	泰然四路	126
+tai jiang bu xing jie	台江步行街	125
+tai shan xian	台山县	125
+tai cang xian	太仓县	123
+tai hu hua yuan	太湖花园	123
+tai dong	台洞	122
+tai hu ming zhu wang	太湖明珠网	122
+tai ping cun wei hui	太平村委会	122
+tai ping qiao dong li	太平桥东里	122
+tai fu guang chang	泰富广场	120
+tai ning lu	太宁路	120
+tai qing shan	太青山	120
+tai wan gong ye qu	台湾工业区	120
+tai ran liu lu	泰然六路	119
+tai yu	台屿	119
+tai zi wu	太子务	119
+tai hu zhen zheng fu	台湖镇政府	117
+tai lai yuan	泰来苑	117
+tai ran ba lu	泰然八路	117
+tai yang sheng cun	太阳升村	117
+tai he xi lu	泰和西路	115
+tai ping yuan	太平苑	115
+tai zhou zhong xue	台州中学	115
+tai an xiao qu	泰安小区	113
+tai jiang guang chang	台江广场	113
+tai ning cun	太宁村	113
+tai zi yu huan dao	太子峪环岛	113
+tai dong lu	泰东路	110
+tai ping jia yuan	太平家园	110
+tai ping zhuang cun wei hui	太平庄村委会	110
+tai zhong hua yuan	泰中花园	110
+tai hu nong chang	太湖农场	108
+tai fu li	太傅里	105
+tai gu xiang	太古乡	105
+tai he zhuang	太和庄	105
+tai ping cang hu tong	太平仓胡同	105
+tai ping ying xiang	太平营乡	105
+tai wan sheng tai bei xian	台湾省台北县	105
+tai yang dian	太阳殿	105
+tai yi gong jie dao	太乙宫街道	105
+tai bai nan lu jian cai shi chang	太白南路建材市场	102
+tai bao zhuang	太保庄	102
+tai gu cheng hua yuan	太古城花园	102
+tai jing hua yuan	泰景花园	102
+tai shi he xiang	太石河乡	102
+tai xing nan lu	泰兴南路	102
+tai zi yu huan dao bei	太子峪环岛北	102
+tai bei lu tian qiao	台北路天桥	98
+tai fu miao	太傅庙	98
+tai he yi jie xi kou	泰河一街西口	98
+tai shi xue yuan	太师学院	98
+tai yang gong cun	太阳宫村	98
+tai zhou shi che guan suo	台州市车管所	98
+tai e xiang	太莪乡	93
+tai er zhuang nan lu	台儿庄南路	93
+tai he yuan	太和苑	93
+tai hu san bao	太湖三宝	93
+tai jiang gang wu	台江港务	93
+tai ling yuan	泰陵园	93
+tai ning dao	泰宁道	93
+tai ping hu tong	太平胡同	93
+tai ping niao gong si	太平鸟公司	93
+tai xi jie dao	太西街道	93
+tai yang hua yuan	太阳花园	93
+tai yuan fei ji chang	太原飞机场	93
+tai zhou dian chang	台州电厂	93
+tai zhou lu kou	台州路口	93
+tai bao zhuang cun	太保庄村	87
+tai dong lu du kou	泰东路渡口	87
+tai guan li cun	台官李村	87
+tai he xiang zheng fu	太和乡政府	87
+tai hu ming zhu yuan	太湖明珠苑	87
+tai jiang jiang bin lu	台江江滨路	87
+tai jiang ying yuan	台江影院	87
+tai ling yuan cun	泰陵园村	87
+tai pu si jie she qu	太仆寺街社区	87
+tai qiao cun	太桥村	87
+tai shan hua yuan	泰山花园	87
+tai zhou ri bao she	台州日报社	87
+tai zi jing xiang	太子井乡	87
+tai chang cun	太昌村	77
+tai cun cun wei hui	台村村委会	77
+tai fu cun	太傅村	77
+tai fu zhuang cun	太福庄村	77
+tai he xian gong ye yuan qu	泰和县工业园区	77
+tai he zhai xiang	太和寨乡	77
+tai hu hua yuan er qu	太湖花园二区	77
+tai hu le yuan	太湖乐园	77
+tai hu shan zhuang	太湖山庄	77
+tai hu xi jie	台湖西街	77
+tai hua si	泰华寺	77
+tai hui xiao qu	泰惠小区	77
+tai ke long chao shi	台客隆超市	77
+tai lai yi zu miao zu xiang	太来彝族苗族乡	77
+tai lian jiu dian	台联酒店	77
+tai ping dian xiang	太平店乡	77
+tai ping lu dong kou	太平路东口	77
+tai ping qiao nan li she qu	太平桥南里社区	77
+tai ping wan jie dao	太平湾街道	77
+tai ping zhuang man zu cun	太平庄满族村	77
+tai ran er lu	泰然二路	77
+tai shan cun	台山村	77
+tai shi cun	台石村	77
+tai yang cheng zi yu yuan	太阳城紫玉园	77
+tai yang jia yuan she qu	太扬家园社区	77
+tai yang ling xiang	太阳岭乡	77
+tai yi si	太乙寺	77
+tai yi yi zu xiang	太邑彝族乡	77
+tai yong xiang	太拥乡	77
+tai yu xiang	台鱼乡	77
+tai zi fu cun	太子府村	77

@@ -1,0 +1,8 @@
+nie gu	颞骨	210
+nie gu gu zhe	颞骨骨折	210
+nie xia he guan jie	颞下颌关节	200
+nie bu chu zhou shu	颞部除皱术	61
+nie xia he guan jie qiang zhi	颞下颌关节强直	61
+nie xia he guan jie tuo wei	颞下颌关节脱位	61
+nie xia he guan jie yan	颞下颌关节炎	61
+nie wo	颞窝	48

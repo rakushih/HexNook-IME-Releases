@@ -1,0 +1,39 @@
+cha ru shu ju	插入数据	511
+cha xun yu ju	查询语句	473
+cha zhao wen jian	查找文件	359
+cha kan yuan ma	查看源码	325
+cha jian an zhuang	插件安装	308
+cha kan yuan dai ma	查看源代码	297
+cha xun huan cun	查询缓存	294
+cha xun yu yan	查询语言	289
+cha ru jie dian	插入节点	287
+cha zhao suan fa	查找算法	265
+cha jian kai fa	插件开发	264
+cha xun you hua	查询优化	261
+cha zhao shu	查找树	252
+cha zhao shi jian	查找时间	244
+cha jian shi yong	插件使用	240
+cha ru wen ben	插入文本	236
+cha zhao ti huan	查找替换	235
+cha xun jie kou	查询接口	230
+cha xun fen xi qi	查询分析器	225
+cha shu	叉树	202
+cha fen yue shu xi tong	差分约束系统	200
+cha biao fa	查表法	199
+cha xun biao da shi	查询表达式	199
+cha fen yue shu	差分约束	194
+cha xun guan jian zi	查询关键字	185
+cha zhao ji lu	查找记录	180
+cha ru lie	插入列	176
+cha xun mo shi	查询模式	168
+cha zhi qi	插值器	165
+cha cuo jian ce	差错检测	161
+cha ru yi chang	插入异常	158
+cha xun bian liang	查询变量	145
+cha jian hua kai fa	插件化开发	135
+cha zhao er cha shu	查找二叉树	130
+cha bie lian he	差别联合	125
+cha fen yue shu	查分约束	98
+cha zhi cha zhao	插值查找	88
+cha cuo kong zhi bian ma	差错控制编码	66
+cha jian lan	插件栏	60

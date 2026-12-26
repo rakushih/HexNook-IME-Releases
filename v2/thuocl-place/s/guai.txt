@@ -1,0 +1,4 @@
+guai cun	怪村	130
+guai cun zhong xin cun	怪村中心村	123
+guai cun huan dao	怪村环岛	98
+guai bang hu tong	拐棒胡同	93

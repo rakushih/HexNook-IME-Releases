@@ -1,0 +1,24 @@
+yuan cheng hui zhen	远程会诊	550
+yuan qian ji jiu	院前急救	508
+yuan cheng yi xue	远程医学	302
+yuan guo yong	袁国勇	273
+yuan fa xing gao xue ya	原发性高血压	267
+yuan fa xing tong jing	原发性痛经	207
+yuan qiu ti	圆球体	145
+yuan fa xing bi jing	原发性闭经	127
+yuan fa xing shen bing zong he zheng	原发性肾病综合征	114
+yuan fa xing san cha shen jing tong	原发性三叉神经痛	112
+yuan qi	原气	106
+yuan hu zhi tong pian	元胡止痛片	95
+yuan hu zhi tong di wan	元胡止痛滴丸	82
+yuan fa xing ce suo ying hua	原发性侧索硬化	69
+yuan fa xing shi wang mo tuo li	原发性视网膜脱离	69
+yuan fa xing fei jie he	原发性肺结核	61
+yuan fa xing fu mo yan	原发性腹膜炎	61
+yuan hu zhi tong jiao nang	元胡止痛胶囊	61
+yuan wei za jiao ji shu	原位杂交技术	61
+yuan er cha quan	原儿茶醛	48
+yuan fa xing shen bing zong he zheng	原发性肾病综合症	48
+yuan ji qiu dan bai	原肌球蛋白	48
+yuan sheng zhi ti rong he	原生质体融合	48
+yuan sheng zhi xi bao	原生殖细胞	48

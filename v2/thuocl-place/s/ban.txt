@@ -1,0 +1,84 @@
+ban dao jiu dian	半岛酒店	223
+ban gang	班岗	202
+ban yun gong si	搬运公司	184
+ban dao hua yuan	半岛花园	176
+ban ling	板岭	176
+ban po bo wu guan	半坡博物馆	170
+ban po cun	半坡村	161
+ban shan cun	半山村	159
+ban shan men	半扇门	159
+ban shan ting	半山亭	159
+ban bian shan	半边山	156
+ban tian	半田	151
+ban shan yuan	半山园	145
+ban sheng xiang	板升乡	141
+ban ling	半岭	137
+ban shan hua yuan	半山花园	137
+ban shan dian chang	半山电厂	135
+ban zhang lu	板章路	133
+ban xiang jie	半湘街	130
+ban jie lou	半截楼	128
+ban tang jie dao	半汤街道	127
+ban tou	坂头	127
+ban jia	班家	126
+ban zhu dang zhen	斑竹垱镇	125
+ban cang	半藏	123
+ban xi	半溪	123
+ban bian qiao	半边桥	122
+ban pai	半排	120
+ban qiao lu kou	板桥路口	120
+ban tian qi che zhan	坂田汽车站	120
+ban keng	半坑	119
+ban song yuan lu	半凇园路	119
+ban zai	坂仔	119
+ban zhong	坂中	119
+ban jing	搬经	117
+ban tian cun	坂田村	117
+ban jie lou cun	半截楼村	115
+ban qiao hu tong	板桥胡同	113
+ban tou cun	坂头村	110
+ban dao bi gui yuan	半岛碧桂园	108
+ban di er xiang	班迪尔乡	108
+ban bu qiao hu tong	半步桥胡同	105
+ban chang hu tong	板厂胡同	105
+ban dong	搬东	105
+ban jiang	板江	105
+ban yao qiao	半腰桥	105
+ban deng xiang	板凳乡	102
+ban jie hu tong	半截胡同	102
+ban ling xiang	板岭乡	102
+ban po dian cun	半坡店村	102
+ban shang hu tong	颁赏胡同	102
+ban you xiang	班佑乡	102
+ban dao chen bao she	半岛晨报社	98
+ban jie he jie dao	半截河街道	98
+ban jing	班井	98
+ban shan men xiang	半扇门乡	98
+ban tang lu	半塘路	98
+ban bi dian sen lin gong yuan	半壁店森林公园	93
+ban chang nan li she qu	板厂南里社区	93
+ban chong	办冲	93
+ban dao shan zhuang	半岛山庄	93
+ban dao yuan	半岛苑	93
+ban jiang xiang	板江乡	93
+ban ling cun	半岭村	93
+ban xi cun	板溪村	93
+ban gui jie	板桂街	87
+ban li wan	板栗湾	87
+ban li ya xiang	板栗垭乡	87
+ban tian cun wei	坂田村委	87
+ban tian gong ye qu	坂田工业区	87
+ban tou she qu	坂头社区	87
+ban yin lu bei kou	半引路北口	87
+ban da xiang	昄大乡	77
+ban dong cun	板洞村	77
+ban geng xiang	板庚乡	77
+ban jia zhuang	班家庄	77
+ban jie ta zhen	半截塔镇	77
+ban lu liang ting	半路凉亭	77
+ban miao xiang	板庙乡	77
+ban qiao gong ye qu	板桥工业区	77
+ban qiao zi	板桥子	77
+ban ta cun	半塔村	77
+ban xi lin chang	板溪林场	77
+ban zao xiang	班枣乡	77

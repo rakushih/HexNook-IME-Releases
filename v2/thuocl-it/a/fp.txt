@@ -1,0 +1,7 @@
+fpqx	分配权限	229
+fpdw	分配单位	134
+fpms	分配模式	134
+fpbsjx	非屏蔽双绞线	105
+fpms	分片模式	93
+fpcx	分派程序	89
+fphs	非平衡树	84

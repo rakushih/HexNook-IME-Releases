@@ -1,0 +1,139 @@
+jiao jing da dui	交警大队	480
+jiao jing zhi dui	交警支队	470
+jiao yu kao shi yuan	教育考试院	397
+jiao zuo shi	焦作市	328
+jiao jing zhong dui	交警中队	311
+jiao zhou shi	胶州市	300
+jiao nan shi	胶南市	295
+jiao jing er da dui	交警二大队	290
+jiao chang kou	较场口	272
+jiao jing san da dui	交警三大队	264
+jiao tong dui	交通队	264
+jiao tong xue yuan	交通学院	259
+jiao jiang	椒江	258
+jiao zhou lu	胶州路	257
+jiao tong zhi ye ji shu xue yuan	交通职业技术学院	251
+jiao shi gong yu	教师公寓	246
+jiao tong lu	交通路	240
+jiao jing zhi hui zhong xin	交警指挥中心	237
+jiao shi jin xiu xue xiao	教师进修学校	237
+jiao dao kou	交道口	223
+jiao dou	角都	205
+jiao gong lu	教工路	202
+jiao tong yi yuan	交通医院	198
+jiao lian chang	教练场	197
+jiao shi xin cun	教师新村	195
+jiao he gu cheng	交河故城	183
+jiao tong ju le bu	交通俱乐部	182
+jiao jia	焦家	181
+jiao shi cun	教师村	174
+jiao gong shi tang	教工食堂	172
+jiao jiang da qiao	椒江大桥	171
+jiao shan	焦山	168
+jiao tong da xia	交通大厦	167
+jiao xi ling	蕉溪岭	164
+jiao zhuang hu	焦庄户	163
+jiao tong xi lu	交通西路	161
+jiao gong lu kou	教工路口	159
+jiao da nan men	交大南门	157
+jiao jia cun	焦家村	157
+jiao xi	蕉溪	153
+jiao cai zhong xin	教材中心	146
+jiao jia cun gong jiao zhong xin zhan	焦家村公交中心站	146
+jiao lai he	胶莱河	146
+jiao chang kou	校场口	145
+jiao zhuang	焦庄	145
+jiao xie	角斜	142
+jiao bei	胶北	141
+jiao nan xian	胶南县	141
+jiao da dian nao cheng	交大电脑城	140
+jiao nan	郊南	139
+jiao da shang chang	交大商场	137
+jiao da ke ji yuan	交大科技园	136
+jiao jiang yao zu xiang	蕉江瑶族乡	136
+jiao xian	胶县	136
+jiao tan	蛟潭	132
+jiao wang zhuang	焦王庄	132
+jiao zai	角仔	132
+jiao men bei lu	角门北路	130
+jiao zhu	脚猪	130
+jiao chang cun	教场村	128
+jiao gong xin cun	教工新村	127
+jiao tong an quan xue xiao	交通安全学校	127
+jiao cun	滘村	126
+jiao kou ke yun zhan	窖口客运站	126
+jiao qu jie dao	郊区街道	126
+jiao zi hu tong	教子胡同	126
+jiao xi	焦溪	125
+jiao ji lu	交暨路	120
+jiao jia zhuang	焦家庄	120
+jiao ya tao luo	焦亚陶罗	120
+jiao jing zhong xin	交警中心	119
+jiao zi hu tong	轿子胡同	119
+jiao xia	礁下	117
+jiao tang cun	角塘村	115
+jiao tong da lou	交通大楼	115
+jiao chang kou	教场口	113
+jiao da er yuan	交大二院	113
+jiao gong zhen	角弓镇	113
+jiao keng	蕉坑	113
+jiao tong hu tong	交通胡同	113
+jiao zhou dong lu	胶州东路	113
+jiao zhou xi lu	胶州西路	113
+jiao chang ba	教场坝	110
+jiao hu	蛟湖	110
+jiao jia fen	焦家坟	110
+jiao keng cun	蕉坑村	110
+jiao wan	焦湾	110
+jiao yuan cun	椒园村	110
+jiao da san cun	交大三村	108
+jiao hu lu	蛟湖路	108
+jiao na xiang	郊纳乡	108
+jiao chang hu tong	教场胡同	105
+jiao da lu xi	交大路西	105
+jiao hua fen chang	焦化分厂	105
+jiao jing shi gu chu li zhong xin	交警事故处理中心	105
+jiao ma xiang	交麻乡	105
+jiao wang zhuang nan kou	焦王庄南口	105
+jiao xi cun	蕉溪村	105
+jiao du zi	脚肚子	102
+jiao gang	焦港	102
+jiao bei jie dao	蕉北街道	98
+jiao dong	郊东	98
+jiao ge zhuang	焦各庄	98
+jiao men nan zhan	角门南站	98
+jiao mu zu xiang	脚木足乡	98
+jiao shi	焦湿	98
+jiao shi da xia	教师大厦	98
+jiao xia	焦下	98
+jiao yuan xiang	椒园乡	98
+jiao cha xiang	交岔乡	93
+jiao da dong lu nan kou	交大东路南口	93
+jiao di xiang	浇底乡	93
+jiao fang	角方	93
+jiao jiang da jiu dian	椒江大酒店	93
+jiao jiang zhong yi yuan	椒江中医院	93
+jiao li xiang	交里乡	93
+jiao ling	角岭	93
+jiao men dong li yi she qu	角门东里一社区	93
+jiao da jing fa xue xiao	交大经发学校	87
+jiao ping jie dao	焦坪街道	87
+jiao qing	角清	87
+jiao shan men	焦山门	87
+jiao tou wo	蕉头窝	87
+jiao wang zhuang lu kou	焦王庄路口	87
+jiao xiang hang kou	蛟翔巷口	87
+jiao yuan xiang	焦园乡	87
+jiao zi jie	椒子街	87
+jiao dao kou nan er tiao	交道口南二条	77
+jiao dao yi jie	交道一街	77
+jiao fang jie	椒房街	77
+jiao gong lu bei kou	教工路北口	77
+jiao gong ye qu	滘工业区	77
+jiao keng	角坑	77
+jiao men bei lu dong kou	角门北路东口	77
+jiao men dong li xi she qu	角门东里西社区	77
+jiao mu	焦墓	77
+jiao wang zhuang bei kou	焦王庄北口	77
+jiao xi xiang	皎西乡	77
+jiao xing da xia	交行大厦	77

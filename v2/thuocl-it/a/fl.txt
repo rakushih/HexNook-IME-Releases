@@ -1,0 +1,11 @@
+flsf	分类算法	291
+flybh	傅里叶变换	244
+flybh	傅立叶变换	226
+flz	非零值	181
+flydsf	弗洛伊德算法	152
+flyjs	傅里叶级数	152
+flsb	分类识别	148
+flyfx	傅里叶分析	140
+flj	负逻辑	125
+flymsz	傅里叶描述子	69
+flbs	范例表示	67

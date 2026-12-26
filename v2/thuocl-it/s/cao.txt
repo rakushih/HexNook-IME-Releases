@@ -1,0 +1,22 @@
+cao zuo que ren	操作确认	334
+cao zuo ming ling	操作命令	315
+cao zuo fu zhong zai	操作符重载	256
+cao zuo xi tong yuan li	操作系统原理	198
+cao zuo kong zhi	操作控制	187
+cao zuo xi tong kai fa	操作系统开发	166
+cao zuo yuan li	操作原理	163
+cao zuo xi tong gong neng	操作系统功能	153
+cao zuo xi tong zhi shi	操作系统知识	149
+cao zuo ce shi	操作测试	146
+cao zuo bao	操作包	116
+cao zuo xi tong ji chu	操作系统基础	113
+cao zuo xi tong ji shu	操作系统技术	108
+cao zuo kong zhi qi	操作控制器	107
+cao zuo xi tong lei	操作系统类	102
+cao hao	槽号	101
+cao zuo xi tong ying yong	操作系统应用	99
+cao zuo xi tong gai lun	操作系统概论	96
+cao zuo kai guan	操作开关	91
+cao zuo yu yi	操作语义	91
+cao zuo xi tong xiang mu	操作系统项目	85
+cao zuo ti tong	操作体统	71

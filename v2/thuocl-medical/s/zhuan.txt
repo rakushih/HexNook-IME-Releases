@@ -1,0 +1,12 @@
+zhuan ji yin zhi wu	转基因植物	266
+zhuan ji yin dong wu	转基因动物	236
+zhuan yi mei	转移酶	184
+zhuan hua mei	转化酶	153
+zhuan yi xing xian ai	转移性腺癌	150
+zhuan huan qu	转换区	145
+zhuan huan xing zhang ai	转换性障碍	106
+zhuan hua sheng zhang yin zi	转化生长因子	91
+zhuan hua tang zhu she ye	转化糖注射液	76
+zhuan yi yin zi kou fu rong ye	转移因子口服溶液	61
+zhuan yi yin zi kou fu ye	转移因子口服液	61
+zhuan gu an xian an mei	转谷氨酰胺酶	48

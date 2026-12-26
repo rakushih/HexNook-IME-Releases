@@ -1,0 +1,38 @@
+dui xiang lei xing	对象类型	478
+dui nei cun	堆内存	470
+dui xiang yin yong	对象引用	469
+dui xiang chuang jian	对象创建	461
+dui xiang mo xing	对象模型	404
+dui xiang fang fa	对象方法	385
+dui xiang ming	对象名	377
+dui xiang shu zu	对象数组	366
+dui qu	堆区	354
+dui xiang zhi zhen	对象指针	350
+dui xiang chu shi hua	对象初始化	343
+dui xiang suo	对象锁	316
+dui xiang zhuang tai	对象状态	314
+dui xiang xu lie hua	对象序列化	308
+dui cheng jia mi	对称加密	305
+dui he zhan	堆和栈	305
+dui xiang chi	对象池	288
+dui chen ju zhen	对称矩阵	231
+dui ying dian	对应点	223
+dui xiang gui dang	对象归档	189
+dui you hua	堆优化	180
+dui cheng mi ma	对称密码	178
+dui lie he zhan	队列和栈	173
+dui xiang biao shi fu	对象标识符	173
+dui xiang qing qiu dai li	对象请求代理	152
+dui hua xi tong	对话系统	136
+dui xiang jian mo	对象建模	135
+dui xiang guan li qi	对象管理器	128
+dui xiang lu jing	对象路径	127
+dui xiang zi dian	对象字典	119
+dui xiang shi	对象式	107
+dui cheng shu	对称树	91
+dui zhan bu ju	堆栈布局	86
+dui xiang guan li zu	对象管理组	68
+dui xiang guan li jie gou	对象管理结构	66
+dui xiang jian mo ji shu	对象建模技术	62
+dui hua mo xing	对话模型	59
+dui bi du kuo zhan	对比度扩展	56

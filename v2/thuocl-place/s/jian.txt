@@ -1,0 +1,192 @@
+jian wei	建委	436
+jian xiao	建校	360
+jian she ji tuan	建设集团	345
+jian du dian hua	监督电话	332
+jian ce zhan	检测站	328
+jian cai shi chang	建材市场	325
+jian hua	建华	281
+jian guo lu	建国路	268
+jian she shi chang	建设市场	265
+jian zhu she ji yuan	建筑设计院	263
+jian yang shi	简阳市	256
+jian she da jie	建设大街	249
+jian she nan lu	建设南路	240
+jian ning lu	建宁路	238
+jian she cun	建设村	237
+jian she lu kou	建设路口	236
+jian de shi	建德市	233
+jian cai chang	建材厂	226
+jian kang lu	建康路	225
+jian she jie	建设街	219
+jian she xin cun	建设新村	210
+jian yang shi	建阳市	209
+jian she lu de	建设路的	204
+jian guo bei lu	建国北路	202
+jian wen	建文	202
+jian she dong lu	建设东路	198
+jian qiao guo ji	剑桥国际	196
+jian she yi lu	建设一路	196
+jian xi	涧西	194
+jian ping zhong xue	建平中学	191
+jian xiang qiao	健翔桥	191
+jian tong	建通	190
+jian she da xia	建设大厦	189
+jian she er lu	建设二路	184
+jian guo xi lu	建国西路	182
+jian nan qi che zhan	建南汽车站	182
+jian xiang lu	建湘路	182
+jian guo zhong lu	建国中路	181
+jian she bei lu san duan	建设北路三段	180
+jian gong xue yuan	建工学院	179
+jian shi	尖石	174
+jian she lu jie dao ban shi chu	建设路街道办事处	173
+jian cheng cun	建成村	172
+jian shan cun	尖山村	170
+jian zi xiang	剪子巷	170
+jian kang cun	健康村	169
+jian dong jie	建东街	168
+jian zhu cai liao chang	建筑材料厂	165
+jian gong yi yuan	建工医院	164
+jian guo lu kou	建国路口	163
+jian xi	建西	163
+jian guo cun	建国村	160
+jian guo dong lu	建国东路	160
+jian yi lu	简易路	160
+jian zhu xin cun	建筑新村	160
+jian cun	简村	157
+jian sheng	建胜	152
+jian she lu dong	建设路东	151
+jian xin yuan	建欣苑	151
+jian she da lou	建设大楼	150
+jian feng shan	尖峰山	149
+jian shen lu	健身路	148
+jian zhu ji xie chang	建筑机械厂	148
+jian hua cun	建华村	146
+jian she nan xin lu	建设南新路	146
+jian an yi lu	建安一路	145
+jian wei	尖尾	145
+jian zhu guan	建筑馆	144
+jian tang	涧塘	141
+jian gong shan	箭弓山	140
+jian feng cun	尖峰村	138
+jian she zhong xue	建设中学	137
+jian guo nan yuan	建国南苑	132
+jian yuan	健园	132
+jian zhong cun	建中村	131
+jian de hua yuan	建德花园	130
+jian ji chang	建机厂	130
+jian yang xian	建阳县	127
+jian bei jie dao	建北街道	126
+jian zhu jie dao	建筑街道	126
+jian fa cun	尖垡村	125
+jian gong xin cun	建工新村	125
+jian kang xin cun	建康新村	125
+jian xin zhuang	建新庄	125
+jian de xian	建德县	123
+jian gan hu tong	箭杆胡同	123
+jian hua xin cun	建华新村	122
+jian jia po xiang	蹇家坡乡	122
+jian guo lu jie dao	建国路街道	120
+jian yang xian	简阳县	120
+jian fang	建坊	119
+jian gong bei li	建功北里	119
+jian kang hu tong	健康胡同	119
+jian xiang yin	捡相因	119
+jian kang gong yu	健康公寓	117
+jian lin cun	建林村	117
+jian qiao gong she	剑桥公社	117
+jian ye lu kou	建业路口	117
+jian bei qiao	建北桥	115
+jian cao miao zu xiang	枧槽苗族乡	115
+jian gong xue xiao	建工学校	115
+jian xin bei qu	建新北区	115
+jian cha	建茶	113
+jian chi zhen	简池镇	113
+jian guo li she qu	建国里社区	113
+jian ling zhen	建陵镇	113
+jian xing cun	建兴村	113
+jian yong	简勇	113
+jian hai xiao xue	鉴海小学	110
+jian ming cun	建明村	110
+jian she ju wei hui	建设居委会	110
+jian she lu zhong	建设路中	110
+jian an cun	建安村	108
+jian di zhen	枧底镇	108
+jian hong	建洪	108
+jian mei xiang	健美乡	108
+jian tian jie xiang	枧田街乡	108
+jian xi she qu	建西社区	108
+jian an su she	建安宿舍	105
+jian feng cun	建丰村	105
+jian ga xiang	简嘎乡	105
+jian nan xiao qu	建南小区	105
+jian ou xian	建瓯县	105
+jian yu cheng	监狱城	105
+jian jian shan	尖尖山	102
+jian quan jie jie dao	碱泉街街道	102
+jian xing she qu	建兴社区	102
+jian chang hu tong	箭厂胡同	98
+jian de men qiao dong	健德门桥东	98
+jian guang jie dao	剑光街道	98
+jian he hu tong	建和胡同	98
+jian jiang cun	建江村	98
+jian min jie dao	建民街道	98
+jian she jie jie dao	建设街街道	98
+jian xin nan qu	建新南区	98
+jian xin zhuang cun	建新庄村	98
+jian yun lu	建云路	98
+jian an zhong xue	建安中学	93
+jian cai cheng dong li	建材城东里	93
+jian cai cheng huan dao	建材城环岛	93
+jian cao he	涧漕河	93
+jian di	捡底	93
+jian jun zhuang	监军庄	93
+jian min xiang	建民乡	93
+jian nan ju wei hui	建南居委会	93
+jian shan ding	尖山顶	93
+jian tang	监堂	93
+jian xia cun	涧下村	93
+jian ye yi lu	建业一路	93
+jian cai cheng lian he she qu	建材城联合社区	87
+jian cha guan xue xiao	检察官学校	87
+jian de men qiao xi	健德门桥西	87
+jian dian xin cun	建电新村	87
+jian dong jie dong duan	建东街东段	87
+jian dou xin cun	建都新村	87
+jian guo bei lu wen hui lu kou	建国北路文晖路口	87
+jian he xiao xue	涧河小学	87
+jian hu dao	建湖道	87
+jian hu li	建湖里	87
+jian hua chang	建华厂	87
+jian kang lu jie dao	建康路街道	87
+jian li xiang	建黎乡	87
+jian nan hua yuan	建南花园	87
+jian quan cun	建全村	87
+jian shan shui ku	尖山水库	87
+jian she xin jie	建设新街	87
+jian tang cun	涧塘村	87
+jian zhi xiang	件只乡	87
+jian zi wan dong kou	剪子湾东口	87
+jian bang zhen	戬浜镇	77
+jian chang dao yu hong dong li	建昌道育红东里	77
+jian de men qiao bei	健德门桥北	77
+jian dou cun	剑斗村	77
+jian fang xiang	碱房乡	77
+jian feng hua yuan	尖峰花园	77
+jian feng qiao xi	尖峰桥西	77
+jian feng shui ni chang	尖峰水泥厂	77
+jian fu dao	荐福道	77
+jian he ban shi chu	涧河办事处	77
+jian hu xin cun	鉴湖新村	77
+jian hua cun	简华村	77
+jian jia qiao	简家桥	77
+jian jia wan cun	简家湾村	77
+jian mu ke er jie dao	坚木克尔街道	77
+jian shan cun	剑山村	77
+jian shan jie dao	尖山街道	77
+jian wu da jie	建物大街	77
+jian xing lu kou	建星路口	77
+jian xing shi chang	建兴市场	77
+jian ye san lu	建业三路	77
+jian zhong xiao qu	建中小区	77
+jian zhong zhen	建中镇	77

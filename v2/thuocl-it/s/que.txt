@@ -1,0 +1,8 @@
+que sheng can shu	缺省参数	213
+que ye zhong duan	缺页中断	203
+que xian guan li	缺陷管理	177
+que sheng lu you	缺省路由	154
+que bao cao zuo	确保操作	144
+que ding xing suan fa	确定性算法	121
+que shi lv	缺失率	88
+que ding xing tu ling ji	确定型图灵机	56

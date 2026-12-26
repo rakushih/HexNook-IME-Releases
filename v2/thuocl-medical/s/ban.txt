@@ -1,0 +1,55 @@
+ban lan gen ke li	板蓝根颗粒	284
+ban qiu zhen	斑丘疹	281
+ban zhen shang han	斑疹伤寒	251
+ban zhen	斑疹	227
+ban hen ti zhi	瘢痕体质	175
+ban mo zhi huan shu	瓣膜置换术	168
+ban zhi lian	半枝莲	153
+ban hen ge da	瘢痕疙瘩	145
+ban mo xing xin zang bing	瓣膜性心脏病	144
+ban shu zhi si liang	半数致死量	144
+ban lan gen	板兰根	137
+ban zhang	板障	133
+ban chi mu	半翅目	131
+ban feng he	半枫荷	122
+ban zhong	半种	120
+ban ceng jiao mo yi zhi shu	板层角膜移植术	109
+ban lan gen chong ji	板兰根冲剂	103
+ban xia bai shu tian ma tang	半夏白术天麻汤	99
+ban ru tang xue zheng	半乳糖血症	95
+ban xia qu	半夏曲	91
+ban hen ai	瘢痕癌	87
+ban lan gen zhu she ye	板蓝根注射液	87
+ban mo cheng xing shu	瓣膜成形术	87
+ban shu zhi si ji liang	半数致死剂量	87
+ban ru ju tang	半乳聚糖	76
+ban ru tang quan suan	半乳糖醛酸	76
+ban shi si chong bing	班氏丝虫病	76
+ban zhui ti ji xing	半椎体畸形	76
+ban gong shi zi dong hua	办公室自动化	69
+ban guang an	半胱胺	69
+ban ru tang gan mei	半乳糖苷酶	69
+ban xia xie xin tang	半夏泻心汤	69
+ban chi shu	板齿鼠	61
+ban hen xing tuo fa	瘢痕性脱发	61
+ban lan gen di wan	板蓝根滴丸	61
+ban ru tang ji mei	半乳糖激酶	61
+ban ru tang ji zhuan yi mei	半乳糖基转移酶	61
+ban sai ya gang	板鳃亚纲	61
+ban xia tian ma wan	半夏天麻丸	61
+ban zhuang fu	板状腹	61
+ban bo bing	斑驳病	48
+ban ceng zhuang yu lin bing	板层状鱼鳞病	48
+ban hen xing jian nei fan	瘢痕性睑内翻	48
+ban hou qie chu shu	半喉切除术	48
+ban ji sheng zhi wu	半寄生植物	48
+ban lan gen kou fu ye	板蓝根口服液	48
+ban lan gen liang cha	板蓝根凉茶	48
+ban lan gen tang jiang	板蓝根糖浆	48
+ban lan qing re ke li	板蓝清热颗粒	48
+ban mao zhong du	斑蝥中毒	48
+ban ri hua ke	半日花科	48
+ban ru tang ji mei que fa	半乳糖激酶缺乏	48
+ban ru tang xing bai nei zhang	半乳糖性白内障	48
+ban xia hou piao tang	半夏厚朴汤	48
+ban xia zhi hai tang jiang	半夏止咳糖浆	48

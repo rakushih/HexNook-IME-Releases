@@ -1,0 +1,63 @@
+qu wei chang wei	区委常委	402
+qu jing shi	曲靖市	322
+qu zhou shi	衢州市	292
+qu wei ban	区委办	271
+qu fu shi	曲阜市	254
+qu jiao tong ju	区交通局	226
+qu she qu	区社区	210
+qu jiang chi	曲江池	209
+qu yuan feng he	曲院风荷	204
+qu zhong yi yuan	区中医院	196
+qu xi lu	瞿溪路	161
+qu jiang guan wei hui	曲江管委会	160
+qu tang	曲塘	157
+qu xi	曲溪	155
+qu jiang xian	曲江县	154
+qu yi zhong	区一中	150
+qu sa	去撒	149
+qu liang xiang	曲梁乡	146
+qu dong	渠东	140
+qu jiang shui chang	曲江水厂	138
+qu zhuang cun	屈庄村	138
+qu deng hu tong	取灯胡同	136
+qu li	渠犁	133
+qu jiang cun	曲江村	130
+qu jiang hai yang shi jie	曲江海洋世界	130
+qu dang xiang	曲当乡	125
+qu ku hu xiang	曲库乎乡	123
+qu lu hai xiang	曲鲁海乡	123
+qu jiang sheng tai hua yuan	曲江生态花园	120
+qu jiang qiao	曲江桥	119
+qu wa xiang	曲瓦乡	115
+qu yang xin cun	曲阳新村	113
+qu ya gong xiang	曲雅贡乡	110
+qu fu xian	曲阜县	108
+qu tan zhen	瞿昙镇	108
+qu wo lu	曲沃路	108
+qu xi jie dao	曲溪街道	108
+qu deng xiang	曲登乡	105
+qu fu xi lu	曲阜西路	105
+qu xi cun	曲溪村	105
+qu qing	曲清	102
+qu tan	曲潭	98
+qu yang zhen	渠洋镇	98
+qu ao xiang	曲奥乡	93
+qu dou	曲斗	93
+qu e zhen	曲峨镇	93
+qu jia qiao	屈家桥	93
+qu luo xiang	曲洛乡	93
+qu ma zhen	渠马镇	93
+qu shui wen hua	曲水文华	93
+qu yu zhen	曲峪镇	93
+qu jing xian	曲靖县	87
+qu ma xiang	曲玛乡	87
+qu song xiang	曲松乡	87
+qu bu xiong xiang	曲布雄乡	77
+qu jiang lu fu chun jiang lu kou	衢江路富春江路口	77
+qu mei xiang	曲美乡	77
+qu tou zhen	渠头镇	77
+qu xi che zhan	瞿溪车站	77
+qu xian jie dao	曲线街道	77
+qu yang zhen	灈阳镇	77
+qu yi jian	区一建	77
+qu yi xiang	曲依乡	77

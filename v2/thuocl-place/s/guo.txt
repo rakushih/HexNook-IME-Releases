@@ -1,0 +1,242 @@
+guo ji ji chang	国际机场	491
+guo tu zi yuan ju	国土资源局	405
+guo jia gong shang zong ju	国家工商总局	387
+guo ji hui yi zhong xin	国际会议中心	359
+guo fang da xue	国防大学	352
+guo jia tu shu guan	国家图书馆	312
+guo ji zhan lan zhong xin	国际展览中心	296
+guo ji da jiu dian	国际大酒店	287
+guo ji hua yuan	国际花园	257
+guo ji shang xue yuan	国际商学院	249
+guo jia ti yu guan	国家体育馆	235
+guo mao da xia	国贸大厦	232
+guo ji sai che chang	国际赛车场	222
+guo zhan zhong xin	国展中心	221
+guo gong zhuang	郭公庄	220
+guo cai pi fa shi chang	果菜批发市场	219
+guo pin shi chang	果品市场	219
+guo jing gong lu	过境公路	217
+guo lu chang	锅炉厂	217
+guo mao zhong xin	国贸中心	216
+guo ji hang kong gang	国际航空港	214
+guo zhuang	郭庄	210
+guo luo zhou	果洛州	207
+guo ci kou	郭茨口	203
+guo ji wang qiu zhong xin	国际网球中心	200
+guo ji xue shu jiao liu zhong xin	国际学术交流中心	194
+guo xi	郭溪	189
+guo jia tuo	郭家沱	188
+guo jie lou	过街楼	188
+guo mian yi chang	国棉一厂	186
+guo ying lin chang	国营林场	184
+guo ding lu	国定路	180
+guo jia cun	郭家村	174
+guo he lu	国和路	173
+guo dao lu kou	国道路口	172
+guo duo	果多	170
+guo fang gong lu	国防公路	168
+guo sheng	国胜	168
+guo mian si chang	国棉四厂	166
+guo hua ji nian zhong xue	国华纪念中学	165
+guo mian liu chang	国棉六厂	164
+guo jia zhuang	郭家庄	163
+guo quan bei lu	国权北路	163
+guo mian san chang	国棉三厂	161
+guo qing lu	国庆路	161
+guo quan lu	国权路	161
+guo fang lu	国防路	157
+guo shun dong lu	国顺东路	157
+guo you rou	过油肉	157
+guo ji qi ye zhong xin	国际企业中心	154
+guo lu	国路	154
+guo gong shan	郭公山	152
+guo fang da xia	国防大厦	151
+guo mian er chang	国棉二厂	151
+guo mian wu chang	国棉五厂	151
+guo shun lu	国顺路	151
+guo jia wan	郭家湾	149
+guo ying nong mu chang	国营农牧场	149
+guo xi	过西	148
+guo jia tun	郭家屯	146
+guo zhuang zi	郭庄子	146
+guo tong wu liu cheng	国通物流城	145
+guo jia dian	郭家店	143
+guo fang jiao yu zhong xin	国防教育中心	140
+guo you rou ban mian	过油肉拌面	140
+guo yuan xin cun	果园新村	140
+guo ji shang ye cheng	国际商业城	139
+guo du shi zi	郭杜十字	137
+guo fang	果房	136
+guo nan	郭南	136
+guo shui qiao	过水桥	133
+guo yu	郭于	132
+guo gong ping xiang	郭公坪乡	130
+guo mei di yi cheng xiao qu	国美第一城小区	130
+guo qing xin cun	国庆新村	130
+guo yuan	郭园	130
+guo mian shi qi chang	国棉十七厂	128
+guo tai shang chang	国泰商场	127
+guo zi shi	果子市	127
+guo bei cun	郭北村	126
+guo gang	郭岗	126
+guo lin chang	果林场	125
+guo mao bin guan	国贸宾馆	125
+guo xin jia yuan	国信嘉园	125
+guo zhai	郭宅	123
+guo dou gong yu	国都公寓	122
+guo you lin chang guan li ju	国有林场管理局	122
+guo zi gou mu chang	果子沟牧场	122
+guo li	郭李	119
+guo qian cun	郭前村	119
+guo jing lu kou	过境路口	117
+guo shu chang	果树场	117
+guo mian qi chang	国棉七厂	115
+guo ying dong he nong chang	国营东和农场	115
+guo ge zhuang	果各庄	113
+guo xiang hu tong	国祥胡同	113
+guo yang	果样	113
+guo ying ma chang	国营马场	113
+guo ying xi lian nong chang	国营西联农场	113
+guo er zhuang	郭二庄	110
+guo jia ping	郭家坪	110
+guo jia tan	郭家滩	110
+guo wang hu tong	国旺胡同	110
+guo xing lu	国兴路	110
+guo ying dong hong nong chang	国营东红农场	110
+guo ying dong xing nong chang	国营东兴农场	110
+guo ying hong guang nong chang	国营红光农场	110
+guo zhai cun	郭宅村	110
+guo gou cun	郭沟村	108
+guo jia ao	郭家坳	108
+guo jia chang	郭家场	108
+guo jia wu cun	郭家坞村	108
+guo lu xia	锅炉下	108
+guo tai da jiu dian	国泰大酒店	108
+guo dong	郭洞	105
+guo qiang lu	国强路	105
+guo tian	郭田	105
+guo tong da xia	国通大厦	105
+guo ying ba yi nong chang	国营八一农场	105
+guo ying wu shi nong chang	国营乌石农场	105
+guo ying xin zhong nong chang	国营新中农场	105
+guo zi chang	果子厂	105
+guo gai shan	锅盖山	102
+guo hang jie dao	郭巷街道	102
+guo jia gou	国家沟	102
+guo jia yao	郭家窑	102
+guo li yuan	郭里园	102
+guo lou cun	郭楼村	102
+guo ma ying zhen	过马营镇	102
+guo tai qiao xiang	国太桥乡	102
+guo wa cun	郭洼村	102
+guo wu	郭屋	102
+guo ying gui lin yang nong chang	国营桂林洋农场	102
+guo ying hong hua nong chang	国营红华农场	102
+guo ying yang jiang nong chang	国营阳江农场	102
+guo ying zhong kun nong chang	国营中坤农场	102
+guo yuan xi li she qu	果园西里社区	102
+guo zi shan	果子山	102
+guo zi wa	果子洼	102
+guo fu	国付	98
+guo jia ling	郭家岭	98
+guo jia zhuang cun wei hui	郭家庄村委会	98
+guo keng	郭坑	98
+guo lin bin guan	国林宾馆	98
+guo lu tang	过路塘	98
+guo xi cun	过溪村	98
+guo xue hu tong	国学胡同	98
+guo ying bao guo nong chang	国营保国农场	98
+guo ying luo dou nong chang	国营罗豆农场	98
+guo ying nan bin nong chang	国营南滨农场	98
+guo ying nan tian nong chang	国营南田农场	98
+guo yuan xiang	郭原乡	98
+guo cuo	郭厝	93
+guo gong cun	郭公村	93
+guo ji jing mao yuan qu	国际经贸园区	93
+guo jia gou zhen	郭家沟镇	93
+guo jing lu	国京路	93
+guo lou	郭楼	93
+guo lu ping	过鹿坪	93
+guo mao da jiu dian	国茂大酒店	93
+guo nei lv ke lie che	国内旅客列车	93
+guo qian	郭前	93
+guo shou da xia	国寿大厦	93
+guo tou dian chang	国投电厂	93
+guo xin zhuang cun	郭辛庄村	93
+guo ying bang xi nong chang	国营邦溪农场	93
+guo ying chang hao nong chang	国营畅好农场	93
+guo ying dong chang nong chang	国营东昌农场	93
+guo ying hong lin nong chang	国营红林农场	93
+guo ying lan yang nong chang	国营蓝洋农场	93
+guo ying le guang nong chang	国营乐光农场	93
+guo ying nan feng nong chang	国营南俸农场	93
+guo ying nan xin nong chang	国营南新农场	93
+guo ying san jiang nong chang	国营三江农场	93
+guo ying xi pei nong chang	国营西培农场	93
+guo ying xin ying nong chang	国营新盈农场	93
+guo ying zhang zheng nong chang	国营长征农场	93
+guo ying zhong jian nong chang	国营中建农场	93
+guo yuan dong lu	果园东路	93
+guo yuan hang	果园巷	93
+guo he yi cun	国和一村	87
+guo jia she cun	郭家厍村	87
+guo jia ti yu zong ju she qu	国家体育总局社区	87
+guo keng cun	郭坑村	87
+guo lu ping zhen	过鹿坪镇	87
+guo ming qiang	郭明强	87
+guo pu cun	郭埔村	87
+guo wei xiang	郭圩乡	87
+guo ying dong tai nong chang	国营东太农场	87
+guo ying dun huang nong chang	国营敦煌农场	87
+guo ying guang ba nong chang	国营广坝农场	87
+guo ying jia chai nong chang	国营加钗农场	87
+guo ying ling men nong chang	国营岭门农场	87
+guo ying long shan nong chang	国营龙山农场	87
+guo ying nan dao nong chang	国营南岛农场	87
+guo ying nan ping nong chang	国营南平农场	87
+guo ying shan rong nong chang	国营山荣农场	87
+guo ying tai ping nong chang	国营太平农场	87
+guo ying xi qing nong chang	国营西庆农场	87
+guo ying zhong rui nong chang	国营中瑞农场	87
+guo yuan bei dao	果园北道	87
+guo cun cun wei hui	郭村村委会	77
+guo di cun	锅底村	77
+guo he xiang	郭河乡	77
+guo he xin cun	国和新村	77
+guo ji fan dian xi men	国际饭店西门	77
+guo ji xiang	郭集乡	77
+guo jia cun wei hui	郭家村委会	77
+guo jia xiang	郭加乡	77
+guo jia yuan zi	郭家院子	77
+guo le bu yi xiang	郭勒布衣乡	77
+guo mian wu liu chang	国棉五六厂	77
+guo pi fa shi chang	果批发市场	77
+guo qiang hu tong	锅腔胡同	77
+guo sheng dao	国盛道	77
+guo sui xiang	果遂乡	77
+guo tai hua yuan	国泰花园	77
+guo tian cun	郭田村	77
+guo wang she qu	国旺社区	77
+guo xing hu tong	国兴胡同	77
+guo ying da ling nong chang	国营大岭农场	77
+guo ying dong fang hong nong chang	国营东方红农场	77
+guo ying dong lu nong chang	国营东路农场	77
+guo ying dong ping nong chang	国营东平农场	77
+guo ying dong sheng nong chang	国营东升农场	77
+guo ying fu rong tian nong chang	国营芙蓉田农场	77
+guo ying gong ai nong chang	国营公爱农场	77
+guo ying hao te tao hai mu chang	国营浩特陶海牧场	77
+guo ying hong gang nong chang	国营红岗农场	77
+guo ying hong ling nong chang	国营红岭农场	77
+guo ying jin an nong chang	国营金安农场	77
+guo ying nan lin nong chang	国营南林农场	77
+guo ying nan lv nong chang	国营南吕农场	77
+guo ying nan yang nong chang	国营南阳农场	77
+guo ying xi da nong chang	国营西达农场	77
+guo ying xi liu nong chang	国营西流农场	77
+guo ying xin yang nong chang	国营新洋农场	77
+guo ying zi cun	郭营子村	77
+guo yuan bei qu	果园北区	77
+guo yuan xin li bei qu she qu	果园新里北区社区	77
+guo zhuang cun wei hui	郭庄村委会	77
+guo zi shi she qu	果子市社区	77

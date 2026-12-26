@@ -1,0 +1,10 @@
+fmsr	罚没收入	221
+fmzlq	发明专利权	212
+fmdpz	贩卖毒品罪	210
+fmzngx	父母子女关系	164
+fmq	父母权	112
+fmczd	法民初字第	107
+fmxw	仿冒行为	92
+fmzlqr	发明专利权人	65
+fmjyz	贩卖假药罪	24
+fmlh	抚摩灵魂	23

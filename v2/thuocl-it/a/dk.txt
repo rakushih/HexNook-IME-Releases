@@ -1,0 +1,12 @@
+dkys	端口映射	283
+dkcd	打开菜单	266
+dkcx	打开程序	261
+dkzf	端口转发	235
+dkct	端口冲突	217
+dkdhk	打开对话框	217
+dksm	端口扫描	198
+dkbjq	打开编辑器	197
+dkzy	打开主页	128
+dkf	多客服	108
+dkkh	断开客户	104
+dkyjcd	打开右键菜单	90

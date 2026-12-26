@@ -1,0 +1,8 @@
+tai gui	台规	300
+tai wan shi wu ban gong shi	台湾事务办公室	273
+tai wan tai bei de fang fa yuan	台湾台北地方法院	60
+tai shang gu shi	台商故事	56
+tai an shi nong ye ju	泰安市农业局	26
+tai wan ji long de fang fa yuan	台湾基隆地方法院	12
+tai wan nan tou de fang fa yuan	台湾南投地方法院	12
+tai wan ya pian ling	台湾鸦片令	12

@@ -1,0 +1,124 @@
+zhi liang ji shu jian du ju	质量技术监督局	489
+zhi gong dai biao da hui	职工代表大会	426
+zhi fa xing wei	执法行为	400
+zhi ye an quan	职业安全	387
+zhi wu jian yi	植物检疫	362
+zhi an guan li chu fa fa	治安管理处罚法	357
+zhi ding fa	制定法	356
+zhi fa wei min	执法为民	331
+zhi wu qin zhan	职务侵占	318
+zhi an guan li chu fa tiao li	治安管理处罚条例	311
+zhi xing tong zhi shu	执行通知书	298
+zhi nong hui nong zheng ce	支农惠农政策	264
+zhi wu qin zhan zui	职务侵占罪	257
+zhi xing dai bu	执行逮捕	249
+zhi ye bing fang zhi fa	职业病防治法	238
+zhi xing he jie	执行和解	227
+zhi ding guan xia	指定管辖	222
+zhi xing pan jue	执行判决	215
+zhi ye yi shi fa	执业医师法	215
+zhi xing yuan	执行员	214
+zhi xing jian du	执行监督	209
+zhi ye an quan wei sheng	职业安全卫生	209
+zhi ding ren yuan	指定人员	195
+zhi jie dai li	直接代理	176
+zhi gong	指供	172
+zhi jie gu yi	直接故意	172
+zhi wu xin pin zhong bao hu	植物新品种保护	172
+zhi jie yin guo guan xi	直接因果关系	171
+zhi dao xing ji hua	指导性计划	167
+zhi shu	止赎	159
+zhi neng zhuan huan	职能转换	146
+zhi an lian fang dui yuan	治安联防队员	143
+zhi ding dai li ren	指定代理人	143
+zhi jie diao kong	直接调控	143
+zhi xing fei yong	执行费用	138
+zhi xing si xing ming ling	执行死刑命令	136
+zhi ding zhong cai yuan	指定仲裁员	134
+zhi ding bian hu ren	指定辩护人	127
+zhi jie zhan you	直接占有	127
+zhi yuan bing yi zhi	志愿兵役制	126
+zhi su	直诉	124
+zhi xing hui zhuan	执行回转	123
+zhi ye jian kang yu an quan	职业健康与安全	123
+zhi shi chan quan zhuan rang	知识产权转让	122
+zhi shi chan quan yan jiu hui	知识产权研究会	119
+zhi ye ze ren xian	职业责任险	119
+zhi wu jian yi tiao li	植物检疫条例	117
+zhi xing dan bao	执行担保	115
+zhi ye fen gong	职业分工	107
+zhi ye fan	职业犯	103
+zhi ye yi nao	职业医闹	102
+zhi xu wei hu yuan	秩序维护员	101
+zhi xing gen ju	执行根据	99
+zhi ming shang pin te you ming cheng	知名商品特有名称	94
+zhi an bao wei wei yuan hui	治安保卫委员会	89
+zhi an xing zheng chu fa	治安行政处罚	85
+zhi xing jiu ji	执行救济	85
+zhi gong yi liao fei yong	职工医疗费用	83
+zhi shi chan quan jing ying	知识产权经营	83
+zhi wei pin ren	职位聘任	79
+zhi jie li hai guan xi ren	直接利害关系人	76
+zhi quan zhu yi su song mo shi	职权主义诉讼模式	76
+zhi xi xue yuan guan xi	直系血缘关系	76
+zhi ci jia gao shang pin	质次价高商品	73
+zhi xing cheng xu wen jian	执行程序文件	73
+zhi jie qin quan xing wei	直接侵权行为	72
+zhi ye ji neng jian ding zheng shu	职业技能鉴定证书	72
+zhi xing cheng dan	执行承担	69
+zhi jie yan ci yuan ze	直接言词原则	67
+zhi shi chan quan bao hu fan wei	知识产权保护范围	65
+zhi wu juan	植物卷	65
+zhi shi chan quan quan li chong tu	知识产权权利冲突	64
+zhi ye yin xing jia	职业银行家	64
+zhi ye dao de ping jia	职业道德评价	63
+zhi quan yuan ze	职权原则	56
+zhi wen po an	指纹破案	56
+zhi bi liu tong gui lv	纸币流通规律	55
+zhi jie bao gao ye wu	直接报告业务	55
+zhi shu quan	止赎权	55
+zhi gong dong shi zhi du	职工董事制度	53
+zhi ye te quan	职业特权	53
+zhi wu qin quan xing wei	职务侵权行为	51
+zhi shi chan quan zheng quan hua	知识产权证券化	50
+zhi ye nian jin zhi du	职业年金制度	50
+zhi shi chan quan qing qiu quan	知识产权请求权	49
+zhi an xing zheng fa	治安行政法	47
+zhi jia ge gong yue	芝加哥公约	46
+zhi shi xin chou	知识薪酬	45
+zhi wu fan zui ju bao gong zuo	职务犯罪举报工作	44
+zhi quan zhu yi su song jie gou	职权主义诉讼结构	43
+zhi shi chan quan fa zhuan ye	知识产权法专业	43
+zhi shi chan quan tuo guan	知识产权托管	42
+zhi xing diao cha ling	执行调查令	42
+zhi jie jia hai ren	直接加害人	38
+zhi ding bian hu zhi du	指定辩护制度	36
+zhi shi shou huo ren	指示收货人	34
+zhi cheng ying yu kao shi zheng ce	职称英语考试政策	33
+zhi an xing zheng chu zhi quan	治安行政处置权	31
+zhi ling xing cuo shi	指令性措施	31
+zhi du she ji yu bian qian	制度设计与变迁	29
+zhi jie chan quan	直接产权	29
+zhi xian can mou zhi	直线参谋制	29
+zhi xing ke ti	执行客体	29
+zhi fa ban an di yi xian	执法办案第一线	27
+zhi ye sheng ya guan li zhi du	职业生涯管理制度	27
+zhi xing gong zuo zhi dao	执行工作指导	25
+zhi cai gui ze	制裁规则	23
+zhi shi chan quan jian jie qin quan	知识产权间接侵权	22
+zhi ye zheng nian jian	执业证年检	22
+zhi chuang xin quan	制创新权	20
+zhi ding zhong cai yuan han	指定仲裁员函	20
+zhi ye ze ren bao xian he tong	职业责任保险合同	20
+zhi shi chan quan zhuan rang he tong	知识产权转让合同	18
+zhi yuan zhe xie yi	志愿者协议	18
+zhi shi chan quan min shi bao hu	知识产权民事保护	16
+zhi an an jian cha chu gai lun	治安案件查处概论	12
+zhi ding jin qian xin tuo	指定金钱信托	12
+zhi fa xiao lv yuan ze	执法效率原则	12
+zhi jie diao kong fang shi xiang	直接调控方式向	12
+zhi wen duan an	指纹断案	12
+zhi wu fan zui mian mian guan	职务犯罪面面观	12
+zhi xiao fa gui zhi shi jie du	直销法规知识解读	12
+zhi xiao ji chou zhi du	直销计酬制度	12
+zhi zuo sheng xun jie mu	制作声讯节目	12

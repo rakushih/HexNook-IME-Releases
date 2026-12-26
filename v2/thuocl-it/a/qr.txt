@@ -1,0 +1,16 @@
+qrsxt	嵌入式系统	381
+qrskf	嵌入式开发	278
+qrsyy	嵌入式应用	218
+qrsrj	嵌入式软件	193
+qrsclq	嵌入式处理器	175
+qrsbc	嵌入式编程	148
+qrsjsj	嵌入式计算机	146
+qrsyj	嵌入式硬件	145
+qrssj	嵌入式设计	136
+qrskfb	嵌入式开发板	133
+qrsgcs	嵌入式工程师	132
+qrsyy	嵌入式语言	120
+qrspx	嵌入式培训	110
+qrsqd	嵌入式驱动	83
+qrskzq	嵌入式控制器	79
+qrssy	嵌入式实验	64

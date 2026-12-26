@@ -1,0 +1,38 @@
+chan quan zhi du	产权制度	476
+chan pin zhi liang jian du	产品质量监督	417
+chan quan deng ji	产权登记	405
+chan quan zhi du gai ge	产权制度改革	339
+chan pin zhi liang biao zhun	产品质量标准	262
+chan quan jie ding	产权界定	239
+chan xiao xian jie	产销衔接	227
+chan pin shui	产品税	206
+chan quan bian geng	产权变更	204
+chan pin que xian	产品缺陷	200
+chan pin zhi liang jian du guan li	产品质量监督管理	166
+chan gong xiao yi ti hua	产供销一体化	149
+chan quan deng ji mian ji	产权登记面积	147
+chan quan deng ji zheng	产权登记证	137
+chan pin ze ren bao xian	产品责任保险	136
+chan pin she ji tu	产品设计图	135
+chan quan fen ge	产权分割	129
+chan pin ze ren fa	产品责任法	123
+chan ye jie gou diao zheng zheng ce	产业结构调整政策	101
+chan pin xiao shou quan	产品销售权	78
+chan pin qin quan ze ren	产品侵权责任	72
+chan quan can que	产权残缺	66
+chan liang fen cheng he tong	产量分成合同	52
+chan pin kai fa jian yi shu	产品开发建议书	47
+chan pin que xian ze ren	产品缺陷责任	46
+chan pin ju bu qi zha	产品局部欺诈	39
+chan quan she ding	产权设定	37
+chan de biao ji quan	产地标记权	36
+chan quan jiao yi xin xi fa bu	产权交易信息发布	35
+chan pin qin quan xing wei	产品侵权行为	34
+chan pin ji zhou qi you hua fa	产品及周期优化法	32
+chan pin xia ci ze ren	产品瑕疵责任	32
+chan ye jie gou diao jie fa	产业结构调节法	32
+chan pin chuang xin fa ze	产品创新法则	30
+chan quan huo you bian dong shi xiang	产权或有变动事项	24
+chan pin ze ren bao xian he tong	产品责任保险合同	23
+chan pin ze ren bao xian tiao kuan	产品责任保险条款	20
+chan pin qi ye biao zhun bei an	产品企业标准备案	12

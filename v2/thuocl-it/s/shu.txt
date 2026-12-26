@@ -1,0 +1,302 @@
+shu ju ku lian jie	数据库连接	538
+shu xing she zhi	属性设置	532
+shu ru liu	输入流	531
+shu chu liu	输出流	523
+shu zu yuan su	数组元素	521
+shu ju ku cao zuo	数据库操作	482
+shu ju fang wen	数据访问	452
+shu ju cao zuo	数据操作	443
+shu zu zhang du	数组长度	441
+shu ju ku fu wu qi	数据库服务器	430
+shu ju ku cha xun	数据库查询	405
+shu ju chuan di	数据传递	402
+shu ju ku xi tong	数据库系统	401
+shu ju qu	数据区	396
+shu zu ming	数组名	390
+shu ju fu zhi	数据复制	375
+shu zu lei xing	数组类型	375
+shu zhuang shu zu	树状数组	374
+shu ju ku lian jie chi	数据库连接池	371
+shu ju bang ding	数据绑定	369
+shu xing wen jian	属性文件	367
+shu ju du qu	数据读取	366
+shu ju ku fang wen	数据库访问	363
+shu ju jia zai	数据加载	362
+shu ju huan cun	数据缓存	361
+shu ju ku she ji	数据库设计	355
+shu ju zi dian	数据字典	353
+shu zi zi fu	数字字符	350
+shu ju lian lu ceng	数据链路层	348
+shu chu ge shi	输出格式	346
+shu ju ya suo	数据压缩	337
+shu xing lie biao	属性列表	335
+shu ju yi zhi xing	数据一致性	332
+shu ju chi jiu hua	数据持久化	331
+shu ju fen bu	数据分布	327
+shu ju qing qiu	数据请求	324
+shu zu pai xu	数组排序	318
+shu ju mu lu	数据目录	317
+shu ju kong jian	数据空间	316
+shu ju feng zhuang	数据封装	312
+shu ju ku pei zhi	数据库配置	311
+shu ju wan zheng xing	数据完整性	310
+shu xue han shu	数学函数	310
+shu ju ku jie gou	数据库结构	308
+shu ju lei xing zhuan huan	数据类型转换	306
+shu ju jie xi	数据解析	305
+shu zu yue jie	数组越界	304
+shu zu zhi zhen	数组指针	304
+shu xing dong hua	属性动画	303
+shu ju ku yin qing	数据库引擎	301
+shu ru shu chu liu	输入输出流	300
+shu biao shi jian	鼠标事件	299
+shu ju fang wen ceng	数据访问层	299
+shu ju ku shi wu	数据库事务	298
+shu ju ku guan li	数据库管理	293
+shu zi zhuan huan	数字转换	293
+shu ju ku ying yong	数据库应用	291
+shu ju ke shi hua	数据可视化	289
+shu ju ku bei fen	数据库备份	286
+shu ju bian ma	数据编码	285
+shu ju ku lian jie	数据库链接	282
+shu chu zhong ding xiang	输出重定向	280
+shu ju yan zheng	数据验证	278
+shu zu chu shi hua	数组初始化	277
+shu ju pai xu	数据排序	272
+shu ru huan chong qu	输入缓冲区	272
+shu ju cun qu	数据存取	270
+shu xing ye	属性页	267
+shu ju ku guan li yuan	数据库管理员	266
+shu ju zong xian	数据总线	263
+shu ru yan zheng	输入验证	263
+shu biao xuan ting	鼠标悬停	260
+shu ru mo shi	输入模式	260
+shu ju ku kai fa	数据库开发	256
+shu ju zu zhi	数据组织	256
+shu xing biao	属性表	256
+shu zu cao zuo	数组操作	255
+shu ju hua fen	数据划分	254
+shu xing xuan ze qi	属性选择器	253
+shu lian pou fen	树链剖分	252
+shu xue ku	数学库	252
+shu ju yu chu li	数据预处理	246
+shu ju yuan pei zhi	数据源配置	246
+shu zi xin hao chu li	数字信号处理	246
+shu ju ku ji qun	数据库集群	245
+shu ju ku suo yin	数据库索引	244
+shu ju chi jiu	数据持久	239
+shu chu mo shi	输出模式	234
+shu ju chou xiang	数据抽象	234
+shu zu can shu	数组参数	234
+shu ju tong dao	数据通道	233
+shu ju chu cun	数据储存	231
+shu ju ku geng xin	数据库更新	231
+shu ju ji cun qi	数据寄存器	229
+shu ju ku hui fu	数据库恢复	229
+shu ju ku bian cheng	数据库编程	227
+shu ju shu xing	数据属性	227
+shu ju ku an zhuang	数据库安装	226
+shu ju ku fang mian	数据库方面	222
+shu ju ce shi	数据测试	219
+shu zi shu ru	数字输入	219
+shu ju guo lv	数据过滤	217
+shu ju ji cheng	数据集成	216
+shu zu bian li	数组遍历	215
+shu ju ku you hua	数据库优化	214
+shu zu fu zhi	数组复制	214
+shu ju ke xue jia	数据科学家	213
+shu ju xin hao	数据信号	212
+shu zi shi bie	数字识别	210
+shu ju ku qian yi	数据库迁移	207
+shu ju yi lai	数据依赖	206
+shu ju ku sheng ji	数据库升级	204
+shu xue li lun	数学理论	204
+shu ju wa jue suan fa	数据挖掘算法	203
+shu ju yin qing	数据引擎	203
+shu ru shu chu she bei	输入输出设备	203
+shu chu you xian ji	输出优先级	202
+shu ju ku mo xing	数据库模型	201
+shu ju ku huan cun	数据库缓存	199
+shu ju ku lei	数据库类	197
+shu zi duan	数字段	196
+shu zu fang fa	数组方法	195
+shu ju kong zhi yu yan	数据控制语言	194
+shu ma guan	数码管	193
+shu ju qing xie	数据倾斜	191
+shu ru shu chu han shu	输入输出函数	191
+shu ju ku fu zhi	数据库复制	190
+shu ju ku huan jing	数据库环境	189
+shu ju jie gou shi yan	数据结构实验	187
+shu ju ku yuan li	数据库原理	187
+shu ju dao ru dao chu	数据导入导出	186
+shu ju cao zong yu yan	数据操纵语言	184
+shu ju fen xi shi	数据分析师	184
+shu xing zi fu chuan	属性字符串	184
+shu ju ku jie kou	数据库接口	183
+shu ju you xiao xing	数据有效性	183
+shu zi shu chu	数字输出	183
+shu ju lu jing	数据路径	182
+shu ju zhua qu	数据抓取	182
+shu ju ku fen ye	数据库分页	181
+shu ju ku wei hu	数据库维护	181
+shu ju cao zong	数据操纵	180
+shu ju jia mi biao zhun	数据加密标准	180
+shu ju wa jue ji shu	数据挖掘技术	180
+shu ju chong tu	数据冲突	177
+shu ju jia gou	数据架构	175
+shu tao shu	树套树	174
+shu zu han shu	数组函数	174
+shu ju jie gou suan fa	数据结构算法	173
+shu ju ku kuang jia	数据库框架	173
+shu zi san jiao xing	数字三角形	173
+shu ju ku an quan	数据库安全	172
+shu ju ku han shu	数据库函数	172
+shu biao zuo biao	鼠标坐标	171
+shu zi you xi	数字游戏	171
+shu ru zi xi tong	输入子系统	170
+shu ju liu fen xi	数据流分析	168
+shu ju jing du	数据精度	166
+shu ju ku jian mo	数据库建模	166
+shu ru gui mo	输入规模	166
+shu bian li	树遍历	164
+shu pou	树剖	164
+shu zi chu li	数字处理	164
+shu xing cai dan	树形菜单	162
+shu xing ji cheng	属性继承	162
+shu xue suan fa	数学算法	162
+shu xue tui li	数学推理	162
+shu ju jia mi suan fa	数据加密算法	160
+shu ju tong lu	数据通路	160
+shu ta wen ti	数塔问题	160
+shu xing kong jian	树形控件	160
+shu chu jin cheng	输出进程	159
+shu ru zu kang	输入阻抗	158
+shu zi shi zhong	数字时钟	158
+shu ju chu li xi tong	数据处理系统	156
+shu ju ku wan zheng xing	数据库完整性	153
+shu ju ti gong cheng xu	数据提供程序	153
+shu ru fu hao	输入符号	153
+shu ju ku wen ti	数据库问题	152
+shu zi dui xiang	数字对象	152
+shu mo zhuan huan	数模转换	150
+shu xing dong tai gui hua	树型动态规划	150
+shu ju ben de hua	数据本地化	148
+shu ju ji gou	数据机构	148
+shu ju chong zu	数据重组	147
+shu ju ku biao she ji	数据库表设计	147
+shu ju ku zhong jian jian	数据库中间件	147
+shu ju zhong jian	数据重建	147
+shu xing yu fa	属性语法	146
+shu zu qing ling	数组清零	146
+shu zu qu zhong	数组去重	146
+shu ju huan jing	数据环境	144
+shu ju ku diao you	数据库调优	144
+shu ju wen jian cun chu	数据文件存储	144
+shu fen zhi	树分治	143
+shu ju ku ji cheng	数据库集成	142
+shu xing qu dong	属性驱动	142
+shu ju que ren	数据确认	140
+shu ju yuan kong jian	数据源控件	140
+shu ju zhong duan she bei	数据终端设备	139
+shu ju yue shu	数据约束	138
+shu zu cha zhao	数组查找	138
+shu ju cai ji xi tong	数据采集系统	137
+shu ju du li xing	数据独立性	136
+shu ru shu chu jie kou	输入输出接口	136
+shu zi ji suan ji	数字计算机	135
+shu ju ku fan shi	数据库范式	134
+shu ru jin cheng	输入进程	133
+shu ju qu zhong	数据去重	132
+shu ju jie gou ti	数据结构题	131
+shu xie fang xiang	书写方向	130
+shu ju fen xi xi tong	数据分析系统	129
+shu xue gui lv	数学规律	129
+shu ju yin si	数据隐私	128
+shu xue xing tai xue	数学形态学	128
+shu ju jie gou shu	数据结构书	126
+shu ju gui fan hua	数据规范化	124
+shu zi tu shu guan	数字图书馆	124
+shu xue yun suan han shu	数学运算函数	123
+shu ju tong xin zhong	数据通信中	122
+shu xue gui na	数学归纳	121
+shu lie you xu	数列有序	120
+shu zi qian ming biao zhun	数字签名标准	119
+shu zi jia mi	数字加密	117
+shu zi ge shi hua	数字格式化	116
+shu ju liu yu yan	数据流语言	115
+shu xue ruan jian	数学软件	115
+shu ju miao shu yu yan	数据描述语言	114
+shu mo zhuan huan qi	数模转换器	114
+shu shang bei zeng	树上倍增	113
+shu ju gao su huan cun	数据高速缓存	112
+shu ju ju bu xing	数据局部性	112
+shu ju suan fa	数据算法	111
+shu ju ku xiu fu	数据库修复	109
+shu zu zui da zhi	数组最大值	108
+shu chu mai chong	输出脉冲	107
+shu zi shui yin	数字水印	106
+shu ju cha cuo	数据差错	105
+shu xing bei bao	树形背包	104
+shu zhuang shu zu	数状数组	104
+shu zi fan zhuan	数字反转	104
+shu xing dong tai gui hua	树形动态规划	103
+shu zi ji cheng dian lu	数字集成电路	102
+shu ju wa jue fen xi	数据挖掘分析	101
+shu ru mai chong	输入脉冲	101
+shu shang mo dui	树上莫队	101
+shu fen kuai	树分块	100
+shu ju fen xi wa jue	数据分析挖掘	99
+shu ju ge shi zhuan huan	数据格式转换	98
+shu ju jie gou shi jian	数据结构实践	98
+shu ju chu li zhong xin	数据处理中心	93
+shu ju chuan shu zhi ling	数据传输指令	93
+shu ju lian lu kong zhi	数据链路控制	93
+shu ju wa ju	数据挖据	92
+shu ru su lv	输入速率	91
+shu ju ku zuo ye	数据库作业	90
+shu ju pian xie	数据偏斜	90
+shu lie te zheng	数列特征	90
+shu zi she ji	数字设计	89
+shu pai xu	梳排序	87
+shu ru shu chu guan li	输入输出管理	87
+shu ru shu chu dui lie	输入输出队列	86
+shu zi dian zi ji shu	数字电子技术	86
+shu zi tu xiang chu li	数字图象处理	86
+shu ju jia mi mi yao	数据加密密钥	85
+shu biao yi shang shi	鼠标移上时	84
+shu wang	树网	84
+shu zhi you hua	数值优化	84
+shu zi mei ti ji shu	数字媒体技术	84
+shu zu lin jie biao	数组邻接表	84
+shu wei tong ji	数位统计	83
+shu xue ji chu zhi shi	数学基础知识	83
+shu ju ku zhong gou	数据库重构	81
+shu shang zui zhang lian	树上最长链	81
+shu chu ti jiao	输出提交	79
+shu ru yi lai	输入依赖	79
+shu ju chuang	数据窗	78
+shu ju shou tao	数据手套	78
+shu zi shu ju wang	数字数据网	78
+shu ju fang wen lu jing	数据访问路径	77
+shu ju duo yang xing	数据多样性	76
+shu zi zhao xiang ji	数字照相机	76
+shu ru wen ben lei xing	输入文本类型	74
+shu zhi jing du	数值精度	73
+shu zi shi pin jie kou	数字视频接口	72
+shu ju jiao huan ji	数据交换机	71
+shu ju mei ti	数据媒体	71
+shu ju wa jue yuan li	数据挖掘原理	71
+shu lun suan fa	数论算法	71
+shu zi zi fu ji	数字字符集	71
+shu ju guan li cheng xu	数据管理程序	69
+shu xing bi bao	属性闭包	67
+shu biao zhong jian dan ji	鼠标中键单击	66
+shu ru you xian ji	输入优先级	65
+shu ju liu ji suan ji	数据流计算机	62
+shu ru shu chu xun lian	输入输出训练	61
+shu ju su	数据宿	60
+shu lun zhuan ti	数论专题	60
+shu ju ku zhong zu	数据库重组	59
+shu chu duan yan	输出断言	58
+shu biao suo ding	鼠标锁定	55
+shu ju fang xie lou	数据防泄漏	55

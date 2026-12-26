@@ -1,0 +1,11 @@
+fcs	肺挫伤	384
+fc	风池	216
+fccy	分层抽样	181
+fcrst	费城染色体	112
+fccyq	粉尘采样器	69
+fckhlx	妇产科护理学	69
+fcfrd	腓侧副韧带	61
+fclxj	粉刺立消净	61
+fcsjy	非参数检验	61
+fcjgj	粪产碱杆菌	48
+fczykl	防参止痒颗粒	48

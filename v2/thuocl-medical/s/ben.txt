@@ -1,0 +1,34 @@
+ben jia suan	苯甲酸	444
+ben bing tong niao zheng	苯丙酮尿症	376
+ben zhong du	苯中毒	234
+ben neng chong dong	本能冲动	169
+ben jia quan	苯甲醛	149
+ben yi shuang gua	苯乙双胍	149
+ben huang suan an lv de ping pian	苯磺酸氨氯地平片	145
+ben jia suan ci er chun	苯甲酸雌二醇	122
+ben ba bi tuo pian	苯巴比妥片	91
+ben bing suan nuo long	苯丙酸诺龙	91
+ben huang suan an lv de ping	苯磺酸氨氯地平	87
+ben bing an suan qiang hua mei	苯丙氨酸羟化酶	82
+ben jia suan zhi	苯甲酸酯	82
+ben huan li ding	苯环利定	76
+ben zha lv an rong ye	苯扎氯铵溶液	76
+ben tuo ying na pian	苯妥英钠片	69
+ben xiu ma long pian	苯溴马隆片	69
+ben zuo na zhi	苯佐那酯	69
+ben bing pai lin	苯丙哌林	61
+ben jia tuo pin	苯甲托品	61
+ben sai ding	苯噻啶	61
+ben yang ji yi chun	苯氧基乙醇	61
+ben yi suan gao tong	苯乙酸睾酮	61
+ben ba bi tuo na	苯巴比妥钠	48
+ben ba bi tuo na zhu she ye	苯巴比妥钠注射液	48
+ben bing suan nuo long zhu she ye	苯丙酸诺龙注射液	48
+ben hai la ming tang jiang	苯海拉明糖浆	48
+ben jia chun zhu she ye	苯甲醇注射液	48
+ben jia suan bian zhi	苯甲酸苄酯	48
+ben jia xian an	苯甲酰胺	48
+ben shen shang xian su	苯肾上腺素	48
+ben zha xiu an rong ye	苯扎溴铵溶液	48
+ben zuo ka yin hu ji	苯佐卡因糊剂	48
+ben zuo xi lin na	苯唑西林钠	48

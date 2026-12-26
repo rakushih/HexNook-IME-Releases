@@ -1,0 +1,51 @@
+bu ming yuan yin fei yan	不明原因肺炎	539
+bu bao he zhi fang suan	不饱和脂肪酸	513
+bu yu zheng	不育症	419
+bu lu shi jun bing	布鲁氏菌病	277
+bu dian xing zeng sheng	不典型增生	197
+bu xue yao	补血药	177
+bu shen yi shou jiao nang	补肾益寿胶囊	175
+bu zhong yi qi tang	补中益气汤	168
+bu gui ze yin dao chu xue	不规则阴道出血	161
+bu lu shi gan jun bing	布鲁氏杆菌病	160
+bu tai pan shan	步态蹒跚	157
+bu zhong yi qi wan	补中益气丸	157
+bu tai fen xi	步态分析	145
+bu zha ye	布渣叶	145
+bu shi gan jun	布氏杆菌	142
+bu luo fen huan shi jiao nang	布洛芬缓释胶囊	133
+bu luo fen hun xuan ye	布洛芬混悬液	133
+bu jia zong he zheng	布加综合征	117
+bu gui ze san guang	不规则散光	114
+bu luo fen huan shi pian	布洛芬缓释片	114
+bu wan quan liu chan	不完全流产	95
+bu gu zhi su	补骨脂素	91
+bu luo fen hun xuan di ji	布洛芬混悬滴剂	91
+bu an tui zong he zheng	不安腿综合征	87
+bu luo fen ke li	布洛芬颗粒	87
+bu shen tian jing wan	补肾填精丸	87
+bu shi tian shu	布氏田鼠	87
+bu sui yi yun dong	不随意运动	87
+bu xue kou fu ye	补血口服液	87
+bu yang hai wu tang	补阳还五汤	82
+bu gui ze re	不规则热	76
+bu luo fen jiao nang	布洛芬胶囊	76
+bu pi yi chang wan	补脾益肠丸	76
+bu shen yi nao jiao nang	补肾益脑胶囊	76
+bu yi zi sheng wan	补益资生丸	76
+bu shen yang xue wan	补肾养血丸	69
+bu xue yi mu ke li	补血益母颗粒	69
+bu yi qiang xin pian	补益强心片	69
+bu de nai de qi wu ji	布地奈德气雾剂	61
+bu huan jin zheng qi san	不换金正气散	61
+bu luo fen ruan jiao nang	布洛芬软胶囊	61
+bu luo wei ma fen san pian	布洛伪麻分散片	61
+bu shen gu chi wan	补肾固齿丸	61
+bu shen qiang shen jiao nang	补肾强身胶囊	61
+bu fei huo xue jiao nang	补肺活血胶囊	48
+bu gan tang	补肝汤	48
+bu luo fen huan shi hun xuan ji	布洛芬缓释混悬剂	48
+bu nao an shen pian	补脑安神片	48
+bu shen yi qi jiao nang	补肾益气胶囊	48
+bu wan quan xian xing	不完全显性	48
+bu zhong yi qi ke li	补中益气颗粒	48

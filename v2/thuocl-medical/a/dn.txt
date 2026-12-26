@@ -1,0 +1,14 @@
+dna	胆囊癌	267
+dnxr	胆囊息肉	228
+dnx	多能性	216
+dnqcs	胆囊切除术	214
+dn	达宁	164
+dns	丹宁酸	138
+dnsss	胆囊收缩素	99
+dnqdm	大脑前动脉	95
+dnqls	地诺前列素	82
+dnhdm	大脑后动脉	76
+dnqlt	地诺前列酮	61
+dnzls	胆囊造瘘术	61
+dndjm	大脑大静脉	48
+dnzjn	达那唑胶囊	48

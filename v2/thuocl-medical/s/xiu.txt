@@ -1,0 +1,13 @@
+xiu fu shu	修复术	271
+xiu xi qi	休息期	212
+xiu bing	锈病	206
+xiu jue sang shi	嗅觉丧失	178
+xiu jue zhang ai	嗅觉障碍	177
+xiu zhi qi tuo fa	休止期脱发	103
+xiu jue gan shou qi	嗅觉感受器	91
+xiu gou nao mo liu	嗅沟脑膜瘤	82
+xiu bing an tai lin	溴丙胺太林	69
+xiu jia wan zhong du	溴甲烷中毒	69
+xiu ben na min	溴苯那敏	48
+xiu ke xing fei yan	休克型肺炎	48
+xiu mi na pu lu ka yin	溴米那普鲁卡因	48

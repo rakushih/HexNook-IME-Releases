@@ -1,0 +1,90 @@
+heng yang shi	衡阳市	360
+heng shui shi	衡水市	295
+heng lu	横路	279
+heng nan	衡南	251
+heng jie	横街	244
+heng xi	横溪	236
+heng qin kou an	横琴口岸	227
+heng jiang	横江	211
+heng chong	横冲	185
+heng duan shan	横断山	182
+heng ping	横坪	182
+heng ling cun	横岭村	179
+heng shan cun	横山村	177
+heng xi cun	横溪村	174
+heng shi	横石	172
+heng dong	横洞	168
+heng sha cun	横沙村	163
+heng mei	恒美	161
+heng tang cun	横塘村	160
+heng dao he zi	横道河子	159
+heng gang	横港	158
+heng jiang cun	横江村	158
+heng pu	横铺	156
+heng jing	横泾	151
+heng zhou jian yu	衡州监狱	151
+heng keng cun	横坑村	147
+heng ling shan	横岭山	144
+heng sheng	恒晟	144
+heng jie cun	横街村	142
+heng yang lu	衡阳路	141
+heng da lu	恒达路	140
+heng ban qiao	横板桥	137
+heng dong xian cheng guan zhen	衡东县城关镇	134
+heng lu cun	横路村	132
+heng du	横渎	130
+heng fu xin cheng	恒福新城	128
+heng ling zhen	横岭镇	126
+heng hu ken zhi chang	恒湖垦殖场	122
+heng ling yao zu xiang	横岭瑶族乡	122
+heng qi chang	衡器厂	120
+heng kou	横口	119
+heng jian cun	横涧村	115
+heng chang hua yuan	恒昌花园	113
+heng gang cun	横港村	113
+heng gang zhen zheng fu	横岗镇政府	110
+heng ren lu	恒仁路	110
+heng shui xian	衡水县	110
+heng yan cun	横岩村	110
+heng jie zi	横街子	108
+heng ma	横马	108
+heng shan wu cun	横山坞村	108
+heng mei cun	恒美村	105
+heng qiao xiang	横桥乡	105
+heng xing cun	恒星村	105
+heng cha	横槎	102
+heng jiang du	横江渡	102
+heng jing he	横泾河	102
+heng dong ling	横东岭	98
+heng he yan	横河堰	98
+heng long hua yuan	恒隆花园	98
+heng shan lu gao an lu	衡山路高安路	98
+heng yang xian gou lou feng lin chang	衡阳县岣嵝峰林场	98
+heng ban cun	横板村	93
+heng dong xian yang lin zhen	衡东县杨林镇	93
+heng gang	横冈	93
+heng jian zhen	横涧镇	93
+heng jie kou	横街口	93
+heng li xin hai wan hua yuan	恒立心海湾花园	93
+heng ling	横令	93
+heng ling bei	横岭背	93
+heng qing li	衡清里	93
+heng shan tou	横山头	93
+heng cui hua yuan	恒翠花园	87
+heng gang jie dao	横港街道	87
+heng he xin cun	横河新村	87
+heng qu xian	恒曲县	87
+heng shan	珩山	87
+heng yang shi nong ke suo	衡阳市农科所	87
+heng yi tiao nan kou	横一条南口	87
+heng bai cun	横柏村	77
+heng hu qiao	横湖桥	77
+heng mei hua yuan	恒美花园	77
+heng miao xiang	横庙乡	77
+heng shan qiao cun	横山桥村	77
+heng shan xia	横山下	77
+heng sheng hua yuan	恒升花园	77
+heng sheng shi chang	恒生市场	77
+heng tong zhen	亨通镇	77
+heng xiang hua yuan	恒祥花园	77
+heng ya ming yuan	恒雅名园	77

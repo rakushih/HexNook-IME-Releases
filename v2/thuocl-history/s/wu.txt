@@ -1,0 +1,322 @@
+wu zhong	吴忠	637
+wu qiang	吴强	618
+wu peng	吴鹏	617
+wu jing lian	吴敬琏	598
+wu jun	吴军	568
+wu lan	吴兰	568
+wu wei	吴伟	564
+wu qiong	吴琼	562
+wu shuo	吴说	559
+wu qi long	吴奇隆	546
+wu shan	吴山	546
+wu zi	伍兹	546
+wu xia	吴瑕	517
+wu chang shuo	吴昌硕	514
+wu zong xian	吴宗宪	490
+wu de	武德	476
+wu meng chao	吴孟超	472
+wu xiao dong	吴晓东	471
+wu sha	吴沙	470
+wu rui	吴睿	461
+wu jun ru	吴君如	453
+wu xiao li	吴小莉	452
+wu han	吴晗	450
+wu pei ci	吴佩慈	434
+wu bai	伍佰	429
+wu yu zhang	吴玉章	424
+wu zhi wei	吴志伟	415
+wu de luo	伍德罗	414
+wu wen jun	吴文俊	407
+wu zuo ren	吴作人	407
+wu cheng	武成	406
+wu guang	吴广	404
+wu dui	吴兑	399
+wu tian ming	吴天明	398
+wu ke qun	吴克群	397
+wu mei	吴梅	394
+wu hu fan	吴湖帆	387
+wu si	吴思	382
+wu jian hao	吴建豪	381
+wu yue	吴樾	381
+wu zu guang	吴祖光	379
+wu xiang dong	吴向东	377
+wu xin yu	吴新宇	371
+wu jian	五监	369
+wu mi	吴宓	369
+wu lan fu	乌兰夫	361
+wu qun	吴群	353
+wu qi xian	巫启贤	344
+wu dao zi	吴道子	340
+wu han	吴涵	340
+wu zi niu	吴子牛	340
+wu zhen	吴镇	338
+wu zhi	吴质	329
+wu you	吴优	323
+wu jian xiong	吴健雄	318
+wu ting fang	伍廷芳	318
+wu ying	吴鹰	318
+wu gan	吴淦	315
+wu yuan	武原	313
+wu rui lin	吴瑞林	310
+wu da wei	吴大维	309
+wu xun	武训	306
+wu ding	武丁	303
+wu shi	吴石	302
+wu yun duo	吴运铎	302
+wu shuo	吴硕	294
+wu xi	吴熙	294
+wu ruo fu	吴若甫	291
+wu jian fei	吴建飞	290
+wu si kai	伍思凯	289
+wu xue	吴雪	289
+wu bao shu	吴宝书	286
+wu qi hua	吴启华	284
+wu guo zhen	吴国桢	281
+wu zhou tong	伍洲彤	281
+wu lei	吴雷	280
+wu yi gong	吴贻弓	280
+wu you xun	吴有训	276
+wu chen jun	吴辰君	274
+wu yi	吴奕	269
+wu huan xian	吴焕先	265
+wu hou	武后	260
+wu tie cheng	吴铁城	258
+wu jing xiong	吴经熊	257
+wu bei	吴蓓	253
+wu jian ping	吴剑平	253
+wu jun	吴均	253
+wu wen	吴雯	253
+wu dun	吴敦	251
+wu yu lin	吴玉林	249
+wu lu zhen	吴禄贞	243
+wu song jin	吴颂今	243
+wu jin	吴晋	241
+wu leng xi	吴冷西	241
+wu jing	吴景	239
+wu qian lian	吴倩莲	238
+wu xia	伍霞	236
+wu yu	吴虞	236
+wu zhao	吴钊	236
+wu an	吴安	234
+wu yong gang	吴永刚	234
+wu dan	吴旦	232
+wu gong zheng shu	武宫正树	230
+wu rong guang	吴荣光	230
+wu zu xiang	吴组缃	228
+wu shi xian	伍仕贤	224
+wu zhi zhong	吴志忠	224
+wu jun	吴钧	222
+wu lin	吴麟	222
+wu nan	吴南	222
+wu zi	武子	222
+wu ting	五听	219
+wu yan	吴炎	219
+wu hao kang	吴浩康	217
+wu qi wei	吴奇伟	217
+wu ren jie	吴仁杰	217
+wu zhong xin	吴忠信	217
+wu wei qiang	武卫强	212
+wu chun	吴纯	209
+wu gang	吴纲	209
+wu jue nong	吴觉农	209
+wu yin	吴茵	209
+wu guo tai	吴国太	207
+wu wei	乌维	207
+wu fei	伍飞	204
+wu lin	吴霖	204
+wu qing yu	吴清玉	204
+wu shu	吴书	204
+wu yun	武云	204
+wu kai	吴恺	201
+wu ruo quan	吴若权	201
+wu ling jun	武陵郡	198
+wu luan	吴娈	198
+wu wei ye	吴伟业	198
+wu fang ji	吴芳吉	195
+wu tian xin xuan	武田信玄	195
+wu ying xiong	吴应熊	195
+wu jing ting	吴镜汀	191
+wu da cheng	吴大澄	184
+wu dai hao	吴岱豪	184
+wu ding	吴鼎	184
+wu fei peng	吴飞鹏	184
+wu qiang	无强	184
+wu shu ying	吴淑英	184
+wu xuan	吴宣	184
+wu ke ren	吴克仁	180
+wu yao zong	吴耀宗	180
+wu zhong xi	吴仲禧	180
+wu bo xiao	吴伯箫	176
+wu cheng di	武成帝	176
+wu chu cai	吴楚材	176
+wu jun qing	吴俊卿	176
+wu li	吴历	176
+wu li hua	於梨华	176
+wu qiong	伍琼	176
+wu shi min	武士敏	176
+wu tang xing	吴汤兴	176
+wu cheng	乌程	171
+wu dong feng	吴东峰	171
+wu huo shi	吴火狮	171
+wu ji	吴极	171
+wu jin mei	吴金梅	171
+wu xian	吴献	171
+wu xian	巫县	171
+wu xin quan	吴信泉	171
+wu zhong xing	吴中行	171
+wu zhuo liu	吴浊流	171
+wu jie	吴节	166
+wu ke du	吴可读	166
+wu qin	吴芹	166
+wu rong sheng	吴荣生	166
+wu tian	吴琠	166
+wu wei	吴韦	166
+wu yi	吴懿	166
+wu zhao	武曌	166
+wu cheng shi	吴承仕	161
+wu da di sun quan	吴大帝孙权	161
+wu ge	吴格	161
+wu heng	武衡	161
+wu jie	吴玠	161
+wu lin	吴璘	161
+wu qing yun	吴庆云	161
+wu shen si ji	乌申斯基	161
+wu si min	吴思敏	161
+wu teng lan	武藤兰	161
+wu wen bing	吴文炳	161
+wu xian sheng	吴先声	161
+wu xiao bang	吴晓邦	161
+wu yin	吴隐	161
+wu biao	吴标	155
+wu chong yao	伍崇曜	155
+wu chuan yu	吴传玉	155
+wu guang hao	吴光浩	155
+wu jing xiao	武井咲	155
+wu ke hua	吴克华	155
+wu lie	吴烈	155
+wu ling	吴令	155
+wu lun shu	五轮书	155
+wu shao zhou	吴绍周	155
+wu ting kang	吴廷康	155
+wu xing zuo	吴兴祚	155
+wu xiu	吴修	155
+wu zhao	吴照	155
+wu zi liang	吴子良	155
+wu bin	邬彬	148
+wu cheng ji	吴成基	148
+wu er fu	吴尔芙	148
+wu hong	伍洪	148
+wu jing di	吴景帝	148
+wu si jue	吴嗣爵	148
+wu tai	吴泰	148
+wu xu	吴煦	148
+wu da kun	吴大琨	140
+wu dai	吴岱	140
+wu dao rong	吴道镕	140
+wu de yi	伍德彝	140
+wu ji xue	巫继学	140
+wu jia long	吴佳龙	140
+wu ju hua	吴菊花	140
+wu ren chen	吴任臣	140
+wu sheng	吴升	140
+wu shi fen	吴式芬	140
+wu su wang	武肃王	140
+wu ting dong	吴廷栋	140
+wu xiang fei	吴向飞	140
+wu yi	武乙	140
+wu yi feng	吴翌凤	140
+wu ying ji	吴应箕	140
+wu yu sheng	吴郁生	140
+wu zhen min	吴振民	140
+wu zi lan	吴子兰	140
+wu zong lin	吴宗麟	140
+wu an guo	武安国	130
+wu ban	吴班	130
+wu chu fan	吴楚帆	130
+wu fang	吴房	130
+wu jia shan	吴嘉善	130
+wu lun zhen gong	五轮真弓	130
+wu min shu	吴敏树	130
+wu song sheng	吴淞笙	130
+wu xi zai	吴熙载	130
+wu xiang	吴襄	130
+wu yi	武亿	130
+wu zhao tang	吴兆棠	130
+wu zhao yi	吴肇毅	130
+wu zhi hao	吴智豪	130
+wu zhi ying	吴之英	130
+wu a lun	吴阿仑	117
+wu can	吾粲	117
+wu de fu	吴德福	117
+wu fu	吴复	117
+wu guo fa	吴国发	117
+wu jin cheng	吴锦城	117
+wu jin shou	吴金寿	117
+wu jing	吴暻	117
+wu lang	伍郎	117
+wu mo di	吴末帝	117
+wu ne	吴讷	117
+wu quan	吴铨	117
+wu quan	武泉	117
+wu rong	吴榕	117
+wu shang	乌伤	117
+wu sheng qin	吴省钦	117
+wu shi	乌氏	117
+wu shi tai	吴世泰	117
+wu song liang	吴嵩梁	117
+wu tang	吴棠	117
+wu ting xie	吴廷燮	117
+wu wei	吴渭	117
+wu xi lin	吴锡麟	117
+wu yan	吾彦	117
+wu yan liu	伍延鎏	117
+wu you xing	吴有性	117
+wu yuan long	吴元龙	117
+wu zao	吴藻	117
+wu zhang hua	伍长华	117
+wu zhi fan	吴之璠	117
+wu zhi zhen	吴之振	117
+wu zi xin	吴自新	117
+wu zong lian	吴宗濂	117
+wu bao xiu	吴宝秀	98
+wu ben zhong	吴本忠	98
+wu bo ying	武伯英	98
+wu dai xia zi	伍代夏子	98
+wu ding yuan	吴鼎元	98
+wu er ban er shi	乌尔班二世	98
+wu fu	伍孚	98
+wu fu gu	吴复古	98
+wu guan dai	吴观岱	98
+wu gui sen	吴桂森	98
+wu hong dao	吴弘道	98
+wu ji	伍骥	98
+wu ji	吴激	98
+wu jun	吴浚	98
+wu ku	吾酷	98
+wu kuang	吴匡	98
+wu kun xiu	吴坤修	98
+wu lin zheng	吴麟征	98
+wu nei ying shu	武内英树	98
+wu qi	吴绮	98
+wu qi jun	吴其浚	98
+wu qin lie	吴钦烈	98
+wu ren zhi	吴仞之	98
+wu rui long	伍瑞隆	98
+wu shi jie	吴士杰	98
+wu teng mei xing	武藤美幸	98
+wu tian bao	吴天保	98
+wu tian tie shi	武田铁矢	98
+wu ting chen	吴廷琛	98
+wu ting hua	吴廷华	98
+wu ting lin	武庭麟	98
+wu tu gu	兀突骨	98
+wu wo yao	吴沃尧	98
+wu xian zi	伍宪子	98
+wu xiang lin	吴祥麟	98
+wu yan xiu	吴妍秀	98
+wu yi peng	吴一鹏	98
+wu yi zhou	吴一舟	98
+wu zhen yu	吴振棫	98
+wu zhi chun	吴志淳	98
+wu zi	武兹	98
+wu zi xiao	吴子孝	98

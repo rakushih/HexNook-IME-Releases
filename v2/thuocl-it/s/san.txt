@@ -1,0 +1,27 @@
+san ci wo shou	三次握手	391
+san yuan zu	三元组	281
+san ceng jia gou	三层架构	269
+san yuan yun suan fu	三元运算符	250
+san wei shu zu	三维数组	243
+san ceng jie gou	三层结构	225
+san jiao xing mian ji	三角形面积	213
+san da kuang jia	三大框架	201
+san fang ku	三方库	199
+san jiao pou fen	三角剖分	181
+san ceng jiao huan ji	三层交换机	180
+san mu yun suan	三目运算	165
+san ji lian dong	三级联动	152
+san ceng jiao huan	三层交换	134
+san ji mo shi	三级模式	134
+san jiao mian pian	三角面片	123
+san fang kuang jia	三方框架	102
+san ji wang luo	三级网络	101
+san fen sou suo	三分搜索	96
+san fen cha zhao	三分查找	95
+san wei sao miao yi	三维扫描仪	85
+san fang lei ku	三方类库	83
+san fang cha jian	三方插件	81
+san jiao ce ju	三角测距	66
+san xiao lei you xi	三消类游戏	65
+san wei bian ma	三位编码	64
+san wei xu ni xian shi	三维虚拟现实	55

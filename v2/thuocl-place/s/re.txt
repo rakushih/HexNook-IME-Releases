@@ -1,0 +1,27 @@
+re dai feng bao	热带风暴	413
+re dian chang	热电厂	314
+re li gong si	热力公司	302
+re he nan lu	热河南路	206
+re he lu	热河路	205
+re shui keng	热水坑	182
+re wa fu	热瓦甫	169
+re nan	热南	158
+re jia	热加	132
+re shi zhen	热市镇	126
+re suo xiang	热索乡	125
+re da	热打	123
+re da xiang	热打乡	110
+re shui xi	热水溪	108
+re gang	热港	105
+re dian chang ju wei hui	热电厂居委会	98
+re ke yi da xiang	热柯依达乡	98
+re shui gang qiao	热水港桥	98
+re ke jue xiang	热柯觉乡	93
+re long xiang	热龙乡	93
+re zei	热贼	93
+re jia xiang	热加乡	87
+re shui de qu	热水地区	87
+re bang xiang	热帮乡	77
+re er xiang	热尔乡	77
+re li gong qi zhan	热力供气站	77
+re si wan xiang	热寺湾乡	77

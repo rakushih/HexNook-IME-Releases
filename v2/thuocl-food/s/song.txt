@@ -1,0 +1,24 @@
+song gao	松糕	250
+song he lou	松鹤楼	209
+song sao yu geng	宋嫂鱼羹	170
+song jiang lu yu	松江鲈鱼	168
+song lou qiao ke li	松露巧克力	167
+song ren yu mi	松仁玉米	158
+song you chun	松油醇	143
+song zi yu	松子鱼	142
+song zi gao	松子糕	125
+song sao mian	宋嫂面	115
+song zi su	松子酥	105
+song xiang gan you zhi	松香甘油酯	103
+song ren gao	松仁糕	99
+song he lou cai guan	松鹤楼菜馆	94
+song hua dan cai zhou	松花淡菜粥	73
+song xiang ji wu si chun zhi	松香季戊四醇酯	66
+song shu hou tou	松树猴头	64
+song si tang bao	松丝汤包	64
+song shu hou tou mo	松树猴头蘑	56
+song zi zao ni la gao	松子枣泥拉糕	56
+song cui hai zhe pi	松脆海蜇皮	51
+song hua bing gan	松花饼干	51
+song zi huang gan gao	松子黄干糕	51
+song zi he xia ren	松子河虾仁	44

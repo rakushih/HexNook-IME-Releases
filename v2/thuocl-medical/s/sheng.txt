@@ -1,0 +1,57 @@
+sheng wu an quan	生物安全	602
+sheng zhang chi huan	生长迟缓	312
+sheng wu fan ying qi	生物反应器	277
+sheng di huang	生地黄	253
+sheng zhi qi pao zhen	生殖器疱疹	239
+sheng shi gao	生石膏	230
+sheng dai xi rou	声带息肉	223
+sheng wu zhuan hua	生物转化	219
+sheng wu li yong du	生物利用度	210
+sheng mai zhu she ye	生脉注射液	202
+sheng da huang	生大黄	187
+sheng zhang ji su que fa zheng	生长激素缺乏症	185
+sheng shai shen	生晒参	184
+sheng jie chang	升结肠	174
+sheng zhi xi bao liu	生殖细胞瘤	174
+sheng jing xi bao	生精细胞	163
+sheng tai qun	生态群	160
+sheng li fan she	生理反射	159
+sheng wu yi xue mo shi	生物医学模式	159
+sheng mai yin	生脉饮	155
+sheng wu an quan gui	生物安全柜	155
+sheng wu deng xiao xing	生物等效性	150
+sheng mu li	生牡蛎	147
+sheng li xin li xue	生理心理学	135
+sheng wu tao ci	生物陶瓷	131
+sheng qian shang	生前伤	129
+sheng wu ji shu zhi yao	生物技术制药	122
+sheng wu xin li xue	生物心理学	122
+sheng wu cai liao xue	生物材料学	117
+sheng dai yan	声带炎	106
+sheng yin	盛寅	103
+sheng wu su que fa	生物素缺乏	99
+sheng li jiao nang	生力胶囊	95
+sheng wu fan kui liao fa	生物反馈疗法	95
+sheng hong qing re jiao nang	胜红清热胶囊	87
+sheng jing jiao nang	生精胶囊	87
+sheng mai yin kou fu ye	生脉饮口服液	87
+sheng yang shi yi wei wan	升阳十一味丸	87
+sheng zhang qi tuo fa	生长期脱发	82
+sheng ji yu hong gao	生肌玉红膏	76
+sheng li xing fei wen zheng	生理性飞蚊症	76
+sheng wu xing chuan bo	生物性传播	76
+sheng nang	声囊	69
+sheng li lv hua na rong ye	生理氯化钠溶液	61
+sheng wu hua xue jian yan	生物化学检验	61
+sheng cun zhi	生存值	48
+sheng huo shi jian liang biao	生活事件量表	48
+sheng jiang xie xin tang	生姜泻心汤	48
+sheng ma ge gen tang	升麻葛根汤	48
+sheng mai jiao nang	生脉胶囊	48
+sheng san qi san	生三七散	48
+sheng tai yi chuan xue	生态遗传学	48
+sheng wu fan kui fa	生物反馈法	48
+sheng wu yao ji xue	生物药剂学	48
+sheng wu zhi yao gong yi xue	生物制药工艺学	48
+sheng xue xiao ban jiao nang	升血小板胶囊	48
+sheng zhi mian yi xue	生殖免疫学	48

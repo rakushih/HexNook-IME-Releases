@@ -1,0 +1,81 @@
+peng zhou shi	彭州市	304
+peng shui xian	彭水县	265
+peng jiang	蓬江	263
+peng shan	彭山	255
+peng mei	彭美	247
+peng hu lie dao	澎湖列岛	230
+peng bu	彭埠	224
+peng lai shi	蓬莱市	216
+peng pu xin cun	彭浦新村	210
+peng liu yang lu	彭刘杨路	194
+peng jia mu	彭加木	186
+peng lai lu	蓬莱路	177
+peng hu wan	澎湖湾	175
+peng nian jiu dian	彭年酒店	168
+peng cun	彭村	167
+peng chang	彭场	159
+peng jia cun	彭家村	158
+peng hai yan	彭海燕	151
+peng feng	鹏峰	144
+peng hu dao	澎湖岛	141
+peng lai cun	蓬莱村	137
+peng lai gong yuan	蓬莱公园	133
+peng jiang lu	彭江路	130
+peng xing lu	鹏兴路	128
+peng cheng san lu	鹏程三路	127
+peng cheng guang chang	彭城广场	125
+peng pai gu ju	彭湃故居	125
+peng wu	彭屋	123
+peng li	彭礼	119
+peng xi	彭溪	119
+peng ta xiang	捧塔乡	117
+peng gao	彭高	115
+peng cheng hua yuan	鹏城花园	113
+peng da lu	鹏达路	113
+peng cheng cun	彭城村	110
+peng guan	彭官	110
+peng hua	蓬华	110
+peng jia gou	彭家沟	110
+peng cheng	鹏成	108
+peng cheng si lu	鹏程四路	108
+peng jia jing	彭家井	108
+peng lai she qu	蓬莱社区	108
+peng ta a lei na si	彭塔阿雷纳斯	108
+peng zha zhen	捧乍镇	108
+peng tian cun	彭田村	105
+peng xi cun	彭溪村	105
+peng ba	烹坝	102
+peng bu xi	朋布西	102
+peng ta	捧塔	102
+peng tian	彭田	102
+peng ba xiang	烹坝乡	98
+peng dao	蓬岛	98
+peng heng	彭恒	98
+peng jia xiang	彭家乡	98
+peng keng cun	彭坑村	98
+peng shi lu	彭仕禄	98
+peng bu xi xiang	朋布西乡	93
+peng cheng er lu	鹏程二路	93
+peng cheng wu lu	鹏程五路	93
+peng cun cun wei hui	彭村村委会	93
+peng dao cun	蓬岛村	93
+peng keng	彭坑	93
+peng lai yuan	蓬莱苑	93
+peng ta lei na si	彭塔雷纳斯	93
+peng xi cun	蓬溪村	93
+peng xin	蓬新	93
+peng chi	彭炽	87
+peng cun lu	彭村路	87
+peng he yan cun	捧河岩村	87
+peng xi cun	鹏溪村	87
+peng xin li dou	鹏欣丽都	87
+peng yuan xi men	彭园西门	87
+peng zhai	彭宅	87
+peng zhai cun	彭宅村	87
+peng cheng fan dian	彭城饭店	77
+peng hu shui dao	澎湖水道	77
+peng jia wan xiang	彭家湾乡	77
+peng lai xin cun	蓬莱新村	77
+peng shan gong mao xue xiao	鹏山工贸学校	77
+peng shu cun	彭殊村	77
+peng tou cun	鹏头村	77

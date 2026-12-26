@@ -1,0 +1,3018 @@
+# hexnook-scale: system
+a er ji li ya shi	阿尔及利亚鳾	67
+a fu han lie gou	阿富汗猎狗	86
+a gen ting du gao quan	阿根廷杜高犬	95
+a lao te la bi ti	阿劳特拉鸊鹈	70
+a lu ba dao xiang wei she	阿鲁巴岛响尾蛇	67
+a men jiao shi	阿门角石	75
+a na tuo er mu yang quan	阿那托尔牧羊犬	81
+a pa lu sa ma	阿帕卢萨马	83
+a te la si ke pu ke long	阿特拉斯科普柯龙	62
+a wen shou bei	阿文绶贝	83
+ai de hua shi jun bing	爱德华氏菌病	86
+ai deng bao yu mu	艾登堡鱼母	95
+ai er lan ruan mao mai se geng	爱尔兰软毛麦色梗	70
+ai jiao di wen geng	矮脚狄文梗	79
+ai mu deng e	埃姆登鹅	75
+ai shi huo e ji ju xie	艾氏活额寄居蟹	73
+ai si ji mo de yu ren zhong	爱斯基摩地域人种	62
+ai ya ka pu fan long ge xi	爱亚卡普凡龙鸽系	86
+an bu bi ke gui	安布闭壳龟	103
+an da lu xi ya ma	安达卢西亚马	111
+an de lie bo mo de	安德烈勃默德	76
+an ge luo ka xiang gui	安哥洛卡象龟	62
+an he duan yan tian niu	暗褐断眼天牛	88
+an hui juan	暗灰鹃	70
+an hui juan ju	暗灰鹃鵙	62
+an kang	鮟鱇	130
+an kang ke	鮟鱇科	67
+an kang mu	鮟鱇目	83
+an kang ya mu	鮟鱇亚目	62
+an na tuo li ya feng	安纳托利亚蜂	62
+an quan nong du	安全浓度	113
+an xing hua xie zhu	鞍形花蟹蛛	62
+ao da li ya geng	澳大利亚更	123
+ao da li ya geng	澳大利亚梗	89
+ao da li ya geng quan	澳大利亚梗犬	62
+ao da li ya ka er bi quan	澳大利亚卡尔比犬	67
+ao da li ya mu yang quan	澳大利亚牧羊犬	106
+ao da li ya quan	澳大利亚犬	70
+ao da li ya ti hu	澳大利亚鹈鹕	62
+ao da li ya xiang xing shui mu	澳大利亚箱形水母	90
+ao da lie quan	奥达猎犬	104
+ao deng bao ma	奥登堡马	108
+ao du bang zhang tui guan ying	奥杜邦长腿冠鹰	70
+ao hua ji tuan	澳华集团	91
+ao jia liu gui	凹甲陆龟	115
+ao ka nuo gen hu guai	奥卡诺根湖怪	73
+ao ke lan dao yang ji	奥科兰岛秧鸡	67
+ao pin dun ji	奥品顿鸡	62
+ao qiao jia	奥锹甲	62
+ao yuan ling wen ye chan	凹缘菱纹叶蝉	73
+ao zhou mei li nu yang	澳洲美利奴羊	91
+ao zhou nei liu tai pan she	澳洲内陆太攀蛇	67
+ao zhou xiao tu po	澳洲小兔猼	67
+ao zhou xing dian long	澳洲星点龙	79
+ao zhou you dai lei	澳洲有袋类	81
+ba ba yu	坝坝鱼	73
+ba ge da you ai	巴格达有爱	76
+ba ji si tan gu jing	巴基斯坦古鲸	86
+ba li dao mao	巴厘岛猫	81
+ba li hu	巴厘虎	112
+ba mu man yu	八目鳗鱼	94
+ba que	霸雀	76
+ba weng ke	霸鹟科	76
+ba xi hua li mu	巴西花梨木	103
+ba zhong shan xie	八重山蝎	76
+bai bu ma	柏布马	107
+bai chi fu ou	白翅浮鸥	87
+bai chun lu jiao	白唇鹿角	76
+bai chun zhu ye qing	白唇竹叶青	92
+bai cu	白簇	100
+bai di fu gang can	白底辐肛参	70
+bai ding xi qu	白顶溪鸲	85
+bai e bing feng qiu nang jun	白垩病蜂球囊菌	67
+bai er hua mei	白耳画眉	81
+bai fu xiao du	柏肤小蠹	79
+bai gong di yi gou	白宫第一狗	67
+bai hu wei cun	百虎围村	91
+bai ji san lie hai dan	白棘三列海胆	67
+bai jia huang mei qi e	白颊黄眉企鹅	70
+bai jia zhang bi yuan	白颊长臂猿	121
+bai jie hei	白节黑	73
+bai la shao ju jia	白蜡梢距甲	67
+bai ling feng mei	白领凤鹛	75
+bai mao wu gu ji	白毛乌骨鸡	103
+bai mei hua she	白梅花蛇	62
+bai mei zhang bi yuan	白眉长臂猿	116
+bai mian	白鮸	67
+bai mian cu wei yuan	白面粗尾猿	91
+bai shi wen chang yu	白氏文昌鱼	78
+bai shou zhang bi yuan	白手长臂猿	91
+bai tou huan guan	白头鹮鹳	103
+bai wei hai diao	白尾海鵰	70
+bai wei lu	白尾鹿	107
+bai wei shao hong zhi	白尾梢红雉	82
+bai xiao zhua man	柏小爪螨	76
+bai xing hua qian	白星花潜	62
+bai yan kuang ying	白眼鵟鹰	62
+bai yuan	白缘	142
+bai yuan mei wen xi shuai	白缘眉纹蟋蟀	62
+bai zhang zhang bi yuan	白掌长臂猿	93
+bai zhu ji	白珠鸡	73
+ban bi xu an ji suan	半必需氨基酸	106
+ban chi mu chun ke	半翅目蝽科	67
+ban dian cha wei hui	斑点叉尾鮰	143
+ban dian cha wei hui bing du	斑点叉尾鮰病毒	62
+ban dian dong fang tun	斑点东方鲀	62
+ban dian mao tou ying	斑点猫头鹰	80
+ban li	斑鱧	62
+ban lin ge	斑林鸽	67
+ban luo xin fu	斑络新妇	62
+ban lv yi bei	斑驴贻贝	67
+ban wei lin ge	斑尾林鸽	87
+ban zhi si nong du	半致死浓度	85
+bao chao de hou	爆炒地猴	103
+bao fang fu	豹鲂鮄	62
+bao qiu xing bing du	鲍球形病毒	67
+bao shan hui yu	宝山鮰鱼	62
+bao xi ban fen die	报喜斑粉蝶	83
+bao ying hu da zha xie	宝应湖大闸蟹	100
+bao zi chong gang	孢子虫纲	92
+bei bei kong long yi zhi	北碚恐龙遗址	62
+bei da xi yang lou ji jing	北大西洋露脊鲸	84
+bei dai he zhong xin shi yan zhan	北戴河中心实验站	75
+bei de ling dun geng	贝德灵顿梗	76
+bei fang ao zhi zhao chao	北方凹指招潮	73
+bei fang lan qi jin qiang yu	北方蓝鳍金枪鱼	73
+bei ji ge li fen fan ding quan	贝吉格里芬凡丁犬	87
+bei ji yan ou	北极燕鸥	112
+bei jia er hu shui zhi	贝加尔湖水蛭	87
+bei jia er ya luo	贝加尔雅罗	92
+bei jing bin wei dong wu zhong xin	北京濒危动物中心	84
+bei jing da xiong mao guan	北京大熊猫馆	76
+bei jing dong wu yuan xiong mao guan	北京动物园熊猫馆	106
+bei jing you hu lu	北京油葫芦	80
+bei jing zhi ai dong wu yi yuan	北京挚爱动物医院	76
+bei lin deng geng quan	贝林登梗犬	62
+bei lin dun geng	贝林顿梗	78
+bei mei ye niu	北美野牛	106
+bei nang dong wu	被囊动物	95
+bei wei lun tu	贝韦伦兔	67
+bei zi zhi wu zhong du shuo	被子植物中毒说	98
+ben ben sen lin ri ji	笨笨森林日记	75
+ben ben sen lin ri zhi	笨笨森林日志	75
+ben zha lv an	苯扎氯胺	99
+ben zha xiu an	苯扎溴胺	84
+beng beng chong	蹦蹦虫	87
+beng mu	蚌目	62
+bi ding ji cu suan gong	吡啶基醋酸汞	78
+bi guan shi xun huan xi tong	闭管式循环系统	76
+bi ju jia dan bao jun	鼻疽假单胞菌	92
+bi ke gui shu	闭壳龟属	91
+bi li niu si ao quan	比利牛斯獒犬	83
+bi li niu si bei shan yang	比利牛斯北山羊	70
+bi li niu si mu yang quan	比利牛斯牧羊犬	78
+bi li shi te fu lun quan	比利时特弗伦犬	76
+bi si	鸊鷉	119
+bi si ke	鸊鷉科	70
+bi si mu	鸊鷉目	73
+bi wei lun chong	臂尾轮虫	94
+bi wei lun chong shu	臂尾轮虫属	67
+bi wei shui shu ya ke	笔尾睡鼠亚科	62
+bi yu shu	躄鱼属	73
+bi yu yin xin duan jue	比喻音信断绝	62
+bian dan gou	扁担钩	100
+bian lu fu	扁颅蝠	107
+bian shi xie	扁石蝎	73
+bian wei xie	鞭尾蝎	92
+bian xing bian mao chong	变形鞭毛虫	70
+bian yuan xiao gou	边缘小钩	79
+bian zhu yu long	扁鯺鱼龙	62
+bin wei ye sheng dong wu	濒危野生动物	158
+bing dao mu yang quan	冰岛牧羊犬	76
+bing du zhong he fan ying	病毒中和反应	62
+bing qian huan mao yin	秉前环毛蚓	62
+bing suan xin	丙酸锌	73
+bing zhi xi chong shu	并殖吸虫属	70
+bo de dai	波德代	86
+bo de geng	伯德梗	88
+bo li wei ya feng huang	玻利维亚凤凰	86
+bo pang zhi shi quan	波旁指示犬	62
+bo shi dun geng quan	波士顿梗犬	95
+bu lai ke yi da li nuo quan	布莱克意大利诺犬	62
+bu lai mei le dui	不莱梅乐队	75
+bu lu sai er cu mao lie quan	布鲁塞尔粗毛猎犬	70
+bu lu sai er xiao gou	布鲁塞尔小狗	62
+bu lu sai er yi shi quan	布鲁塞尔翼狮犬	62
+bu ni ya bing du ke	布尼亚病毒科	93
+bu shi nu er ha chi yi long	布氏努尔哈赤翼龙	94
+cai ban qian ying	菜斑潜蝇	80
+cai feng yi	裁缝蚁	62
+cai hong feng hu	彩虹蜂虎	62
+cai hong jing ling	彩虹精灵	120
+cai hua yuan mao tou fu	菜花原矛头蝮	67
+cai huan	彩鹮	76
+cai qian ying	菜潜蝇	79
+cai xiao jin ye e	彩肖金夜蛾	62
+can huan mao yin	参环毛蚓	99
+can shi fu ji ying	蚕饰腹寄蝇	84
+cang er chong	苍耳虫	70
+cang guan wei li xiong chan	藏管尾犁胸蝉	62
+cang huang	藏獚	82
+cang ying nong chang	苍蝇农场	104
+cao chi mu	槽齿目	67
+cao lv jie ke chong	草履介壳虫	81
+cao yuan zi bu ji	草原滋补鸡	76
+ce jing gui ke	侧颈龟科	75
+ce jing gui ya mu	侧颈龟亚目	84
+ce qiang mu	侧腔目	67
+cha bei gui bin quan	茶杯贵宾犬	75
+cha gan nuo er long	查干诺尔龙	89
+cha ji	叉棘	86
+cha ji er	查吉尔	94
+cha ju du juan	茶菊杜鹃	62
+cha li wang xiao lie quan	查理王小猎犬	93
+cha lu hei zhu	岔路黑猪	76
+cha shao e	茶梢蛾	90
+cha shao jian e	茶梢尖蛾	62
+cha shu ye yuan jie	茶树椰圆蚧	62
+cha zhang bai jie	茶长白蚧	78
+cha zhang juan ye e	茶长卷叶蛾	70
+chan huang qing mei	产黄青霉	94
+chang jian yi zhi zhu	尝见一蜘蛛	70
+chang le bao	肠乐宝	62
+chang wei ying	肠胃蝇	67
+chao shan chi xie	潮汕赤蟹	82
+chao shan wei	炒山桅	78
+chao wei zi	炒桅子	62
+chao yuan cheng ge	超远程鸽	124
+che lun chong bing	车轮虫病	114
+chen jia geng shui mu	陈嘉庚水母	62
+cheng ban bai tiao tian niu	橙斑白条天牛	62
+cheng chi zao mei	橙翅噪鹛	84
+cheng de wu jiao shan yang	承德无角山羊	62
+cheng dou ma yi ban jia gong si	成都蚂蚁搬家公司	76
+cheng fu ye bei	橙腹叶鹎	81
+cheng qian	呈签	97
+cheng shi ye sheng dong wu	城市野生动物	96
+chi chao sheng wu	赤潮生物	130
+chi dun ai de hua shi jun	迟钝爱德华氏菌	82
+chi fa xing bian tai fan ying	迟发型变态反应	122
+chi gui	池龟	93
+chi jing bi si	赤颈鸊鷉	67
+chi jing dong	赤颈鸫	84
+chi jing guo gong chong	赤颈郭公虫	62
+chi jiu xing you ji wu	持久性有机物	106
+chi jue	鶗鴃	78
+chi ru	赤鱬	87
+chi zong yu	赤鯮鱼	67
+chong an de xi	崇安地蜥	87
+chong an xie lin she	崇安斜鳞蛇	86
+chong dong wu men	虫动物门	99
+chong mei chuan ran	虫媒传染	137
+chong mei mu	虫霉目	94
+chong wu bin yi guan	宠物殡仪馆	79
+chong wu jian kang hu li yuan	宠物健康护理员	119
+chong wu xiao fei pin	宠物消费品	76
+chong wu ying yang shi	宠物营养师	92
+chou yi ya ke	臭蚁亚科	73
+chu chong jing	除虫精	96
+chu ci ying da	初次应答	85
+chuan ran xing fa shi nang yan	传染性法氏囊炎	102
+chuan ran xing kou qiang yan	传染性口腔炎	78
+chuan wei xie	川味蟹	67
+chuan wen di diao	川纹笛鲷	76
+chuan ying pi zhong tui feng	川硬皮肿腿蜂	70
+chui hao ge	吹号鸽	83
+chun lan san xing die	春兰三星蝶	78
+chun zhong a la si jia quan	纯种阿拉斯加犬	70
+chun zhong bi xiong quan	纯种比熊犬	84
+chun zhong bo er shan yang	纯种波尔山羊	154
+chun zhong bo mei quan	纯种博美犬	103
+chun zhong de guo mu yang quan	纯种德国牧羊犬	116
+chun zhong dou niu quan	纯种斗牛犬	84
+chun zhong gu dai mu yang quan	纯种古代牧羊犬	98
+chun zhong xi le di quan	纯种喜乐蒂犬	80
+ci can ke	刺参科	102
+ci gai yu ke	刺盖鱼科	67
+ci wei fang chui shui zao	刺尾纺锤水蚤	62
+ci xing jiao jie qi	雌性交接器	73
+ci yi	螆蛦	70
+cong ban qian ying	葱斑潜蝇	67
+cong de zhong ying	葱地种蝇	70
+cong hou	丛猴	110
+cong ji ma	葱蓟马	101
+cong qian ye ying	葱潜叶蝇	76
+cu chun wei	粗唇鮠	76
+cu ci ma xie er xian chong	粗刺马歇尔线虫	67
+cu jiao fen man	粗脚粉螨	92
+cu jiao meng yi ya ke	粗角猛蚁亚科	73
+cu jing gui	粗颈龟	62
+cu mao ke li mu yang quan	粗毛柯利牧羊犬	70
+cu wei ying hou	粗尾婴猴	62
+cui li ke	翠鴗科	70
+da ban ji wei	大斑几维	67
+da ban ji wei niao	大斑几维鸟	62
+da bi li niu si quan	大比利牛斯犬	76
+da bi zhai e	大避债蛾	67
+da cao yuan zhen ji	大草原榛鸡	86
+da er ma ti ya gou	达尔马提亚狗	86
+da hong niang hua	大红娘华	70
+da hong wen feng die	大红纹凤蝶	88
+da huang zhang jiao e	大黄长角蛾	62
+da li heng gou xiang	大粒横沟象	62
+da li hua zuan xin chong	大丽花钻心虫	67
+da lian wan mu li	大连湾牡蛎	97
+da lin da ma ha yu	大鳞大麻哈鱼	86
+da lin ji shu	大林姬鼠	94
+da liu sha	大陆鲨	62
+da mei ge	大梅格	92
+da qi hu	大鳍鱯	62
+da wei shan wei xing ji	大围山微型鸡	67
+da wei yan ban zhu	大卫延斑蛛	62
+da wei zi zhu	大围子猪	86
+da wu li han ya	达乌里寒鸦	76
+da wu ying	大兀鹰	101
+da xi de die	大溪地蝶	79
+da xi yang mo ban ya ping	大西洋漠斑牙鲆	67
+da xi yang pen kou mang xia	大西洋喷口盲虾	67
+da xiong mao quan quan	大熊猫泉泉	76
+da xiong mao xi bao ku	大熊猫细胞库	81
+da xiong mao ya ke	大熊猫亚科	92
+da ya tu tian niu	大牙土天牛	73
+da yan zhang wei sha	大眼长尾鲨	73
+da ye huang yang zhang mao ban e	大叶黄杨长毛斑蛾	76
+da ye niu	大野牛	111
+da ying fa hei bai se quan	大英法黑白色犬	62
+da yuan ye jia	大猿叶甲	75
+da yue ke zhu	大约克猪	102
+da zao lv se shi pin	打造绿色食品	106
+da zhang wei qu	大长尾鼩	62
+da zhi zhua	大指爪	87
+da zi ran ye sheng kun chong guan	大自然野生昆虫馆	102
+dai li ge	戴笠鸽	106
+dai mao	瑇瑁	102
+dai mao ye hou	戴帽叶猴	79
+dan an suan xin	蛋氨酸锌	112
+dan huan ci yi	单环刺螠	73
+dan ji nong suo liao	蛋鸡浓缩料	103
+dan jian xi ye e	淡剑袭夜蛾	78
+dan kong lei bu ru dong wu	单孔类哺乳动物	73
+dan se du juan	淡色杜鹃	62
+dan shui shui mu mu	淡水水母目	86
+dan shui yu ye yan jiu zhong xin	淡水渔业研究中心	113
+dan shui yu yue you	淡水鱼约有	82
+dan zhi ya gang	单殖亚纲	62
+dan zi fen die	淡紫粉蝶	62
+dao mang quan jiao na	导盲犬娇娜	105
+dao ming chi yan feng	稻螟赤眼蜂	73
+dao nong die	稻弄蝶	80
+dao shi ying xiao feng	稻虱缨小蜂	70
+dao teng	岛螣	80
+dao xiao qian ye ying	稻小潜叶蝇	70
+de bai ying wu	德拜鹦鹉	70
+de bang	地邦	109
+de bao ai ma	德保矮马	116
+de bi bei	德比贝	84
+de chang shui niu	德昌水牛	80
+de gua yu	地瓜鱼	75
+de guo bin sha quan	德国宾莎犬	70
+de guo chun zhong la chang gou	德国纯种腊肠狗	67
+de guo duan mao bo yin da	德国短毛波音达	95
+de guo duan mao zhi shi lie quan	德国短毛指示猎犬	75
+de guo huang niu	德国黄牛	92
+de guo jun yong ge	德国军用鸽	88
+de guo lie geng	德国猎梗	62
+de guo mei li nu yang	德国美利奴羊	75
+de guo quan	德国犬	106
+de guo rou yong mei li nu yang	德国肉用美利奴羊	85
+de guo si mao quan	德国丝毛犬	62
+de guo wei ma quan	德国魏玛犬	62
+de guo ying mao zhi shi lie quan	德国硬毛指示猎犬	62
+de hong shui niu	德宏水牛	88
+de ke sa si long	得克萨斯龙	81
+de shi zhang wei hou	德氏长尾猴	79
+de wen juan mao mao	德文卷毛猫	88
+de xi niao shu	地犀鸟属	62
+de xia jia wen	地下家蚊	86
+de yuan shi zu zhong	地猿始祖种	86
+de zhong hai shi ying	地中海实蝇	114
+deng bian qian ha	等边浅蛤	62
+deng chi mu	等翅目	104
+deng e mao chong	灯蛾毛虫	70
+deng tai ye	灯台叶	98
+deng xin cao que	灯芯草雀	70
+deng xin rong gui fu quan	灯芯绒贵妇犬	62
+di bie	地鳖	144
+di cao long	敌草隆	108
+di geng xun shui mu	狄更逊水母	62
+di wei zhan sen	迪威詹森	83
+di yi xiao e	第一小颚	70
+dian yan cong	点眼丛	138
+diao liao	蛁蟟	75
+diao yu cheng zhi zhan	钓鱼城之战	106
+diao yu dao lie dao	钓鱼岛列岛	132
+die dang ke	螲蟷科	67
+ding gui	丁鱥	84
+ding yuan zhu	定远猪	88
+dong bei mei hua lu	东北梅花鹿	121
+dong bu hei guan zhang bi yuan	东部黑冠长臂猿	106
+dong de de mu	东德德牧	67
+dong fang ji za liu ying	东方叽咋柳莺	62
+dong fang mao yuan xian chong	东方毛圆线虫	81
+dong fang mo tou yu	东方墨头鱼	67
+dong feng xing mei hua lu	东丰型梅花鹿	70
+dong mang li	冬芒狸	100
+dong mei gui ying wu	东玫瑰鹦鹉	73
+dong po mo yu	东坡墨鱼	109
+dong wu ye hui sa huang	动物也会撒谎	73
+dong wu ye zuo meng	动物也做梦	75
+dong xiang hei yu lv ke dan ji	东乡黑羽绿壳蛋鸡	76
+dou juan ye ye ming	豆卷叶野螟	70
+dou niu ao quan	斗牛獒犬	106
+dou niu ma shi ti fu quan	斗牛马士提夫犬	76
+dou niu quan shi	斗牛拳师	62
+dou niu quan shi quan	斗牛拳师犬	62
+dou xiao juan ye e	豆小卷叶蛾	70
+du bin quan	度宾犬	83
+du bin quan	杜宾犬	154
+du bo wen quan	杜伯文犬	101
+du bu zan si ji	杜布赞斯基	90
+du er ji quan	杜尔基犬	84
+du jiao hei xi niu	独角黑犀牛	70
+du jiao xi niu	独角犀牛	128
+du ju dong wu	独居动物	120
+du juan hua ye	杜鹃花叶	94
+du juan jun pei chong	杜鹃军配虫	70
+du juan san jie ye feng	杜鹃三节叶蜂	67
+du juan wang chun	杜鹃网蝽	73
+du meng	毒獴	118
+du po mian yang	杜泊绵羊	168
+du xin hui chong bing	犊新蛔虫病	75
+duan ban shi lu	断斑石鲈	90
+duan dao pian wen chang yu	短刀偏文昌鱼	62
+duan gai ju zhi li	短盖巨脂鲤	87
+duan mao lie hu geng	短毛猎狐梗	80
+duan mao xi quan	短毛细犬	76
+duan wei li ke	短尾鴗科	76
+duan wei yuan	短尾猿	122
+dui bi shi	对笔石	86
+dui chi shou mu	对齿兽目	73
+dui mang nang xian chong shu	对盲囊线虫属	67
+dui zhuan zi	对转子	117
+dun jie zhang ying ya xiao feng	盾蚧长缨蚜小蜂	62
+dun wei xi ya ke	盾尾蜥亚科	73
+duo bao yu	多宝鱼	204
+duo bian hua qiu	多变花楸	62
+duo bo man ping quan	多伯曼平犬	73
+duo chi yan dou long	多齿盐都龙	88
+duo ji shen jing yuan	多极神经元	88
+duo jie tao chong ya gang	多节绦虫亚纲	76
+duo lin chan he yu	多鳞铲颌鱼	90
+duo men chi ya mu	多门齿亚目	62
+duo shi cao tai chong	多室草苔虫	62
+e luo si liu gui	俄罗斯陆龟	91
+e luo si nan bu mu yang quan	俄罗斯南部牧羊犬	88
+e xing nve yuan chong	恶性疟原虫	117
+er cai cun hai kou yu	耳材村海口鱼	62
+er dian wei ye e	二点委夜蛾	70
+er jia yang bian an mi ding	二甲氧苄氨嘧啶	81
+er pei ceng dong wu	二胚层动物	70
+er pi xing	儿脾醒	80
+er qian ji bai nian qian	二千几百年前	70
+er qin nong	二嗪农	104
+er wei zhou e	二尾舟蛾	85
+er xiao tuo an	二硝托胺	85
+er xiu hai yin	二溴海因	115
+fa guo dou niu gou	法国斗牛狗	73
+fa guo dou niu quan	法国斗牛犬	125
+fa lan de si mu niu quan	法兰德斯牧牛犬	87
+fan nong hua zhu	泛农花猪	70
+fan nve dai dong wu fa	反虐待动物法	108
+fan xi yu ya mu	帆蜥鱼亚目	73
+fan zui heng ke	反嘴鸻科	62
+fan zui yu ke	反嘴鹬科	67
+fang fu ke	鲂鮄科	62
+fang ju	鰟鮍	80
+fang shui mu mu	方水母目	62
+fang wei weng	方尾鶲	62
+fang yu xing wei	防御行为	115
+fang zhi nve dai dong wu xie hui	防止虐待动物协会	126
+fei bi xu an ji suan	非必须氨基酸	104
+fei chun zhong zhang mao mao	非纯种长毛猫	67
+fei dao mao yan shui ying	菲岛毛眼水蝇	62
+fei dao yu	飞刀鱼	82
+fei meng de er shi yi chuan	非孟德尔式遗传	67
+fei pang dai tao chong	肥胖带绦虫	62
+fei ren ling zhang lei dong wu	非人灵长类动物	98
+fei wei xin lu tiao shu	肥尾心颅跳鼠	62
+fei zhou hei xi niu	非洲黑犀牛	89
+fei zhou meng	非洲獴	80
+fei zhou ye lv	非洲野驴	91
+fei zhou ye mao	非洲野猫	118
+fei zhou ye quan	非洲野犬	92
+fei zhou zhu e	非洲侏鳄	70
+fen bai long mao	粉白龙猫	70
+fen ban ye e	粉斑夜蛾	75
+fen chun	鳻鶞	62
+fen ge ma	分隔马	80
+fen hu xie	汾湖蟹	95
+fen lan si mao quan	芬兰丝毛犬	70
+fen lan xun lu	芬兰驯鹿	80
+fen xian jing ying	分线经营	79
+feng cheng hui e	丰城灰鹅	73
+feng gan jue qi	缝感觉器	67
+feng hu ke	蜂虎科	75
+feng tou bi si	凤头鸊鷉	88
+feng tou cang ying	凤头苍鹰	85
+feng tou ying wu ke	凤头鹦鹉科	80
+fo shi wan quan zuo ji	佛氏完全佐剂	70
+fu ban	蝜蝂	113
+fu fang huang an jia e zuo	复方磺胺甲噁唑	120
+fu fang wu er quan	复方戊二醛	70
+fu fang zeng xiao di bai chong	复方增效敌百虫	62
+fu lan jing xian chong	腐烂茎线虫	80
+fu lang de ju tu	弗朗德巨兔	91
+fu luo bo mao chong	弗洛伯毛虫	75
+fu sui zhong guo shang long	扶绥中国上龙	62
+fu tai da xiong mao	赴台大熊猫	112
+fu xing gai zao	斧形盖蚤	62
+fu ying yang xing hu po	富营养型湖泊	89
+fu you dong wu	浮游动物	149
+fu you jia ke dong wu	浮游甲壳动物	82
+fu yu shan	符禺山	87
+ga guo	伽果	102
+gai cao long	盖草隆	62
+gai ci yu ke	盖刺鱼科	73
+gai liang xiao wei han yang	改良小尾寒羊	83
+gai zhao da wo niu	盖罩大蜗牛	89
+gan dan zong he zheng	肝胆综合症	94
+gan ju quan zhua man	柑桔全爪螨	84
+gan ju xiao shi ying	柑橘小实蝇	79
+gan jue guan	感觉管	125
+gang bi ya you dai shu	冈比亚有袋鼠	67
+gang de gong xing chong	刚地弓形虫	104
+gang e	钢鹅	84
+gang mao zhi shi ge li fen quan	刚毛指示格里芬犬	91
+gao de zhe er mao	高地折耳猫	70
+gao deng ling zhang lei	高等灵长类	107
+gao jia suo ye niu	高加索野牛	70
+gao wei jiang	高位奖	121
+gao xiao lv qing ju zhi	高效氯氰菊酯	124
+gao zu an yu lei zhong du	高组胺鱼类中毒	79
+ge deng dun lie quan	戈登蹲猎犬	70
+ge deng zhang mao lie quan	戈登长毛猎犬	62
+ge li fen fan ding quan	格里芬凡丁犬	89
+ge li xi li rui si yi	格力希利瑞斯蚁	84
+ge shi ban lu	葛氏斑鹿	89
+ge shi yan wu	戈氏岩鹀	62
+geng ge lu shu	更格卢鼠	86
+geng quan zhong	更犬种	62
+gong jiang ru tang guan yu zhe	公将如棠观鱼者	84
+gou du fu yu	鮈杜父鱼	67
+gou gou xiang qian chong	狗狗向前冲	87
+gou qi fu ni chong	枸杞负泥虫	79
+gou qi hong ying wen	枸杞红瘿蚊	70
+gou qi juan shao e	枸杞卷梢蛾	62
+gou tao chong	狗绦虫	73
+gou ya ke	鮈亚科	76
+gou zai jing	狗仔鲸	98
+gu ba yao juan	古巴咬鹃	62
+gu bei	古杯	113
+gu bei dong wu	古杯动物	78
+gu cang mao tou ying	谷仓猫头鹰	81
+gu cheng hu da zha xie	固城湖大闸蟹	105
+gu chi shou ci mu	古齿兽次目	62
+gu chong dong wu men	古虫动物门	83
+gu ci tai sheng ya	孤雌胎生蚜	70
+gu da hu hou	古大狐猴	62
+gu dai pa xing dong wu	古代爬行动物	102
+gu dai ying guo mu yang quan	古代英国牧羊犬	100
+gu dai zhang xu mu yang quan	古代长须牧羊犬	99
+gu dian mu yang quan	古典牧羊犬	94
+gu dian ying guo mu yang quan	古典英国牧羊犬	78
+gu fang chui	古纺锤	67
+gu fu si kui	鼓腹咝蝰	62
+gu ge	孤鸽	83
+gu jia	鼓甲	87
+gu jia yu ya gang	骨甲鱼亚纲	62
+gu jiao long	古角龙	84
+gu jiao ya mu	古脚亚目	87
+gu jing ya mu	古鲸亚目	93
+gu lao ying guo dou niu quan	古老英国斗牛犬	73
+gu mo yi long	古魔翼龙	75
+gu nian chong	谷粘虫	67
+gu ou ti shou	古偶蹄兽	67
+gu zhang jing lu	古长颈鹿	82
+gu zhong hua ye niu	古中华野牛	83
+gua da lu bei mei zhou da ying	瓜达鲁贝美洲大鹰	67
+gua dun hou leng she	挂墩后棱蛇	62
+gua dun jiao chan	挂墩角蟾	62
+gua juan ye ming	瓜绢野螟	62
+gua mao chong	寡毛虫	62
+gua mao shi ying shu	寡毛实蝇属	62
+guan gong xie	关公蟹	98
+guan gong xie shu	关公蟹属	67
+guan he	冠鹤	128
+guan mao quan	冠毛犬	134
+guan ye lian xing	关爷脸杏	70
+guang dong chao zhou quan	广东潮州犬	80
+guang dong sheng shui chan xue xiao	广东省水产学校	86
+guang fa ai gou xin yong ka	广发爱狗信用卡	90
+guang fu tang	广斧螳	78
+guang fu tang lang	广斧螳螂	73
+guang jing chong wu yi yuan	光景宠物医院	88
+guang ling hua mei lv	广灵画眉驴	62
+guang shou hua mian xie	光手滑面蟹	62
+guang xiong duan yan tian niu	光胸断眼天牛	78
+gui bao long	瑰宝龙	96
+gui de hei qiu pi yang	贵德黑裘皮羊	62
+gui guan feng tou ying wu	鲑冠凤头鹦鹉	80
+gui ke hua she	龟壳花蛇	100
+gui shu	鱥属	62
+gui wen piao chong	龟纹瓢虫	88
+gui zun yu yang zhi ji shu	鲑鳟鱼养殖技术	67
+ha qi gong	哈奇公	86
+hai bao zhong dian se mao	海豹重点色猫	62
+hai dan	海膽	113
+hai jiao mi feng	海角蜜蜂	92
+hai li huang	海蛎黄	67
+hai mian dong wu	海绵动物	118
+hai mian dong wu men	海绵动物门	87
+hai nan ba ge	海南八哥	90
+hai nan da xue hai yang xue yuan	海南大学海洋学院	86
+hai niu mu	海牛目	103
+hai nuo long	海诺龙	87
+hai ou ha	海鸥蛤	88
+hai sai ke si he ke dan ji	海赛克斯褐壳蛋鸡	75
+hai tan yang zhi	海滩养殖	98
+hai wan bao chan yu	海湾豹蟾鱼	67
+hai xie zi	海蝎子	109
+hai yang fu you dong wu	海洋浮游动物	92
+hai yang ruan ti dong wu	海洋软体动物	116
+hai yang zhong jian shou	海洋中间兽	62
+hai ying	海萤	99
+hai zao qiang	海藻墙	62
+hai zhi di guo yu long zu	海之帝国鱼龙族	97
+han hao chong	寒号虫	92
+han nuo wei lie quan	汉诺威猎犬	62
+han wu bei guan chong	寒武杯管虫	62
+han zi lu	韩子卢	91
+hang zhou tao hua shui mu	杭州桃花水母	90
+hao sui yu ge ci zhong jian	好随鱼舸此中间	73
+he ban bei jiao hua jin gui	褐斑背角花金龟	62
+he bei chong wu	河北宠物	73
+he bei de ya	褐背地鸦	67
+he bei ni de ya	褐背拟地鸦	80
+he bei xi mao yang	河北细毛羊	76
+he bei xiao wei han yang	河北小尾寒羊	62
+he bian lu fu	褐扁颅蝠	67
+he chi yan ou	褐翅燕鸥	84
+he chi yuan ya que	褐翅缘鸦雀	62
+he chong	河虫	99
+he chuan sha tang li	河川沙塘鳢	78
+he ci e	褐刺蛾	94
+he dai juan ye e	褐带卷叶蛾	67
+he dai zhang juan ye e	褐带长卷叶蛾	67
+he dao yu	河刀鱼	107
+he er ying	褐耳鹰	82
+he fen chong	褐粉虫	80
+he fen du	褐粉蠹	75
+he fen qi	何芬奇	94
+he hui chi ye e	禾灰翅夜蛾	62
+he ji wei	褐几维	78
+he ji wei niao	褐几维鸟	78
+he jia zao xi niao	褐颊噪犀鸟	73
+he mu li yi ji qi ta	和牡蛎以及其他	70
+he tao bian ye jia	核桃扁叶甲	70
+he tao ju zhi e	核桃举肢蛾	88
+he xi di li qun dao hei long	赫希底里群岛黑龙	76
+he xu gou	颌须鮈	62
+he ye yuan jie	褐叶圆蚧	70
+he yuan long	河源龙	119
+he zhen	鹤鱵	73
+hei bai mo	黑白魔	120
+hei ding wa zui ye ying	黑顶蛙嘴夜鹰	62
+hei guang jian bu xing chong	黑广肩步行虫	62
+hei he lie huan xiong quan	黑褐猎浣熊犬	96
+hei he yuan dun jie	黑褐圆盾蚧	70
+hei hou mao jiao yan	黑喉毛脚燕	62
+hei hou qian niao	黑喉潜鸟	82
+hei hou shi	黑喉石	87
+hei hou shi bi	黑喉石鵖	80
+hei hou ya que	黑喉鸦雀	62
+hei jia ai qing niao	黑颊爱情鸟	67
+hei jing pen du yan jing she	黑颈喷毒眼镜蛇	67
+hei jun yu	黑鮶鱼	76
+hei li ji	黑黎鸡	78
+hei ma nao bao luo	黑玛瑙宝螺	62
+hei mao xuan hou	黑帽悬猴	97
+hei mei ni zhuo mu niao	黑眉拟啄木鸟	70
+hei mei wei ying	黑眉苇莺	85
+hei ri guang deng	黑日光灯	70
+hei ru hai can	黑乳海参	80
+hei se mo gui yu	黑色魔鬼鱼	70
+hei se nuo wei lie mi quan	黑色挪威猎麋犬	62
+hei shou gua	黑守瓜	79
+hei tiao mu xiao du	黑条木小蠹	62
+hei wei niu ling	黑尾牛羚	81
+hei wei ye chan	黑尾叶蝉	98
+hei xing di diao	黑星笛鲷	62
+hei xiong da lian	黑胸大蠊	116
+heng hai lin	横海鳞	83
+heng xing mu	鸻形目	85
+hong bao	虹鲍	84
+hong bao qi e	洪堡企鹅	96
+hong bian xiao hui die	红边小灰蝶	80
+hong dian chun piao chong	红点唇瓢虫	96
+hong dou la si mu wen gui	洪都拉斯木纹龟	62
+hong fu yao juan	红腹咬鹃	62
+hong hu ban yi guo duan mao mao	红虎斑异国短毛猫	75
+hong jia zhang wen song shu	红颊长吻松鼠	62
+hong jiao ku e niao	红脚苦恶鸟	86
+hong jiao xiao	红角鴞	76
+hong jing wei wu	红颈苇鹀	70
+hong mei gui mao zhi zhu	红玫瑰毛蜘蛛	78
+hong niang hua	红娘华	84
+hong niang hua	红娘花	76
+hong tou mao	红头帽	89
+hong tou mao zi jin yu	红头帽子金鱼	62
+hong tui zhang wen song shu	红腿长吻松鼠	62
+hong xie lan wei qu	红胁蓝尾鸲	87
+hong xue lan yan ge	红血蓝眼鸽	99
+hong yan chan	红眼蝉	76
+hong yuan deng e	红缘灯蛾	73
+hong yuan tian niu	红缘天牛	84
+hong zhan sen	红詹森	120
+hong zhen zhu guan dao	红珍珠关刀	75
+hong zui niu liang niao	红嘴牛椋鸟	62
+hou huan xi shu	猴欢喜属	67
+hou tian xing xing wei	后天性行为	101
+hu bei guang hua	湖北广华	62
+hu bei nong feng	湖北农丰	62
+hu chang gu bing du ke	呼肠孤病毒科	90
+hu lu pian zi	葫芦片子	67
+hu pu huang hua yu	浒浦黄花鱼	62
+hua mei cao ya ke	画眉草亚科	67
+hua mei niao	画眉鸟	162
+hua mei ya ke	画眉亚科	100
+hua nan bi qian	华南壁钱	67
+hua nan que chi yan	华南缺齿鼹	67
+hua qian jin gui zi	花潜金龟子	62
+hua qu liu zhai ji ding	花曲柳窄吉丁	76
+hua shi zhan zheng	化石战争	70
+hua wen chong	花蚊虫	70
+hua xi fu	花媳妇	108
+hua xiao chou	花小丑	75
+hua ye le du juan	花叶勒杜鹃	75
+hua ying yu	华缨鱼	67
+hua zhai	花寨	158
+huai bei xing nong	淮北兴农	67
+huai nan chong	淮南虫	102
+huan mao	螌蝥	84
+huang an kui e lin na	磺胺喹噁啉钠	75
+huang an yi e zuo	磺胺异噁唑	87
+huang ban juan ye e	黄斑卷叶蛾	75
+huang ban nong die	黄斑弄蝶	88
+huang ban tian niu	黄斑天牛	73
+huang ban xing tian niu	黄斑星天牛	99
+huang ci can	黄刺参	62
+huang dai lan tian niu	黄带蓝天牛	73
+huang dao zhang wen chong	黄岛长吻虫	82
+huang du dou niang	黄肚豆娘	62
+huang du hong er gui	黄肚红耳龟	70
+huang e bi ke gui	黄额闭壳龟	70
+huang e he gui	黄额盒龟	92
+huang er xing zhou e	黄二星舟蛾	62
+huang fei wei xie	黄肥尾蝎	75
+huang fen chong	黄粉虫	186
+huang fen chong chong zhong	黄粉虫虫种	75
+huang guan jiu jian	皇冠九间	86
+huang he cao ling	黄褐草蛉	62
+huang he dao yu	黄河刀鱼	106
+huang he kou wen ha	黄河口文蛤	82
+huang ji ling	黄鶺鴒	75
+huang jia gou liang	皇家狗粮	111
+huang jia ji de hai yang shi jie	皇家极地海洋世界	120
+huang jiao hu tou feng	黄脚虎头蜂	62
+huang jin ou zhou liu gui	黄金欧洲陆龟	62
+huang jin yu jiang	黄金鱼将	62
+huang ke yu	黄壳鱼	98
+huang ling ma wen deng e	黄领麻纹灯蛾	67
+huang mei weng	黄眉鹟	62
+huang qian ying ke	黄潜蝇科	62
+huang se ao yuan tiao jia	黄色凹缘跳甲	62
+huang sha shui chan jiao yi shi chang	黄沙水产交易市场	110
+huang wei xiao cong	黄尾小蟌	62
+huang xie wen die	黄斜纹蝶	67
+huang yuan bi ke gui	黄缘闭壳龟	104
+huang yuan he gui	黄缘盒龟	117
+huang yuan ying	黄缘萤	67
+huang zhan	黄占	137
+hui ba wo niu	灰巴蜗牛	89
+hui bai xiong	灰白熊	92
+hui bei bo lao	灰背伯劳	75
+hui bei da wu shu	灰背大鼯鼠	62
+hui bei ou	灰背鸥	89
+hui bo lao	灰伯劳	97
+hui cha	灰插	97
+hui chi ou	灰翅鸥	62
+hui chi ye e	灰翅夜蛾	73
+hui chi zao mei	灰翅噪鹛	62
+hui ci can	灰刺参	91
+hui de zhong ying	灰地种蝇	73
+hui die ke	灰蝶科	96
+hui e	灰鹅	140
+hui feng niao	辉风鸟	62
+hui fu xiu yan niao	灰腹绣眼鸟	89
+hui han ta	灰旱獭	83
+hui hou zhen wei yu yan	灰喉针尾雨燕	67
+hui jiao liu ying	灰脚柳莺	67
+hui jing ke	灰鲸科	76
+hui juan ju	灰鹃鵙	62
+hui ou	灰鸥	89
+hui she mao can	灰蛇锚参	62
+hui tui bai tun ye hou	灰腿白臀叶猴	62
+hui yu liao	鮰鱼料	67
+hui zhang bi yuan	灰长臂猿	62
+hui zhang jiao tian niu	灰长角天牛	62
+hun xing qian e	混形黔鳄	84
+huo jia pi	霍加狓	102
+huo qiang wu zei	火枪乌贼	62
+huo yan bei	火焰贝	87
+huo yan shan shan shan long	火焰山鄯善龙	73
+ji bao han fan wei	及包含范围	73
+ji chi mu	襀翅目	67
+ji chou	棘鮋	67
+ji de hu	极地狐	97
+ji hui zhi bing ji sheng chong	机会致病寄生虫	70
+ji ju ji zhu	寄居姬蛛	79
+ji ju jia	寄居甲	62
+ji li ao quan	基里奥犬	75
+ji ling shu	鹡鸰属	62
+ji mu ye	檵木叶	70
+ji ning bai ri ji	济宁百日鸡	80
+ji qi	鵋鶀	67
+ji ti bu lie	集体捕猎	98
+ji tui ban qiao tian niu	畸腿半鞘天牛	62
+ji wei mu	几维目	62
+ji wei wu zhong tao hua yu	极危物种桃花鱼	73
+ji xian zhu xing cha yi	极显著性差异	108
+ji xie kun chong	机械昆虫	110
+ji xie xia	机械虾	70
+ji xing du xing zuo yong	急性毒性作用	98
+ji ying	寄蝇	102
+ji za liu ying	叽咋柳莺	67
+jia bian tian niu	家扁天牛	62
+jia bu lin sha	加布林鲨	87
+jia bu lin sha yu	加布林鲨鱼	86
+jia can zhui ji ying	家蚕追寄蝇	62
+jia chu ji sheng chong bing	家畜寄生虫病	95
+jia ci yu	颊刺鱼	62
+jia dao huan qi e	加岛环企鹅	81
+jia di chong	贾第虫	125
+jia fu pei yang ji	加富培养基	70
+jia geng shui mu	嘉庚水母	67
+jia ha	荚蛤	67
+jia hao	嘉好	143
+jia huang mie nong	甲磺灭脓	81
+jia ke bi shi mu	甲壳笔石目	70
+jia la yan yang ji	加拉鄢秧鸡	84
+jia li fu ni ya ma lu	加利福尼亚马鹿	62
+jia man	甲螨	93
+jia na da ai si ji mo quan	加拿大爱斯基摩犬	67
+jia na da huang de pan yang	加拿大荒地盘羊	79
+jia na da ma lu	加拿大马鹿	78
+jia na da shui ta	加拿大水獭	70
+jia na da wu mao mao	加拿大无毛猫	109
+jia ren zi die	假人字蝶	75
+jia ye mu	假叶目	87
+jian chi yin hui die	尖翅银灰蝶	70
+jian gu ying li xian chong	剪股颖粒线虫	73
+jian heng	剑鸻	70
+jian huan ci gai yu	肩环刺盖鱼	67
+jian ji luo	肩棘螺	62
+jian mao	箭毛	110
+jian pu zhai ye niu	柬埔寨野牛	67
+jian xing hong chou yi	剑形虹臭蚁	62
+jian ye feng wei jue	剑叶凤尾蕨	62
+jiang qu lou wei jia	酱曲露尾甲	70
+jiang su da zha xie	江苏大闸蟹	101
+jiang yu	鱂鱼	83
+jiao an kang ya mu	角鮟鱇亚目	62
+jiao bie	角鳖	94
+jiao chan	角蝉	99
+jiao chan ke	角蝉科	76
+jiao die	角蝶	91
+jiao du fu yu	角杜父鱼	87
+jiao gao ti jin yan diao	角高体金眼鲷	92
+jiao gu ding	角骨顶	62
+jiao jia	角甲	135
+jiao jiao ya	角叫鸭	62
+jiao qiang	胶墙	104
+jiao xing gou	角形钩	62
+jie chang xiao dai xian mao chong	结肠小袋纤毛虫	98
+jie ge	街鸽	97
+jie ji sheng	檞寄生	132
+jie men gang mu ke shu zhong	界门纲目科属种	81
+jie wei quan	截尾犬	70
+jin bian de bie	金边地鳖	90
+jin hai shui chan zi yuan	近海水产资源	83
+jin jiao dai	金脚带	102
+jin jiao hong mao xie	金脚红毛蟹	73
+jin ling ma ji	金陵麻鸡	62
+jin mao ling niu	金毛羚牛	113
+jin qian mian	金钱鮸	97
+jin qian yu ke	金钱鱼科	81
+jin qian zhi	金钱蛭	96
+jin qiang tou dong she	金枪头洞蛇	62
+jin tang hei shan yang	金堂黑山羊	99
+jin xian he gui	金线盒龟	78
+jin xiong ge qu	金胸歌鸲	62
+jin ye nv zhen fen jie	金叶女贞粉蚧	62
+jin ying zi rou	金樱子肉	85
+jin yuan xin dui xia	近缘新对虾	81
+jing gang ji she	井冈脊蛇	62
+jing ji	胫脊	73
+jing que	颈缺	105
+jing ti di bai chong	晶体敌百虫	126
+jing wei ge	颈围鸽	67
+jing xiang he mu ge	竞翔贺姆鸽	90
+jing zhao ying mao zhu	敬钊缨毛蛛	75
+jing zheng pai chu yuan li	竞争排除原理	75
+jiu ba shi ying sheng	酒吧侍应生	104
+jiu bi ying	救必应	106
+jiu cai chi yan xun wen	韭菜迟眼蕈蚊	85
+jiu cai gen qu	韭菜根蛆	73
+jiu cai zi	韭菜子	141
+jiu er quan	九耳犬	81
+jiu fu ying	厩腐蝇	78
+jiu jiang tou cao tao chong	九江头槽绦虫	88
+jiu tou shi zi cao	九头狮子草	98
+jiu yuan hei ji	旧院黑鸡	117
+ju chi chui jing	巨齿槌鲸	101
+ju hai xing	菊海星	62
+ju hu	菊虎	94
+ju hua ye ku xian chong	菊花叶枯线虫	82
+ju huang dong fang tun	菊黄东方鲀	82
+ju jiao dou yuan jing	锯角豆芫菁	62
+ju mang bao mu	巨蟒保姆	62
+ju shou xie beng	巨首楔蚌	62
+ju wei tong dian rong ye	聚维酮碘溶液	116
+ju xing lu feng long	巨型禄丰龙	90
+ju xing pa lu si qiu yin	巨型帕卢斯蚯蚓	85
+juan li	鹃鴗	62
+juan mao xun hui quan	卷毛寻回犬	109
+juan xin cai mao chong	卷心菜毛虫	75
+juan ye ye ming	卷叶野螟	76
+jue de feng	掘地蜂	67
+jue dui sheng zhi li	绝对生殖力	76
+jun shan hu da zha xie	军山湖大闸蟹	100
+jun ti dan bai	菌体蛋白	136
+jun ti dan bai fen	菌体蛋白粉	62
+jun wang wei	郡望为	98
+ka de bei si tai er quan	卡德卑斯太尔犬	70
+ka di gen wei er shi ke ji	卡迪根威尔士柯基	84
+ka fei xiao zhua man	咖啡小爪螨	76
+ka li ou ge	卡里欧鸽	62
+ka luo lai na ying ge niao	卡罗莱纳鹦哥鸟	62
+ka mai long ju wa	喀麦隆巨蛙	67
+ka nuo shi gu ding ye	卡诺氏固定液	62
+ka pu a si ni she	卡普阿斯泥蛇	86
+ka tuo bu lai pa si	卡托布莱帕斯	103
+kai jia xia qin mao bei	铠甲虾亲帽贝	62
+kai yuan gu yuan	开远古猿	73
+kan wei dao guai shou	坎维岛怪兽	62
+kang bing du di yan ye	抗病毒滴眼液	80
+kang lang bai yu	鱇浪白鱼	62
+kang le ji	康乐鸡	73
+kang nve wen	抗疟蚊	70
+ke chi jiao mu	壳齿鲛目	62
+ke di ya ke xiong	科迪亚克熊	86
+ke di ya ke zong xiong	科迪亚克棕熊	86
+ke er ke zi yang	柯尔克孜羊	86
+ke er qin niu	科尔沁牛	114
+ke er qin xi mao yang	科尔沁细毛羊	82
+ke fen yu	科芬鱼	90
+ke he	柯赫	109
+ke ke quan	科克犬	84
+ke li xiao lie quan	克里小猎犬	67
+ke long bu ru dong wu	克隆哺乳动物	104
+ke long ji du quan	克隆缉毒犬	89
+ke long niu	克隆牛	157
+ke long qun dao ying	科隆群岛鹰	62
+ke lu ma nu ren	克鲁马努人	89
+ke luo ma nong ren	克罗马农人	108
+ke luo mu fei lan de quan	克罗姆费兰德犬	62
+ke luo si he da xing xing	克罗斯河大猩猩	67
+ke ni si juan mao mao	柯尼斯卷毛猫	99
+kong bu chong	恐怖虫	122
+kong chang wan qu jun	空肠弯曲菌	133
+kong chi lu ya ke	空齿鹿亚科	73
+kong ji yu ya mu	空棘鱼亚目	62
+kong jiao mu	恐角目	75
+kong jiao shou	恐角兽	75
+kong long jiao yin	恐龙脚印	130
+kong long wen yi fu xing	恐龙文艺复兴	93
+kong long zu ji	恐龙足迹	133
+kong long zu ji hua shi	恐龙足迹化石	122
+kong zhua long shu	恐爪龙属	62
+kou qian wen zhang	口前吻长	62
+kou qian ye	口前叶	98
+kou qiang mao di chong	口腔毛滴虫	95
+ku lou tou ying e	骷髅头鹰蛾	84
+ku ye dao xun	库页岛鲟	67
+kuan fu long ma liu	宽跗陇马陆	62
+kui ju	盔鵙	70
+kui xi tong	喹烯酮	128
+kun chong bing du	昆虫病毒	124
+kun chong bing du bing	昆虫病毒病	70
+kun chong dan bai	昆虫蛋白	113
+kun chong ji	昆虫及	139
+kun chong xing wei xue	昆虫行为学	84
+kun shi lan guo shi ying	昆士兰果实蝇	70
+kun shi lan mao bi dai xiong	昆士兰毛鼻袋熊	67
+la bu la duo de li quan	拉布拉多德利犬	67
+la ma gu yuan	腊玛古猿	119
+la pu he de quan	拉普赫德犬	62
+la yu	鯻鱼	62
+lan cao huang	烂草黄	138
+lan e zhang jiao de qu	蓝额长脚地鸲	62
+lan hui bian wei hai she	蓝灰扁尾海蛇	62
+lan hui bian wei she	蓝灰扁尾蛇	90
+lan kai xia gen jiao quan	兰开夏跟脚犬	67
+lan kai xia he le quan	兰开夏赫勒犬	62
+lan ping seng mao shui mu	蓝瓶僧帽水母	67
+lan quan ba zhua yu	蓝圈八爪鱼	84
+lan se duo nao he die	蓝色多瑙河蝶	62
+lan se hu ban zhong dian se mao	蓝色虎斑重点色猫	62
+lan she bing bing du	蓝舌病病毒	114
+lan shi jia di bian mao chong	蓝氏贾第鞭毛虫	101
+lan tian hua zhu	蓝田花猪	62
+lan wei hui diao	蓝尾灰吊	73
+lan xi gui	榄蠵龟	91
+lan xi que	蓝喜鹊	123
+lan xu ye feng hu	蓝须夜蜂虎	67
+lan yuan shen	蓝圆鯵	78
+lan zhan gou	蓝战狗	67
+lang de e	朗德鹅	135
+lang de e	郎德鹅	111
+lang quan	狼犬	187
+lao shu xue xiao	老鼠学校	90
+lei bi ju jia dan bao jun	类鼻疽假单胞菌	89
+lei jian chi hu	类剑齿虎	73
+lei ren yuan ya mu	类人猿亚目	86
+lei zhi he lin dan bao jun	类志贺邻单胞菌	78
+li bei	笠贝	79
+li bi ya jin xie	利比亚金蝎	62
+li cun ji	黎村鸡	62
+li di li zhi luo	蛎敌荔枝螺	75
+li dou shu	黎豆属	62
+li hai lang	里海狼	62
+li hai ou	里海鸥	87
+li hu xiang	梨虎象	62
+li hua ji	梨花鸡	62
+li jian wen ye e	梨剑纹夜蛾	67
+li jiang pi jiu yu	漓江啤酒鱼	112
+li jing feng	梨茎蜂	99
+li mu zan niu	利木赞牛	182
+li mu zan rou niu	利木赞肉牛	138
+li shui zhe jiang long	丽水浙江龙	89
+li wen ha	丽文蛤	70
+li xiao	栗鸮	73
+li xiao shi xin chong	梨小食心虫	114
+li xing si mo chong	梨形四膜虫	79
+li ying ke	丽蝇科	88
+li yuan jie	梨圆蚧	86
+li zhong hua yuan wei ya	梨中华圆尾蚜	62
+lian wei hui	连尾鮰	84
+lian zhi huan chong	鲢指环虫	67
+lian zhong hua yu zao	鲢中华鱼蚤	70
+liang ce dui cheng dong wu	两侧对称动物	107
+liang qi pa xing dong wu	两栖爬行动物	132
+liang shan ban xi mao yang	凉山半细毛羊	70
+liang xi mei	梁溪梅	87
+lie bao ya ke	猎豹亚科	79
+lie chang	猎肠	85
+lie chi mu	列齿目	67
+lie hu geng quan	猎狐梗犬	86
+lie hu gou	猎狐狗	85
+lie jia hai she	裂颊海蛇	88
+lie qiang quan	猎枪犬	103
+lie wen hu ke	列文虎克	119
+lin bai ling	林百灵	79
+lin chi mu deng e ke	鳞翅目灯蛾科	73
+lin chi mu ming e ke	鳞翅目螟蛾科	94
+lin chi mu ye e ke	鳞翅目夜蛾科	95
+lin chi mu you chong	鳞翅目幼虫	112
+lin dian ji	林甸鸡	73
+lin diao	林雕	146
+lin diao xiao	林雕鸮	62
+lin fu lv zhuo mu niao	鳞腹绿啄木鸟	62
+lin fu zhuo mu niao	鳞腹啄木鸟	62
+lin gui	林龟	109
+lin huang	林蝗	75
+lin ken jun juan mao pi zhu	林肯郡卷毛皮猪	88
+lin qu hong zun yu	临朐虹鳟鱼	62
+lin ran ke	林蚺科	75
+lin wei wu shu ke	鳞尾鼯鼠科	70
+lin yuan	磷源	103
+ling long ju hua ji	玲珑菊花鸡	85
+ling shan xiang ji	灵山香鸡	70
+ling zhang lei dong wu	灵长类动物	172
+ling zhang mu dong wu	灵长目动物	137
+liu bi ge	瘤鼻鸽	76
+liu de hong xie	陆地红蟹	62
+liu dian ji ma	六点蓟马	81
+liu ji ju xie	陆寄居蟹	86
+liu jiao mu	六角木	98
+liu liang nian yu	陆良鲇鱼	75
+liu ma feng	陆马蜂	67
+liu qin	陆禽	107
+liu sheng ji ju xie	陆生寄居蟹	78
+liu sheng ji zhui dong wu	陆生脊椎动物	124
+liu xie	陆蟹	85
+liu xing jing	陆行鲸	76
+liu yuan ye jia	柳圆叶甲	62
+long chuan xiao shu wa	陇川小树蛙	62
+long dong hei shan yang	陇东黑山羊	79
+long e	隆鳄	82
+long gu xin jia	龙骨薪甲	62
+long lin huang niu	隆林黄牛	75
+long lin niu	隆林牛	62
+long nan hua e	陇南桦蛾	62
+long tou zhu	隆头蛛	67
+long yan jiao jia mu shi	龙眼角颊木虱	80
+long zhi	蠪侄	124
+lou dou xing zhi zhu	漏斗形蜘蛛	94
+lou dou zhi zhu	漏斗蜘蛛	88
+lou hao	篓蒿	90
+lou long	陋龙	80
+lou lu	漏芦	136
+lou qin	露禽	86
+lou si ta ye ling	露斯塔野鲮	76
+lou wei jia	露尾甲	89
+lou wei jia ke	露尾甲科	62
+lou zhu du juan	露珠杜鹃	94
+lu chong	卤虫	140
+lu de dao shi long zi	鲁德岛石龙子	62
+lu dun long	鲁钝龙	62
+lu e ke	鹿蛾科	62
+lu feng dian zhong long	禄丰滇中龙	62
+lu feng gu yuan	禄丰古猿	93
+lu feng kong long bo wu guan	禄丰恐龙博物馆	92
+lu guo guo	芦蝈蝈	87
+lu jian guan jie	颅间关节	67
+lu jiao bei xing shan hu	鹿角杯形珊瑚	62
+lu jiao qiao jia	鹿角锹甲	89
+lu ke dong wu	鹿科动物	132
+lu lai hei zhu	鲁莱黑猪	92
+lu qin	路禽	90
+lu quan	卢犬	75
+lu shan ye zhu	庐山野猪	62
+lu she yi	路舍蚁	85
+lu shi	鲁虱	62
+lu shi shuang ji sha	路氏双髻鲨	76
+lu shi xiao shu wa	卢氏小树蛙	76
+lu song shi chang	芦淞市场	116
+lu wa	鹿娃	112
+lu wu	芦鹀	80
+lu xi nan huang niu	鲁西南黄牛	92
+lu xi niu	鲁西牛	119
+lu ya ke	鹿亚科	87
+lu yi si an na hei xiong	路易斯安那黑熊	67
+lu ying	芦莺	84
+lu yuan ji	鹿苑鸡	96
+lu zhong gou	颅中沟	62
+luan sheng bu ru dong wu	卵生哺乳动物	96
+lun chong dong wu men	轮虫动物门	85
+lun chong gang	轮虫纲	70
+luo bei dian man mu	裸背电鳗目	75
+luo de xi ya bei ji quan	罗得西亚背脊犬	67
+luo de xi ya ji bei quan	罗得西亚脊背犬	103
+luo fu xun	裸腹鲟	100
+luo fu ye xu yu	裸腹叶须鱼	85
+luo fu zhong chun yu	裸腹重唇鱼	81
+luo ji shan ma lu	落基山马鹿	62
+luo jing san niao	裸颈伞鸟	62
+luo ka long	洛卡龙	62
+luo te wei er quan	罗特韦尔犬	106
+luo te xi er de zhang jing lu	罗特希尔德长颈鹿	85
+luo ti fang ge xing chong	裸体方格星虫	80
+luo tuo huang	骆驼黄	101
+luo tuo ke dong wu	骆驼科动物	62
+luo wei na quan	罗维纳犬	104
+luo wei na quan she	罗威纳犬舍	62
+luo wu jiao gua can	裸五角瓜参	67
+luo xin fu zhu	络新妇蛛	67
+luo yan feng tou ying wu	裸眼凤头鹦鹉	81
+luo ye song mao chong	落叶松毛虫	88
+luo ye song qiu guo hua ying	落叶松球果花蝇	67
+lv cao lv chong	绿草履虫	81
+lv chu ye	滤出液	110
+lv hua xi	氯化烯	114
+lv jin guang wei qing	绿金光伪蜻	62
+lv se hong zha ji	绿色轰炸机	70
+lv song xiao	吕宋小	73
+lv tou lang	驴头狼	106
+lv xie	绿蝎	92
+lv xiong ba se dong	绿胸八色鸫	67
+ma bei ge	麻背鸽	62
+ma da jia si jia cai hong	马达加斯加彩虹	70
+ma da jia si jia qian ya	马达加斯加潜鸭	67
+ma er san ye xing chong	马尔三叶形虫	75
+ma gang e	马冈鹅	107
+ma ge da lai na ce jing gui	马格达莱纳侧颈龟	62
+ma hua yu	麻花鱼	103
+ma jun lu long	犸君颅龙	84
+ma la mo te xue qiao quan	马拉摩特雪橇犬	62
+ma lai xi ya ju gui	马来西亚巨龟	91
+ma lai ya zhang bi yuan	马来亚长臂猿	73
+ma lei ma mu yang quan	马雷马牧羊犬	86
+ma lin nuo si quan	马林诺斯犬	97
+ma ling shu kuai jing e	马铃薯块茎蛾	90
+ma lve ka ao	马略卡獒	70
+ma nao bao luo	玛瑙宝螺	67
+ma ni tuo ba ma lu	马尼托巴马鹿	62
+ma shi qian	马氏钳	86
+ma shi qian xie	马氏钳蝎	86
+ma su jin qiang yu	马苏金枪鱼	92
+mai chi ying shu	脉翅萤属	67
+man chi ken mao	曼赤肯猫	67
+man dao wu wei mao	曼岛无尾猫	84
+man qie kan mao	曼切堪猫	67
+mang chong	盲虫	88
+mang chun lei	盲蝽类	75
+mang guo bian hui ye chan	芒果扁喙叶蝉	78
+mang guo guo he xiang jia	芒果果核象甲	92
+mang guo heng wen wei ye e	芒果横纹尾夜蛾	62
+mang guo ying	芒果蝇	89
+mang kang long	芒康龙	67
+mang lv feng die	芒绿凤蝶	62
+mang man mu	盲鳗目	75
+mang she ya mu	盲蛇亚目	67
+mang yu	芒鱼	95
+mao ban zi tian niu	帽斑紫天牛	62
+mao bi dai xiong	毛鼻袋熊	86
+mao bi yu	毛躄鱼	85
+mao chi	毛翅	132
+mao chi mu	毛翅目	91
+mao di chong	毛滴虫	195
+mao di chong shu	毛滴虫属	103
+mao er shan xiao ni	猫儿山小鲵	75
+mao guan lu shu	毛冠鹿属	62
+mao jian yu	茅尖鱼	70
+mao li tan yuan ren	毛里坦猿人	62
+mao mao nang yan	猫毛囊炎	67
+mao mao tu	猫猫兔	90
+mao mi she ying shi	猫咪摄影师	62
+mao ming wu dun gui	茂名无盾龟	67
+mao pang xie	毛螃蟹	89
+mao pi bei mu	毛皮贝目	62
+mao piao chong	毛瓢虫	62
+mao sha ke	猫鲨科	73
+mao shan pang xie	茅山螃蟹	78
+mao she	帽蛇	85
+mao shu	茅鼠	67
+mao sun quan ying	毛笋泉蝇	62
+mao tai hun yu long	茅台混鱼龙	62
+mao tao chong	猫绦虫	86
+mao tou ying die	猫头鹰蝶	98
+mao tou ying huan die	猫头鹰环蝶	67
+mao tui ye ying	毛腿夜鹰	70
+mao tui yu xiao	毛腿鱼鸮	62
+mao tun ci shu ke	毛臀刺鼠科	76
+mao wei fan che tun	矛尾翻车魨	62
+mao wei fu xia hu yu	矛尾复虾虎鱼	84
+mao wei fu xia hu yu	矛尾复鰕虎鱼	62
+mao wei mu	猫尾木	89
+mao wei yu	矛尾鱼	102
+mao xi xian chong bing	毛细线虫病	112
+mao xin jia	毛薪甲	62
+mao xing jian dai tao chong	矛形剑带绦虫	70
+mao xing shuang qiang xi chong	矛形双腔吸虫	79
+mao xing ya mu	猫型亚目	79
+mao ya ke	猫亚科	97
+mao ye bian dou	毛野扁豆	73
+mao ye ding xiang ye	毛野丁香叶	62
+mao zhu hei ye feng	毛竹黑叶蜂	62
+mao zhu ye man	毛竹叶螨	86
+mao zu bang jiao huang	毛足棒角蝗	76
+mei cha lu	眉杈鹿	79
+mei gong he da nian	湄公河大鲶	62
+mei gong he ju pi	湄公河巨魾	94
+mei gong he ju xing nian yu	湄公河巨型鲶鱼	84
+mei gu ji she	美姑脊蛇	67
+mei gui che qi yu	玫瑰扯旗鱼	84
+mei gui du chou	玫瑰毒鮋	70
+mei gui du you	玫瑰毒鲉	67
+mei gui hai kui	玫瑰海葵	62
+mei gui jing feng	玫瑰茎蜂	73
+mei gui qian shou luo	玫瑰千手螺	67
+mei gui san jie ye feng	玫瑰三节叶蜂	62
+mei gui shui jing yan die	玫瑰水晶眼蝶	76
+mei gui yu	玫瑰鱼	102
+mei guo ai si ji mo quan	美国爱斯基摩犬	107
+mei guo bu lu ma shi ti fu	美国布鲁马士提夫	62
+mei guo hui	美国鮰	87
+mei guo juan mao mao	美国卷毛猫	73
+mei guo jun yong ge	美国军用鸽	70
+mei guo shi te fu jun	美国史特富郡	84
+mei guo shi te fu jun geng	美国史特富郡梗	84
+mei guo si ta fu de geng	美国斯塔福德梗	62
+mei guo yang quan ju le bu	美国养犬俱乐部	111
+mei guo ying mao mao	美国硬毛猫	82
+mei hong mei zhu que	玫红眉朱雀	62
+mei hua lu zhi xiang	梅花鹿之乡	125
+mei le ying ying wu zui long	梅勒营鹦鹉嘴龙	67
+mei li nu mian yang	美丽奴绵羊	76
+mei li nu yang	美利奴羊	129
+mei li ying pu gu she yu	美丽硬仆骨舌鱼	70
+mei liu yu	没六鱼	99
+mei shi xi	梅氏犀	92
+mei shi zhang hai dan	梅氏长海胆	62
+mei shu cun dong wu qun	梅树村动物群	67
+mei ya	媒鸭	97
+mei zhou lie xi ya ke	美洲鬣蜥亚科	84
+mei zhou ye niu jian de dai	美洲野牛涧地带	67
+meng gu bai ling	蒙古百灵	105
+meng gu cao yuan lang	蒙古草原狼	133
+meng gu guang piao chong	蒙古光瓢虫	62
+meng gu hong	蒙古红	118
+meng gu hong bo	蒙古红鮊	78
+meng huan qi	梦幻旗	81
+meng huan yue guang die	梦幻月光蝶	62
+meng mian gou	蒙面狗	67
+meng shan quan xie	蒙山全蝎	112
+meng tuo ke guai shou	蒙托克怪兽	118
+meng yang mao	蒙羊毛	62
+mi cai jian du wa	迷彩箭毒蛙	67
+mi chi ya gang	迷齿亚纲	80
+mi diao yu	秘雕鱼	73
+mi feng ke	蜜蜂科	109
+mi feng ma bi bing	蜜蜂麻痹病	84
+mi feng wei bao zi chong	蜜蜂微孢子虫	70
+mi gan da shi ying	蜜柑大实蝇	78
+mi ge lu lie quan	米格鲁猎犬	110
+mi ge lu lie tu quan	米格鲁猎兔犬	93
+mi ge lu quan	米格鲁犬	100
+mi ka dou xi	迷卡斗蟋	75
+mi ni du bin quan	迷你杜宾犬	111
+mi ni ying guo ke ka quan	迷你英国可卡犬	80
+mi qi lin jiao shi	米契林角石	67
+mi qie er yan die	米切尔眼蝶	70
+mi xi xi bi chan xun	密西西比铲鲟	67
+mi you xi hu	密疣蜥虎	62
+mian bei duan tui chan	缅北短腿蟾	62
+mian dian mang	缅甸莽	79
+mian gu du e	棉古毒蛾	62
+mian liu	缅陆	113
+mian xiao zao qiao chong	棉小造桥虫	78
+mian zhuang huang gu yu	鮸状黄姑鱼	85
+mie chong gong si	灭虫公司	111
+min qing mao jiao ji	闽清毛脚鸡	62
+ming cai	暝菜	62
+ming ling chong	螟蛉虫	90
+mo chan ke	沫蝉科	67
+mo fa zhan chong	魔法战宠	62
+mo gu shan hu	蘑菇珊瑚	89
+mo guan	膜管	139
+mo gui fei xiang zhe	魔鬼飞翔者	93
+mo huo	沫活	98
+mo kou mu	膜口目	67
+mo la shui niu	摩拉水牛	99
+mo li yu	摩利鱼	76
+mo lu	膜颅	91
+mo lu jia yun ban zhu	摩鹿加云斑蛛	86
+mo lu jia zhong zhi	摩鹿加冢雉	62
+mo luo ge wang zhe xi	摩洛哥王者蜥	62
+mo luo su si quan	莫罗苏斯犬	73
+mo sen shui mu	莫森水母	73
+mo shi dong wu	模式动物	119
+mo shi xiao e	模式小鳄	62
+mo si ke hu wei quan	莫斯科护卫犬	73
+mo tuo que chi chong	墨脱缺翅虫	81
+mo tuo xiao shu wa	墨脱小树蛙	62
+mo tuo zhu ye qing	墨脱竹叶青	80
+mo xi	魔蜥	132
+mo xi ge du xi	墨西哥毒蜥	67
+mo xi ge hong wei	墨西哥红尾	70
+mo xi ge hu sha	墨西哥虎鲨	70
+mo xi ge tu chun fu	墨西哥兔唇蝠	73
+mo xi ge wan shan bei	墨西哥湾扇贝	92
+mo xi ge wu mao gou	墨西哥无毛狗	73
+mo xi ge wu mao quan	墨西哥无毛犬	102
+mo xiang jing ke	抹香鲸科	92
+mo xiang jing ke dong wu	抹香鲸科动物	84
+mo xiong hu feng	墨胸胡蜂	80
+mou le shi you chong	牟勒氏幼虫	70
+mou shi jiao mao zao	牟氏角毛藻	93
+mu chuan wu gu hei ji	沐川乌骨黑鸡	76
+mu dan quan	牡丹犬	73
+mu dan zhong hua ju hua tian niu	牡丹中华锯花天牛	67
+mu gu	幕骨	87
+mu hui	木回	157
+mu jin zhu	目金蛛	86
+mu lan du juan	木兰杜鹃	75
+mu lan qing feng die	木兰青凤蝶	70
+mu li ke	牡蛎科	104
+mu li mu	牡蛎目	62
+mu liao chi huo	木撩尺蠖	73
+mu mian shu jiao kou jia	木棉梳角叩甲	62
+mu yan die	暮眼蝶	99
+mu ye die	木叶鲽	82
+mu ye e	目夜蛾	98
+mu zhi du fu yu	拇指杜父鱼	62
+mu zhi hou	拇指猴	97
+mu zhu ke	母猪壳	81
+na bo li ao quan	拿波里獒犬	85
+na ji she	衲脊蛇	62
+nai bei zhang mao mao	奈贝长毛猫	62
+nai cha cang shu	奶茶仓鼠	87
+nan bu jin gui	南部锦龟	75
+nan cheng wu hei ji	南城五黑鸡	62
+nan chui jing	南槌鲸	89
+nan fang gu yuan ya ke	南方古猿亚科	78
+nan fei bo er shan yang	南非波尔山羊	146
+nan lou ji jing	南露脊鲸	113
+nan ri bao yu	南日鲍鱼	93
+nan ya gu nong die	南亚谷弄蝶	62
+nan yuan	南猿	133
+nan zhang hu bei e	南漳湖北鳄	67
+nan zhong guo hu	南中国虎	79
+nang chong	囊虫	169
+nang gong ke	囊宫科	62
+nang ji mo	囊基膜	75
+nei bi kong ya gang	内鼻孔亚纲	67
+nei liu shui chan zi yuan	内陆水产资源	62
+nei meng gu bai rong shan yang	内蒙古白绒山羊	98
+nei meng gu ban xi mao yang	内蒙古半细毛羊	75
+ni ao zhou chi yan feng	拟澳洲赤眼蜂	81
+ni ding	泥丁	107
+ni dong feng luo	泥东风螺	80
+ni gou shen	逆钩鲹	62
+ni he wan dong wu qun	泥河湾动物群	93
+ni ji	泥鸡	113
+ni qiang wei bai lun jie	拟蔷薇白轮蚧	62
+ni ruan ti dong wu	拟软体动物	70
+ni xiao huang juan ye e	拟小黄卷叶蛾	73
+ni xiao mo xiang jing	拟小抹香鲸	70
+ni zhuan lu bing du ke	逆转录病毒科	89
+nian bao zi chong	粘孢子虫	109
+nian bao zi chong bing	粘孢子虫病	92
+nian lu	粘鲈	62
+nian mo bing bing du	粘膜病病毒	83
+nian xi bao	粘细胞	70
+nian zhuan xue mao xian chong	捻转血矛线虫	86
+niao lei chuan tong fen lei xi tong	鸟类传统分类系统	73
+niao lei mao yi	鸟类贸易	84
+niao lei qi xi de	鸟类栖息地	119
+ning shan chi tu chan	宁陕齿突蟾	62
+ning xiang dong nan	宁乡东南	62
+niu bang gen jie xian chong	牛蒡根结线虫	62
+niu bi huang diao yu	牛鼻黄貂鱼	101
+niu bing du fu xie	牛病毒腹泻	62
+niu bo li dun ao quan	纽波利顿獒犬	80
+niu bo li dun quan	扭玻利顿犬	70
+niu bo li dun quan	纽波利顿犬	87
+niu chi mu	纽齿目	70
+niu chong	纽虫	106
+niu dai tao chong	牛带绦虫	105
+niu fen lan bai lang	纽芬兰白狼	73
+niu fen lan quan	纽芬兰犬	131
+niu jiao feng	牛角蜂	108
+niu jiao hua chi ji ma	牛角花齿蓟马	62
+niu jiao sai	牛角腮	87
+niu liu wei peng zhang	牛瘤胃膨胀	75
+niu liu xing re bing du	牛流行热病毒	82
+niu luo	扭螺	103
+niu mao jia fei	牛猫加菲	76
+niu mu	牛目	140
+niu nang wei you	牛囊尾蚴	81
+niu pi ying	牛皮蝇	100
+niu sha	牛鲨	124
+niu shou can	牛手参	83
+niu tou ao quan	牛头獒犬	70
+niu tou quan	牛头犬	141
+niu xing dong wu	纽形动物	88
+niu xing dong wu men	纽形动物门	84
+niu ya ke	牛亚科	88
+niu ying	牛蝇	126
+niu yue bei	扭月贝	78
+niu yue bei mu	扭月贝目	70
+nong die ke	弄蝶科	89
+nong gang sui mei	弄岗穗鹛	86
+nong pan	农盼	102
+nong suo hai shui	浓缩海水	95
+nong ye kun chong xue	农业昆虫学	109
+nong zi cai hui die	浓紫彩灰蝶	62
+nu bi shan yang	努比山羊	75
+nu er ha chi yi long	努尔哈赤翼龙	99
+nu jiang lie fu yu	怒江裂腹鱼	79
+nu sha	怒鲨	91
+nu yi yi	奴役蚁	62
+nuan shui xing yu lei	暖水性鱼类	100
+nuan xiong	暖熊	80
+nuo fu le e long	诺弗勒恶龙	81
+nuo gu zhu	糯谷猪	75
+nuo mi teng gen	糯米藤根	67
+nuo wei lie lu quan	挪威猎鹿犬	84
+nuo wei lie mi quan	挪威猎糜犬	84
+nuo wei lie quan	挪威猎犬	73
+nuo wei mao	挪威猫	84
+nuo wei mi ti	挪威糜缇	88
+nuo wei sen lin mao	挪威森林猫	103
+nv shan hu da zha xie	女山湖大闸蟹	88
+nv shen ha	女神蛤	75
+nve long	虐龙	115
+nve yuan chong ke	疟原虫科	73
+ou ba bin hai xie	欧巴宾海蝎	78
+ou jie tan	藕节炭	108
+ou liang ge	欧椋鸽	62
+ou long shu	鸥龙属	62
+ou mu dian long	欧姆殿龙	62
+ou nian	欧鲇	67
+ou qi	偶鳍	111
+ou shu	鸥属	92
+ou ti mu	偶蹄目	126
+ou wen xiao xing die	欧文小星鲽	90
+ou xing mu	鸥形目	95
+ou ya he li	欧亚河狸	76
+ou ya ke	鸥亚科	62
+ou ya quan	欧亚犬	67
+ou zhou da yu xiao du	欧洲大榆小蠹	70
+ou zhou duan mao mao	欧洲短毛猫	95
+ou zhou fen die	欧洲粉蝶	67
+ou zhou kuan er fu	欧洲宽耳蝠	78
+ou zhou liu gui	欧洲陆龟	78
+ou zhou mian dian mao	欧洲缅甸猫	76
+ou zhou shi yong mu li	欧洲食用牡蛎	62
+ou zhou ye ma	欧洲野马	88
+ou zhou ye mao	欧洲野猫	84
+ou zhou ye niu	欧洲野牛	117
+ou zhou yi zhi	欧洲医蛭	90
+ou zhou yu xiao du	欧洲榆小蠹	73
+ou zui zao ou	鸥嘴噪鸥	62
+pa sen la xi er geng	帕森拉希尔梗	75
+pa ti	趴蹄	96
+pai feng	排蜂	100
+pang bei chong	庞贝虫	79
+pang ying yu	胖婴鱼	108
+pao diao yi guan ru fen rang	抛掉一官如粪壤	73
+pao mo chan	泡沫蝉	67
+pao mo shan hu	泡沫珊瑚	76
+pao mo shan hu ya mu	泡沫珊瑚亚目	67
+pao xi	跑犀	94
+pei qia	佩恰	81
+pen du yan jing she	喷毒眼镜蛇	166
+pen jing mao	盆景猫	118
+peng bu luo ke ke ji quan	彭布罗克柯基犬	85
+pi jiu hua jin gao	啤酒花浸膏	82
+pi mao ya mu	披毛亚目	70
+pi pa huang mao chong	枇杷黄毛虫	76
+pi ti	鷿鷈	76
+pi xie zhang jie	皮屑长蚧	62
+pi zi cao	蚍子草	67
+pian niu	偏牛	105
+pian xing xi chong bing	片形吸虫病	88
+piao chong jian feng	瓢虫茧蜂	62
+piao jia ke	瓢甲科	76
+piao niao	漂鸟	104
+piao po jiu	漂泊鸠	67
+pin chi lei	贫齿类	78
+pin chi mu	贫齿目	98
+pin ga niao	频伽鸟	96
+pin kong shi	品控室	85
+pin xi mian yi	品系免疫	73
+pin ying yang xing hu po	贫营养型湖泊	73
+ping bi jing	瓶鼻鲸	96
+ping hua mao mi shi quan	平滑毛觅拾犬	62
+ping liu shan de niu	平陆山地牛	62
+ping mao xun hui lie quan	平毛巡回猎犬	67
+ping yuan tian luo	瓶圆田螺	62
+po gou	坡狗	90
+po pu fu lian she	坡普腹链蛇	62
+po shi zhang wen song shu	泊氏长吻松鼠	62
+pu de er zhi shi quan	普德尔指示犬	62
+pu er fan shu wa	普洱泛树蛙	62
+pu tao er huang ban ye chan	葡萄二黄斑叶蝉	62
+pu tong lou yan	普通楼燕	62
+pu tong shi	普通鳾	73
+qi gai chong	乞丐虫	73
+qi he ji	淇河鲫	111
+qi he ji yu	淇河鲫鱼	109
+qi ji long	奇迹龙	140
+qi jia	鬐甲	113
+qi li hai he xie	七里海河蟹	106
+qi lu li	杞麓鲤	67
+qi nang bing zhi xi chong	歧囊并殖吸虫	67
+qi nu ke quan	奇努克犬	62
+qi tai tian shan long	奇台天山龙	80
+qi wei zhen chun zhi li	旗尾真唇脂鲤	62
+qi zhong dan shui yu yue	其中淡水鱼约	73
+qi zu dong wu	鳍足动物	86
+qian ban bi yu	钱斑躄鱼	62
+qian bi she	褰鼻蛇	83
+qian chi xiang	嵌齿象	85
+qian dian dong fang tun	铅点东方鲀	70
+qian dong nan xiao xiang ji	黔东南小香鸡	73
+qian e	黔鳄	84
+qian fen die	迁粉蝶	86
+qian hui zhu ji	浅灰珠鸡	62
+qian ji mu	钳棘目	75
+qian jiao chong	千脚虫	101
+qian li	浅蜊	73
+qian mao chong	前毛虫	62
+qian niao mu	潜鸟目	62
+qian sai ya gang	前鳃亚纲	83
+qian se huang gu yu	浅色黄姑鱼	73
+qian shou fo shan hu	千手佛珊瑚	62
+qian shu	钱鼠	149
+qian shui ting yu	潜水艇鱼	91
+qian tai	乾泰	134
+qian tun zhao	前臀鮡	62
+qian wu jue yan die	前雾矍眼蝶	62
+qian wu ruan gu ling	乾务软骨鲮	91
+qian xi zhong guo niao long	千禧中国鸟龙	84
+qian ya shu	潜鸭属	73
+qian ye e ke	潜叶蛾科	62
+qian ye ling zhi	千叶灵芝	83
+qian ying ji xiao feng	潜蝇姬小蜂	73
+qian ying jian feng	潜蝇茧蜂	78
+qian ying ke	潜蝇科	84
+qiang bi shi mu	腔笔石目	70
+qiang chong	羌虫	89
+qiang da xiao du	强大小蠹	91
+qiang ji yu	腔棘鱼	131
+qiang lang zhuan wan	蜣螂转丸	75
+qiang lie quan	枪猎犬	127
+qiang wei dai chun	蔷薇带鰆	70
+qiang wei san jie ye feng	蔷薇三节叶蜂	76
+qiang wei ye feng	蔷薇叶蜂	90
+qiang zhuang ling xie	强壮菱蟹	62
+qiao chi mu tian niu ke	鞘翅目天牛科	86
+qiao chong dong wu	桥虫动物	62
+qiao jia	锹甲	112
+qiao ke li zhong dian se mao	巧克力重点色猫	70
+qiao ke li zhong du	巧克力中毒	101
+qiao ke ma	乔科马	70
+qie dan long lei	窃蛋龙类	111
+qie ye yi ya ke	切叶蚁亚科	85
+qin chuan rou niu	秦川肉牛	104
+qin lao	蠄蟧	93
+qin shui xing bing du	亲水性病毒	79
+qin xi xing ji bing	侵袭性疾病	96
+qing bao jia die	青豹蛱蝶	67
+qing bo	青波	157
+qing bo yu	清波鱼	79
+qing chuan quan	青川犬	70
+qing dan tu yu	青弹涂鱼	62
+qing dou xia ren	青豆虾仁	96
+qing jiang	青鱂	76
+qing jiang yu	青鱂鱼	76
+qing shao hong ba	青梢红鲌	78
+qing yuan ma ji	清远麻鸡	123
+qiong ya bi ke gui	琼崖闭壳龟	67
+qiu pu hua gui	秋浦花鳜	90
+qiu tuo	鳅鮀	67
+qu jia xiong san xi chun tong	去甲雄三烯醇酮	78
+qu pi dou po	去皮豆粕	70
+quan chi mu	全齿目	67
+quan er mao tu	全耳毛兔	86
+quan fu kong tao chong	犬复孔绦虫	91
+quan fu liu gan bing du	犬副流感病毒	85
+quan gan mao	犬感冒	98
+quan gou ying pi	全沟硬蜱	97
+quan gu yu ci ya gang	全骨鱼次亚纲	62
+quan gu yu lei	全骨鱼类	83
+quan ke dong wu	犬科动物	145
+quan ling	犬羚	78
+quan long	泉龙	136
+quan shui yu	泉水鱼	110
+quan tou ya gang	全头亚纲	86
+quan wei kuo zhang	犬胃扩张	80
+quan wen re bing du	犬瘟热病毒	129
+quan xi pei	全息胚	123
+quan xing ya mu	犬型亚目	73
+quan ya ke	犬亚科	84
+que chi mu	缺翅目	89
+que chi yan	缺齿鼹	85
+que dai hua bu deng e	缺带花布灯蛾	78
+que jia yu ya gang	缺甲鱼亚纲	62
+que xu	缺须	100
+rao chong	饶虫	102
+rao chong bing	绕虫病	86
+re dai yu yang zhi fa	热带鱼养殖法	62
+ren gong zi dong mian yi	人工自动免疫	103
+ren lei zai hen zao yi qian	人类在很早以前	88
+ren mao di chong	人毛滴虫	97
+ren mian dong wu	人面动物	73
+ren mian hei chuai xiang	人面黑腄蚃	86
+ri ben chai quan	日本柴犬	106
+ri ben chi ying quan	日本池英犬	97
+ri ben da huang feng	日本大黄蜂	102
+ri ben duan mao mao	日本短毛猫	79
+ri ben guan gong xie	日本关公蟹	67
+ri ben guan huan	日本冠鹮	62
+ri ben hei niu	日本黑牛	81
+ri ben hua lu	日本花鹿	62
+ri ben jun yong ge	日本军用鸽	76
+ri ben mi feng	日本蜜蜂	94
+ri ben mu du e	日本木蠹蛾	62
+ri ben nang dui xia	日本囊对虾	76
+ri ben niu mian jie	日本纽绵蚧	80
+ri ben pen jing mao	日本盆景猫	67
+ri ben qiang wu zei	日本枪乌贼	79
+ri ben qiu tian quan	日本秋田犬	108
+ri ben quan	日本犬	116
+ri ben si mao quan	日本丝毛犬	67
+ri ben song que ying	日本松雀鹰	100
+ri ben xia zhen yu	日本下鱵鱼	62
+ri ben xiao wu shu	日本小鼯鼠	67
+ri ben xin kang xia	日本新糠虾	76
+ri ben xun	日本蟳	79
+ri ben yi zhi	日本医蛭	103
+ri ben zhong xi	日本钟蟋	62
+ri qian	日鳽	70
+ri qian ke	日鳽科	70
+ri yue ha	日月蛤	62
+rong guan ji ma	榕管蓟马	75
+rong jie tai you ji lin	溶解态有机磷	62
+rong mu shi	榕木虱	70
+rong shu hui bai can e	榕树灰白蚕蛾	62
+rong zao hu jun	溶藻弧菌	100
+rong zhan ceng	绒毡层	101
+rou chui he	肉垂鹤	89
+rou gui se xiong feng hu	肉桂色胸蜂虎	62
+rou lv	肉驴	135
+rou yong huang niu	肉用黄牛	85
+ru bao	乳宝	142
+ru dong lang shan ji	如东狼山鸡	67
+ru duo kong bing du ke	乳多空病毒科	89
+ru suan huan bing sha xing	乳酸环丙沙星	113
+ru yong duan jiao niu	乳用短角牛	62
+ruan gu ying lin yu ci ya gang	软骨硬鳞鱼次亚纲	70
+ruan gu yu gang quan tou ya gang	软骨鱼纲全头亚纲	80
+ruan lu	软颅	87
+ruan ti dong wu	软体动物	178
+ruan zha xia	软炸虾	106
+rui dian ke ji quan	瑞典柯基犬	70
+rui dian nong chang quan	瑞典农场犬	62
+sa dan ye wei bi hu	撒旦叶尾壁虎	62
+sa lu ji lie quan	萨卢基猎犬	62
+sa lu ji lie quan	萨路基猎犬	84
+sa lu ji quan	萨卢基犬	84
+sa lu ji quan	萨路基犬	97
+sa mo gou	萨摩狗	112
+sai li mu hu shui guai	赛里木湖水怪	78
+sai nei jia er die	塞内加尔蝶	62
+sai nei jia er duo qi yu	塞内加尔多鳍鱼	94
+sai pu lu si shan die	塞浦路斯闪蝶	76
+sai pu lu si shu	塞浦路斯鼠	80
+sai qiang	鳃腔	107
+sai wei an	赛胃安	83
+sai ye chong	鳃曳虫	62
+san dao mei cao wu	三道眉草鹀	84
+san die zhong guo long	三叠中国龙	62
+san jian hu	三间虎	75
+san jiao fan beng	三角帆蚌	120
+san jiao he zhi zao	三角褐指藻	95
+san jiao kong long	三角恐龙	106
+san jiao zhao chao	三角招潮	70
+san jie wen ku wen	三节吻库蚊	67
+san wen yu pin xue zheng	三文鱼贫血症	70
+san xing huang ban nong die	三星黄斑弄蝶	75
+san ye cao ye e	三叶草夜蛾	62
+san ye chong hua shi	三叶虫化石	129
+san yi yu nian qian	三亿余年前	70
+san you suo zi xie ke	三疣梭子蟹壳	62
+san zhi xin lu tiao shu	三趾心颅跳鼠	67
+sen lin ge pi	森林革蜱	70
+sen lin gu yuan	森林古猿	114
+sen lin gu yuan shu	森林古猿属	62
+seng mao mu li	僧帽牡蛎	92
+seng mao shui mu	僧帽水母	106
+sha mo yu	沙漠鱼	108
+sha mo zhang er lu	沙漠长耳鹿	62
+sha qian	沙钱	112
+sha qian	砂潜	83
+sha te er lan mao	沙特尔蓝猫	67
+sha te er mao	沙特尔猫	84
+sha yuan zi	沙苑子	135
+sha zhan yu	沙展鱼	62
+shan bei ke	扇贝科	91
+shan chuang ying	山窗萤	67
+shan de da xing xing	山地大猩猩	125
+shan gu jie gu mu tian niu	山谷接骨木天牛	70
+shan ji ling	山鹡鸰	67
+shan niu mao zhan	山牛毛毡	62
+shan qiang	山羌	125
+shan shan long	鄯善龙	78
+shan xi hou leng she	山溪后棱蛇	62
+shan yao ye feng	山药叶蜂	62
+shan yu	鱣鱼	87
+shan zha fen die	山楂粉蝶	82
+shan zha hong zhi zhu	山楂红蜘蛛	97
+shan zha juan fen die	山楂绢粉蝶	80
+shan zhai xiong mao	山寨熊猫	86
+shan zi kuan dun chun	山字宽盾蝽	62
+shao nv shen xian	少女神仙	70
+shao yu	鮹鱼	70
+she bei chong	舌杯虫	94
+she fa nv guai long	蛇发女怪龙	91
+she gong hong	射弓红	62
+she hui hua dong wu	社会化动物	94
+she xing bei	舌形贝	90
+shen nong zhu pei tao xi	深农猪配套系	80
+sheng ge lu di niu	圣格鲁迪牛	73
+sheng lu xi ya ying wu	圣卢西亚鹦鹉	67
+sheng mu li	生牡蛎	148
+sheng ri er man xiang dao lie quan	圣日耳曼向导猎犬	62
+sheng wu yuan xing ru chong	生物源性蠕虫	67
+shi bi nuo quan	史毕诺犬	92
+shi bi yu	石鮅鱼	62
+shi hui chong	石灰虫	90
+shi jie dong wu ri	世界动物日	122
+shi jie hai yang shui chan tu pu	世界海洋水产图谱	83
+shi jie hu die fen lei ming lu	世界蝴蝶分类名录	76
+shi jie shuang tu wei nie	食蚧双突围啮	62
+shi jin qian	石金钱	118
+shi jin qian gui	石金钱龟	114
+shi lian ju le bu	失恋俱乐部	98
+shi liu zhan jie	石榴毡蚧	67
+shi qian pa xing dong wu	史前爬行动物	103
+shi rou cha geng	史柔查梗	67
+shi rou mao mao chong	食肉毛毛虫	82
+shi wei	石苇	130
+shi wei ye	石苇叶	67
+shi xin jia	湿薪甲	62
+shi yan dong wu fang	实验动物房	113
+shi yi gong	施一公	112
+shi yong ge	食用鸽	120
+shi zi e	狮子鹅	67
+shi zi gong xian chong bing	嗜子宫线虫病	86
+shi zi gun xiu qiu	狮子滚绣球	135
+shou ge yi	收割蚁	67
+shou guang da ji	寿光大鸡	70
+shou guang ji	寿光鸡	110
+shou huo yi	收获蚁	105
+shu bo qi quan	舒伯齐犬	85
+shu wen hua	鼠文化	110
+shu xi long	树息龙	67
+shu zi die	数字蝶	78
+shuang chi mu hua ying ke	双翅目花蝇科	67
+shuang chi mu yao wen ke	双翅目摇蚊科	67
+shuang chi mu ying ke	双翅目蝇科	80
+shuang dai xiao chou	双带小丑	82
+shuang ji tun da bai zhu	双肌臀大白猪	73
+shuang quan bai huan she	双全白环蛇	67
+shuang tou xiao mao	双头小猫	80
+shuang xian shi nian ye kuo yu	双线嗜粘液蛞蝓	79
+shuang xiao he cao lv chong	双小核草履虫	75
+shuang xiao lin	双效磷	70
+shuang xie juan ye e	双斜卷叶蛾	75
+shuang xu zhong chun yu	双须重唇鱼	76
+shuang ye ling mu long	双叶铃木龙	76
+shuang yi huan mao yin	双颐环毛蚓	62
+shui cao ye fei pei fang	水草液肥配方	62
+shui chong ye	水虫也	93
+shui dao bing chong hai fang zhi	水稻病虫害防治	122
+shui dao hei wei ye chan	水稻黑尾叶蝉	62
+shui dao hui fei shi	水稻灰飞虱	88
+shui hu lu xiang jia	水葫芦象甲	88
+shui liu liang qi dong wu	水陆两栖动物	118
+shui niu lu	水牛鹿	67
+shui sheng you ke dong wu	水生有壳动物	86
+shui ti zhong fu zhi zhi	水体中腐殖质	67
+shui ti zi jing zuo yong	水体自净作用	89
+shui ye ba jiao tie jia	水椰八角铁甲	62
+shun chi long lei	楯齿龙类	75
+shun xing mu	楯形目	62
+si bai gou	似白鮈	62
+si bi shi	四笔石	87
+si bu ru pa xing dong wu	似哺乳爬行动物	96
+si chuan duan wei qu	四川短尾鼩	62
+si chuan hui	四川鮰	73
+si chuan jian zhou mao	四川简州猫	87
+si chuan mao wei shui shu	四川毛尾睡鼠	67
+si chuan qing chuan quan	四川青川犬	62
+si chuan shan de wu gu ji	四川山地乌骨鸡	84
+si chuan tao hua shui mu	四川桃花水母	90
+si ci bian gou	似刺鳊鮈	67
+si dao huang mei qi e	斯岛黄眉企鹅	62
+si dian die	四点蝶	62
+si dian xiang tian niu	四点象天牛	67
+si er mao	四耳猫	79
+si fang teng	四方藤	90
+si fen ke si mao	斯芬克司猫	70
+si gan	似鱤	75
+si jiao ha	四角蛤	113
+si jiao ha li	四角蛤蜊	104
+si jiao lu	四角鹿	87
+si jiao zhao chao xie	四角招潮蟹	62
+si jie fu	四节蜉	62
+si kong wei li	四孔潍鲤	62
+si lu long	丝路龙	75
+si luo fa ke ku wa ke quan	斯洛伐克库瓦克犬	62
+si mao song mao chong	思茅松毛虫	89
+si mian mu jin xing chi e	丝棉木金星尺蛾	73
+si mo chong shu	四膜虫属	62
+si shi jiao kong shan hu	斯氏角孔珊瑚	62
+si shui mei gui yu	泗水玫瑰鱼	76
+si ta fu de niu tou geng	斯塔福德牛头梗	73
+si ta fu dou niu geng	斯塔福斗牛梗	88
+si tai le hai niu	斯泰勒海牛	62
+si tiao xiao shi ya ying	四条小食蚜蝇	62
+si wen hao shi chi wa	斯文豪氏赤蛙	67
+si zhi	四值	136
+song mao chong bing	松毛虫病	89
+song mao chong chi yan feng	松毛虫赤眼蜂	93
+song shu wei	松鼠尾	116
+sou hou	叟猴	88
+sou jin niao	嗽金鸟	75
+su bai yang chi	苏柏羊齿	125
+su bai zhu	苏白猪	85
+su e mu yang quan	苏俄牧羊犬	108
+su ge lan cu mao mu yang quan	苏格兰粗毛牧羊犬	80
+su ge lan lie lu quan	苏格兰猎鹿犬	88
+su ge lan ma lu	苏格兰马鹿	73
+su ge lan mao	苏格兰猫	87
+su ge lan mu yang quan	苏格兰牧羊犬	161
+su ge lan wan er mao	苏格兰弯耳猫	70
+su ge lan zhe er mao	苏格兰折耳猫	133
+su mei	苏眉	188
+su men da la ban wen tu	苏门答腊斑纹兔	78
+su men da la xi niu	苏门答腊犀牛	102
+su men hu	苏门虎	98
+su shi mang nian	苏氏芒鲶	62
+su shi yuan fu yu mang	苏氏圆腹鱼芒	70
+su tie qu wen zi hui die	苏铁曲纹紫灰蝶	67
+su wei ai zhong wan ma	苏维埃重挽马	88
+sui fen he tan tou yu	绥芬河滩头鱼	70
+sui mu	髓木	90
+suo luo men dao zhe zhong ying wu	所罗门岛折衷鹦鹉	67
+suo xing gao yuan qiu	梭形高原鳅	73
+suo yao xue shuo	锁钥学说	67
+ta bi hou	塌鼻猴	67
+ta li mu ma lu	塔里木马鹿	113
+ta li mu yan xi	塔里木岩蜥	62
+ta shen ku er gan da wei yang	塔什库尔干大尾羊	75
+ta si ma ni ya mo gui	塔斯马尼亚魔鬼	90
+ta si man ni ya hu	塔斯曼尼亚虎	84
+ta xi ti hei zhen zhu	塔希提黑珍珠	84
+tai ge	台鸽	161
+tai ping yang ping bi hai tun	太平洋瓶鼻海豚	90
+tai ping yang yuan ji jiao diao	太平洋圆髻角吊	62
+tai ping yang zhu ce yu	太平洋竹筴鱼	62
+tai wan bai wen feng die	台湾白纹凤蝶	62
+tai wan dao ming	台湾稻螟	79
+tai wan fen die	台湾粉蝶	62
+tai wan gou wen gui	台湾钩吻鲑	62
+tai wan hua xi	台湾滑蜥	62
+tai wan ji she	台湾脊蛇	62
+tai wan jiao jin gui	台湾角金龟	75
+tai wan jing cao she	台湾颈槽蛇	62
+tai wan lao tie tou	台湾烙铁头	73
+tai wan mei hua lu	台湾梅花鹿	83
+tai wan quan	台湾犬	98
+tai wan shan chuang ying	台湾山窗萤	62
+tai wan shan qiang	台湾山羌	67
+tai wan shui lu	台湾水鹿	62
+tai wan tu quan	台湾土犬	73
+tai wan wen bai die	台湾纹白蝶	67
+tai wan xi hu	台湾蜥虎	62
+tai wan xiao ni	台湾小鲵	67
+tai wan xiao piao chong	台湾小瓢虫	62
+tai wan ye tu	台湾野兔	73
+tai wan ying hua gou wen gui	台湾樱花钩吻鲑	92
+tai wan zhao chao xie	台湾招潮蟹	62
+tai wan zi xiao dong	台湾紫啸鸫	62
+tan tou yu	滩头鱼	109
+tan yang	滩羊	150
+tan ye ye e	贪叶夜蛾	75
+tang gu sui bu	烫骨碎补	67
+tang mu sen deng ling	汤姆森瞪羚	80
+tang yu qiang	唐玉强	62
+tao chi ya	桃赤蚜	62
+tao fan mao	讨饭猫	62
+tao fen da wei ya	桃粉大尾蚜	67
+tao hong jing tian niu	桃红颈天牛	98
+tao hua shui mu	桃花水母	160
+tao hua shui mu shu	桃花水母属	95
+tao qian ye e	桃潜叶蛾	83
+tao yi dian ye chan	桃一点叶蝉	76
+te bo you zhu	特波疣猪	73
+te fu dan	特伏丹	67
+te fu lun quan	特弗伦犬	88
+te yi xing mian yi ying da	特异性免疫应答	114
+te zhong dong wu mao	特种动物毛	84
+te zhong jing quan	特种警犬	90
+ti jiao fen	蹄角粉	91
+ti yu	鮧鱼	82
+ti yu mu	鮧鱼目	62
+tian lu	黇鹿	95
+tian mu mao chong	天幕毛虫	105
+tian shan fu ju xi	天山副巨犀	73
+tian shi zhi yi hai ou ha	天使之翼海鸥蛤	78
+tian tang feng die	天堂凤蝶	84
+tian tang ji le niao	天堂极乐鸟	67
+tian tang jin hua she	天堂金花蛇	81
+tian tian quan gui	甜甜圈龟	70
+tian ye lie quan	田野猎犬	90
+tian ye xiao lie quan	田野小猎犬	62
+tian zhu bai mao niu	天祝白牦牛	99
+tiao yue zu	跳跃足	87
+tie zhua wu	铁爪鹀	67
+tong lu xian jia yu	桐庐县甲鱼	62
+tou qie ji	头切迹	62
+tou shun mu	头楯目	73
+tou wei pin lv	投喂频率	73
+tou wen kong nong die	透纹孔弄蝶	62
+tu dai li ke	兔袋狸科	62
+tu er qi wen quan yu	土耳其温泉鱼	94
+tu gen bao shan yang	吐根堡山羊	87
+tu lai ya er rong mao quan	图莱亚尔绒毛犬	62
+tu long da bai yi	土垄大白蚁	67
+tu nian ye liu bing bing du	兔粘液瘤病病毒	67
+tu shou ji ke	吐绶鸡科	78
+tu yuan xing ru chong	土源性蠕虫	83
+tuan hua jin she	团花锦蛇	70
+tuan shan bing zhi xi chong	团山并殖吸虫	62
+tun jiao	臀角	100
+tuo bei bi yu	驼背躄鱼	62
+tuo jin gui	驼金龟	84
+tuo kong	鵎鵼	83
+tuo kong ke	鵎鵼科	76
+tuo yuan bei jiao wu chi beng	椭圆背角无齿蚌	62
+wa dun xiao jie hong you hou	瓦顿小姐红疣猴	62
+wa zhan	蛙战	117
+wai lai zhong duan mao mao	外来种短毛猫	76
+wan dou cai qian ying	豌豆彩潜蝇	80
+wan dou dan bai fen	豌豆蛋白粉	109
+wan dou qian ye ying	豌豆潜叶蝇	85
+wan dou qian ying	豌豆潜蝇	67
+wan dou ya	豌豆蚜	70
+wan hua feng	丸花蜂	79
+wan ji	弯棘	62
+wan zu dong wu men	腕足动物门	80
+wang wen zhang jing lu	网纹长颈鹿	78
+wang weng	王鹟	76
+wei bu xing chong	伪步行虫	80
+wei cao lv chong	尾草履虫	82
+wei de er shi hai bao	韦德尔氏海豹	62
+wei duo li ya fei yu	维多利亚肺鱼	67
+wei duo li ya feng guan jiu	维多利亚凤冠鸠	76
+wei er shi ke ji	威尔士柯基	135
+wei er shi ke ji quan	威尔士柯基犬	131
+wei er si mao	韦尔斯猫	80
+wei er xun feng bao hai yan	威尔逊风暴海燕	75
+wei gan qi ya gang	尾感器亚纲	78
+wei gui fu cheng yong	为贵妇乘用	75
+wei heng	苇鸻	62
+wei jia	伟铗	76
+wei kuang quan bing bing du	伪狂犬病病毒	109
+wei lan yang zhi	围栏养殖	110
+wei lan zhui feng niao	蔚蓝追风鸟	102
+wei liang ying yang cheng fen	微量营养成份	79
+wei lie chi shou	伟鬣齿兽	79
+wei ma lie quan	魏玛猎犬	83
+wei ma quan	魏玛犬	87
+wei mao shi jian jie	卫矛矢尖蚧	62
+wei na quan	维那犬	76
+wei qie ye yi ya ke	伪切叶蚁亚科	67
+wei sha can	围沙蚕	87
+wei shi zhun ga er yi long	魏氏准噶尔翼龙	62
+wei shu	为腧	111
+wei si te fa lun ma	威斯特法伦马	98
+wei suo dong wu ya men	尾索动物亚门	90
+wei suo wa	萎缩蛙	82
+wei wu	苇鹀	76
+wei xi la lie quan	维希拉猎犬	81
+wei xiao mo ke tao chong	微小膜壳绦虫	89
+wei xiao niao	微笑鸟	103
+wei xiao niu pi	微小牛蜱	91
+wei xie	伪蝎	79
+wei xiong mu	围胸目	70
+wei ying	胃蝇	99
+wei ying ke	胃蝇科	67
+wei yong	围蛹	91
+wei yu	鮠鱼	96
+wei yu long	尾羽龙	106
+wei yu xi chan	胃育溪蟾	62
+wei zi la quan	维兹拉犬	92
+wen chang yu mu	文昌鱼目	62
+wen chang zhu	文昌猪	75
+wen chi xiao feng ke	纹翅小蜂科	62
+wen chun yu	纹唇鱼	93
+wen dai chou chong	温带臭虫	101
+wen dao diao	纹倒吊	62
+wen deng hei ya	文登黑鸭	70
+wen shi fen shi	温室粉虱	91
+wen tu dai shu	纹兔袋鼠	70
+wen xia hu	吻鰕虎	80
+weng ju	鹟鵙	62
+weng lie ke	鹟鴷科	70
+wo ke shi zhong zhua long	沃克氏重爪龙	89
+wo mo xiang jing	倭抹香鲸	67
+wu an shan yang	武安山羊	116
+wu ba gou ting	无霸勾蜓	62
+wu bu she	五步蛇	159
+wu chi hai que	无翅海雀	84
+wu deng e	污灯蛾	76
+wu fang bei mu	五房贝目	67
+wu gui guai fang xie	乌龟怪方蟹	62
+wu han mao shi	武汉猫狮	79
+wu hua huang guan zhen zhu	五花皇冠珍珠	62
+wu hua shi tou yu	五花狮头鱼	62
+wu hua zhang wei cao jin yu	五花长尾草金鱼	62
+wu ji fan yu	五棘帆鱼	62
+wu jiao dao sai te yang	无角道赛特羊	75
+wu jiao qiang	乌脚枪	67
+wu la te tan yang	乌拉特滩羊	70
+wu long	兀龙	137
+wu lu gu lu cong bo lao	乌卢古鲁丛伯劳	62
+wu mao yuan	无毛猿	73
+wu ming xian jie lv	无明显节律	85
+wu nie lin fu lian she	无颞鳞腹链蛇	62
+wu qian duo nian li cheng	五千多年历程	70
+wu sheng nang fan shu wa	无声囊泛树蛙	62
+wu shi ju lu shou	吴氏巨颅兽	67
+wu su li hu	乌苏里虎	86
+wu su li wei	乌苏里鮠	67
+wu su li yuan tian luo	乌苏里圆田螺	70
+wu wei gan qi ya gang	无尾感器亚纲	70
+wu wei long	无畏龙	76
+wu xian ye xia hu yu	五线叶虾虎鱼	73
+wu yan xi te le	无眼希特勒	82
+wu yi hei zhu	武夷黑猪	101
+wu zai de	吴载德	89
+wu zhi shan ma yi ji	五指山蚂蚁鸡	84
+wu zong e	乌棕鹅	89
+xi ban fen die	喜斑粉蝶	83
+xi ban ya zhi shi quan	西班牙指示犬	80
+xi bao jie dao mian yi	细胞介导免疫	108
+xi bei ba mei zhu	西北八眉猪	67
+xi bei ou de yu ren zhong	西北欧地域人种	62
+xi bo li ya he	西伯利亚鹤	84
+xi bo li ya sen lin mao	西伯利亚森林猫	62
+xi bu di de da xing xing	西部低地大猩猩	100
+xi bu gao de bai geng	西部高地白挭	70
+xi bu gao de bai geng	西部高地白梗	120
+xi bu hui dai shu	西部灰袋鼠	67
+xi cang fei huang	西藏飞蝗	105
+xi cang gao shan mao niu	西藏高山牦牛	73
+xi cang huang	西藏獚	81
+xi chong	席虫	90
+xi de zhang mao tu	西德长毛兔	98
+xi fei di de da xing xing	西非低地大猩猩	62
+xi fei guan he	西非冠鹤	76
+xi fei hai niu	西非海牛	78
+xi gou zao	膝沟藻	85
+xi gui	溪鲑	62
+xi gui	蠵龟	121
+xi gui tong	蠵龟筒	62
+xi han lian zi cao	喜旱莲子草	94
+xi hu shu	蜥虎属	73
+xi ji lv	西吉驴	62
+xi jiao ci ya mu	蜥脚次亚目	70
+xi jin gui ke	犀金龟科	76
+xi jin yan huang qi	锡金岩黄耆	62
+xi ke an shi	希科安实	62
+xi la lie quan	希腊猎犬	76
+xi la liu gui	希腊陆龟	70
+xi la mu yang quan	希腊牧羊犬	67
+xi le di mu yang quan	喜乐蒂牧羊犬	136
+xi le di quan	喜乐帝犬	82
+xi li bei si liu gui	西里贝斯陆龟	67
+xi li han geng	西里汉梗	98
+xi li han geng	西里汗梗	62
+xi lian cao	豨莶草	117
+xi long	膝龙	70
+xi ma la ya bai tou she	喜玛拉雅白头蛇	62
+xi ma la ya han ta	喜马拉雅旱獭	100
+xi ma la ya mao	喜马拉雅猫	114
+xi ma la ya wu jiu	喜马拉雅兀鹫	75
+xi mang she	细盲蛇	70
+xi mu li ke mao	希姆利克猫	88
+xi niao	犀鸟	144
+xi niu jia chong	犀牛甲虫	70
+xi pan du juan	溪畔杜鹃	82
+xi pi liu wei shou gong	细皮瘤尾守宫	73
+xi shan dun tou she	喜山钝头蛇	62
+xi shan wu jiu	喜山兀鹫	62
+xi shan xiao tou she	喜山小头蛇	62
+xi shan yan xi	喜山岩蜥	62
+xi shui si fang	浠水四方	67
+xi wa ge	希瓦格	75
+xi wen wei ying	细纹苇莺	62
+xi xie ke	溪蟹科	62
+xi ya chai	西亚豺	75
+xi yin du hai niu	西印度海牛	89
+xi yu	习鱼	113
+xi ze que	喜泽鹊	86
+xi zu guan gong xie	细足关公蟹	62
+xia ce ying	夏厕蝇	85
+xia guo	夏过	140
+xia hu yu	鰕虎鱼	110
+xia hu yu ke	鰕虎鱼科	86
+xia kong lei	下孔类	86
+xia kong ya gang	下孔亚纲	67
+xia kong zong mu	下孔总目	73
+xia lu shu tu	狭颅鼠兔	62
+xia wei yi hui bai bian fu	夏威夷灰白蝙蝠	84
+xia wei yi kuang	夏威夷狂	73
+xian chong lei dong wu	藓虫类动物	87
+xian dai fen lei xue jia gei	现代分类学家给	62
+xian dai mu	显带目	67
+xian dai yu ye xin xi	现代渔业信息	73
+xian jiao ya mu	显角亚目	62
+xian nv nian	仙女鲶	62
+xian xing dong wu men	线形动物门	91
+xian yu yue ting ji	鲜鱼曰脡祭	75
+xian zhu xing ying xiang	显著性影响	115
+xiang bi bei	象鼻贝	62
+xiang chang shu	香肠树	81
+xiang chun yan	香醇雁	89
+xiang dou jing lei	香豆精类	112
+xiang fan chu tian	襄樊楚天	73
+xiang gu shan hu	香菇珊瑚	70
+xiang hua ling	湘华鲮	73
+xiang jiang ye li	湘江野鲤	81
+xiang jiao jia jing xiang bi chong	香蕉假茎象鼻虫	62
+xiang li you ban ming	香梨优斑螟	62
+xiang qian huai lei chu long	镶嵌踝类初龙	62
+xiang qian pian	镶嵌片	88
+xiang quan xi ya ke	项圈蜥亚科	78
+xiang ri kui ming	向日葵螟	79
+xiang tun ya mu	箱鲀亚目	62
+xiang xian jiao qi e	响弦角企鹅	73
+xiao ban ji wei	小斑几维	67
+xiao ban ji wei niao	小斑几维鸟	62
+xiao ban ji weng	小斑姬鹟	62
+xiao ban mao	小斑猫	75
+xiao bi si	小鸊鷉	114
+xiao bi si shu	小鸊鷉属	67
+xiao bian fu ya mu	小蝙蝠亚目	94
+xiao che lun chong shu	小车轮虫属	80
+xiao chi ling mao	小齿灵猫	75
+xiao chi ri ben yin yu	小齿日本银鱼	67
+xiao chi ye zi mao	小齿椰子猫	67
+xiao cui niao shu	笑翠鸟属	62
+xiao die ke	绡蝶科	62
+xiao dou niu quan	小斗牛犬	98
+xiao du fu yu	小杜父鱼	62
+xiao er da ying hou	小耳大婴猴	62
+xiao er quan	小耳犬	67
+xiao er si yan wei feng die	肖尔斯燕尾凤蝶	62
+xiao feng tou yan ou	小凤头燕鸥	62
+xiao fu xi zong	硝呋烯腙	83
+xiao gua chong bing	小瓜虫病	118
+xiao gua chong shu	小瓜虫属	78
+xiao hong piao chong	小红瓢虫	78
+xiao hua xun huan qiang	消化循环腔	82
+xiao huang ban nong die	小黄斑弄蝶	85
+xiao huang fen die	小黄粉蝶	67
+xiao huang juan ye e	小黄卷叶蛾	73
+xiao hui	小鮰	67
+xiao hui die ke	小灰蝶科	67
+xiao hui zhang jiao tian niu	小灰长角天牛	62
+xiao jin qian gui	小金钱龟	97
+xiao ke dong wu qun	小壳动物群	80
+xiao kou hei lu	小口黑鲈	83
+xiao lan hui die	小蓝灰蝶	62
+xiao li	小鲤	167
+xiao li jia bu long	小力加布龙	62
+xiao lie tu gou	小猎兔狗	80
+xiao ling gou	小灵狗	98
+xiao lou ji jing	小露脊鲸	70
+xiao lou wei jia	小露尾甲	73
+xiao lu jiao shan hu	小鹿角珊瑚	67
+xiao mai hui fei shi	小麦灰飞虱	67
+xiao mai nian chong	小麦粘虫	80
+xiao man yue ha	小满月蛤	73
+xiao mao hu zi	小猫虎子	75
+xiao mao luo	小帽螺	62
+xiao mao piao chong	小毛瓢虫	62
+xiao mao tou ying	笑猫头鹰	70
+xiao mao wei	小毛猬	78
+xiao mao zu shu	小毛足鼠	82
+xiao mei shan zhu	小梅山猪	90
+xiao ming	效鸣	103
+xiao mo	小膜	124
+xiao mo xiang jing	小抹香鲸	107
+xiao mo xiang jing shu	小抹香鲸属	81
+xiao mo xiang jing ya ke	小抹香鲸亚科	70
+xiao ni long	肖尼龙	75
+xiao nong die	小弄蝶	70
+xiao ou	笑鸥	105
+xiao pi ti	小鷿鷈	73
+xiao qi	小鮨	62
+xiao que	小雀	190
+xiao que ying	小雀鹰	92
+xiao shao	肖蛸	73
+xiao she xing bei	小舌形贝	62
+xiao she ying shui mu	小舌硬水母	73
+xiao si jiao she	小四脚蛇	86
+xiao sun	笑隼	62
+xiao tu po	小兔猼	67
+xiao wan zui hua mei	小弯嘴画眉	70
+xiao wei han yang	小尾寒羊	198
+xiao wei han yang yang zhi	小尾寒羊养殖	125
+xiao wei ling	小苇羚	83
+xiao wu	孝乌	70
+xiao xian jiao mu du e	小线角木蠹蛾	75
+xiao xiao	小鸮	91
+xiao xiao	笑鸮	62
+xiao xing hong qian bi	小型红铅笔	62
+xiao xing mu	鸮形目	94
+xiao xing su ge lan mu yang quan	小型苏格兰牧羊犬	98
+xiao xing tou zhuo mu niao	小星头啄木鸟	73
+xiao xing xue na rui quan	小型雪纳瑞犬	84
+xiao xiong mao ya ke	小熊猫亚科	62
+xiao ya	啸鸭	67
+xiao yan jin xian ba	小眼金线鲃	62
+xiao yan wei	小燕尾	100
+xiao yao zhu ke	逍遥蛛科	83
+xiao ye jia	肖叶甲	79
+xiao ye jia ke	肖叶甲科	76
+xiao ye mao	小叶猫	67
+xiao ye rong mu shi	小叶榕木虱	70
+xiao ye ying	小夜鹰	89
+xiao yi zhi	小翼指	78
+xiao yin bao zi chong	小隐孢子虫	95
+xiao ying bai yi	小楹白蚁	62
+xiao ying e	小硬鳄	78
+xiao ying jie duan	效应阶段	110
+xiao ying nong du	效应浓度	76
+xiao ying wu	鴞鹦鹉	62
+xiao yu xie	小玉蟹	62
+xiao yuan ha	小圆蛤	73
+xiao yuan ye jia	小猿叶甲	62
+xiao yue mu jin zhu	小悦目金蛛	62
+xiao zao qiao chong	小造桥虫	91
+xiao zao qiao ye e	小造桥夜蛾	67
+xiao zhao chao xie	小招潮蟹	75
+xiao zhi yuan tiao jia	小直缘跳甲	62
+xiao zhua shui ta	小爪水獭	100
+xiao zi ban die	小紫斑蝶	84
+xiao zui bei mu	小嘴贝目	73
+xie chi long	楔齿龙	70
+xie chun	蝎蝽	88
+xie fen zu	携粉足	83
+xie ling ke	蝎蛉科	70
+xie meng	蟹獴	73
+xie mu	蝎目	107
+xie nu	蟹奴	108
+xie pi guang li	写皮光鲤	67
+xie shen jia tan jie e	邪神加坦杰厄	76
+xie shi shan zao	谢氏山蚤	62
+xie shu	鞋树	111
+xie wei lv jiu	楔尾绿鸠	70
+xie wei ou	楔尾鸥	62
+xie wen mao zhu	斜纹猫蛛	67
+xie xing fu ha	楔形斧蛤	62
+xie ye gang	楔叶纲	62
+xie yi zong mu	楔翼总目	73
+xie yu	谐鱼	105
+xie zi yang zhi ji shu	蝎子养殖技术	70
+xin an jiang hong zun yu	新安江虹鳟鱼	70
+xin ban ci wei yu	心斑刺尾鱼	70
+xin bao hua	鑫宝华	67
+xin cheng yi bing du	新城疫病毒	128
+xin da liu hou	新大陆猴	94
+xin da liu yan que ke	新大陆燕雀科	67
+xin dai shu	新袋鼠	93
+xin de hong niu	辛地红牛	62
+xin die	信蝶	109
+xin dui xia shu	新对虾属	78
+xin fu zu mu	新腹足目	82
+xin han xia ji	新汉夏鸡	70
+xin he lan shu	新荷兰鼠	99
+xin huai zhu	新淮猪	111
+xin hui	新灰	121
+xin ji nei ya ji le niao	新几内亚极乐鸟	67
+xin ji nei ya lu yu	新几内亚鲈鱼	83
+xin ji xi mao yang	新吉细毛羊	84
+xin jia	薪甲	87
+xin jia po dong wu yuan	新加坡动物园	121
+xin jiang da tou yu	新疆大头鱼	102
+xin jiang he niu	新疆褐牛	105
+xin jiang luo zhong chun yu	新疆裸重唇鱼	76
+xin jiang lv	新疆驴	103
+xin jiang ma lu	新疆马鹿	86
+xin jiang mei li nu yang	新疆美利奴羊	62
+xin jiang mo hu	新疆漠虎	62
+xin jiang si zhua liu gui	新疆四爪陆龟	62
+xin jiang xi yang mao	新疆细羊毛	92
+xin liu yuan fu ying	新陆原伏蝇	67
+xin lu mu	新芦木	86
+xin lu tiao shu ya ke	心颅跳鼠亚科	62
+xin mo xi ge lang	新墨西哥狼	70
+xin xi lan hong zui ou	新西兰红嘴鸥	70
+xin xing hai dan mu	心形海胆目	62
+xin yue bei mu	新月贝目	62
+xin yue jin yu	新月锦鱼	76
+xin yue xing ban wen	新月形斑纹	73
+xing bai xue deng e	星白雪灯蛾	70
+xing chong dong wu	星虫动物	82
+xing chong dong wu men	星虫动物门	70
+xing chong men	星虫门	67
+xing cong gui	星丛龟	62
+xing dian dong fang tun	星点东方鲀	70
+xing gan xia	性感虾	67
+xing hua da zha xie	兴化大闸蟹	67
+xing jun yi ya ke	行军蚁亚科	79
+xing ye gui	星业龟	62
+xing yi ya zhou lin chi yu	兴义亚洲鳞齿鱼	73
+xing yun bai yu	星云白鱼	73
+xiong can e	雄蚕蛾	129
+xiong chuang	胸窗	73
+xiong di dao xie chi xi	兄弟岛楔齿蜥	62
+xiong mao niu	熊猫牛	82
+xiong mao quan	熊猫犬	106
+xiong mao ya ke	熊猫亚科	92
+xiong mo mu li gu	胸膜牡蛎菇	62
+xiong xing fu zhi	雄性附肢	75
+xiong ya li ku wei si quan	匈牙利库维斯犬	62
+xiong ya li wei si la quan	匈牙利维斯拉犬	62
+xiong ya li ying mao	匈牙利硬毛	67
+xiu gou	袖狗	101
+xiu hua ji shu ruo xie	绣花脊熟若蟹	67
+xiu zhen gou	袖珍狗	108
+xu nu yi	蓄奴蚁	73
+xu pu e	溆浦鹅	103
+xu weng	蛡螉	62
+xu yu	须鱊	67
+xuan mu	玄牡	113
+xue li lou dou wang zhi zhu	雪梨漏斗网蜘蛛	70
+xue sai mei	血鳃霉	67
+xue xie mao	雪鞋猫	95
+xue ye ji sheng chong	血液寄生虫	105
+xue ying lang	雪影狼	70
+xun yu	蟫鱼	79
+ya bing du xing gan yan	鸭病毒性肝炎	112
+ya cheng ti da xiong mao	亚成体大熊猫	106
+ya da bo la xiang gui	亚达伯拉象龟	75
+ya dan wei yi miao	亚单位疫苗	131
+ya fei cao ling	亚非草蛉	70
+ya fei ma feng	亚非马蜂	67
+ya he tun	亚河豚	116
+ya hui die	雅灰蝶	67
+ya ji xing du xing zuo yong	亚急性毒性作用	67
+ya ke li yu gang	亚克力鱼缸	98
+ya ma sun hai niu	亚马孙海牛	67
+ya mai jia cang shu	牙买加仓鼠	67
+ya ping ke	牙鲆科	73
+ya qian niao	牙签鸟	93
+ya qiu sheng zhi	芽球生殖	62
+ya xing ci	牙形刺	105
+ya zhou lie bao	亚洲猎豹	82
+ya zui zong	鸭嘴鯮	67
+yan ban gui	眼斑龟	93
+yan ban zhao gui	眼斑沼龟	73
+yan bian niu	延边牛	102
+yan cao qian ye e	烟草潜叶蛾	83
+yan fu mao jiao yan	烟腹毛脚燕	62
+yan hai long	盐海龙	62
+yan hu ying	盐湖蝇	73
+yan jin wu gu ji	盐津乌骨鸡	91
+yan mo	咽磨	73
+yan qian niao	燕千鸟	92
+yan quan xiong	眼圈熊	95
+yan sha yuan zi	盐沙苑子	70
+yan suan jin gang wan an	盐酸金刚烷胺	125
+yan suan jin gang yi an	盐酸金刚乙胺	103
+yan suan lv bing qin zhu she	盐酸氯丙嗪注射	80
+yan suan wei fu an	盐酸胃复安	70
+yan tai san kang ji	烟台糁糠鸡	76
+yan yuan shan xi ni	盐源山溪鲵	62
+yan zhong fen ge	严重分割	107
+yan zi ge	燕子鸽	91
+yang cong ji ma	洋葱蓟马	62
+yang du juan	洋杜鹃	122
+yang er wei zhou e	杨二尾舟蛾	85
+yang pi mao yi ti	羊皮毛一体	85
+yang xiao zhou e	杨小舟蛾	100
+yang yu jing	养鱼经	124
+yang zhi an wen dong fang tun	养殖暗纹东方鲀	75
+yang zhi hong qi dong fang tun	养殖红鳍东方鲀	73
+yang zhi jiao ye feng	杨直角叶蜂	84
+yang zhi yu lei yue dong	养殖鱼类越冬	62
+yao cai jia	药材甲	85
+yao juan mu	咬鹃目	82
+yao wen ke	摇蚊科	90
+yao wen xi e	爻纹细蛾	84
+yao wen you chong	摇蚊幼虫	116
+yao wu nai shou xing	药物耐受性	116
+yao xie	药蟹	82
+yao yong dong wu	药用动物	141
+yao yong shou	药用兽	97
+ye bei ke	叶鹎科	62
+ye cao ban qian ying	叶草斑潜蝇	75
+ye cao yu	野草鱼	84
+ye cun shui mu	野村水母	62
+ye feng hu	夜蜂虎	79
+ye guang mao	夜光猫	70
+ye he tao sheng mao guan ya	野核桃声毛管蚜	62
+ye jia ke	叶甲科	93
+ye ling ya ke	野鲮亚科	79
+ye lu	叶鹿	101
+ye lu shu	夜鹭属	79
+ye luo dao da xi yi	耶罗岛大蜥蜴	90
+ye mao niu	野牦牛	165
+ye mi	叶麋	62
+ye mi xiong	耶米熊	73
+ye niao	冶鸟	89
+ye pian	腋片	62
+ye sheng da xiong mao	野生大熊猫	157
+ye sheng dong wu si yang ye	野生动物饲养业	73
+ye sheng long mao	野生龙猫	104
+ye sheng xi niu	野生犀牛	90
+ye si	曳丝	78
+ye ti dan an suan	液体蛋氨酸	116
+ye tu mao	野兔毛	103
+ye tu re tu la gan jun	野兔热土拉杆菌	67
+ye wei bi hu	叶尾壁虎	88
+ye weng	蠮螉	79
+ye xia mu	叶虾目	62
+ye xie	椰蟹	75
+ye xin ye jia	椰心叶甲	132
+ye xin ye jia nie xiao feng	椰心叶甲啮小蜂	70
+ye xing hai long	叶形海龙	62
+ye xing hu	夜行虎	70
+ye xing xing dong wu	夜行性动物	134
+ye ying ke	夜鹰科	70
+ye ying mu	夜鹰目	86
+ye yuan jie	椰圆蚧	70
+ye zhuang luo tou tao chong	叶状裸头绦虫	62
+ye zhuang wei zu	叶状伪足	82
+ye zi chong	叶子虫	84
+ye zi luo	椰子螺	76
+ye zi yi xiong ye jia	椰子缢胸叶甲	73
+ye zu dong wu	叶足动物	85
+ye zu dong wu men	叶足动物门	80
+yi ban jian chi hu	一般剑齿虎	67
+yi can	蚁蚕	120
+yi chong	螠虫	87
+yi chuan gong cheng xiao shu	遗传工程小鼠	98
+yi da li hui gou	意大利灰狗	70
+yi dian hui die	一点灰蝶	62
+yi dian tu e gan ying	一点突额杆蝇	62
+yi hao ban hong long	一号半红龙	70
+yi hua xing zha can	一化性柞蚕	67
+yi jiao jing ke	一角鲸科	78
+yi jiao yu	一角鱼	75
+yi la	异鱲	75
+yi le cun bing zhi xi chong	怡乐村并殖吸虫	76
+yi li gong yu	伊犁弓鱼	70
+yi li sha bai xiang quan	伊丽莎白项圈	84
+yi meng shi zu quan xie	沂蒙十足全蝎	62
+yi ou	遗欧	114
+yi pan bing zhi xi chong	异盘并殖吸虫	62
+yi se lie jin xie	以色列金蝎	88
+yi sheng yu	医生鱼	111
+yi wei sa lie quan	伊维萨猎犬	67
+yi xi si long	伊希斯龙	67
+yi xian qian bi	一线铅笔	73
+yi xian zhi sheng ji	一线直升机	62
+yi xing ya gang	翼形亚纲	78
+yi xue jie zhi dong wu	医学节肢动物	111
+yi xue ru chong	医学蠕虫	110
+yi zhi long	翼指龙	88
+yin bao ying	银报应	75
+yin dao mao di chong	阴道毛滴虫	153
+yin du bai bei wu jiu	印度白背兀鹫	70
+yin du hong xiao chou	印度红小丑	67
+yin du liu gui	印度陆龟	78
+yin du mao	印度猫	89
+yin du mi feng	印度蜜蜂	67
+yin du qiang yu	印度枪鱼	70
+yin du shui niu	印度水牛	82
+yin du tu ying	印度秃鹰	70
+yin du xi niu	印度犀牛	98
+yin du xiao mao you	印度小猫鼬	62
+yin du xing ban liu gui	印度星斑陆龟	70
+yin du xing gui	印度星龟	112
+yin du yang yuan ji jiao diao	印度洋圆髻角吊	62
+yin du ye gou	印度野狗	73
+yin du ye lv	印度野驴	70
+yin du ye niu	印度野牛	103
+yin du zhi na hu	印度支那虎	88
+yin er mo hu	隐耳漠虎	62
+yin jia wu mao quan	印加无毛犬	62
+yin jiao zhong guo ken shi shou	银郊中国肯氏兽	62
+yin ke xiao ying	印刻效应	88
+yin mian jin chai gu	印缅金钗股	67
+yin ni hu	印尼虎	81
+yin sui xing wei	印随行为	62
+yin tai shui kong shao	印太水孔蛸	67
+yin tiao xiao nong die	银条小弄蝶	67
+yin xing chao xiao juan ye e	银杏超小卷叶蛾	79
+yin ye du juan	银叶杜鹃	79
+ying ba quan	鹰叭犬	84
+ying chi	缨翅	103
+ying chi mu	缨翅目	103
+ying ci gao yuan qiu	硬刺高原鳅	67
+ying di qi sheng huo	营底栖生活	101
+ying gao chong ya mu	英高虫亚目	62
+ying guang chang feng die	荧光裳凤蝶	92
+ying guang jia dan bao jun	荧光假单胞菌	103
+ying guang wu zei	荧光乌贼	79
+ying guang xun	萤光蕈	88
+ying guang zhu	荧光猪	111
+ying guo da mao	英国大猫	78
+ying guo di yi mao	英国第一猫	75
+ying guo dou niu quan	英国斗牛犬	129
+ying guo gu dai mu yang quan	英国古代牧羊犬	133
+ying guo ke ka quan	英国可卡犬	121
+ying guo ke ka zhang mao lie quan	英国可卡长毛猎犬	86
+ying guo lao shi dou niu quan	英国老式斗牛犬	67
+ying guo li se mao	英国栗色猫	73
+ying guo lie hu quan	英国猎狐犬	97
+ying guo luo mu ni yang	英国罗姆尼羊	62
+ying guo ma shi ti fu	英国马士提夫	98
+ying guo ma shi ti fu quan	英国马士提夫犬	84
+ying guo si pu lin jie huang	英国斯普林杰獚	62
+ying guo xiao xing lie mian quan	英国小型猎免犬	62
+ying guo xun xue lie quan	英国寻血猎犬	79
+ying guo zhang mao lie quan	英国长毛猎犬	67
+ying guo zhang mao mao	英国长毛猫	79
+ying guo zhi shi lie quan	英国指示猎犬	84
+ying guo zhi shi quan	英国指示犬	85
+ying hou	婴猴	118
+ying hou shu	婴猴属	78
+ying jiao mu	硬鲛目	62
+ying ke	鹰科	143
+ying ke ha	硬壳蛤	93
+ying kou zeng zhi shi yan zhan	营口增殖实验站	67
+ying lin zong mu	硬鳞总目	67
+ying mao lie hu geng	硬毛猎狐梗	67
+ying mao shu	硬毛鼠	75
+ying mao wei xi la lie quan	硬毛维希拉猎犬	67
+ying mao zhi shi ge li fen quan	硬毛指示格里芬犬	89
+ying mu	缨幕	62
+ying sai chong	缨鳃虫	76
+ying shan hong ya shu	映山红亚属	67
+ying shen nv yao	鹰身女妖	138
+ying tao gu ya	樱桃谷鸭	137
+ying tao ji	樱桃鸡	92
+ying tao yu	樱桃鱼	85
+ying tian gong si	营田公司	80
+ying tou ma shen you yi shou	鹰头马身有翼兽	103
+ying wei chong	缨尾虫	62
+ying wei mu	缨尾目	78
+ying wei ya	硬尾鸭	81
+ying wen ke	瘿蚊科	83
+ying wu ke	鹦鹉科	110
+ying xiao	鹰鸮	95
+ying xiao feng	缨小蜂	82
+ying yan	迎燕	136
+ying yan jing	鹰眼睛	121
+ying yang ge yuan	营养个员	67
+ying yang xing ji bing	营养性疾病	137
+ying you	萤鱿	83
+ying yu	赢鱼	103
+ying zhong niao	营冢鸟	84
+ying zhong xiao xing tu	英种小型兔	62
+ying zhua long	鹰爪龙	70
+ying zi chong	影子虫	91
+ying zui zhua	鹰嘴爪	62
+ying zun	樱鳟	62
+yong die	庸鲽	87
+yong jian suo zi xie	拥剑梭子蟹	67
+yong kang hui e	永康灰鹅	91
+you bian mu	有鞭目	62
+you bian xie	有鞭蝎	75
+you cai ye lou wei jia	油菜叶露尾甲	62
+you chi ya gang	有翅亚纲	94
+you dai lei bu ru dong wu	有袋类哺乳动物	95
+you dai lei dong wu	有袋类动物	116
+you dai mu	有袋目	103
+you dang zhong	游荡种	62
+you die	幽蝶	131
+you du yu lei	有毒鱼类	108
+you ji mu	有棘目	73
+you ji xi chan	疣棘溪蟾	62
+you jia ya mu	有甲亚目	62
+you kong chong mu	有孔虫目	73
+you wei xi hu	疣尾蜥虎	62
+you yue	甴曱	94
+you yue ban fen die	优越斑粉蝶	70
+you zha ma zha	油炸蚂蚱	111
+you zhua lei	有爪类	78
+yu can mu	芋参目	62
+yu chong jing	鱼虫净	70
+yu dong wu dui hua	与动物对话	96
+yu hai nian qiu jun	鱼害粘球菌	90
+yu jiao yuan dan bai	鱼胶原蛋白	135
+yu jun ying	俞君英	129
+yu lei ren gong fan zhi	鱼类人工繁殖	91
+yu lei zi yuan ping gu	鱼类资源评估	78
+yu ling	鱼舲	70
+yu mao guan dao	羽毛关刀	67
+yu mao wei wu zhong	羽毛尾蜈蚣	62
+yu mi zuan xin chong	玉米钻心虫	92
+yu mo	榆蘑	94
+yu quan zhua man	榆全爪螨	62
+yu she jian chi xiang	榆社剑齿象	67
+yu ye xin xi hua	渔业信息化	103
+yu yi	鱼医	128
+yuan ban xiao tou she	圆斑小头蛇	62
+yuan bi ju xi	圆鼻巨蜥	108
+yuan cheng ge	远程鸽	135
+yuan chi zi ban die	圆翅紫斑蝶	67
+yuan diao	缘吊	107
+yuan dong shu ying	远东树莺	81
+yuan gai gui	原盖龟	62
+yuan gong xing fu	员工幸福	116
+yuan gou dui xia	缘沟对虾	67
+yuan hai suo zi xie	远海梭子蟹	62
+yuan hou ya mu	猿猴亚目	99
+yuan jiao xi	远角犀	76
+yuan kang xiu er yuan ke	原康修尔猿科	67
+yuan mao mu	缘毛目	80
+yuan pu ji kou xi chong	圆圃棘口吸虫	62
+yuan tuo wei liang	鼋鼍为梁	76
+yuan xi jiao ci ya mu	原蜥脚次亚目	67
+yuan xian chong mu	圆线虫目	67
+yuan xing chong	圆形虫	92
+yuan xing dian pao chong	圆形碘泡虫	70
+yuan xing dong wu men	圆形动物门	67
+yuan xing wei	圆型尾	80
+yuan ye chong	猿叶虫	100
+yuan ye mu	圆叶目	88
+yuan zhi xie	圆趾蟹	73
+yuan zhu	圆蛛	103
+yue bei fu lou huang	越北腹露蝗	99
+yue e	越鹅	96
+yue guang luo	月光螺	79
+yue han lan de hu die yu	约翰兰德蝴蝶鱼	62
+yue ji bai lun dun jie	月季白轮盾蚧	62
+yue ji bai lun jie	月季白轮蚧	62
+yue ji ye feng	月季叶蜂	76
+yue jia yu	月甲鱼	81
+yue ke jun quan	约克郡犬	103
+yue ke na si zao	约克那斯藻	62
+yue ke xia geng quan	约克夏梗犬	81
+yue long shu	跃龙属	62
+yue nan bu niao zhu	越南捕鸟蛛	78
+yue nan mao	越南猫	83
+yue nan xian	越南鹇	62
+yue qian long	越前龙	181
+yue qian shui mu	越前水母	80
+yue qian xie	越前蟹	70
+yue ren dao shang yu gou	越人道上遇狗	62
+yue se quan	约瑟犬	86
+yue wa wei	粤瓦韦	62
+yue wei chong	跃尾虫	62
+yue xuan mu bing tian niu	栎旋木柄天牛	70
+yun ban bai tiao tian niu	云斑白条天牛	62
+yun ban fen die	云斑粉蝶	73
+yun ban hui	云斑鮰	93
+yun ban luo jia xia hu yu	云斑裸颊虾虎鱼	106
+yun dai hong yan die	云带红眼蝶	62
+yun fen die	云粉蝶	67
+yun nan ban xi mao yang	云南半细毛羊	76
+yun nan bi ke gui	云南闭壳龟	89
+yun shi xi le di	陨石喜乐蒂	108
+yun wen mao sha	云纹猫鲨	73
+za gu	杂骨	136
+za shi xing dong wu	杂食性动物	133
+zai yu bei song bian zhuan zhi	载于北宋编撰之	67
+zai zhu suo jun xing chang yan	仔猪梭菌性肠炎	79
+zai zhu xin xi	仔猪信息	70
+zao jin huo	枣尽蠖	62
+zha can shi fu ji ying	柞蚕饰腹寄蝇	75
+zha dan yu	炸弹鱼	103
+zha yu	栅鱼	67
+zhai ni yu	宅泥鱼	62
+zhan mu si huo lie niao	詹姆斯火烈鸟	75
+zhan si	蛅蟖	62
+zhan yi	战蚁	98
+zhan you mian ji	占有面积	124
+zhan yu	鳣鱼	88
+zhang bai shan ye sheng ma yi	长白山野生蚂蚁	83
+zhang bei ma	张北马	97
+zhang bi yuan ke dong wu	长臂猿科动物	67
+zhang cu mao du juan	长粗毛杜鹃	62
+zhang du hu huang sang yu	涨渡湖黄颡鱼	73
+zhang he chun shen	长颌鰆鯵	70
+zhang ji wen chong bing	长棘吻虫病	62
+zhang jiang shui chan yan jiu suo	长江水产研究所	125
+zhang jiao chi wa	长脚赤蛙	62
+zhang jiao ye shu	长脚爷叔	67
+zhang juan mao lie quan	长卷毛猎犬	62
+zhang le hui e	长乐灰鹅	70
+zhang le ri yue bei	长肋日月贝	73
+zhang mao xi niu	长毛犀牛	97
+zhang mao xian luo mao	长毛暹罗猫	76
+zhang mao xie	长毛蟹	75
+zhang mao zhi zhu ying	长毛蜘蛛鹰	75
+zhang nao cao	樟脑草	84
+zhang nao huang suan na	樟脑磺酸钠	99
+zhang sha da bei nong	长沙大北农	79
+zhang sha guang an	长沙广安	67
+zhang sha jia da	长沙加大	89
+zhang sha tian yi	长沙天一	78
+zhang sha zhong da	长沙中大	97
+zhang shi can	张氏餐	84
+zhang wei de fo fa seng	长尾地佛法僧	89
+zhang wei lin xiao	长尾林鸮	70
+zhang wei long mao	长尾龙猫	70
+zhang wei que	长尾雀	86
+zhang wei xue ya mu	长尾鳕亚目	62
+zhang wen dai diao	长吻袋貂	67
+zhao cai mao yu	招财猫鱼	62
+zhao chao xie shu	招潮蟹属	67
+zhao de kui she	沼地蝰蛇	67
+zhao ji zi	照鸡子	67
+zhao ke	鮡科	86
+zhao ye yu shi zi	照夜玉狮子	116
+zhe chong	蜇虫	111
+zhe chong	蟅虫	107
+zhe jia chong mu	褶颊虫目	76
+zhe jiang bai e	浙江白鹅	85
+zhe jiang hua xi xie	浙江华溪蟹	73
+zhe jiang tian tai pen de	浙江天台盆地	73
+zhe jiang zhang xing mei shan pou mian	浙江长兴煤山剖面	70
+zhe jiang zhong bai zhu	浙江中白猪	70
+zhen gu yu ci ya gang	真骨鱼次亚纲	62
+zhen ji	榛鸡	130
+zhen ju jiang ya pian	珍菊降压片	133
+zhen mao shou huo yi	针毛收获蚁	81
+zhen ye xiao zhua man	针叶小爪螨	76
+zhen zhu bei mu	珍珠贝目	75
+zhen zhu dao diao	珍珠倒吊	78
+zhen zhu dou niang	珍珠豆娘	62
+zhen zhu gou	珍珠狗	92
+zhen zhu gou tou	珍珠狗头	79
+zhen zhu gou tou yu	珍珠狗头鱼	62
+zhen zhu hu	珍珠虎	86
+zhen zhu ji miao	珍珠鸡苗	107
+zheng hong ji tuan	正虹集团	110
+zheng xing bei mu	正形贝目	62
+zheng xiong gua jie piao chong	整胸寡节瓢虫	62
+zhi can	栉蚕	81
+zhi chi ci wei yu	栉齿刺尾鱼	67
+zhi e rong ao xie	直额绒螯蟹	73
+zhi fu ni xie	直腹拟蝎	62
+zhi gang	蛭纲	102
+zhi hai xing	指海星	91
+zhi he shi jun	志贺氏菌	138
+zhi ji gu luo	栉棘骨螺	67
+zhi jiang yao	栉江珧	93
+zhi jie fa yu	直接发育	109
+zhi kong shan bei	栉孔扇贝	123
+zhi li huan mao yin	直隶环毛蚓	67
+zhi li xiao zhi sui man	智利小植绥螨	67
+zhi long	植龙	136
+zhi ma jian	芝麻剑	98
+zhi mang huan mao yin	栉盲环毛蚓	81
+zhi nv yin ou	织女银鸥	62
+zhi shi xing kun chong	植食性昆虫	103
+zhi shui mu dong wu	栉水母动物	88
+zhi shui mu dong wu men	栉水母动物门	88
+zhi sui man ke	植绥螨科	70
+zhi wu hai chong	植物害虫	106
+zhi wu ji sheng xian chong	植物寄生线虫	93
+zhi wu yang	植物羊	112
+zhi ying wu luo zhang yu	纸鹦鹉螺章鱼	81
+zhong bu zong shi xi	中部鬃狮蜥	62
+zhong dian se duan mao mao	重点色短毛猫	73
+zhong dian se yi guo duan mao mao	重点色异国短毛猫	75
+zhong dian se ying guo duan mao mao	重点色英国短毛猫	62
+zhong dian zhong chun yu	中甸重唇鱼	78
+zhong dong jin xie	中东金蝎	76
+zhong fu jin hua	重复进化	67
+zhong fu zu mu	中腹足目	89
+zhong gong zhu	种公猪	156
+zhong gu da jiao lu	肿骨大角鹿	92
+zhong guo bai tun ye hou	中国白臀叶猴	87
+zhong guo da bai mao	中国大白猫	70
+zhong guo dian zi ge	中国点子鸽	97
+zhong guo dong wu zi yuan	中国动物资源	92
+zhong guo gu sheng wu hua shi	中国古生物化石	97
+zhong guo guan mao quan	中国冠毛犬	125
+zhong guo he si tan nai niu	中国荷斯坦奶牛	111
+zhong guo huan jing zhi ji	中国环颈雉鸡	81
+zhong guo jun yong ge	中国军用鸽	73
+zhong guo mao xia	中国毛虾	102
+zhong guo mei li nu yang	中国美利奴羊	103
+zhong guo niao lei ye wai shou ce	中国鸟类野外手册	102
+zhong guo qiang wu zei	中国枪乌贼	70
+zhong guo shan bei	中国扇贝	82
+zhong guo shui chan mao yi	中国水产贸易	88
+zhong guo shui niu	中国水牛	94
+zhong guo si da ming yu	中国四大名鱼	94
+zhong guo tu hou	中国兔猴	62
+zhong guo wu zhong hong se ming lu	中国物种红色名录	96
+zhong guo xi	中国犀	109
+zhong guo xi niu	中国犀牛	91
+zhong guo xiao ni	中国小鲵	127
+zhong guo ye tu	中国野兔	87
+zhong guo yu ye jing ji	中国渔业经济	91
+zhong guo yuan tian luo	中国圆田螺	96
+zhong hei mang chun	中黑盲蝽	80
+zhong hou	中猴	137
+zhong hua ao qiao jia	中华奥锹甲	62
+zhong hua de bie	中华地鳖	101
+zhong hua de bie chong	中华地鳖虫	89
+zhong hua dui jiao ling	中华对角羚	125
+zhong hua fen zhi gao xi chong	中华分支睾吸虫	87
+zhong hua feng tou yan ou	中华凤头燕鸥	70
+zhong hua guan gong xie	中华关公蟹	62
+zhong hua guang jian bu jia	中华广肩步甲	62
+zhong hua gui	中华龟	96
+zhong hua jin fang xie	中华近方蟹	67
+zhong hua jiu ci yu	中华九刺鱼	86
+zhong hua jue yan die	中华矍眼蝶	62
+zhong hua nei di chong	中华内滴虫	62
+zhong hua nian ti chong	中华粘体虫	70
+zhong hua nian ti chong bing	中华粘体虫病	70
+zhong hua que chi chong	中华缺翅虫	78
+zhong hua san wei gui bi	中华散尾鬼笔	62
+zhong hua shu yuan	中华曙猿	113
+zhong hua shuang qiang xi chong	中华双腔吸虫	70
+zhong hua tao hua shui mu	中华桃花水母	94
+zhong hua tian yuan mao	中华田园猫	75
+zhong hua tian yuan quan	中华田原犬	89
+zhong hua xiao gong yu	中华小公鱼	62
+zhong hua xiao zhang bi xia	中华小长臂虾	92
+zhong hua xiong mao zhu	中华熊猫猪	62
+zhong hua zhen de bie	中华真地鳖	95
+zhong hua zhi gao xi chong	中华枝睾吸虫	70
+zhong jia ma men xi long	中加马门溪龙	98
+zhong jie fu	中介蝮	86
+zhong ou shan song da xiao du	中欧山松大小蠹	67
+zhong quan ba qian	忠犬八千	70
+zhong sheng dai bu ru dong wu	中生代哺乳动物	106
+zhong wai ming quan you piao	中外名犬邮票	76
+zhong wen zhe bei liu gui	钟纹折背陆龟	62
+zhong yi xue wei ming	中医穴位名	81
+zhong yue ke xia zhu	中约克夏猪	78
+zhou chou gui	绉绸龟	73
+zhou chun sha ke	皱唇鲨科	76
+zhou e	舟蛾	123
+zhou e chi yan feng	舟蛾赤眼蜂	67
+zhou e ke	舟蛾科	81
+zhou mo xiao gou	周末小狗	82
+zhou shi jiao chan	周氏角蝉	62
+zhou wei zu	轴伪足	67
+zhou ye chui zhi yi dong	昼夜垂直移动	75
+zhu bai xi bao yuan chong bing	住白细胞原虫病	92
+zhu bei zhuo hua niao	朱背啄花鸟	62
+zhu bie yu	珠蟞鱼	73
+zhu hai long	珠海龙	111
+zhu hong da du juan	朱红大杜鹃	76
+zhu huan hua hua	朱鹮华华	73
+zhu ji	珠鸡	157
+zhu ji ke	珠鸡科	81
+zhu ju wen ji tou chong	猪巨吻棘头虫	73
+zhu ma dian zheng hong	驻马店正虹	81
+zhu po can	猪婆参	95
+zhu rong	侏狨	62
+zhu ru hai tang tu	侏儒海棠兔	67
+zhu ru mao tou ying	侏儒猫头鹰	80
+zhu ru mo xiang jing	侏儒抹香鲸	79
+zhu ru ye zhu	侏儒野猪	62
+zhu ru zhu	侏儒猪	73
+zhu ru zhuo mu niao	侏儒啄木鸟	73
+zhu ti zhang xiao du	柱体长小蠹	62
+zhu wen jin	朱文锦	142
+zhu xiang ji	竹乡鸡	76
+zhu xin chong	蛀心虫	97
+zhu zhuang shi xian wei jun	柱状嗜纤维菌	78
+zhua wa	爪蛙	112
+zhua wa bao	爪哇豹	67
+zhua wa chai	爪哇豺	67
+zhua wa fu yi	爪哇伏翼	62
+zhua wa mao	爪哇猫	85
+zhua wa xi niu	爪哇犀牛	104
+zhua wa ye niu	爪哇野牛	88
+zhua wa zhang bi yuan	爪哇长臂猿	62
+zhuan ji yin dong wu shi pin	转基因动物食品	90
+zhuan ji yin nai niu	转基因奶牛	102
+zhuan jiao niu ling	转角牛羚	103
+zhuan jie	转节	134
+zhuan xing ji sheng chong	专性寄生虫	73
+zhuan xing yan yang xing	专性厌氧型	67
+zhuan xing zhi yu	专性滞育	67
+zhuang jia cha	壮家叉	67
+zhui chong shen an	锥虫胂胺	83
+zi ban ge	紫斑鸽	73
+zi bei	紫贝	152
+zi bei liang niao	紫背椋鸟	62
+zi bei wei	紫背苇	75
+zi bei wei qian	紫背苇鳽	62
+zi bi kuang ying	紫鼻狂蝇	67
+zi cang shu	紫仓鼠	80
+zi chi liang niao	紫翅椋鸟	94
+zi dan mo	子弹魔	93
+zi fang chong	子方虫	86
+zi gong kong long bo wu guan	自贡恐龙博物馆	127
+zi gong long	自贡龙	80
+zi hui jin she	紫灰锦蛇	75
+zi jia zhi zui tai yang niao	紫颊直嘴太阳鸟	62
+zi qu wen deng e	紫曲纹灯蛾	62
+zi ran fan wei	自然范围	96
+zi se ying guang qing wa	紫色荧光青蛙	62
+zi yin	紫印	137
+zi yu ke	籽鹬科	70
+zong ban jiu	棕斑鸠	67
+zong bei hei tou dong	棕背黑头鸫	70
+zong chi yuan ya que	棕翅缘鸦雀	62
+zong fu du juan	棕腹杜鹃	76
+zong fu xian weng	棕腹仙鹟	70
+zong fu zhuo mu niao	棕腹啄木鸟	90
+zong hei you yuan	棕黑疣螈	62
+zong jing xi niao	棕颈犀鸟	98
+zong juan ye ming rong jian feng	纵卷叶螟绒茧蜂	67
+zong lv ba dan	棕榈巴丹	67
+zong lv feng tou ying wu	棕榈凤头鹦鹉	70
+zong lv ji ma	棕榈蓟马	84
+zong mao	棕茅	62
+zong wei kuang	棕尾鵟	94
+zong wen fu xiao xiao	纵纹腹小鸮	87
+zu lie hu	祖猎虎	80
+zuo jia gai liang zhi ji	左家改良雉鸡	67

@@ -1,0 +1,137 @@
+shui shang le yuan	水上乐园	306
+shui chan shi chang	水产市场	281
+shui ku zhong	水库中	267
+shui dian lu	水电路	258
+shui shang gong yuan	水上公园	251
+shui chan gong si	水产公司	236
+shui dian chang	水电厂	233
+shui shang fen ju	水上分局	233
+shui mu nian hua	水木年华	217
+shui xi men da jie	水西门大街	217
+shui chan yang zhi chang	水产养殖场	207
+shui zhai	水寨	206
+shui nian he	水碾河	202
+shui shang shi jie	水上世界	199
+shui kou cun	水口村	186
+shui ma tou	水码头	183
+shui jing li cheng	水晶郦城	178
+shui xi cun	水西村	178
+shui wei cun	水围村	176
+shui xie hua dou	水榭花都	176
+shui tun shi chang	水屯市场	172
+shui bu	水步	170
+shui dui zi	水碓子	167
+shui li	水沥	163
+shui tian cun	水田村	160
+shui ku xin cun	水库新村	158
+shui mo cun	水磨村	157
+shui zi	水子	155
+shui chan xue yuan	水产学院	153
+shui quan gou	水泉沟	151
+shui qing lu	水清路	149
+shui jing dao	水晶岛	148
+shui li da xia	水利大厦	148
+shui dian lu qiao	水电路桥	144
+shui dian xue yuan	水电学院	144
+shui kou si	水口寺	144
+shui tou she qu	水头社区	143
+shui bei	水背	138
+shui bei yi lu	水贝一路	137
+shui ta jie dao	水塔街道	134
+shui long cun	水龙村	133
+shui liao xiang	水潦乡	132
+shui nan zhuang	水南庄	131
+shui zhu cun	水竹村	131
+shui chan chang	水产场	130
+shui chan da xue	水产大学	130
+shui ai xiang	水隘乡	128
+shui bei cun	水北村	128
+shui chan cun	水产村	128
+shui dian xin cun	水电新村	127
+shui shang xin cun	水上新村	125
+shui liao yi zu xiang	水潦彝族乡	123
+shui ni chang jia shu qu	水泥厂家属区	123
+shui an ren jia	水岸人家	120
+shui chan shi yan chang	水产试验场	120
+shui dong jiang jie dao	水东江街道	120
+shui man qiao	水漫桥	120
+shui yue qin huai	水月秦淮	120
+shui dui zi she qu	水碓子社区	119
+shui guan ju	水管局	119
+shui tan cun	水潭村	119
+shui tian yi jie	水田一街	119
+shui feng lu	水丰路	117
+shui zhu xiang	水竹乡	117
+shui ge cun	水阁村	115
+shui quan zi cun	水泉子村	115
+shui shang gong yuan xi lu	水上公园西路	115
+shui ping cun	水坪村	113
+shui xi cun	水溪村	113
+shui yin cheng	水印城	113
+shui dang dang	水凼凼	110
+shui dao nong chang	水稻农场	110
+shui guan yin	水观音	110
+shui jing cheng	水景城	110
+shui liu cun	水流村	110
+shui men cun	水门村	110
+shui dou	水陡	108
+shui guan xin cun	水关新村	108
+shui jing cun	水径村	108
+shui xiang gong yu	水湘公寓	108
+shui xie hua ting	水榭华庭	108
+shui che hu tong	水车胡同	105
+shui jing tou	水井头	105
+shui kuan xiang	水宽乡	105
+shui shang gong yuan lu	水上公园路	105
+shui chun	水唇	102
+shui hong miao	水洪庙	102
+shui kou li	水口里	102
+shui luo xiang	水洛乡	102
+shui men dong	水门洞	102
+shui shang gong yuan dong lu	水上公园东路	102
+shui tian ping	水田坪	102
+shui xian jie	水仙街	102
+shui yao xiang	水窑乡	102
+shui an ya yuan	水岸雅苑	98
+shui bo ji	水簸箕	98
+shui ge da jie	水阁大街	98
+shui shang gong yuan bei dao	水上公园北道	98
+shui xiu xin cun	水秀新村	98
+shui yu guan zhen	水峪贯镇	98
+shui ao	水澳	93
+shui bu men dou	水部门兜	93
+shui dao liang zhong chang	水稻良种场	93
+shui dui lu kou nan	水碓路口南	93
+shui ling xiang	水岭乡	93
+shui men she qu	水门社区	93
+shui qing zhen	水箐镇	93
+shui shu yu cun	水树峪村	93
+shui ta cun	水踏村	93
+shui xin cai chang	水心菜场	93
+shui yang qiao	水漾桥	93
+shui chan qian jie	水产前街	87
+shui chong cun	水冲村	87
+shui dao zi hu tong	水道子胡同	87
+shui dian cun	水电村	87
+shui keng hu	水坑湖	87
+shui long xiang	水龙乡	87
+shui mo hu tong	水磨胡同	87
+shui ni san chang	水泥三厂	87
+shui wei shui zu xiang	水尾水族乡	87
+shui wu ju hang	税务局巷	87
+shui xin you dian	水心邮电	87
+shui yong keng	水拥坑	87
+shui an cheng shi hua yuan	水岸城市花园	77
+shui chan da lou	水产大楼	77
+shui da yuan	水大院	77
+shui dao hang	水道巷	77
+shui dao zi	水道子	77
+shui fo si	睡佛寺	77
+shui gang cun	水缸村	77
+shui li ting nong chang	水利厅农场	77
+shui tang bao yi zu miao zu xiang	水塘堡彝族苗族乡	77
+shui tun cun wei hui	水屯村委会	77
+shui tun jia yuan	水屯家园	77
+shui wa xiang	水洼乡	77
+shui xi dao	水西道	77
+shui yin xiang	水音乡	77

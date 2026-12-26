@@ -1,0 +1,35 @@
+ai ao wa zhou	艾奥瓦州	306
+ai da he zhou	爱达荷州	230
+ai guo lu	爱国路	206
+ai ti ga er qing zhen si	艾提尕尔清真寺	202
+ai qun da xia	爱群大厦	195
+ai bi hu	艾比湖	182
+ai da	爱达	178
+ai ding hu	艾丁湖	173
+ai deng bao	爱登堡	165
+ai guo cun	爱国村	162
+ai xin	爱新	158
+ai wu	矮屋	145
+ai da hua yuan	爱达花园	142
+ai ling	矮岭	120
+ai rong yuan	爱榕园	117
+ai er mu dong xiang	艾尔木东乡	115
+ai lian cun	爱联村	115
+ai guan ying	艾官营	108
+ai ma xiang	艾玛乡	108
+ai guo dao	爱国道	105
+ai jia wan	艾家湾	105
+ai ke yi yuan	艾克医院	102
+ai lan mu ba ge jie dao	艾兰木巴格街道	98
+ai lian lu	爱联路	98
+ai yang zhen	叆阳镇	98
+ai de da xia	爱地大厦	93
+ai jia zui	艾家嘴	93
+ai li xi hu zhen	艾里西湖镇	93
+ai tao yi shui yuan	爱涛漪水园	93
+ai en guo ji xue yuan	爱恩国际学院	87
+ai lang xiang	矮郎乡	87
+ai hui xian	爱辉县	77
+ai mai chao shi	爱买超市	77
+ai wei er gou jie dao	艾维尔沟街道	77
+ai xi man hu	艾西曼湖	77

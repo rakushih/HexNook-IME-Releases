@@ -1,0 +1,4 @@
+zong cheng jiao liang	总成交量	641
+zong shui ping	总水平	377
+zong he shui	综合税	292
+zong fang jia	总房价	269

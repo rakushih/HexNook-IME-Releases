@@ -1,0 +1,30 @@
+fo shan shi	佛山市	18579
+fo luo li da zhou	佛罗里达州	10913
+fo jiao xie hui	佛教协会	2959
+fo meng te zhou	佛蒙特州	799
+fo shou	佛手	583
+fo lang ge	佛朗哥	551
+fo shan huo che zhan	佛山火车站	333
+fo shan zhong yi yuan	佛山中医院	168
+fo shou su	佛手酥	66
+fo shan mang gong bing	佛山盲公饼	45
+fo shan le yuan	佛山乐园	36
+fo shou jin juan	佛手金卷	34
+fo shou bao	佛手包	19
+fo shou pai gu	佛手排骨	16
+fo shou hai shen	佛手海参	14
+fo shan ao yuan	佛山奥园	11
+fo shou san si	佛手三丝	4
+fo guang xiang	佛光乡	1
+fo shan ke ji xue yuan bei men	佛山科技学院北门	1
+fo shan zhu hou jiang	佛山柱侯酱	1
+fo shou guang du	佛手广肚	1
+fo tang cun	佛堂村	1
+fo de jiao fu wei	佛得角副鳚	0
+fo de jiao yuan wei hu	佛得角圆尾鹱	0
+fo de jiao zhen ju kou yu	佛得角真巨口鱼	0
+fo lan de si	佛兰德斯	0
+fo luo li da duo guan shui mu	佛罗里达多管水母	0
+fo luo li da hai long	佛罗里达海龙	0
+fo luo li da hong du gui	佛罗里达红肚龟	0
+fo luo li da xie shou luo	佛罗里达蟹守螺	0

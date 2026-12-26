@@ -1,0 +1,97 @@
+wu hai hua chu li	无害化处理	953
+wu guan ke	五官科	494
+wu meng chao	吴孟超	369
+wu qian	吴谦	367
+wu jie ping	吴阶平	338
+wu niao	无尿	318
+wu xi	误吸	309
+wu jun cao zuo	无菌操作	278
+wu kun	吴昆	276
+wu shao she	乌梢蛇	238
+wu jun xing yan zheng	无菌性炎症	235
+wu hua qi	雾化器	227
+wu bei zi	五倍子	222
+wu zhu yu	吴茱萸	215
+wu nao er	无脑儿	214
+wu xin fan re	五心烦热	214
+wu xing bing du xing gan yan	戊型病毒性肝炎	210
+wu ji bai feng wan	乌鸡白凤丸	207
+wu luo tuo pin	乌洛托品	203
+wu jing zi zheng	无精子症	198
+wu zhi mao tao	五指毛桃	188
+wu zu ze	吴祖泽	180
+wu shui yi chun	无水乙醇	178
+wu lian de	伍连德	177
+wu long yang xue jiao nang	乌龙养血胶囊	169
+wu ling zhi	五灵脂	164
+wu gong yao shang	蜈蚣咬伤	161
+wu ji gao	无极膏	153
+wu ju tong	吴鞠通	153
+wu jun shui	无菌水	147
+wu lv fen na	五氯酚钠	142
+wu xing xiang sheng xiang ke	五行相生相克	142
+wu ba bi tuo	戊巴比妥	140
+wu dao bing	舞蹈病	140
+wu ling jiao nang	乌灵胶囊	137
+wu she	乌蛇	124
+wu hua xi ru qi	雾化吸入器	112
+wu zi yan zong wan	五子衍宗丸	109
+wu hai ying liu wan	五海瘿瘤丸	106
+wu luo tuo pin rong ye	乌洛托品溶液	106
+wu wei huang lian wan	五味黄连丸	106
+wu shui lv hua gai	无水氯化钙	103
+wu shui pu tao tang	无水葡萄糖	103
+wu xin rong	吴新荣	95
+wu jia pi jiu	五加皮酒	91
+wu jie	午节	91
+wu shui ya liu suan na	无水亚硫酸钠	91
+wu yu	吴萸	91
+wu ba bi tuo na	戊巴比妥钠	87
+wu di	无蒂	87
+wu jin kou fu ye	乌金口服液	87
+wu li zhi liao xue	物理治疗学	87
+wu wei xiao du yin	五味消毒饮	87
+wu tang	吴瑭	76
+wu wei sha ji san	五味沙棘散	76
+wu xing xi bao liu	无性细胞瘤	76
+wu you kong qi ya suo ji	无油空气压缩机	76
+wu bei ke li	乌贝颗粒	69
+wu fu li duo pian	五氟利多片	69
+wu li yin zi liao fa	物理因子疗法	69
+wu wei lai an suan pian	五维赖氨酸片	69
+wu wei zi wan	五味子丸	69
+wu gao zheng	无睾症	61
+wu geng tai ping wan	五更太平丸	61
+wu pi yin	五皮饮	61
+wu she zhi yang wan	乌蛇止痒丸	61
+wu shui liu suan mei	无水硫酸镁	61
+wu suan ci er chun pian	戊酸雌二醇片	61
+wu wei an shen ke li	五味安神颗粒	61
+wu wei yong	邬维庸	61
+wu xue qing pei yang ji	无血清培养基	61
+wu zhong bi	武忠弼	61
+wu ben mei si	乌苯美司	48
+wu dai ruan gao	蜈黛软膏	48
+wu di dan jiao nang	无敌丹胶囊	48
+wu di zhi tong cha ji	无敌止痛搽剂	48
+wu hua xi ru ji	雾化吸入剂	48
+wu ji bai feng ke li	乌鸡白凤颗粒	48
+wu ji bai feng pian	乌鸡白凤片	48
+wu ji zeng ru jiao nang	乌鸡增乳胶囊	48
+wu jia can gui qi jing	五加参归芪精	48
+wu li ba han san	武力拔寒散	48
+wu ling gan fu jiao nang	五灵肝复胶囊	48
+wu ling jiao nang	五苓胶囊	48
+wu ren run chang wan	五仁润肠丸	48
+wu ren wan	五仁丸	48
+wu shi cha ke li	午时茶颗粒	48
+wu suan ci er chun	戊酸雌二醇	48
+wu tai wei mi su	五肽胃泌素	48
+wu tai yan yan pian	吴太咽炎片	48
+wu tiao jian fan she	无条件反射	48
+wu wei lei	无尾类	48
+wu wei zi jia su	五味子甲素	48
+wu wei zi ke li	五味子颗粒	48
+wu wei zi tang jiang	五味子糖浆	48
+wu wei zi yi su	五味子乙素	48
+wu zhu yu tang	吴茱萸汤	48

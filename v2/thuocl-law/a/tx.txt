@@ -1,0 +1,4 @@
+txqldj	他项权利登记	125
+txcb	贴现成本	52
+txlzht	停薪留职合同	52
+txfz	贴现负债	22

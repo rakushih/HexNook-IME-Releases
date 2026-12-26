@@ -1,0 +1,14 @@
+gui dang wen jian	归档文件	280
+gui dang ri zhi	归档日志	252
+gui ze yin qing	规则引擎	201
+gui ze ji	规则集	199
+gui ze ku	规则库	182
+gui na xue xi	归纳学习	111
+gui fan ming	规范名	106
+gui hua xi tong	规划系统	101
+gui ji qu xian	轨迹曲线	72
+gui ze tui li	规则推理	68
+gui mo gu ji	规模估计	61
+gui ge hua chu li	规格化处理	59
+gui ji mo xing	轨迹模型	55
+gui ji yan se	轨迹颜色	55

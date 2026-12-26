@@ -1,0 +1,9 @@
+qmbl	前门玻璃	106
+qmaqfh	全面安全防护	100
+qmbhm	漆面保护膜	98
+qmsgd	气门室盖垫	67
+qmszg	气门室罩盖	58
+qmybz	气门摇臂轴	54
+qmdhz	气门弹簧座	49
+qmjt	前门脚踏	37
+qmdzls	气门调整螺丝	31

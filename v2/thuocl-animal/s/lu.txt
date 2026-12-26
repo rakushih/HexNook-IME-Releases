@@ -1,0 +1,30 @@
+lu chong	卤虫	140
+lu ke dong wu	鹿科动物	132
+lu xi niu	鲁西牛	119
+lu song shi chang	芦淞市场	116
+lu wa	鹿娃	112
+lu yuan ji	鹿苑鸡	96
+lu feng gu yuan	禄丰古猿	93
+lu feng kong long bo wu guan	禄丰恐龙博物馆	92
+lu lai hei zhu	鲁莱黑猪	92
+lu xi nan huang niu	鲁西南黄牛	92
+lu qin	路禽	90
+lu jiao qiao jia	鹿角锹甲	89
+lu guo guo	芦蝈蝈	87
+lu ya ke	鹿亚科	87
+lu she yi	路舍蚁	85
+lu ying	芦莺	84
+lu wu	芦鹀	80
+lu shi shuang ji sha	路氏双髻鲨	76
+lu shi xiao shu wa	卢氏小树蛙	76
+lu quan	卢犬	75
+lu jian guan jie	颅间关节	67
+lu yi si an na hei xiong	路易斯安那黑熊	67
+lu de dao shi long zi	鲁德岛石龙子	62
+lu dun long	鲁钝龙	62
+lu e ke	鹿蛾科	62
+lu feng dian zhong long	禄丰滇中龙	62
+lu jiao bei xing shan hu	鹿角杯形珊瑚	62
+lu shan ye zhu	庐山野猪	62
+lu shi	鲁虱	62
+lu zhong gou	颅中沟	62

@@ -1,0 +1,7 @@
+rm	润明	275
+rmc	容美茶	88
+rmsqz	肉末烧茄子	71
+rmhlb	肉末胡萝卜	62
+rmyc	肉末洋葱	51
+rmbc	肉末白菜	44
+rmtds	肉末土豆丝	44

@@ -1,0 +1,277 @@
+yi bin shi	宜宾市	326
+yi li nuo yi zhou	伊利诺伊州	309
+yi er	伊尔	308
+yi li zhou	伊犁州	308
+yi liang	彝良	301
+yi ning shi	伊宁市	300
+yi chun shi	宜春市	295
+yi xing shi	宜兴市	274
+yi piao zhi	一票制	270
+yi min xin cun	移民新村	265
+yi chun shi	伊春市	259
+yi min cun	移民村	252
+yi zheng shi	仪征市	251
+yi de lu	一德路	245
+yi gong yuan	一公园	244
+yi yi	一医	236
+yi zhou shi	宜州市	233
+yi si lan jiao xie hui	伊斯兰教协会	232
+yi yuan	沂源	232
+yi shan lu	宜山路	231
+yi cheng	翼城	229
+yi yang	宜阳	229
+yi xue yuan fu shu yi yuan	医学院附属医院	225
+yi hao qiao	一号桥	215
+yi chu lian hua	易初莲花	214
+yi jiang men	挹江门	213
+yi tong	伊通	209
+yi he	沂河	208
+yi feng	宜丰	205
+yi jun	宜君	205
+yi li de qu	伊犁地区	205
+yi min	伊敏	201
+yi tian lu	益田路	201
+yi ji ke	伊基克	200
+yi tian cun	益田村	197
+yi yao yuan	医药园	195
+yi guan miao	衣冠庙	191
+yi wu	伊吾	190
+yi shu jiao yu zhong xin	艺术教育中心	189
+yi hao lu	一号路	188
+yi cheng qu	峄城区	187
+yi huan lu bei si duan	一环路北四段	183
+yi jing	义井	182
+yi shan	义山	180
+yi cheng	壹城	179
+yi cheng	峄城	174
+yi he yuan bei gong men	颐和园北宫门	174
+yi ke zhao meng	伊克昭盟	174
+yi he shan zhuang	颐和山庄	173
+yi he zhuang	义和庄	173
+yi du	一渡	172
+yi jing hua yuan	怡景花园	172
+yi pei	一配	171
+yi feng men	仪凤门	170
+yi xiu	宜秀	169
+yi huan lu dong san duan	一环路东三段	168
+yi li lu	伊犁路	167
+yi shan	峄山	167
+yi shan	沂山	167
+yi hao chuan zha	一号船闸	166
+yi cheng	逸城	162
+yi huan lu bei san duan	一环路北三段	162
+yi an	依安	160
+yi huan lu nan si duan	一环路南四段	160
+yi da li she qu	义达里社区	158
+yi er ba ji nian lu	一二八纪念路	158
+yi liao qi xie chang	医疗器械厂	158
+yi ling zhong xue	夷陵中学	156
+yi ji	义集	153
+yi yang xian	益阳县	153
+yi hai hua yuan	怡海花园	152
+yi ling guang chang	夷陵广场	152
+yi luo	伊洛	152
+yi ling da dao	夷陵大道	149
+yi sheng pi li	一声霹雳	147
+yi sa ka	伊萨卡	146
+yi hao li jing	一号立井	145
+yi xian	峄县	145
+yi cun	移村	144
+yi yuan	宜园	143
+yi chang xian	宜昌县	142
+yi xin hua yuan	怡馨花园	142
+yi xin jia yuan	怡馨家园	142
+yi yao da xia	医药大厦	140
+yi zhuang zhan	亦庄站	140
+yi he yuan xin jian gong men	颐和园新建宫门	139
+yi chang kai fa qu	宜昌开发区	138
+yi he yuan xi men	颐和园西门	137
+yi huan lu jian she lu kou	一环路建设路口	137
+yi na zhen	迤那镇	137
+yi zhuang zhen zheng fu	亦庄镇政府	135
+yi kang hua yuan	怡康花园	134
+yi tian hua yuan	益田花园	134
+yi huan lu dong yi duan	一环路东一段	133
+yi li he lu jie dao	伊犁河路街道	132
+yi lin	益林	132
+yi ming jiang	伊明江	132
+yi chun de qu	宜春地区	130
+yi dong da xia	移动大厦	130
+yi he piao liu	伊河漂流	130
+yi lin jing ying suo	伊林经营所	130
+yi wu xian	义乌县	130
+yi cheng	义成	128
+yi chuan lu jie dao	宜川路街道	128
+yi mu xiang	宜木乡	128
+yi pin jia yuan	一品嘉园	128
+yi si lan jing xue yuan	伊斯兰经学院	128
+yi min xiao qu	益民小区	127
+yi qing xin cun	一清新村	127
+yi xing xian	宜兴县	127
+yi cui lu	挹翠路	126
+yi fen xiao qu	漪汾小区	126
+yi gang hua yuan	怡港花园	126
+yi he hua yuan	颐和花园	126
+yi ren hang	一人巷	126
+yi an cun	义安村	125
+yi he bin guan	颐和宾馆	125
+yi le yuan	怡乐园	125
+yi an jie	怡安街	123
+yi ban	驿坂	123
+yi dou xian	宜都县	123
+yi yan shan cun	移沿山村	123
+yi quan shan zhuang	逸泉山庄	120
+yi jin shu yuan	益津书院	119
+yi liu yi yi yuan	一六一医院	119
+yi nan	义南	119
+yi wu	易屋	119
+yi huan lu da shi lu kou	一环路大石路口	117
+yi huan lu ju le lu kou	一环路菊乐路口	117
+yi huan lu xin hong lu kou	一环路新鸿路口	115
+yi jian jia shu yuan	一建家属院	115
+yi mu	宜木	115
+yi yang xin qu	宜阳新区	115
+yi hua lu	怡华路	113
+yi ke er	伊克尔	113
+yi le zhong jie	怡乐中街	113
+yi shan cun	义山村	113
+yi shan zhen	沂山镇	113
+yi zhuang qiao bei	亦庄桥北	113
+yi zhuang qiao nan	亦庄桥南	113
+yi chuan er cun	宜川二村	110
+yi gong guan	壹公馆	110
+yi hai xiang	彝海乡	110
+yi he yuan nan men	颐和园南门	110
+yi lv shan zhuang	倚绿山庄	110
+yi xing cun	义兴村	110
+yi che ga shan xi bo zu xiang	伊车嘎善锡伯族乡	108
+yi dou xian	益都县	108
+yi feng xian gong ye yuan qu	宜丰县工业园区	108
+yi jia du	易家渡	108
+yi jing yuan	逸景苑	108
+yi ling si tuan	一零四团	108
+yi ling yi yuan	夷陵医院	108
+yi mu de xiang	宜牧地乡	108
+yi shan xian	宜山县	108
+yi cun	宜村	105
+yi de dong	一德东	105
+yi guo jue xiang	依果觉乡	105
+yi le cun	益乐村	105
+yi men xiang	义门乡	105
+yi mian xiao qu	宜棉小区	105
+yi pu jie	衣铺街	105
+yi si lan jiao sheng mu	伊斯兰教圣墓	105
+yi xiang	依香	105
+yi dan you hao zhong xin	伊丹友好中心	102
+yi feng cun	益凤村	102
+yi jing zhen	仪井镇	102
+yi le	亿乐	102
+yi li qi xiang	伊里其乡	102
+yi ma tu xiang	驿马图乡	102
+yi min ga cha	伊敏嘎查	102
+yi mu yuan she qu	一亩园社区	102
+yi xi ken xiang	依西肯乡	102
+yi yao zhong zhuan	医药中专	102
+yi zheng xian	仪征县	102
+yi da kou qiang yi yuan	医大口腔医院	98
+yi feng xin cheng	怡丰新城	98
+yi fu ji shu ke xue lou	逸夫技术科学楼	98
+yi gai er qi zhen	依盖尔其镇	98
+yi gang zhen	义岗镇	98
+yi hai hua yuan nan men	怡海花园南门	98
+yi hua yuan	怡华苑	98
+yi huan lu jiu li di lu kou	一环路九里堤路口	98
+yi ji xiang	依吉乡	98
+yi qiao cun	义桥村	98
+yi ri xiang	伊日乡	98
+yi wu jun ma chang	伊吾军马场	98
+yi xue yuan er fu yuan	医学院二附院	98
+yi zhang jie	怡长街	98
+yi zhuang zhong xue	亦庄中学	98
+yi chang dao	宜昌道	93
+yi chen xin yuan xiao qu	益辰欣园小区	93
+yi cheng jia yuan	亿城嘉园	93
+yi de lu	怡德路	93
+yi gao cun	义皋村	93
+yi he chang	义和场	93
+yi he hua yuan	怡和花园	93
+yi he nao er su mu	伊和淖尔苏木	93
+yi jie lu	一节路	93
+yi jing hua cheng	怡景花城	93
+yi ke wu lan xiang	伊克乌兰乡	93
+yi lan lu	依兰路	93
+yi li zhen	宜里镇	93
+yi ning shi yuan yi chang	伊宁市园艺场	93
+yi peng zhen	义蓬镇	93
+yi ping xiang	宜坪乡	93
+yi ren hang	益仁巷	93
+yi si la mu a wa ti xiang	伊斯拉木阿瓦提乡	93
+yi wa xiang	益哇乡	93
+yi wan fan dian	亿万饭店	93
+yi yi qi zhong xue	一一七中学	93
+yi zhuang shi yan xue xiao	亦庄实验学校	93
+yi bo yuan	怡博苑	87
+yi chuan si cun	宜川四村	87
+yi chun xian	宜春县	87
+yi duo lou	一多楼	87
+yi er tiao she qu	一二条社区	87
+yi feng yuan	益丰苑	87
+yi hao lu si hao da jie kou	一号路四号大街口	87
+yi he ta la ga cha	伊和塔拉嘎查	87
+yi he yuan lu dong kou	颐和园路东口	87
+yi huan lu gao sheng qiao dong lu	一环路高升桥东路	87
+yi jing yuan	漪景园	87
+yi li po	一里坡	87
+yi li shi pin chang	义利食品厂	87
+yi lin lu	艺林路	87
+yi shan lu	沂山路	87
+yi shan xiang	移山乡	87
+yi tian ming yuan	益田名园	87
+yi wei zhen	义圩镇	87
+yi zhuang ti yu zhong xin	亦庄体育中心	87
+yi zhuang zhong xin xiao xue	亦庄中心小学	87
+yi ban cun	驿坂村	77
+yi chang tao hua ling fan dian	宜昌桃花岭饭店	77
+yi cheng wan mu liu yuan	峄城万亩榴园	77
+yi cui yuan bei she qu	依翠园北社区	77
+yi cun	怡村	77
+yi da shi ji cheng	亿达世纪城	77
+yi de lu	懿德路	77
+yi de yuan	懿德园	77
+yi dou quan xiang	一斗泉乡	77
+yi feng gong yuan	益丰公园	77
+yi feng yuan yi chang	仪封园艺场	77
+yi guang si she qu	遗光寺社区	77
+yi hai hua yuan xi men	怡海花园西门	77
+yi he ang jie dao	伊合昂街道	77
+yi he shan zhuang nan kou	颐和山庄南口	77
+yi he wu su zhen	伊和乌素镇	77
+yi he zhuang dong li she qu	义和庄东里社区	77
+yi he zhuang nan li she qu	义和庄南里社区	77
+yi jia shan	易家山	77
+yi jia yuan zi	易家院子	77
+yi jia zhuang shi guang chang	宜家装饰广场	77
+yi jie xin cun	一街新村	77
+yi keng	移坑	77
+yi liu ba yi yuan	一六八医院	77
+yi luo de ba xiang	依洛地坝乡	77
+yi luo xiang	依洛乡	77
+yi lve xiang	已略乡	77
+yi mei lu	益梅路	77
+yi ning tie lu	伊宁铁路	77
+yi qiao da qiao	义桥大桥	77
+yi qing lu	宜清路	77
+yi ran jia yuan she qu	怡然家园社区	77
+yi ren qiao	益人桥	77
+yi shui jia yuan	怡水嘉园	77
+yi xi cun	沂溪村	77
+yi xi cun	益溪村	77
+yi xi ha la zhen	依西哈拉镇	77
+yi xian ming ju	逸仙名居	77
+yi xing jie	宜兴街	77
+yi xue yuan su she lou	医学院宿舍楼	77
+yi yang dao	益阳道	77
+yi zheng lu	宜正路	77
+yi zhong cun	伊中村	77
+yi zi hu tong	椅子胡同	77
+yi zi qiao	一字桥	77

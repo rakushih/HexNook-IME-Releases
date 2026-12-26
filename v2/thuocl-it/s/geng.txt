@@ -1,0 +1,9 @@
+geng xin shu ju	更新数据	427
+geng xin yuan	更新源	246
+geng xin suo yin	更新索引	228
+geng xin guo cheng	更新过程	223
+geng gai cheng xu	更改程序	166
+geng xin yi chang	更新异常	154
+geng gai kong zhi	更改控制	92
+geng gai ying jian	更改硬件	85
+geng xin chuan bo	更新传播	64

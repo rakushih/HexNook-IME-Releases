@@ -1,0 +1,44 @@
+su huo tui	素火腿	174
+su xing bing gan	酥性饼干	148
+su huo shao	酥火烧	134
+su he	酥合	132
+su pi yue bing	酥皮月饼	129
+su hui	素烩	128
+su zhou mo li hua cha	苏州茉莉花茶	126
+su jiao	酥角	121
+su yang rou	酥羊肉	112
+su li ma	酥理玛	98
+su he zi	酥盒子	94
+su he zi	酥合子	91
+su pi lian rong bao	酥皮莲蓉包	91
+su pi long xia	酥皮龙虾	86
+su zha niu rou juan	酥炸牛肉卷	82
+su guo kui	素锅盔	79
+su jiao za jiang mian	素椒杂酱面	79
+su qiang chun bu lao	素炝春不老	79
+su pi ji jiao	酥皮鸡饺	78
+su mi cai hua tang	粟米菜花汤	74
+su zhou jiang zhi rou	苏州酱汁肉	74
+su ji mi hua tang	苏稽米花糖	71
+su zhou hua mei	苏州话梅	71
+su pi nai you ha li tang	酥皮奶油蛤蜊汤	70
+su pi ma bing	酥皮麻饼	66
+su zha he hua que	酥炸禾花雀	66
+su shi xian rou yue bing	苏式鲜肉月饼	64
+su mi xiang gu pai gu tang	粟米香菇排骨汤	62
+su yan ji kuai	酥盐鸡块	62
+su you tai hua zhan	酥油太花盏	62
+su cui shan	素脆鳝	59
+su xin cui tang	酥心脆糖	59
+su juan fo shou	酥卷佛手	56
+su tao su	素桃酥	56
+su ba jian	苏八件	51
+su song xue zao	宿松雪枣	51
+su zao gao	素枣糕	51
+su zha nen ji	酥炸嫩鸡	51
+su chao ji ding	素炒鸡丁	44
+su mi xian guo jia	酥蜜鲜果夹	44
+su niang nan gua	素酿南瓜	44
+su pi yu rong zhong	酥皮芋蓉盅	44
+su xiang feng chi	酥香凤翅	44
+su zha chun hua rou	酥炸春花肉	44

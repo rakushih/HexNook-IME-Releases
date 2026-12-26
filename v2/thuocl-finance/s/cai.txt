@@ -1,0 +1,10 @@
+cai zhang	财长	1866
+cai zhi	财智	864
+cai jing wang	财经网	702
+cai jing shi bao	财经时报	265
+cai piao wang	彩票网	242
+cai jing zhou kan	财经周刊	229
+cai fu shi bao	财富时报	131
+cai jing lun tan	财经论坛	118
+cai wu zhuang kuang biao	财务状况表	79
+cai xin tong	财信通	79

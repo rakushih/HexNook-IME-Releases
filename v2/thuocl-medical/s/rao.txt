@@ -1,0 +1,10 @@
+rao ce	桡侧	194
+rao shen jing	桡神经	184
+rao shen jing sun shang	桡神经损伤	124
+rao gu xiao tou ban tuo wei	桡骨小头半脱位	95
+rao gu jing tu jian qiao yan	桡骨茎突腱鞘炎	82
+rao shen jing ma bi	桡神经麻痹	69
+rao ce wan qu ji	桡侧腕屈肌	61
+rao ce fu ren dai	桡侧副韧带	48
+rao ce wan duan shen ji	桡侧腕短伸肌	48
+rao gu tou gu zhe	桡骨头骨折	48

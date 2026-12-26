@@ -1,0 +1,27 @@
+dian pen fa dong ji	电喷发动机	223
+dian han tiao	电焊条	198
+dian dong bo li	电动玻璃	176
+dian yuan zhuan huan qi	电源转换器	164
+dian huo yao shi	点火钥匙	157
+dian lu duan lu	电路短路	155
+dian dong zhu li zhuan xiang xi tong	电动助力转向系统	144
+dian ci huan xiang fa	电磁换向阀	136
+dian zi dian kong	电子电控	133
+dian dong bo li sheng jiang qi	电动玻璃升降器	130
+dian yuan suo	电源锁	125
+dian yuan zong kai guan	电源总开关	122
+dian ci kai guan	电磁开关	120
+dian zi feng shan	电子风扇	116
+dian huo mo kuai	点火模块	109
+dian zi zhu che zhi dong xi tong	电子驻车制动系统	106
+dian zi gan ying zhi dong xi tong	电子感应制动系统	84
+dian dong sheng jiang qi	电动升降器	81
+dian ya bian huan qi	电压变换器	71
+dian chi he shou bing	电池盒手柄	60
+dian ci jian zhen qi	电磁减震器	53
+dian zi cha su zhi dong	电子差速制动	53
+dian ping lian jie xian	电瓶连接线	47
+dian huo xian quan zong cheng	点火线圈总成	46
+dian dong che zhuan yong pei jian	电动车专用配件	41
+dian zi zhen kong beng	电子真空泵	40
+dian ping gai ban	电瓶盖板	23

@@ -1,0 +1,19 @@
+you die	幽蝶	131
+you dai lei dong wu	有袋类动物	116
+you zha ma zha	油炸蚂蚱	111
+you du yu lei	有毒鱼类	108
+you dai mu	有袋目	103
+you dai lei bu ru dong wu	有袋类哺乳动物	95
+you chi ya gang	有翅亚纲	94
+you yue	甴曱	94
+you zhua lei	有爪类	78
+you bian xie	有鞭蝎	75
+you ji mu	有棘目	73
+you kong chong mu	有孔虫目	73
+you yue ban fen die	优越斑粉蝶	70
+you bian mu	有鞭目	62
+you cai ye lou wei jia	油菜叶露尾甲	62
+you dang zhong	游荡种	62
+you ji xi chan	疣棘溪蟾	62
+you jia ya mu	有甲亚目	62
+you wei xi hu	疣尾蜥虎	62

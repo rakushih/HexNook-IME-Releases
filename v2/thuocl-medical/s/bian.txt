@@ -1,0 +1,29 @@
+bian tao xian	扁桃腺	237
+bian tao ti fei da	扁桃体肥大	200
+bian xing gan jun	变形杆菌	190
+bian se ya	变色牙	173
+bian ping tai xian	扁平苔藓	170
+bian huan qi	变换器	159
+bian dou hua	扁豆花	144
+bian tai xin li xue	变态心理学	135
+bian yuan xing ren ge zhang ai	边缘型人格障碍	112
+bian tao ti qie chu shu	扁桃体切除术	109
+bian tai fan ying xue	变态反应学	99
+bian bi	便闭	95
+bian tao ti zhou wei nong zhong	扁桃体周围脓肿	95
+bian xing shu	变性术	82
+bian xing xing gu yan	变形性骨炎	76
+bian gu	扁骨	69
+bian tao ti jie shi	扁桃体结石	69
+bian xing qing mei su	苄星青霉素	69
+bian ying xing hai sou	变应性咳嗽	69
+bian da lai an suan di yan ye	苄达赖氨酸滴眼液	61
+bian ping kuan	扁平髋	61
+bian tao ti zeng sheng	扁桃体增生	61
+bian ying xing jie chu xing pi yan	变应性接触性皮炎	61
+bian ying xing pi fu xue guan yan	变应性皮肤血管炎	61
+bian ying xing xue guan yan	变应性血管炎	61
+bian mao dan bai	鞭毛蛋白	48
+bian tao ti e xing zhong liu	扁桃体恶性肿瘤	48
+bian tao ti jiao hua zheng	扁桃体角化症	48
+bian tong jiao nang	便通胶囊	48

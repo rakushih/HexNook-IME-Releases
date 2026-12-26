@@ -1,0 +1,66 @@
+tong bu fang fa	同步方法	373
+tong bu ji zhi	同步机制	366
+tong bu dai ma kuai	同步代码块	326
+tong bu suo	同步锁	323
+tong bu cao zuo	同步操作	318
+tong xin ji zhi	通信机制	307
+tong bu qing qiu	同步请求	294
+tong zhi ji zhi	通知机制	271
+tong yong ji cun qi	通用寄存器	269
+tong bu kong zhi	同步控制	247
+tong yuan ce lve	同源策略	228
+tong bu fu zhi	同步复制	226
+tong xin kuang jia	通信框架	222
+tong xin jie kou	通信接口	219
+tong yong dai ma	通用代码	211
+tong yong gong ju	通用工具	210
+tong xin mo xing	通信模型	209
+tong ji gong ju	统计工具	208
+tong bu tong xin	同步通信	200
+tong bu yi bu	同步异步	199
+tong xin lian jie	通信连接	197
+tong yi jian mo yu yan	统一建模语言	195
+tong yu fang cheng	同余方程	192
+tong bu yuan yu	同步原语	186
+tong bu chuan shu	同步传输	183
+tong ji ji qi xue xi	统计机器学习	182
+tong yong mo ban	通用模板	182
+tong bu hu chi	同步互斥	177
+tong bu xu lie	同步序列	163
+tong yu ding li	同余定理	161
+tong xin zi wang	通信子网	160
+tong guo yan chi	通过延迟	158
+tong xin an quan	通信安全	156
+tong yong chuan xing zong xian	通用串行总线	151
+tong yong ying yong	通用应用	148
+tong ji shu ju ku	统计数据库	146
+tong bu shua xin	同步刷新	143
+tong ji nan ti	统计难题	139
+tong yong ji suan ji	通用计算机	137
+tong yong cao zuo xi tong	通用操作系统	133
+tong xin ji chu	通信基础	127
+tong yong bian cheng yu yan	通用编程语言	126
+tong bu suan fa	同步算法	123
+tong yong lei xing xi tong	通用类型系统	120
+tong yong lei ku	通用类库	117
+tong dao mo shi	通道模式	113
+tong ji tui li	统计推理	109
+tong yu mo ding li	同余模定理	105
+tong ji mo shi shi bie	统计模式识别	98
+tong dao jie kou	通道接口	93
+tong ji mo ni	统计模拟	93
+tong dao ming ling	通道命令	89
+tong xin kong zhi qi	通信控制器	83
+tong yong jian pan	通用键盘	75
+tong yong tu ling ji	通用图灵机	75
+tong ji shi fen fu yong	统计时分复用	74
+tong ji bian ma	统计编码	71
+tong se san jiao xing	同色三角形	71
+tong xin ji chu zhi shi	通信基础知识	66
+tong dao shi pei qi	通道适配器	65
+tong xin shi pei qi	通信适配器	65
+tong yong xin xi mo xing	通用信息模型	61
+tong ji jue ce li lun	统计决策理论	60
+tong xin chu li ji	通信处理机	59
+tong bu shi fen fu yong	同步时分复用	55
+tong dao kong zhi qi	通道控制器	55

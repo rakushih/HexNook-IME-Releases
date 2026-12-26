@@ -1,0 +1,12 @@
+grxjb	感染性疾病	528
+grxfx	感染性腹泻	484
+grxxk	感染性休克	364
+grq	感染期	319
+grsb	个人识别	203
+grxfr	感染性发热	140
+grtfd	肛乳头肥大	114
+grxjmy	感染性结膜炎	106
+grxxjy	感染性心肌炎	82
+grxxmz	感染性荨麻疹	69
+grxgjy	感染性关节炎	61
+grdlf	干扰电疗法	48

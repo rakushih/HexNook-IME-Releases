@@ -1,0 +1,40 @@
+dan zhou shi	儋州市	299
+dan dong shi	丹东市	285
+dan yang shi	丹阳市	251
+dan jiang kou shi	丹江口市	245
+dan zhai	丹寨	204
+dan ling	丹棱	195
+dan kou zhen	丹口镇	177
+dan cun	单村	172
+dan qing zhen	丹青镇	159
+dan la gao su	丹拉高速	155
+dan dong lu	丹东路	154
+dan shan	担山	144
+dan gan	担杆	142
+dan zhu	单竹	125
+dan gui hua yuan	丹桂花园	122
+dan nan	单南	120
+dan dian cun	单店村	119
+dan jing xiang	丹景乡	117
+dan li	担里	117
+dan yang xian	丹阳县	117
+dan xia shan feng jing ming sheng qu	丹霞山风景名胜区	113
+dan tai zi xiang	单台子乡	102
+dan yang jie dao	丹阳街道	102
+dan zhu tou cun	丹竹头村	102
+dan zhuang cun	单庄村	102
+dan feng zhen	丹凤镇	98
+dan feng xin cun	丹凤新村	93
+dan gui gong yu	丹桂公寓	93
+dan da xiang	丹达乡	87
+dan jing he xiang	单晶河乡	87
+dan zhai xiang	旦寨乡	87
+dan cun bei kou	单村北口	77
+dan ga xiang	旦嘎乡	77
+dan gui jie jie dao	丹桂街街道	77
+dan he dao	丹河道	77
+dan lin xiang	丹林乡	77
+dan ma xiang	旦马乡	77
+dan shi qiao	单石桥	77
+dan zhai xiang	单寨乡	77
+dan zhu keng	单竹坑	77

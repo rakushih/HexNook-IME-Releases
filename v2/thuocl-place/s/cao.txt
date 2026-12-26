@@ -1,0 +1,101 @@
+cao chang men	草场门	242
+cao jia hang	曹家巷	233
+cao bao lu	漕宝路	229
+cao po	草坡	228
+cao qiao	草桥	215
+cao mei yuan	草莓园	214
+cao jia du	曹家渡	213
+cao zhuang	曹庄	208
+cao yang lu	曹杨路	206
+cao an lu	曹安路	193
+cao xi bei lu	漕溪北路	193
+cao yang xin cun	曹杨新村	182
+cao chang di	草场地	180
+cao tang si	草堂寺	179
+cao jia cun	曹家村	173
+cao jian jun	曹建军	170
+cao tian	草田	165
+cao ying	曹营	160
+cao er	曹二	151
+cao chang	草厂	150
+cao nuan gong yuan	草暖公园	148
+cao yang cun	草阳村	147
+cao fang wei	草芳围	144
+cao cang lu	草仓路	141
+cao ge zhuang	曹各庄	140
+cao jia gou	曹家沟	139
+cao an	曹庵	138
+cao gu xiang	曹古乡	136
+cao jia zhuang	曹家庄	130
+cao dian cun	草店村	128
+cao hou	曹后	126
+cao xing	曹行	126
+cao dian zi	草店子	123
+cao wu	曹屋	123
+cao zhang xin cun	曹张新村	122
+cao chang hu tong	草厂胡同	120
+cao ban	草坂	119
+cao jia si	曹家寺	115
+cao pu zong zhan	草埔总站	115
+cao yang ba cun	曹杨八村	115
+cao yang wu cun	曹杨五村	115
+cao yuan	曹园	115
+cao jia hua yuan	曹家花园	113
+cao keng	槽坑	113
+cao jia yan	曹家堰	108
+cao yuan hu tong	草园胡同	108
+cao zhang	曹章	108
+cao jia qiao cun	曹家桥村	105
+cao li cun	曹里村	105
+cao xing zhen	曹行镇	105
+cao yang liu cun	曹杨六村	105
+cao zi li	曹子里	105
+cao chang hu tong	草场胡同	102
+cao yang	草洋	102
+cao yang lu	曹阳路	102
+cao ke cang zu xiang	草科藏族乡	98
+cao nian	曹碾	98
+cao wan	曹湾	98
+cao yan	草堰	98
+cao bao lu qi hao qiao	漕宝路七号桥	93
+cao jia ying	曹家营	93
+cao jia yu	曹家峪	93
+cao jia yuan zi	曹家院子	93
+cao jia zhai	曹家宅	93
+cao lan zi	草篮子	93
+cao men jie dao	曹门街道	93
+cao qiao cun	曹桥村	93
+cao shi	曹石	93
+cao tang wan	草堂湾	93
+cao xie qiao	草鞋桥	93
+cao zhuang cun cun wei hui	曹庄村村委会	93
+cao ban cun	草坂村	87
+cao bao cun	曹报村	87
+cao bao lu ting che chang	漕宝路停车场	87
+cao chang heng hu tong	草厂横胡同	87
+cao chi xiang	草池乡	87
+cao gong ci	曹公祠	87
+cao gong quan	曹公泉	87
+cao jia cun wei hui	曹家村委会	87
+cao lan zi hu tong	草岚子胡同	87
+cao lang cun	草朗村	87
+cao liu cun	曹刘村	87
+cao nian man zu xiang	曹碾满族乡	87
+cao yao pu hang	草药铺巷	87
+cao zhong cun	曹中村	87
+cao chang cun	漕厂村	77
+cao chang cun wei hui	草场村委会	77
+cao chuan pu xiang	草川铺乡	77
+cao cun cun	草村村	77
+cao de xiang	草地乡	77
+cao deng xiang	草登乡	77
+cao gao lu	草高路	77
+cao gou bao xiang	草沟堡乡	77
+cao jia guan zhuang	曹家官庄	77
+cao jia lou	曹家楼	77
+cao jia yuan xiang	曹家垣乡	77
+cao lou cun wei hui	曹楼村委会	77
+cao nian xiang	草碾乡	77
+cao qiang wan	草墙湾	77
+cao yang cun	草洋村	77
+cao yi cun	草一村	77

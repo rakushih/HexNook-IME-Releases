@@ -1,0 +1,118 @@
+yue yang shi	岳阳市	392
+yue tang	岳塘	306
+yue xiu gong yuan	越秀公园	263
+yue lu shu yuan	岳麓书院	259
+yue lu da dao	岳麓大道	243
+yue chi	岳池	234
+yue jin lu	跃进路	233
+yue xiu shan	越秀山	231
+yue jiang lou	阅江楼	229
+yue jia zui	岳家嘴	228
+yue miao	岳庙	227
+yue ya hu	月牙湖	226
+yue xing	月星	217
+yue hu gong yuan	月湖公园	212
+yue liang wan da dao	月亮湾大道	210
+yue feng	岳峰	209
+yue ge zhuang	岳各庄	205
+yue xiu bei lu	越秀北路	201
+yue guang guang chang	月光广场	199
+yue shan	月山	191
+yue xiu nan lu	越秀南路	188
+yue tang	月塘	185
+yue yang yi yuan	岳阳医院	184
+yue tan bei jie	月坛北街	179
+yue fu jie	岳府街	171
+yue tan gong yuan	月坛公园	169
+yue yang lu	岳阳路	168
+yue bei yi yuan	粤北医院	165
+yue an	月安	163
+yue lu qu yue lu da dao	岳麓区岳麓大道	156
+yue ming lou	月明楼	156
+yue chi	月池	154
+yue xiu lu	越秀路	154
+yue xiu qiao	越秀桥	152
+yue tan ti yu chang	月坛体育场	151
+yue an hua yuan	月安花园	146
+yue xiu wai guo yu xue yuan	越秀外国语学院	146
+yue deng ge cun	月登阁村	144
+yue he jie	月河街	139
+yue cheng guo ji hua yuan	阅城国际花园	138
+yue dong hui guan	粤东会馆	138
+yue liang wan hua yuan	月亮湾花园	137
+yue jin she qu	跃进社区	133
+yue jia zhai	岳家寨	127
+yue tang jie dao	月塘街道	127
+yue xiu yuan tiao	越秀远眺	126
+yue ji yuan xiao qu	月季园小区	125
+yue bei gong ye kai fa qu	粤北工业开发区	123
+yue bu	岳步	123
+yue xing	悦兴	123
+yue xing cun	月形村	122
+yue xing wan cun	月形湾村	122
+yue le jie	月乐街	119
+yue dian	岳店	117
+yue jia zhuang	岳家庄	117
+yue ya hu hua yuan	月牙湖花园	115
+yue yuan wu cun	月苑五村	115
+yue ji yuan she qu	月季园社区	113
+yue liang wan lu kou	月亮湾路口	113
+yue ming cun	月明村	113
+yue ya he nan lu	月牙河南路	113
+yue qiao	越桥	110
+yue zhai cun	岳寨村	110
+yue ba xiang	岳坝乡	108
+yue ge zhuang qiao dong	岳各庄桥东	108
+yue miao jie dao	岳庙街道	108
+yue shuai qiao	岳帅桥	108
+yue xi cun	岳溪村	108
+yue xiu ceng lou	越秀层楼	108
+yue cheng cun	岳城村	105
+yue ya hu tong	月牙胡同	105
+yue gai zhen	约改镇	102
+yue ge zhuang qiao bei	岳各庄桥北	102
+yue qi zhai	岳旗寨	102
+yue tao ya yuan	悦涛雅苑	102
+yue han jie dao	粤汉街道	98
+yue he jie dao	越河街道	98
+yue jiang hua yuan	阅江花苑	98
+yue long lu	跃龙路	98
+yue mei cun	月眉村	98
+yue ya hang	月牙巷	98
+yue ya he dao	月牙河道	98
+yue zha xiang	岳扎乡	98
+yue ba xiang	约巴乡	93
+yue guang hu tong	月光胡同	93
+yue he she qu	月河社区	93
+yue hua xi	粤华西	93
+yue hua xiao qu	月华小区	93
+yue wei zhen	岳圩镇	93
+yue xing cun	月星村	93
+yue yuan lu	悦园路	93
+yue yuan xiang	岳源乡	93
+yue zhang ji	岳张集	93
+yue gang ban shi chu	跃钢办事处	87
+yue gang jia shu yuan	跃钢家属院	87
+yue ge zhuang hong xing mei kai long	岳各庄红星美凯龙	87
+yue he qiao	月河桥	87
+yue he xiao xue	月河小学	87
+yue hua lu	悦华路	87
+yue lai da jiu dian	悦来大酒店	87
+yue long nan lu	跃龙南路	87
+yue qi zhai cun	岳旗寨村	87
+yue shang cun	岳上村	87
+yue tai hu tong	月台胡同	87
+yue ya qiao	月雅桥	87
+yue zhou wei	月洲围	87
+yue zhuang cun wei hui	岳庄村委会	87
+yue ba xiang	岳巴乡	77
+yue gai tan	约改滩	77
+yue ge zhuang she qu	岳各庄社区	77
+yue hai hua yuan	粤海花园	77
+yue hua yuan	粤华园	77
+yue ji yuan dong li she qu	月季园东里社区	77
+yue jia zhen	岳家镇	77
+yue tan bei jie bei zhan	月坛北街北站	77
+yue wei lu	月纬路	77
+yue xi yuan	月溪苑	77
+yue ya he dong lu	月牙河东路	77

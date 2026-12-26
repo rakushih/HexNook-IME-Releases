@@ -1,0 +1,10 @@
+px	皮癣	255
+pxyd	爬行运动	152
+pxcxd	皮下出血点	112
+pxxxzb	贫血性心脏病	109
+pxjn	平消胶囊	82
+pxnz	皮下囊肿	82
+pxzes	脾喜燥恶湿	76
+pxskz	脾虚湿困证	48
+pxsrz	脾虚湿热证	48
+pxssz	脾虚湿盛证	48

@@ -1,0 +1,4 @@
+mgn	梅甘娜	223
+mgqcxh	美国汽车协会	98
+mgqms	每缸气门数	41
+mgnsty	梅格纳斯特耶	37

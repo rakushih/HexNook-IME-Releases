@@ -1,0 +1,38 @@
+huo dong xing fei jie he	活动性肺结核	311
+huo qi jin	霍奇金	277
+huo luan hu jun	霍乱弧菌	275
+huo luo you	活络油	240
+huo xiang zheng qi wan	藿香正气丸	238
+huo xiang zheng qi jiao nang	藿香正气胶囊	186
+huo ma ren	火麻仁	183
+huo xiang zheng qi kou fu ye	藿香正气口服液	181
+huo ti jian yan	活体检验	179
+huo xue tiao jing	活血调经	176
+huo luan bing	霍乱病	165
+huo xiang zheng qi ruan jiao nang	藿香正气软胶囊	155
+huo xiang zheng qi di wan	藿香正气滴丸	152
+huo qi shang	火器伤	150
+huo xiang zheng qi san	藿香正气散	140
+huo xiang zheng qi pian	藿香正气片	117
+huo xue zhi tong jiao nang	活血止痛胶囊	109
+huo dong xing gan yan	活动性肝炎	106
+huo li yuan kou fu ye	活力源口服液	103
+huo xue zhi tong gao	活血止痛膏	99
+huo ba hua gen pian	火把花根片	87
+huo luo zhi tong wan	活络止痛丸	87
+huo dong jiao zhi qi	活动矫治器	69
+huo piao xia ling tang	藿朴夏苓汤	69
+huo xiang qu shu ruan jiao nang	藿香祛暑软胶囊	69
+huo xiang zheng qi ke li	藿香正气颗粒	69
+huo xue feng shi gao	活血风湿膏	69
+huo xue zhi tong pian	活血止痛片	69
+huo li su kou fu ye	活力苏口服液	61
+huo xue zhuang jin wan	活血壮筋丸	61
+huo sui qie duan shu	活髓切断术	48
+huo xiang qing wei jiao nang	藿香清胃胶囊	48
+huo xue jie du wan	活血解毒丸	48
+huo xue tong mai pian	活血通脉片	48
+huo xue xiao yan wan	活血消炎丸	48
+huo xue ying tong wan	活血应痛丸	48
+huo xue zhi tong san	活血止痛散	48
+huo yan zi	火焰子	48

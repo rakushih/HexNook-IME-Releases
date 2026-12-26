@@ -1,0 +1,12 @@
+ngs	脑梗塞	620
+ngss	脑干损伤	261
+ng	颞骨	210
+nggz	颞骨骨折	210
+ngny	脑干脑炎	157
+ngxhs	凝固性坏死	140
+ngncx	脑功能成像	124
+ngjt	脑苷肌肽	76
+ngnkl	尿感宁颗粒	69
+ngqww	暖宫七味丸	61
+ngyzw	暖宫孕子丸	61
+nglnp	那格列奈片	48

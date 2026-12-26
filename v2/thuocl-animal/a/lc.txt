@@ -1,0 +1,15 @@
+lc	卤虫	140
+lch	烂草黄	138
+lcmyc	鳞翅目幼虫	112
+lcy	滤出液	110
+lcdcdw	两侧对称动物	107
+lcmyek	鳞翅目夜蛾科	95
+lcmmek	鳞翅目螟蛾科	94
+lc	猎肠	85
+lcdwm	轮虫动物门	85
+lclc	绿草履虫	81
+lcmdek	鳞翅目灯蛾科	73
+lcg	轮虫纲	70
+lcm	列齿目	67
+lcj	黎村鸡	62
+lcxsw	陇川小树蛙	62

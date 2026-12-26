@@ -1,0 +1,13 @@
+tq	天泉	265
+tqf	铁缺乏	202
+tqt	天气图	198
+tqbw	田七补丸	82
+tqbyp	通窍鼻炎片	69
+tqelw	通窍耳聋丸	61
+tqbsjn	天杞补肾胶囊	48
+tqhxt	通窍活血汤	48
+tqhykl	田七花叶颗粒	48
+tqjtjn	天芪降糖胶囊	48
+tqjxy	通窍救心油	48
+tqtjjn	田七痛经胶囊	48
+tqyxw	通窍益心丸	48

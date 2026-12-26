@@ -1,0 +1,48 @@
+qu feng	祛风	449
+qu feng	驱风	237
+qu jia shen shang xian su	去甲肾上腺素	237
+qu chong ji	驱虫剂	228
+qu tan yao	祛痰药	184
+qu feng you	驱风油	173
+qu ti xing shi zhang ai	躯体形式障碍	150
+qu chi xue	曲池穴	145
+qu tuo zhu dan kang	曲妥珠单抗	124
+qu ti hua zhang ai	躯体化障碍	114
+qu tie an	去铁胺	106
+qu yi	趋异	106
+qu ke lu ding pian	曲克芦丁片	103
+qu yang shen shang xian su	去氧肾上腺素	103
+qu guang shou shu xue	屈光手术学	95
+qu ti bian xing zhang ai	躯体变形障碍	91
+qu chong ban jiu ju	驱虫斑鸠菊	87
+qu jia wan gu mei su	去甲万古霉素	87
+qu jia wu yao jian	去甲乌药碱	87
+qu ti xiao ying	躯体效应	87
+qu pu rui lin	曲普瑞林	82
+qu dong dan bai	驱动蛋白	76
+qu ke lu ding	曲克芦丁	76
+qu ni si te	曲尼司特	76
+qu yi xian mao hua gan	去乙酰毛花苷	76
+qu bai ba bu qi pian	驱白巴布期片	69
+qu bing xue	龋病学	69
+qu chong xiao shi pian	驱虫消食片	69
+qu feng shi yao jiu	祛风湿药酒	69
+qu guang bu zheng xing ruo shi	屈光不正性弱视	69
+qu jia wei ma huang jian	去甲伪麻黄碱	69
+qu zhuo jiao nang	祛浊胶囊	69
+qu an nai de ruan gao	曲安奈德软膏	61
+qu hui ling tang jiang	驱蛔灵糖浆	61
+qu jia ban mao suan na	去甲斑蝥酸钠	61
+qu jia ti lin	去甲替林	61
+qu ke lu ding jiao nang	曲克芦丁胶囊	61
+qu mi xin ru gao	曲咪新乳膏	61
+qu qiang ji gan	去羟肌苷	61
+qu an nai de zhu she ye	曲安奈德注射液	48
+qu da nao qiang zhi	去大脑强直	48
+qu fu qian lie su di yan ye	曲伏前列素滴眼液	48
+qu fu sheng ji san	去腐生肌散	48
+qu ke lu ding zhu she ye	曲克芦丁注射液	48
+qu pi de er pian	曲匹地尔片	48
+qu qing dan suan	去氢胆酸	48
+qu tan ling kou fu ye	祛痰灵口服液	48
+qu yang yun xi que ci chun pian	去氧孕烯炔雌醇片	48

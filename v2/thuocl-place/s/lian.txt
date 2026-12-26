@@ -1,0 +1,155 @@
+lian yun gang shi	连云港市	315
+lian hu	莲湖	292
+lian zhou shi	连州市	278
+lian nan	连南	271
+lian tang	莲塘	269
+lian shui	涟水	250
+lian hua chi	莲花池	248
+lian hua lu	莲花路	239
+lian nan xian	连南县	230
+lian hua qiao	莲花桥	228
+lian sheng	联盛	222
+lian he cun	联合村	221
+lian hua bai	莲花白	218
+lian hua chao shi	莲花超市	218
+lian he guang chang	联合广场	214
+lian hua hu	莲花湖	210
+lian tong gong si	联通公司	209
+lian hua cun	莲花村	208
+lian jiang	莲江	207
+lian hua chi gong yuan	莲花池公园	205
+lian hua guang chang	莲花广场	204
+lian tang cun	莲塘村	198
+lian cheng	联城	195
+lian hua gong si	炼化公司	191
+lian hua jie	莲花街	190
+lian cun	连村	189
+lian feng cun	联丰村	184
+lian hu gong yuan	莲湖公园	180
+lian he da xia	联合大厦	179
+lian hua xiao qu	莲花小区	176
+lian meng cun	联盟村	175
+lian he xiao qu	联合小区	172
+lian hua er cun	莲花二村	168
+lian hua dong	莲花洞	166
+lian xin	莲新	161
+lian fang hua yuan	联芳花园	156
+lian hua yi cun	莲花一村	154
+lian shan cun	连山村	154
+lian sheng	联升	154
+lian xing cun	联星村	151
+lian hua gong yu	莲花公寓	150
+lian jiang nan lu	连江南路	149
+lian jian cun	联建村	147
+lian hua xin cun	莲花新村	145
+lian hua lu de tie zhan	莲花路地铁站	144
+lian hua chi zhang tu qi che zhan	莲花池长途汽车站	142
+lian qun	联群	141
+lian sheng jie	连升街	137
+lian qiao	联桥	136
+lian qun cun	联群村	136
+lian zi ying	莲子营	136
+lian dun	连墩	135
+lian qing	联庆	135
+lian sheng cun	联胜村	135
+lian hu zhen	连湖镇	134
+lian wan	连湾	134
+lian xing cun	联兴村	134
+lian an cun	联安村	133
+lian dong	莲东	133
+lian zhong	莲中	133
+lian hua bei lu	莲花北路	131
+lian luo xin	联络新	130
+lian jiang xian	廉江县	126
+lian jiang zhong lu	连江中路	125
+lian pan	连潘	122
+lian du	连杜	120
+lian min miao zu yao zu xiang	联民苗族瑶族乡	120
+lian ri jia yuan	恋日家园	120
+lian feng xin cun	联丰新村	119
+lian gang gong ye qu	联港工业区	119
+lian tang cun	连塘村	119
+lian chi cun	莲池村	117
+lian guan gong suo jie	帘官公所街	117
+lian mei	莲美	117
+lian tang da dao	莲塘大道	117
+lian hua san cun	莲花三村	115
+lian tang	连塘	115
+lian tang zong zhan	莲塘总站	115
+lian zong	连宗	115
+lian feng guan hai	莲峰观海	113
+lian ban	连坂	110
+lian he lu kou	联合路口	110
+lian hua de	莲花地	110
+lian hua tai cun	莲花台村	110
+lian min lu	联民路	110
+lian xi	莲西	110
+lian xiang qiao nan	联想桥南	110
+lian shan	联山	108
+lian shan cun	联山村	108
+lian yuan lu	莲园路	108
+lian hua yi qu	莲花一区	105
+lian jiang yi zhong	连江一中	105
+lian yuan zhen	浰源镇	105
+lian fa xiang	联发乡	102
+lian feng xiang	连丰乡	102
+lian tai lu	联泰路	102
+lian tang	联塘	102
+lian tang wan	莲塘湾	102
+lian xin cun	连心村	102
+lian chun	联春	98
+lian er wan xiang	连儿湾乡	98
+lian hong	莲红	98
+lian hu	联湖	98
+lian qian da dao	莲前大道	98
+lian zi ku hu tong	帘子库胡同	98
+lian bao lu kou dong	莲宝路口东	93
+lian fa da xia	联发大厦	93
+lian feng cun	莲峰村	93
+lian he cang ku	联合仓库	93
+lian hua lu yi shan lu	莲花路宜山路	93
+lian shan shi cun	连山石村	93
+lian wu xiang	连五乡	93
+lian yi cun	联谊村	93
+lian yu	莲屿	93
+lian bao lu kou nan	莲宝路口南	87
+lian bin jie dao	涟滨街道	87
+lian chun cun	联春村	87
+lian dun cun	莲墩村	87
+lian fang hu tong	莲房胡同	87
+lian fang qiao nan	莲芳桥南	87
+lian feng hu tong	连丰胡同	87
+lian feng xiao qu	连凤小区	87
+lian fu xin cun	连福新村	87
+lian hua lu wu zhong lu	莲花路吴中路	87
+lian pan xin cun	连潘新村	87
+lian shan lin chang	连山林场	87
+lian shui zhen	濂水镇	87
+lian tang wan	连塘湾	87
+lian tuo yun shi chang	联托运市场	87
+lian xiang qiao bei	联想桥北	87
+lian yan cun	联岩村	87
+lian yang cun	联漾村	87
+lian yu she qu	莲屿社区	87
+lian zhong cun	联中村	87
+lian bao lu kou bei	莲宝路口北	77
+lian bu xiang	联补乡	77
+lian dong cun	莲东村	77
+lian fang jing ji yuan qu	联芳经济园区	77
+lian fang qiao dong	莲芳桥东	77
+lian hua cun	连花村	77
+lian hua gang jia yuan	莲花港家园	77
+lian hua hu tong	莲花胡同	77
+lian hua yuan she qu	莲花苑社区	77
+lian hua zhuang	莲花庄	77
+lian jiang cun	濂江村	77
+lian jie cun	联结村	77
+lian keng	莲坑	77
+lian keng cun	莲坑村	77
+lian li cun	连里村	77
+lian lu zhen	莲麓镇	77
+lian mei cun	莲美村	77
+lian shan cun	莲山村	77
+lian tai cun	莲台村	77
+lian wan cun	连湾村	77
+lian xing da xia	联兴大厦	77

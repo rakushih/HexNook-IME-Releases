@@ -1,0 +1,29 @@
+yan chi jia zai	延迟加载	393
+yan chi zhi xing	延迟执行	286
+yan shi jia zai	延时加载	251
+yan shi cheng xu	演示程序	241
+yan zheng yong hu ming	验证用户名	238
+yan shou ce shi	验收测试	223
+yan se jian bian	颜色渐变	219
+yan se xuan ze qi	颜色选择器	213
+yan zheng cheng xu	验证程序	209
+yan zheng kuang jia	验证框架	206
+yan se dai ma	颜色代码	205
+yan se biao	颜色表	202
+yan jiu sheng ji shi	研究生机试	198
+yan zheng xi tong	验证系统	189
+yan ge mo shi	严格模式	173
+yan zheng suan fa	验证算法	160
+yan se zhi fang tu	颜色直方图	159
+yan chi ji suan	延迟计算	155
+yan zheng ma shi bie	验证码识别	151
+yan fa guan li	研发管理	150
+yan zheng shou ji hao	验证手机号	141
+yan chi ren wu	延迟任务	136
+yan se xi tong	颜色系统	121
+yan fa gong ju	研发工具	101
+yan se shi bie	颜色识别	96
+yan se qu yang qi	颜色取样器	91
+yan fa jia gou	研发架构	71
+yan mo tu	掩模图	61
+yan yi shu ju ku	演绎数据库	55

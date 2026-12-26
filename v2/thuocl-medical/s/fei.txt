@@ -1,0 +1,81 @@
+fei pao	肺泡	461
+fei cuo shang	肺挫伤	384
+fei dong mai gao ya	肺动脉高压	364
+fei dian xing fei yan	非典型肺炎	303
+fei xiao xi bao fei ai	非小细胞肺癌	292
+fei gong neng jian cha	肺功能检查	253
+fei na xi ding	非那西丁	250
+fei zai ti kang yan yao	非甾体抗炎药	237
+fei mo chuan ran	飞沫传染	223
+fei yan qiu jun yi miao	肺炎球菌疫苗	221
+fei dong mai ban xia zhai	肺动脉瓣狭窄	204
+fei nong zhong	肺脓肿	204
+fei tong qi	肺通气	201
+fei yuan xing xin zang bing	肺源性心脏病	197
+fei tan ju	肺炭疽	189
+fei gan ran xing fu xie	非感染性腹泻	177
+fei dong mai bi suo	肺动脉闭锁	176
+fei jian zhi xian wei hua	肺间质纤维化	170
+fei xi chong bing	肺吸虫病	165
+fei lin jun xing niao dao yan	非淋菌性尿道炎	160
+fei wai jie he	肺外结核	153
+fei zhu pi mao	肺主皮毛	152
+fei ye qie chu shu	肺叶切除术	150
+fei yan zhi yuan ti	肺炎支原体	147
+fei shi bian	肺实变	145
+fei zong shen jing	腓总神经	145
+fei shen yin xu	肺肾阴虚	144
+fei yan shuang qiu jun	肺炎双球菌	142
+fei hou xing xin ji bing	肥厚性心肌病	138
+fei te yi xing mian yi	非特异性免疫	137
+fei yan qiu jun gan ran	肺炎球菌感染	137
+fei li hai jiao nang	肺力咳胶囊	124
+fei bi xu an ji suan	非必需氨基酸	122
+fei duan qie chu shu	肺段切除术	120
+fei hou xing you men xia zhai	肥厚性幽门狭窄	120
+fei kai qiao yu bi	肺开窍于鼻	120
+fei ye	肺野	120
+fei cheng ran se ti	费城染色体	112
+fei he jie jin shi lin ba liu	非何杰金氏淋巴瘤	109
+fei zhang	肺胀	109
+fei luo de ping huan shi pian	非洛地平缓释片	106
+fei shuai	肺衰	106
+fei yan qiu jun xing fei yan	肺炎球菌性肺炎	103
+fei hai	肺咳	99
+fei pao biao mian huo xing wu zhi	肺泡表面活性物质	99
+fei dong mai ban bi suo	肺动脉瓣闭锁	91
+fei yan lian qiu jun xing fei yan	肺炎链球菌性肺炎	91
+fei yan yi yuan ti	肺炎衣原体	91
+fei wei zhu tan zhi qi	肺为贮痰之器	87
+fei dong jing mai lou	肺动静脉瘘	82
+fei jie chu yan ya ji	非接触眼压计	82
+fei li hai he ji	肺力咳合剂	82
+fei bo xiong	费伯雄	76
+fei gu ji wei suo	腓骨肌萎缩	76
+fei pao xi bao ai	肺泡细胞癌	76
+fei te yi xing niao dao yan	非特异性尿道炎	76
+fei te yi xing yin dao yan	非特异性阴道炎	76
+fei xie xing qie chu shu	肺楔形切除术	76
+fei liang xing zhong liu	肺良性肿瘤	69
+fei luo de ping pian	非洛地平片	69
+fei na xiong an pian	非那雄胺片	69
+fei na zai an	非那甾胺	69
+fei nuo bei te jiao nang	非诺贝特胶囊	69
+fei qi	肥气	69
+fei qi zhong pian	肺气肿片	69
+fei zhou zhui chong bing	非洲锥虫病	69
+fei can shu jian yan	非参数检验	61
+fei ce fu ren dai	腓侧副韧带	61
+fei er tang jiang	肥儿糖浆	61
+fei lin qiu jun xing niao dao yan	非淋球菌性尿道炎	61
+fei pao tong qi liang	肺泡通气量	61
+fei yong xing ruo shi	废用性弱视	61
+fei dong mai kuo zhang	肺动脉扩张	48
+fei er san	肥儿散	48
+fei hou xing wei yan	肥厚性胃炎	48
+fei kui yang xing xiao hua bu liang	非溃疡性消化不良	48
+fei long duo ming wan	飞龙夺命丸	48
+fei nuo bei te fen san pian	非诺贝特分散片	48
+fei pao ge	肺泡隔	48
+fei te yi xing gao wan yan	非特异性睾丸炎	48
+fei yin qiu jun bing	肺隐球菌病	48

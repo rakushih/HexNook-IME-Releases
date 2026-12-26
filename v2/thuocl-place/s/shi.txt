@@ -1,0 +1,661 @@
+shi zheng xie	市政协	476
+shi jia zhuang shi	石家庄市	413
+shi jiao wei	市教委	380
+shi yan xiao xue	实验小学	379
+shi gong shang ju	市工商局	378
+shi jian cha yuan	市检察院	370
+shi ren min zheng fu	市人民政府	357
+shi wei dang xiao	市委党校	356
+shi gui hua ju	市规划局	348
+shi wu jia ju	市物价局	342
+shi qi xiang ju	市气象局	339
+shi er tiao	十二条	336
+shi dai guang chang	时代广场	332
+shi fa yuan	市法院	331
+shi yan shi	十堰市	321
+shi zhong ji ren min fa yuan	市中级人民法院	311
+shi jiao jing zhi dui	市交警支队	310
+shi min zhong xin	市民中心	308
+shi zhong xin yi yuan	市中心医院	308
+shi da fu zhong	师大附中	304
+shi ren min yi yuan	市人民医院	304
+shi he zi shi	石河子市	295
+shi min guang chang	市民广场	294
+shi zhong yi yuan	市中医院	293
+shi jie yi chan ming lu	世界遗产名录	292
+shi jie zhi chuang	世界之窗	289
+shi nan	市南	287
+shi ji da dao	世纪大道	284
+shi qiao pu	石桥铺	283
+shi ji guang chang	世纪广场	282
+shi zui shan shi	石嘴山市	280
+shi guo shui ju	市国税局	278
+shi er yi yuan	市二医院	275
+shi ji gong yuan	世纪公园	274
+shi yi yi yuan	市一医院	273
+shi shi	石室	272
+shi fu you bao jian yuan	市妇幼保健院	271
+shi zhu xian	石柱县	258
+shi san yi yuan	市三医院	255
+shi jie yi chan wei yuan hui	世界遗产委员会	253
+shi yun guan chu	市运管处	250
+shi zheng fu da lou	市政府大楼	250
+shi bo wu guan	市博物馆	246
+shi che guan suo	市车管所	243
+shi he zi da xue	石河子大学	241
+shi di er ren min yi yuan	市第二人民医院	240
+shi shou shi	石首市	239
+shi yi xue xiao	十一学校	237
+shi du	十渡	236
+shi lin xian	石林县	236
+shi jian she ju	市建设局	235
+shi shao nian gong	市少年宫	234
+shi er yuan	市二院	230
+shi gong jiao gong si	市公交公司	228
+shi pin cheng	食品城	228
+shi li dian	十里店	227
+shi dao	石岛	224
+shi xing zheng fu wu zhong xin	市行政服务中心	223
+shi ba li dian	十八里店	222
+shi men da qiao	石门大桥	221
+shi ti yu zhong xin	市体育中心	221
+shi gong ji jin zhong xin	市公积金中心	220
+shi ti yu guan	市体育馆	219
+shi ji hua yuan	世纪花园	218
+shi jie gong yuan	世界公园	218
+shi long cun	石龙村	218
+shi ping qiao	石坪桥	217
+shi qiao cun	石桥村	217
+shi hui yao	石灰窑	216
+shi liu yi yuan	市六医院	215
+shi liu zhong	十六中	215
+shi yan zhan	实验站	214
+shi mao guang chang	世贸广场	212
+shi qu jie dao	市区街道	212
+shi jiao	石角	211
+shi pin gong ye yuan	食品工业园	211
+shi xing zheng zhong xin	市行政中心	211
+shi gu da dui	事故大队	210
+shi liu yuan	石榴园	210
+shi kan shou suo	市看守所	206
+shi hua da dao	石化大道	205
+shi ba li dian xiang	十八里店乡	204
+shi hong hui yi yuan	市红会医院	203
+shi jia	石家	203
+shi jia hu tong	史家胡同	203
+shi kai fa qu	市开发区	203
+shi liu zhuang	石榴庄	202
+shi san ling shui ku	十三陵水库	202
+shi pai cun	石牌村	201
+shi bing	施秉	200
+shi ji xin cheng	世纪新城	200
+shi you xue yuan	石油学院	199
+shi er mu ka mu	十二木卡姆	198
+shi men kan	石门坎	196
+shi ma cun	石马村	194
+shi jie hua hui da guan yuan	世界花卉大观园	193
+shi qi	石碁	193
+shi dian	施甸	192
+shi tou cun	石头村	191
+shi chuan ran bing yi yuan	市传染病医院	190
+shi liang	石梁	189
+shi liu yuan	市六院	189
+shi ti xiao	市体校	189
+shi xia	石厦	189
+shi er qiao	十二桥	188
+shi fu da lou	市府大楼	188
+shi qing shao nian huo dong zhong xin	市青少年活动中心	188
+shi jing shan gu cheng	石景山古城	187
+shi lan gan	石栏杆	187
+shi zi qiao	狮子桥	187
+shi jiu zhong xue	十九中学	185
+shi ku qun	石窟群	185
+shi cai cheng	石材城	184
+shi hua chang	石化厂	184
+shi jia xing cheng	世家星城	184
+shi kui	石奎	184
+shi shi yan zhong xue	市实验中学	183
+shi chuan	石船	182
+shi da er fu zhong	师大二附中	182
+shi he	市河	181
+shi men er lu	石门二路	180
+shi di	石堤	179
+shi jiao jing zhi dui che guan suo	市交警支队车管所	178
+shi men lu	石门路	178
+shi pai ling lu	石牌岭路	177
+shi dai gou wu	时代购物	176
+shi feng	狮峰	176
+shi pin cang ku	食品仓库	176
+shi quan he	狮泉河	176
+shi shi shi gong an ju	石狮市公安局	176
+shi zi ling	狮子岭	176
+shi qi yi yuan	市七医院	175
+shi zi ling	识字岭	175
+shi men yi lu	石门一路	174
+shi dai hua yuan	时代花园	173
+shi dong kou	石洞口	173
+shi si yuan	市四院	173
+shi ju	石咀	172
+shi di san yi yuan	市第三医院	171
+shi ba tan	十八潭	170
+shi li he qiao	十里河桥	170
+shi guai	石拐	169
+shi jing si	石经寺	169
+shi ba li	十八里	168
+shi cun	时村	168
+shi hua dong	石花洞	168
+shi yi yi	市一医	168
+shi zi yan	狮子岩	168
+shi jing ji ji shu kai fa qu	市经济技术开发区	167
+shi ping	石平	167
+shi xi xiang	柿溪乡	167
+shi ba jia	十八家	166
+shi bei	石北	165
+shi li cun	十里村	164
+shi ling cun	石岭村	164
+shi zheng da xia	市政大厦	164
+shi chang	石厂	163
+shi ji xing cheng	世纪星城	162
+shi jing she qu	石井社区	162
+shi li xiang	十里香	162
+shi bi cun	石壁村	161
+shi er zhong xue	十二中学	161
+shi ge zhuang	史各庄	161
+shi di si yi yuan	市第四医院	160
+shi jiu yi yuan	市九医院	160
+shi bei	石陂	159
+shi wai guo yu xue xiao	市外国语学校	159
+shi ye	狮爷	159
+shi ao	石凹	158
+shi ping	石坪	158
+shi ping cun	石坪村	157
+shi zhou	石洲	157
+shi ao	石澳	156
+shi zao	石灶	156
+shi ji da jie	世纪大街	155
+shi jian	试剑	155
+shi mian kuang	石棉矿	155
+shi niu cun	石牛村	155
+shi quan cun	石泉村	155
+shi bei hu tong	石碑胡同	154
+shi fo ying dong li	石佛营东里	154
+shi jia cun	石家村	154
+shi li bao bei li	十里堡北里	154
+shi li dian gong jiao zhan	十里店公交站	154
+shi san pai	十三排	154
+shi zhai	石寨	154
+shi bi xiang	石碧乡	153
+shi jing cun	石井村	153
+shi ling zhen	十陵镇	153
+shi ban cun	石板村	152
+shi yao jian suo	市药检所	152
+shi ba li dian cun	十八里店村	151
+shi li ping zhen	十里坪镇	151
+shi you xin cun	石油新村	151
+shi gu cun	石鼓村	149
+shi guang dian zhong xin	市广电中心	149
+shi hua zong chang	石化总厂	149
+shi ma wan xiang	石马湾乡	149
+shi yu	石于	149
+shi hui qiao	石灰桥	148
+shi jie lu	世界路	148
+shi ji hua yuan	世纪花苑	147
+shi ba li dian nan qiao	十八里店南桥	146
+shi ji cun	世纪村	146
+shi yan hu	石岩湖	146
+shi da guan xiang	石大关乡	145
+shi di san zhong xue	市第三中学	145
+shi ji xiao xue	世纪小学	144
+shi lao dong li shi chang	市劳动力市场	144
+shi liu pu	十六浦	144
+shi quan lu	石泉路	144
+shi ba zhong xue	十八中学	143
+shi ban xi	石板溪	143
+shi nong	石农	143
+shi san dui	十三队	143
+shi ji jia yuan	世纪嘉园	142
+shi pan cun	石盘村	142
+shi zhi jiao zhong xin	市职教中心	142
+shi ba li dian xiang zheng fu	十八里店乡政府	141
+shi bu qiao	石埠桥	141
+shi dai chao shi	时代超市	141
+shi he cun	石河村	141
+shi hua jian ken zhi chang	石花尖垦殖场	141
+shi jia qiao	施家桥	141
+shi shi fu zhuang cheng	石狮服装城	141
+shi jiao cun	石角村	140
+shi tan jing	石炭井	140
+shi xia cun	石厦村	140
+shi zheng fu zhao dai suo	市政府招待所	140
+shi de zhen	史德镇	139
+shi jie le yuan	世界乐园	139
+shi qiao	时桥	139
+shi ba li dian bei qiao	十八里店北桥	138
+shi chao	时潮	138
+shi fo ying xi li	石佛营西里	138
+shi nan	诗南	138
+shi ban	仕版	137
+shi chuan ran bing yuan	市传染病院	137
+shi dao guan li qu	石岛管理区	137
+shi hua lu kou	石化路口	137
+shi shan cun	石山村	137
+shi ta cun	石塔村	137
+shi zi chong	石子冲	137
+shi fu bao yuan	市妇保院	136
+shi xi	石西	136
+shi ba li cun	十八里村	135
+shi er du	十二渡	135
+shi fang yi zhan	市防疫站	135
+shi jie de re bo lan yuan	世界地热博览园	135
+shi lin cun	石林村	135
+shi miao cun	石庙村	135
+shi zhan lan guan	市展览馆	135
+shi bao xian gong si	市保险公司	134
+shi ge zhuang	石各庄	134
+shi yue cun	十月村	134
+shi jia	石夹	133
+shi you lu kou	石油路口	133
+shi chang xi qu	市场西区	132
+shi hu gang	石湖港	132
+shi jian cha zhi dui	市监察支队	132
+shi zi shan cun	狮子山村	132
+shi da xin xiao qu	师大新校区	131
+shi men shi chang	石门市场	131
+shi zheng fu xiao qu	市政府小区	131
+shi zi chang	石子场	131
+shi ao	石坳	130
+shi dai zhuang yuan	时代庄园	130
+shi ji xiao	市技校	130
+shi shan cun	狮山村	130
+shi shi shi xiang zhi zhen	石狮市祥芝镇	130
+shi wan cun	石湾村	130
+shi jia	十甲	128
+shi jia chong	石佳冲	128
+shi chi	石池	127
+shi feng	时丰	127
+shi mao bin jiang xin cheng	世茂滨江新城	127
+shi pi fu bing yi yuan	市皮肤病医院	127
+shi bu	石步	126
+shi hun ning tu jiao ban zhan	市混凝土搅拌站	126
+shi jia wan zhen	石家湾镇	126
+shi jiang	石浆	126
+shi shi cun	石狮村	126
+shi yan cun	石岩村	126
+shi zheng tian yuan cheng	市政天元城	126
+shi zhu huang shui sen lin gong yuan	石柱黄水森林公园	126
+shi guan yin	石观音	125
+shi hu ma tou	石湖码头	125
+shi lin chang	市林场	125
+shi men jing ji kai fa qu	石门经济开发区	125
+shi san xiao xue	十三小学	125
+shi zhen	石圳	125
+shi zhuang zhen	柿庄镇	125
+shi li he qiao bei	十里河桥北	123
+shi qiao xiao qu	石桥小区	123
+shi shi shi ren min fa yuan	石狮市人民法院	123
+shi shi shi yi yuan	石狮市医院	123
+shi wei tang jie dao	石围塘街道	123
+shi yan	狮岩	123
+shi zi lin qiao	狮子林桥	123
+shi er jian	市二建	122
+shi fu da dao	市府大道	122
+shi gu	石古	122
+shi guang san cun	市光三村	122
+shi jing shan diao su gong yuan	石景山雕塑公园	122
+shi lian ting	石莲亭	122
+shi shi shi ren min jian cha yuan	石狮市人民检察院	122
+shi zha chang	石渣厂	122
+shi cai xiao	市财校	120
+shi cun ying xiang	时村营乡	120
+shi feng cun	石峰村	120
+shi hui xiang	史回乡	120
+shi jia hu tong	施家胡同	120
+shi tou hu tong	石头胡同	120
+shi you yi yuan	石油医院	120
+shi zi lin da jie	狮子林大街	120
+shi an mo yi yuan	市按摩医院	119
+shi ba cun	十八村	119
+shi ji hua cheng	世纪华城	119
+shi jian si gong si	市建四公司	119
+shi jiao tou	石角头	119
+shi li na	石丽娜	119
+shi que hu tong	石雀胡同	119
+shi shan	施山	119
+shi shui ni chang	市水泥厂	119
+shi you xin cun jie dao	石油新村街道	119
+shi zhen cun	石圳村	119
+shi zhu tou	石柱头	119
+shi dai ya ju	时代雅居	117
+shi fu er ban	市府二办	117
+shi gao xin ji shu kai fa qu	市高新技术开发区	117
+shi ji	时济	117
+shi jing shan gao jing	石景山高井	117
+shi xia nan	石厦南	117
+shi xian zhen	石岘镇	117
+shi ban tang	石板塘	115
+shi da bei men	师大北门	115
+shi tang xia	石塘下	115
+shi zhong xiang	时中乡	115
+shi hao qiao	十号桥	113
+shi li he qiao nan	十里河桥南	113
+shi qiang cun	石墙村	113
+shi qiao lu kou	石桥路口	113
+shi shi shi feng li pai chu suo	石狮市凤里派出所	113
+shi ying lu	士英路	113
+shi yuan	史院	113
+shi yue xiao qu	十月小区	113
+shi cuo	石厝	110
+shi dian xiang	史店乡	110
+shi hua	十画	110
+shi hua cun	石花村	110
+shi ji bai sheng	世纪百盛	110
+shi shi shi qiao lian	石狮市侨联	110
+shi shou xian	石首县	110
+shi zi bao	狮子包	110
+shi zi ying	狮子营	110
+shi bai tou xiang	石白头乡	108
+shi bian min fu wu zhong xin	市便民服务中心	108
+shi chun	仕春	108
+shi da cang xiang	石大仓乡	108
+shi guang xin cun	市光新村	108
+shi hua da xia	市话大厦	108
+shi hua da xia	石化大厦	108
+shi jia tun	史家屯	108
+shi jian cun	石建村	108
+shi jing shan nan gong	石景山南宫	108
+shi ke lang hu tong	屎壳郎胡同	108
+shi ke liang hu tong	时刻亮胡同	108
+shi li he ju ran zhi jia	十里河居然之家	108
+shi qu kai fa qu	市区开发区	108
+shi shi you gong si	市石油公司	108
+shi si	石寺	108
+shi tou dian	石头店	108
+shi yang chang zhong xin zhan	石羊场中心站	108
+shi you xue yuan xue sheng gong yu	石油学院学生公寓	108
+shi zi ma lu	十字马路	108
+shi zong	十总	108
+shi bie zhen	石别镇	105
+shi da gong ye qu	市大工业区	105
+shi dai fang chan	时代房产	105
+shi deng xiang	石登乡	105
+shi fan fan zhi nong chang	示范繁殖农场	105
+shi gong an fang bao zhi dui	市公安防暴支队	105
+shi he	石合	105
+shi he zhen	石和镇	105
+shi he zi da xia	石河子大厦	105
+shi hua lu	石花路	105
+shi hui hang	实辉巷	105
+shi hui ling	石灰岭	105
+shi ji da dao bei ce	世纪大道北侧	105
+shi jia nian	石家碾	105
+shi jia pan xiang	史家畔乡	105
+shi jian tou	十间头	105
+shi jing lu	十经路	105
+shi li xiang	石梨乡	105
+shi liu jie qu	十六街区	105
+shi long gong ye qu	石龙工业区	105
+shi shi shi jing ji ju	石狮市经济局	105
+shi tian	市田	105
+shi xi shui	石溪水	105
+shi yu	石渔	105
+shi zhuang xiang	师庄乡	105
+shi ban chuang	石板床	102
+shi ban cun	仕版村	102
+shi bu	世埠	102
+shi bu zi	石埠子	102
+shi cun	施村	102
+shi ding xiang	石碇乡	102
+shi er jing lu	十二经路	102
+shi gong ling	仕公岭	102
+shi gong shang suo	市工商所	102
+shi gu shan	石古山	102
+shi hu hu tong	石虎胡同	102
+shi ji ming zhu yuan	世纪明珠园	102
+shi jia ying cun	师家营村	102
+shi jia yu	石家峪	102
+shi jia yuan xiang	史家院乡	102
+shi jia zhai	施家寨	102
+shi jian	石枧	102
+shi jing shan you le yuan xi men	石景山游乐园西门	102
+shi kang fu zhong xin	市康复中心	102
+shi lai	石濑	102
+shi li he qiao dong	十里河桥东	102
+shi liang ku	市粮库	102
+shi liu yuan dong qu	石榴园东区	102
+shi long	石垅	102
+shi nan cun	诗南村	102
+shi pin da xia	食品大厦	102
+shi pu jie dao	柿铺街道	102
+shi qiao gong jiao ting che chang	石桥公交停车场	102
+shi qiao hu tong	石桥胡同	102
+shi quan xiao xue	石泉小学	102
+shi ren gou xiang	石人沟乡	102
+shi shi shi hao jiang lu	石狮市濠江路	102
+shi shi shi zong gong hui	石狮市总工会	102
+shi shui tian	石水田	102
+shi si qiao	十四桥	102
+shi tie xiang	石铁乡	102
+shi tou yan	石头堰	102
+shi wu jing lu	十五经路	102
+shi yao gou	石窑沟	102
+shi yi hao cun	十一号村	102
+shi yi jing lu li jiao qiao	十一经路立交桥	102
+shi ying cun	石英村	102
+shi zhai cun wei hui	石寨村委会	102
+shi zi gou xiang	狮子沟乡	102
+shi he ying xi she qu	石河营西社区	98
+shi hua xi lu	石花西路	98
+shi jin lu	石锦路	98
+shi jing cun	诗经村	98
+shi ke	世科	98
+shi li bao bei qu	十里堡北区	98
+shi li bao xiao qu	十里堡小区	98
+shi li wan qu	市荔湾区	98
+shi long guo jiang	石龙过江	98
+shi niu zhou	石牛洲	98
+shi nu bi zhu ti gong yuan	史努比主题公园	98
+shi pi fu bing yuan	市皮肤病院	98
+shi qiao lu shi xiang lu kou	石桥路石祥路口	98
+shi ren cai chu bei zhong xin	市人才储备中心	98
+shi she	石蛇	98
+shi shi shi bao gai pai chu suo	石狮市宝盖派出所	98
+shi shi shi bo wu guan	石狮市博物馆	98
+shi shi shi guo tu zi yuan ju	石狮市国土资源局	98
+shi shi shi hong shan pai chu suo	石狮市鸿山派出所	98
+shi shi shi min zheng ju	石狮市民政局	98
+shi tuan zhen	石湍镇	98
+shi tun	拾屯	98
+shi wang ji xiang	仕望集乡	98
+shi xing xiang	实兴乡	98
+shi yan xia	石岩下	98
+shi yang chang jie dao	石羊场街道	98
+shi yi hao yuan she qu	十一号院社区	98
+shi yuan bei qu	石园北区	98
+shi yuan dong qu	石园东区	98
+shi yuan xi qu	石园西区	98
+shi bei she qu	十北社区	93
+shi cao ji xiang	石槽集乡	93
+shi cun xiang	时村乡	93
+shi dong cun	狮东村	93
+shi dong gou xiang	石洞沟乡	93
+shi dong yi cun	史东仪村	93
+shi er hao cun	十二号村	93
+shi fan da xue she qu	师范大学社区	93
+shi feng cun	狮峰村	93
+shi fo an	石佛庵	93
+shi gu yan	石古岩	93
+shi gui	师桂	93
+shi gui	石桂	93
+shi he ying	石河营	93
+shi hu	狮湖	93
+shi hua fei chang	市化肥厂	93
+shi jia wan	施家湾	93
+shi jia xin cun	史家新村	93
+shi jing shan huo che zhan	石景山火车站	93
+shi li quan	十里泉	93
+shi lin lin chang	石林林场	93
+shi pai pu	石排埔	93
+shi san yi yuan bei	市三医院北	93
+shi shi shi hu bin pai chu suo	石狮市湖滨派出所	93
+shi shi shi jiao yu ju	石狮市教育局	93
+shi tou tang	石头塘	93
+shi ya xiang	石牙乡	93
+shi yan zong zhan	石岩总站	93
+shi you da xue dong men	石油大学东门	93
+shi yuan nan qu	石园南区	93
+shi yue chang	十月厂	93
+shi zhong wu cun	史中坞村	93
+shi zi ping cun	石子坪村	93
+shi zi shan lu kou	狮子山路口	93
+shi ba li dian nan zhan	十八里店南站	87
+shi ban gong ye qu	仕版工业区	87
+shi ban hu tong	石板胡同	87
+shi ban liang	石板梁	87
+shi cheng jiao yuan	市成教院	87
+shi chun cun	仕春村	87
+shi cuo cun	石厝村	87
+shi da xue xiao	师达学校	87
+shi dun he xiang	石墩河乡	87
+shi er tu xiang	十二吐乡	87
+shi geng zi	石埂子	87
+shi hai xiang	石海乡	87
+shi he zi liang pi	石河子凉皮	87
+shi hua cun	石化村	87
+shi hua dong dao kou	石花洞道口	87
+shi ji cheng shi hua yuan	世纪城市花园	87
+shi ji cheng xi qu she qu	世纪城西区社区	87
+shi ji ming yuan	世纪茗苑	87
+shi jia wu cun	施家务村	87
+shi jiao yuan fu zhong	市教院附中	87
+shi jing hu tong	湿井胡同	87
+shi jing tou lin chang	石井头林场	87
+shi jing wan	师敬湾	87
+shi jing xiang	识经乡	87
+shi li hong cun	十里红村	87
+shi lin zhen	士林镇	87
+shi long guan zhuang	石龙官庄	87
+shi ma jie dao	石码街道	87
+shi mu de xiang	十亩地乡	87
+shi peng xiang	石砰乡	87
+shi pin mu chang	食品牧场	87
+shi ping xiang	石坪乡	87
+shi qi she qu	石崎社区	87
+shi qiao cun wei hui	石桥村委会	87
+shi san keng	十三坑	87
+shi shi qi zhong xue	市十七中学	87
+shi shi shi bian fang da dui	石狮市边防大队	87
+shi shi shi han jiang zhong xue	石狮市蚶江中学	87
+shi shi shi hua qiao yi yuan	石狮市华侨医院	87
+shi shi shi ling xiu pai chu suo	石狮市灵秀派出所	87
+shi shi shi shui wu chu	石狮市水务处	87
+shi shi shi wei sheng ju	石狮市卫生局	87
+shi shi shi yuan yang chi	石狮市鸳鸯池	87
+shi shi yi yuan	石狮医院	87
+shi shu ling cun	柿树岭村	87
+shi xi xiang	石西乡	87
+shi yan shi yu she bei chu	实验室与设备处	87
+shi yang nong zhuang	石羊农庄	87
+shi ye xiao qu	事业小区	87
+shi yi xiao	市一校	87
+shi you liao yang yuan	石油疗养院	87
+shi yuan xiao qu	石园小区	87
+shi zhang xi lin chang	石长溪林场	87
+shi zi dian hu tong	狮子店胡同	87
+shi ba hu cun wei hui	十八户村委会	77
+shi ba tai zhen	十八台镇	77
+shi ban fang hu tong	石板房胡同	77
+shi chang jian she zhong xin	市场建设中心	77
+shi er gang	十二岗	77
+shi fa cun	石垡村	77
+shi fo ying dong li ju wei hui	石佛营东里居委会	77
+shi fo ying xi li dong zhan	石佛营西里东站	77
+shi fu lu jie dao	市府路街道	77
+shi fu she qu	石府社区	77
+shi gang cun	师岗村	77
+shi gang ru fu	石港乳腐	77
+shi gong an qi xiao	市公安汽校	77
+shi gu cun	石古村	77
+shi gui cun	石龟村	77
+shi guo ji da jiu dian	市国际大酒店	77
+shi he ying jian cai cheng	石河营建材城	77
+shi hu tou	石湖头	77
+shi hu yu cun	石湖峪村	77
+shi hua dong lu	石花东路	77
+shi ji cheng dong qu she qu	世纪城东区社区	77
+shi ji shang cheng	世纪尚城	77
+shi ji xiang	时济乡	77
+shi jia cun	十甲村	77
+shi jia cun cun	施家村村	77
+shi jia cun cun wei hui	石家村村委会	77
+shi jia keng she qu	史家坑社区	77
+shi jia qiao cun	施家桥村	77
+shi jia tan	史家滩	77
+shi jiao tong gong cheng gong si	市交通工程公司	77
+shi jing cun xiang	诗经村乡	77
+shi jing gou	石井沟	77
+shi jing lu	市京路	77
+shi jing shan ke ji guan	石景山科技馆	77
+shi ju yi zhen	石咀驿镇	77
+shi ke fang	世科坊	77
+shi ke yuan she qu	石科院社区	77
+shi kuang cun	石矿村	77
+shi li pai cun	十里牌村	77
+shi li xiang	石里乡	77
+shi ling zhen zheng fu	十陵镇政府	77
+shi liu gou	石榴沟	77
+shi liu tang nong chang	石榴塘农场	77
+shi liu yuan bei qu	石榴园北区	77
+shi long dong lu	石龙东路	77
+shi mian fen gong si	市面粉公司	77
+shi nong chang	十农场	77
+shi pai xin cun	石牌新村	77
+shi pin cheng bei men	食品城北门	77
+shi ping	施坪	77
+shi ping cun	石平村	77
+shi po kou	石坡口	77
+shi po xiang	石坡乡	77
+shi quan er lu	石泉二路	77
+shi shi hang	石室巷	77
+shi shi pin chang	市食品厂	77
+shi shi ri bao she	石狮日报社	77
+shi shi shi cai zheng ju	石狮市财政局	77
+shi shi shi guo shui ju	石狮市国税局	77
+shi shi shi hua yuan lu	石狮市花园路	77
+shi shi shi jiao tong ju	石狮市交通局	77
+shi shi shi liang you guan li chu	石狮市粮油管理处	77
+shi shi shi nan yang lu	石狮市南洋路	77
+shi shi shi nong ban	石狮市农办	77
+shi shi shi san zhong	石狮市三中	77
+shi shi shi shen ji ju	石狮市审计局	77
+shi shi shi shi yan xiao xue	石狮市实验小学	77
+shi shi shi si fa ju	石狮市司法局	77
+shi shi shi yong ning zhong xue	石狮市永宁中学	77
+shi shou wai ke yi yuan	市手外科医院	77
+shi su xiang	师素乡	77
+shi tao tian lang xiao qu	世涛天朗小区	77
+shi ti shui ku	石梯水库	77
+shi tiao she qu	十条社区	77
+shi tou bai zu xiang	石头白族乡	77
+shi tou ya	石头崖	77
+shi tou zhai xiang	石头寨乡	77
+shi xing hu tong	施兴胡同	77
+shi yao gou xiang	石窑沟乡	77
+shi yi nong chang	十一农场	77
+shi ying cun	石营村	77
+shi ying cun	石鹰村	77
+shi you da yuan she qu	石油大院社区	77
+shi yu cun	石渔村	77
+shi yuan cun	诗元村	77
+shi yuan xiang	石塬乡	77
+shi zhi da	市职大	77
+shi zhi hu qian xiao qu	市直湖前小区	77
+shi zhou ying cun	石州营村	77
+shi zhou zhong xue	石洲中学	77
+shi zhuan chang	市砖厂	77
+shi zi gang cun	十字港村	77
+shi zi heng jie	十字横街	77
+shi zi jie bei	十字街北	77
+shi zi jie xi	十字街西	77
+shi zui shan qu	石嘴山区	77
+shi zui xiang	石嘴乡	77
+shi zui zi xiang	石嘴子乡	77

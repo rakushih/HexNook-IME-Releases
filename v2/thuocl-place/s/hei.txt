@@ -1,0 +1,48 @@
+hei long jiang sheng	黑龙江省	455
+hei he shi	黑河市	247
+hei long tan	黑龙潭	231
+hei long jiang sheng jia mu si shi	黑龙江省佳木斯市	229
+hei zhuang hu xiang	黑庄户乡	178
+hei shi pu da qiao	黑石铺大桥	174
+hei shi tou	黑石头	174
+hei long jiang sheng qi qi ha er	黑龙江省齐齐哈尔	171
+hei jiao niu liu	黑椒牛柳	164
+hei long jiang shuang ya shan	黑龙江双鸭山	163
+hei shan lu	黑山路	159
+hei shi du	黑石渡	158
+hei long jiang sheng qing gang xian	黑龙江省青冈县	156
+hei zhi ma hu tong	黑芝麻胡同	152
+hei shi tou cun	黑石头村	137
+hei dou yu	黑豆峪	135
+hei long jiang sheng fu yu xian	黑龙江省富裕县	133
+hei dai gou	黑岱沟	127
+hei tan xiang	黑潭乡	122
+hei shi tou gou	黑石头沟	119
+hei wan	黑湾	119
+hei zan hang	黑簪巷	117
+hei zui zi	黑嘴子	117
+hei tu he xiang	黑土河乡	115
+hei cheng zhen	黑城镇	108
+hei yu hu	黑鱼湖	108
+hei tian pu xiang	黑田铺乡	102
+hei ma xiang	黑马乡	98
+hei shan zui xiang	黑山嘴乡	98
+hei yu pao	黑鱼泡	98
+hei zhai	黑寨	98
+hei cheng zi zhen	黑城子镇	93
+hei qiao nan zhan	黑桥南站	93
+hei qiao shi chang	黑桥市场	93
+hei shi tou lu nan kou	黑石头路南口	93
+hei shui yan	黑水堰	93
+hei yao chang she qu	黑窑厂社区	93
+hei bao xiang	黑堡乡	87
+hei cheng zi shi fan qu	黑城子示范区	87
+hei niu ying zi xiang	黑牛营子乡	87
+hei ga xiang	黑嘎乡	77
+hei ge ta cun	黑圪塔村	77
+hei hu hu tong	黑虎胡同	77
+hei qiao gou	黑桥沟	77
+hei shan ke xiang	黑山科乡	77
+hei shi ba	黑石坝	77
+hei shi du jie dao	黑石渡街道	77
+hei shi tou zhen	黑石头镇	77

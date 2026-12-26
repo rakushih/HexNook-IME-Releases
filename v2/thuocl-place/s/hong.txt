@@ -1,0 +1,379 @@
+hong qiao ji chang	虹桥机场	310
+hong he zhou	红河州	297
+hong xing lu	红星路	291
+hong xing lu er duan	红星路二段	270
+hong qi he gou	红旗河沟	258
+hong hu shi	洪湖市	253
+hong jiang shi	洪江市	247
+hong fu	鸿福	241
+hong miao	红庙	239
+hong ze	洪泽	235
+hong hui yi yuan	红会医院	233
+hong kou zu qiu chang	虹口足球场	232
+hong wan	洪湾	223
+hong yan cun	红岩村	223
+hong ya	洪雅	222
+hong qiao guo ji ji chang	虹桥国际机场	221
+hong li lu	红荔路	220
+hong en si	鸿恩寺	217
+hong qi cun	红旗村	217
+hong qi la fu	红其拉甫	217
+hong shan ti yu guan	洪山体育馆	208
+hong mei nan lu	虹梅南路	206
+hong qi xiao xue	红旗小学	205
+hong zhao bi	红照壁	199
+hong ling jin gong yuan	红领巾公园	196
+hong ling zhong xue	红岭中学	196
+hong qing	洪庆	194
+hong shan qiao	洪山桥	193
+hong hua gang	红花岗	190
+hong shan gong yuan	红山公园	190
+hong zhuan nan lu	红专南路	190
+hong xing da shi chang	红星大市场	187
+hong xu lu	虹许路	187
+hong luo si	红螺寺	186
+hong shan cun	红山村	182
+hong dian	洪殿	181
+hong xing lu yi duan	红星路一段	180
+hong shan	虹山	179
+hong qi shui ku	红旗水库	177
+hong shan zhan	红山站	177
+hong gang	红岗	176
+hong yun qi che zhan	鸿运汽车站	176
+hong qi dong lu	红旗东路	171
+hong wa si	红瓦寺	170
+hong xi	洪溪	170
+hong men jie	黉门街	169
+hong cheng hua yuan	宏城花园	168
+hong nei	洪内	167
+hong qi zhong lu	红旗中路	167
+hong wen	洪文	167
+hong xing lu kou	红星路口	167
+hong en si sen lin gong yuan	鸿恩寺森林公园	165
+hong jing	红井	164
+hong xing qiao	红星桥	163
+hong yuan	虹苑	163
+hong gong	红宫	162
+hong miao zi jie dao	红庙子街道	162
+hong shan kou	红山口	162
+hong dou shu	红豆树	161
+hong qi nan lu	红旗南路	161
+hong xing lu guang chang	红星路广场	161
+hong hua shan	红花山	159
+hong xing yi yuan	红星医院	159
+hong an	鸿安	158
+hong qi chang	红旗厂	158
+hong qi po	红旗坡	158
+hong jia guan bai zu xiang	洪家关白族乡	157
+hong tang cun	洪塘村	156
+hong ba	洪坝	155
+hong dao	宏道	154
+hong qiao kai fa qu	虹桥开发区	154
+hong jing lu	虹井路	153
+hong ling zhong lu	红岭中路	153
+hong pai lou jie dao	红牌楼街道	153
+hong qi bei lu	红旗北路	152
+hong wei qiao	红卫桥	152
+hong hua yan	红花堰	151
+hong lian nan lu	红莲南路	151
+hong shan nong chang	红山农场	151
+hong ling xiao xue	红岭小学	149
+hong qi da dui	红旗大队	149
+hong du	鸿都	148
+hong hu xi lu	洪湖西路	148
+hong mei she qu	红梅社区	147
+hong xing xue xiao	红星学校	147
+hong hu dong lu	洪湖东路	146
+hong shan jiao xia	红山脚下	146
+hong shi cun	红石村	146
+hong shi qiao	红石桥	146
+hong lai	洪濑	145
+hong liang	洪良	141
+hong qiao gong yuan	虹桥公园	141
+hong shan jie	红山街	141
+hong nan	洪南	139
+hong xia	红下	139
+hong bei	洪北	138
+hong hua po	红花坡	138
+hong ling xin cun	红菱新村	137
+hong tian	洪田	137
+hong yan lu	弘燕路	137
+hong yao xiang	红耀乡	137
+hong chun	红春	136
+hong da guang chang	宏大广场	136
+hong qi da dao	红旗大道	136
+hong nan	虹南	135
+hong qiao zhong xin	虹桥中心	135
+hong xi cun	洪溪村	135
+hong dong	红东	134
+hong shan shi chang	红山市场	134
+hong tian cun	洪田村	134
+hong ye lu	红叶路	134
+hong jia cun	洪家村	133
+hong shi ban	红石板	133
+hong fu yuan xiao qu	宏福苑小区	132
+hong hai wan jing ji kai fa qu	红海湾经济开发区	131
+hong shan you yong guan	红山游泳馆	131
+hong si bao kai fa qu	红寺堡开发区	131
+hong xing zhan	红星站	131
+hong yang cun	红阳村	131
+hong yi hua yuan	宏怡花园	131
+hong dun jie zhen	红墩界镇	130
+hong qiao xin cun	虹桥新村	130
+hong shan qiao tou	洪山桥头	130
+hong yang jie dao	红阳街道	130
+hong men hou jie	黉门后街	128
+hong miao bei li she qu	红庙北里社区	128
+hong qi yi yuan	红旗医院	128
+hong feng cun	红丰村	127
+hong qi lu dian nao cheng	红旗路电脑城	127
+hong fu si	弘福寺	126
+hong gang	洪港	126
+hong guang guang chang	红光广场	126
+hong liang ji	洪亮吉	126
+hong qi dian lan	红旗电缆	126
+hong xi	洪西	126
+hong yuan lu	宏源路	125
+hong mei xin cun	红梅新村	123
+hong qiang hang	红墙巷	123
+hong qiao	鸿桥	123
+hong tang ying yao zu xiang	洪塘营瑶族乡	123
+hong kou you yong chi	虹口游泳池	122
+hong qi shi chang	红旗市场	122
+hong qiao cun	洪桥村	122
+hong jia po	洪家坡	120
+hong qi ji xie chang	红旗机械厂	120
+hong xing bei lu	红星北路	120
+hong yao	红耀	120
+hong guang li	红光里	119
+hong lian nan li	红莲南里	119
+hong ling jin qiao nan	红领巾桥南	119
+hong luo cun	红罗村	119
+hong qiao jie dao	洪桥街道	119
+hong yan lu	鸿雁路	119
+hong hu xian	洪湖县	117
+hong ling da xia	红岭大厦	117
+hong xi she qu	洪西社区	117
+hong ba	宏坝	115
+hong kang lu	宏康路	115
+hong xin jiu dian	鸿鑫酒店	115
+hong xing ju wei hui	红星居委会	115
+hong chun tu jia zu xiang	红椿土家族乡	113
+hong he zhen	洪河镇	113
+hong jiao zhou guan li chu	红角洲管理处	113
+hong kan	红坎	113
+hong long miao	红龙庙	113
+hong pan xiang	宏盘乡	113
+hong qi xi zhan	红旗西站	113
+hong shi wan	红石湾	113
+hong tang zhong lu	洪塘中路	113
+hong tu	红涂	113
+hong xiang xiang	洪相乡	113
+hong xing lu guang chang nan	红星路广场南	113
+hong dong	洪东	110
+hong fu cun	洪福村	110
+hong hua ping	红花坪	110
+hong ling	洪岭	110
+hong long xiang	红龙乡	110
+hong qing he zhen	红庆河镇	110
+hong si	洪四	110
+hong ta cun	红塔村	110
+hong xin hua yuan	鸿新花园	110
+hong yang xiang	红羊乡	110
+hong zhuang cun	红庄村	110
+hong de	洪地	108
+hong feng lu	红丰路	108
+hong gang hua yuan	红岗花园	108
+hong hua nan lu	红花南路	108
+hong qi dian ying yuan	红旗电影院	108
+hong qiao jie dao	红桥街道	108
+hong shi ban xin cun	红石板新村	108
+hong xi	虹西	108
+hong xing lu guang chang bei	红星路广场北	108
+hong yuan xiao qu	洪苑小区	108
+hong ba xiang	洪坝乡	105
+hong cuo	洪厝	105
+hong dao xiang	红道乡	105
+hong dou lin	红豆林	105
+hong gang cheng jie dao	红钢城街道	105
+hong guo xiang	红果乡	105
+hong hai xi lu	红海西路	105
+hong hu jie	红湖街	105
+hong hua er ji zhen	红花尔基镇	105
+hong ji hua yuan	宏基花园	105
+hong jing hua yuan	鸿景花园	105
+hong liu quan	红柳泉	105
+hong mo zhen	红莫镇	105
+hong qi ju wei hui	红旗居委会	105
+hong qi shang dian	红旗商店	105
+hong shou	红首	105
+hong ti guan xiang	虹梯关乡	105
+hong wang	洪旺	105
+hong xing hu tong	红星胡同	105
+hong ye da jiu dian	红叶大酒店	105
+hong yi jia xiao	鸿益驾校	105
+hong you cun	洪佑村	105
+hong yuan xiang	宏缘乡	105
+hong an wei	洪安围	102
+hong er cun	虹二村	102
+hong fu yuan	鸿福苑	102
+hong li da xia	宏利大厦	102
+hong liu lu	红柳路	102
+hong mu gong yi chang	红木工艺厂	102
+hong qiao lu fan yu lu	虹桥路番禺路	102
+hong san	宏三	102
+hong sha po	红沙坡	102
+hong shan xi ke zhan	洪山西客站	102
+hong shan you ju	红山邮局	102
+hong si xiang	红四乡	102
+hong xing chang	红星场	102
+hong xing mu chang	红星牧场	102
+hong yan chuan xiang	红眼川乡	102
+hong yan jie dao	红雁街道	102
+hong yan zhen	红彦镇	102
+hong zhong cun	红中村	102
+hong zhuan qiao	红砖桥	102
+hong da zhong lu	宏达中路	98
+hong de zhong xue	宏德中学	98
+hong fu yuan xiao qu xi	宏福苑小区西	98
+hong guang lu kou	红光路口	98
+hong hua dong lu	红花东路	98
+hong ling cun	洪岭村	98
+hong ling lin chang	红岭林场	98
+hong men jie dao	洪门街道	98
+hong qi tang chang	红旗糖厂	98
+hong qin	红勤	98
+hong quan zhen	红泉镇	98
+hong ri lu	红日路	98
+hong shan ban dao	红山半岛	98
+hong shi ling	红石岭	98
+hong tu dian she qu	红土店社区	98
+hong tu xin cun	鸿图新村	98
+hong yan lu xiao qu	弘燕路小区	98
+hong yan ming ju	弘燕名居	98
+hong yan zhan	弘燕站	98
+hong cao nan lu jiang an lu	虹漕南路江安路	93
+hong chun yuan	鸿春园	93
+hong dou jie dao	洪都街道	93
+hong feng jia yuan	红丰家园	93
+hong feng xiang	洪峰乡	93
+hong feng yuan	红枫苑	93
+hong ge er su mu	洪格尔苏木	93
+hong guan miao zu xiang	洪关苗族乡	93
+hong jia jing	洪家井	93
+hong jia qiao	洪家桥	93
+hong ken nong chang	红垦农场	93
+hong ku	洪窟	93
+hong ling jin qiao bei	红领巾桥北	93
+hong mei chang	红煤厂	93
+hong mei cun	洪梅村	93
+hong mei xiao xue	红梅小学	93
+hong miao cun cun wei hui	红庙村村委会	93
+hong qi ke yun zhan	红旗客运站	93
+hong qi ying xiang	红旗营乡	93
+hong qiao ken zhi chang	红桥垦殖场	93
+hong sen gong yu	红森公寓	93
+hong sheng jia yuan	宏盛家园	93
+hong xing lu pang	红星路旁	93
+hong yuan cun	洪园村	93
+hong bei she qu	洪北社区	87
+hong bo lu	洪波路	87
+hong chao jiang shui ku	洪潮江水库	87
+hong dian hui zu xiang	红甸回族乡	87
+hong dong she qu	洪东社区	87
+hong guang hu tong	红光胡同	87
+hong guang lu	虹光路	87
+hong guo yi zu xiang	红果彝族乡	87
+hong jia hang	洪家巷	87
+hong jiang lu	洪江路	87
+hong jin ta	红进塔	87
+hong jing xiang	洪井乡	87
+hong miao shan	红庙山	87
+hong mo xiang	宏模乡	87
+hong nan she qu	洪南社区	87
+hong nei cun	洪内村	87
+hong qi bin guan	红旗宾馆	87
+hong qi che zhan	红旗车站	87
+hong qiao bei da jie	红桥北大街	87
+hong sha gou	红沙沟	87
+hong shui he zhen	红水河镇	87
+hong shun yuan xiao qu	鸿顺园小区	87
+hong ta si	红塔寺	87
+hong tai hua yuan	鸿泰花园	87
+hong tu liang zhen	红土梁镇	87
+hong tu wan cun	红土湾村	87
+hong xin qing xin jia yuan	鸿信清新家园	87
+hong xin yuan lin	红欣园林	87
+hong xing da xia	鸿兴大厦	87
+hong xing long fen ju	红兴隆分局	87
+hong xue lu	宏学路	87
+hong yan hu tong	红岩胡同	87
+hong yuan	泓园	87
+hong zha xiang	红扎乡	87
+hong zhu cun	洪竹村	87
+hong zhuan chang	红砖场	87
+hong zhuan lu xiao qu	红专路小区	87
+hong an cun	鸿安村	77
+hong bao miao zu yi zu xiang	红宝苗族彝族乡	77
+hong bu cun	洪步村	77
+hong cao nan lu pu bei lu	虹漕南路浦北路	77
+hong cao nan lu qin zhou nan lu	虹漕南路钦州南路	77
+hong chi ba jing ji kai fa qu	红池坝经济开发区	77
+hong cuo cun	洪厝村	77
+hong da xiao qu	宏大小区	77
+hong dou jiu dian	鸿都酒店	77
+hong fa hua yuan	鸿发花园	77
+hong feng xiang	宏丰乡	77
+hong feng xin cun	红丰新村	77
+hong gang jie dao	红岗街道	77
+hong gou di yi	洪沟第一	77
+hong guang gang ji	红光港机	77
+hong guo si	红果寺	77
+hong hai dong lu	红海东路	77
+hong he lu kou	红合路口	77
+hong hu nan lu	洪湖南路	77
+hong ji qiao tou	宏济桥头	77
+hong jia nong mu chang	洪家农牧场	77
+hong jia zhuang	洪家庄	77
+hong jian cun	宏建村	77
+hong jing hu tong	红井胡同	77
+hong ju she qu	红居社区	77
+hong jun jie dao	红军街道	77
+hong li shan cun	红里山村	77
+hong lian dong cun she qu	红联东村社区	77
+hong liang ken zhi chang	红亮垦殖场	77
+hong ling cun wei hui	红岭村委会	77
+hong lu tou	红路头	77
+hong mei jia ri hua yuan	红梅假日花苑	77
+hong mei xiao qu	红梅小区	77
+hong men he xiang	红门河乡	77
+hong min cun	红民村	77
+hong min cun she qu	红民村社区	77
+hong mo yi da xiang	红莫依达乡	77
+hong qi zhuan chang	红旗砖厂	77
+hong qiao bei cun	虹桥北村	77
+hong qiao lu kai xuan lu	虹桥路凯旋路	77
+hong qiao tou	红桥头	77
+hong qiao xi cun	虹桥西村	77
+hong qiao xiang	宏桥乡	77
+hong ren ming ju	鸿仁名居	77
+hong shan hu tong	弘善胡同	77
+hong shan lin chang	红山林场	77
+hong shan lu nan	红山路南	77
+hong shan po	红山坡	77
+hong shan zui zi	红山嘴子	77
+hong sheng xiang	宏升乡	77
+hong shi ya xiang	红石崖乡	77
+hong shu lin hua yuan	红树林花园	77
+hong si xiang	红丝乡	77
+hong ta she qu	宏塔社区	77
+hong tai xiang	红台乡	77
+hong wan dian chang	洪湾电厂	77
+hong wan shui zha	洪湾水闸	77
+hong wei hua gong chang	红卫化工厂	77
+hong yan qiao dong	弘燕桥东	77
+hong yang shui ku	红阳水库	77
+hong ye cun jie dao	宏业村街道	77
+hong yin cun	红印村	77
+hong yuan xiao qu	宏苑小区	77
+hong ze lu	洪泽路	77

@@ -1,0 +1,188 @@
+luo yang shi	洛阳市	383
+luo sha	罗沙	295
+luo hu kou an	罗湖口岸	282
+luo tian	罗田	265
+luo hu qu wei	罗湖区委	246
+luo ping	罗坪	241
+luo shan lu	罗山路	228
+luo pu	洛浦	225
+luo ma shi	骡马市	222
+luo shi lu	珞狮路	221
+luo mei	洛美	201
+luo cheng xian	罗城县	199
+luo jia cun	罗家村	195
+luo sha lu	罗沙路	193
+luo yang qiao	洛阳桥	176
+luo bin wang	骆宾王	174
+luo hu qi che zhan	罗湖汽车站	174
+luo yu lu	珞瑜路	173
+luo gang pai chu suo	罗岗派出所	172
+luo long	罗龙	168
+luo ma hua yuan	罗马花园	165
+luo sha gong lu	罗沙公路	164
+luo jia lu	罗家路	162
+luo song	罗松	162
+luo jia ba	罗家坝	161
+luo jia wan	罗家湾	160
+luo jia zhuang	骆家庄	159
+luo gu hang	锣鼓巷	158
+luo guo hang	锣锅巷	158
+luo xiu lu	罗秀路	158
+luo ling	螺岭	155
+luo jia gou	罗家沟	152
+luo jia qiao	罗家桥	151
+luo tuo wan	骆驼湾	151
+luo tang	罗塘	150
+luo wen hui	罗文辉	150
+luo tian lu	罗田路	149
+luo zi shan yao zu xiang	罗子山瑶族乡	149
+luo jia zhai	罗家寨	147
+luo yang cun	洛阳村	147
+luo fang cun	罗芳村	146
+luo xing ta	罗星塔	145
+luo jia po	罗家坡	144
+luo shan cun	罗山村	141
+luo wu	罗屋	141
+luo xi qiao jiao	洛溪桥脚	141
+luo yan	罗岩	141
+luo yang lu	罗阳路	141
+luo fu lu	罗浮路	140
+luo jia zhuang	罗家庄	139
+luo shui	罗水	139
+luo shui cun	落水村	139
+luo jia da yuan	罗家大院	137
+luo wang jie dao	洛王街道	137
+luo zhuang	洛庄	137
+luo zong	罗宗	137
+luo jia ping	罗家坪	136
+luo xu zhen	洛须镇	136
+luo chuan dong lu	洛川东路	135
+luo hu zhong xue	罗湖中学	135
+luo nan da dao	罗南大道	135
+luo jia hu tong	罗家胡同	134
+luo jia nian	罗家碾	134
+luo ling	罗岭	131
+luo sha shi chang	罗沙市场	131
+luo han cun	罗汉村	128
+luo hu qu kan shou suo	罗湖区看守所	128
+luo jia yuan	罗家院	128
+luo an	洛安	123
+luo dong	罗洞	123
+luo ding bang zhong xue	罗定邦中学	122
+luo fang lu	罗芳路	122
+luo ma huan dao	罗马环岛	122
+luo chang	罗裳	120
+luo hu xiao xue	罗湖小学	120
+luo jia jing	罗家井	120
+luo ta ping xiang	罗塔坪乡	120
+luo yun shu	罗云淑	119
+luo hong qiao jie	落虹桥街	117
+luo shui xiang	罗水乡	117
+luo xu	洛须	117
+luo gang lu	罗岗路	115
+luo si qiao	螺丝桥	115
+luo jia yuan zi	罗家院子	113
+luo run xiang	落润乡	113
+luo shan xin cun	罗山新村	113
+luo su xiang	罗苏乡	113
+luo xi cun	罗溪村	113
+luo yi xiang	罗依乡	113
+luo zhuang xiang	骆庄乡	113
+luo an cun	洛安村	110
+luo ding xian	罗定县	110
+luo nei	罗内	110
+luo yang	螺阳	110
+luo yuan wan kai fa qu	罗源湾开发区	110
+luo dao zhuang	罗道庄	108
+luo dong cun	罗洞村	108
+luo han lu	罗汉路	108
+luo qiu xiang	洛秋乡	108
+luo wen cun	罗文村	108
+luo yang shan	罗阳山	108
+luo zi shan xiang	罗子山乡	108
+luo gang xiang xue	罗岗香雪	105
+luo ma zhen	罗玛镇	105
+luo xiang lu	罗香路	105
+luo yang dao	洛阳道	105
+luo yu xiang	骆峪乡	105
+luo zhou	螺州	105
+luo gu bo xiang	洛古波乡	102
+luo jia jing hu tong	罗家井胡同	102
+luo nan jie dao	珞南街道	102
+luo nan zhen	罗南镇	102
+luo qi ying	罗奇营	102
+luo ruo xiang	洛若乡	102
+luo shan cun	螺山村	102
+luo tuo xiang	罗妥乡	102
+luo zha zhen	洛扎镇	102
+luo e yi gan xiang	洛俄依甘乡	98
+luo gang gong ye qu	罗岗工业区	98
+luo jia dian	罗家店	98
+luo jia tang	骆家塘	98
+luo jia yuan	罗家园	98
+luo xing tian	落星田	98
+luo yang xin cun	罗阳新村	98
+luo yu zhen	洛峪镇	98
+luo zhuang cun	洛庄村	98
+luo bo xiang	罗波乡	93
+luo da xiang	洛大乡	93
+luo du miao zu xiang	罗渡苗族乡	93
+luo gu	洛古	93
+luo ha zhen	洛哈镇	93
+luo jiao	落教	93
+luo ma gong yu	罗马公寓	93
+luo ma qiao	落马桥	93
+luo mo yi da xiang	洛莫依达乡	93
+luo si ba	螺丝坝	93
+luo si fang cun	洛四房村	93
+luo tai	罗台	93
+luo xi xiang	逻西乡	93
+luo xiu juan	罗秀娟	93
+luo bang zhen	洛帮镇	87
+luo chang xiang	罗场乡	87
+luo che hu tong	罗车胡同	87
+luo che xiang	洛车乡	87
+luo chuan xiang	罗川乡	87
+luo er da xiang	洛尔达乡	87
+luo fan ting	落帆亭	87
+luo gu cun	罗古村	87
+luo he qiao	螺河桥	87
+luo jiang lu	罗江路	87
+luo mian yi zu miao zu xiang	罗免彝族苗族乡	87
+luo mu xiang	罗暮乡	87
+luo peng qiao	落棚桥	87
+luo quan hu tong	罗圈胡同	87
+luo san gao su	洛三高速	87
+luo shan xi xiang	罗山溪乡	87
+luo shi zhuang cun	罗师庄村	87
+luo tuo quan zi kai fa qu	骆驼圈子开发区	87
+luo xia yuan	落霞苑	87
+luo yang yi cun	罗阳一村	87
+luo zuo xiang	洛左乡	87
+luo ben zhuo bai zu xiang	洛本卓白族乡	77
+luo bie bu yi zu yi zu xiang	落别布依族彝族乡	77
+luo bo tian xiang	萝卜田乡	77
+luo bo zhou	萝卜洲	77
+luo bu cun	罗埠村	77
+luo chang she qu	罗裳社区	77
+luo cun cun	罗村村	77
+luo dong cun	罗东村	77
+luo er hu tong	罗儿胡同	77
+luo ge xiang	罗戈乡	77
+luo jia da qiao	罗家大桥	77
+luo jia dian zi	罗家店子	77
+luo jia ji xiang	罗家集乡	77
+luo jiang ke ji yuan	洛江科技园	77
+luo li xiang	罗里乡	77
+luo ling cun	骆岭村	77
+luo mo xiang	洛莫乡	77
+luo nei cun	罗内村	77
+luo pu ken zhi chang	罗铺垦殖场	77
+luo pu si lin chang	洛浦寺林场	77
+luo sha cun	螺沙村	77
+luo shan chuan xiang	罗山川乡	77
+luo shi zhen	骆市镇	77
+luo xian hu tong	罗贤胡同	77
+luo yan cun	罗岩村	77
+luo yuan zhen	洛源镇	77
+luo zhuang cun cun wei hui	罗庄村村委会	77

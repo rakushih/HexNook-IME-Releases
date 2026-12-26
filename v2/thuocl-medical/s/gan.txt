@@ -1,0 +1,135 @@
+gan ran xing ji bing	感染性疾病	528
+gan ran xing fu xie	感染性腹泻	484
+gan mao ke sou	感冒咳嗽	408
+gan ran xing xiu ke	感染性休克	364
+gan gong neng yi chang	肝功能异常	357
+gan gong neng shuai jie	肝功能衰竭	349
+gan fu shui	肝腹水	330
+gan ran qi	感染期	319
+gan bing ke	肝病科	294
+gan zhong da	肝肿大	275
+gan pi zhong da	肝脾肿大	272
+gan bu bing fang	干部病房	257
+gan hun xuan ji	干混悬剂	250
+gan shen yin xu	肝肾阴虚	240
+gan zao zong he zheng	干燥综合征	227
+gan dou zhuang he bian xing	肝豆状核变性	221
+gan dong mai	肝动脉	214
+gan men	肝门	206
+gan gong neng bu quan	肝功能不全	197
+gan mao qing re ke li	感冒清热颗粒	192
+gan jue jian tui	感觉减退	187
+gan dan bing	肝胆病	186
+gan mao qing jiao nang	感冒清胶囊	184
+gan you san zhi	甘油三脂	183
+gan nei dan guan jie shi	肝内胆管结石	180
+gan kai qiao yu mu	肝开窍于目	179
+gan ran xing xin nei mo yan	感染性心内膜炎	178
+gan jing mai	肝静脉	176
+gan mu xi bao liu	肝母细胞瘤	173
+gan mao ling ke li	感冒灵颗粒	161
+gan wei bu he	肝胃不和	160
+gan ying bian	肝硬变	160
+gan yu pi xu	肝郁脾虚	157
+gan mao qing re chong ji	感冒清热冲剂	156
+gan bao chong bing	肝包虫病	155
+gan qi yu zhi	肝气郁滞	152
+gan yu diao jing gao	肝郁调经膏	152
+gan dan shi re	肝胆湿热	145
+gan mai da zao tang	甘麦大枣汤	145
+gan mao ke li	感冒颗粒	145
+gan jing yi dao su	甘精胰岛素	142
+gan ran xing fa re	感染性发热	140
+gan shen zong he zheng	肝肾综合征	135
+gan xi bao yi zhi	肝细胞移植	135
+gan mao ling jiao nang	感冒灵胶囊	133
+gan mao ruan jiao nang	感冒软胶囊	129
+gan jue mao	感觉毛	120
+gan jue shen jing xing er long	感觉神经性耳聋	117
+gan cao ci suan	甘草次酸	112
+gan jue dan wei	感觉单位	109
+gan jue qi	感觉器	106
+gan ran xing jie mo yan	感染性结膜炎	106
+gan xiao jing mai bi sai	肝小静脉闭塞	106
+gan jue xi bao	感觉细胞	99
+gan chu xue	肝出血	95
+gan lou xiao ke jiao nang	甘露消渴胶囊	95
+gan mao tui re ke li	感冒退热颗粒	95
+gan mao zhi hai ke li	感冒止咳颗粒	95
+gan hai mian zhuang xue guan liu	肝海绵状血管瘤	91
+gan jue shen jing yuan	感觉神经元	91
+gan mao qing re jiao nang	感冒清热胶囊	91
+gan yu jiao nang	感愈胶囊	91
+gan cao liu jin gao	甘草流浸膏	87
+gan gu you dong mai	肝固有动脉	87
+gan jue xing shi yu	感觉性失语	87
+gan lou chun zhu she ye	甘露醇注射液	87
+gan shen yin xu zheng	肝肾阴虚证	87
+gan lou xiao du dan	甘露消毒丹	82
+gan mao qing re ruan jiao nang	感冒清热软胶囊	82
+gan mao zhi hai tang jiang	感冒止咳糖浆	82
+gan ran xing xin ji yan	感染性心肌炎	82
+gan dong mai zao ying	肝动脉造影	76
+gan jing yi dao su zhu she ye	甘精胰岛素注射液	76
+gan lou xiao du wan	甘露消毒丸	76
+gan mao chuang	感冒疮	76
+gan mao ling chong ji	感冒灵冲剂	76
+gan shi er zhi chang ren dai	肝十二指肠韧带	76
+gan su na zhu she ye	肝素钠注射液	76
+gan su ruan jiao nang	肝苏软胶囊	76
+gan yuan	苷元	76
+gan cao suan dan an	甘草酸单铵	69
+gan cao suan er jia	甘草酸二钾	69
+gan lao yang huai si	干酪样坏死	69
+gan mao jie du ke li	感冒解毒颗粒	69
+gan pian xi chong bing	肝片吸虫病	69
+gan ran xing xun ma zhen	感染性荨麻疹	69
+gan shuang ke li	肝爽颗粒	69
+gan wei bu he zheng	肝胃不和证	69
+gan xi bao xian liu	肝细胞腺瘤	69
+gan bi fu ruan jiao nang	肝必复软胶囊	61
+gan cao suan dan an yan	甘草酸单铵盐	61
+gan cao suan er an jiao nang	甘草酸二铵胶囊	61
+gan cao xie xin tang	甘草泻心汤	61
+gan cao xin ke li	甘草锌颗粒	61
+gan dan xiang biao li	肝胆相表里	61
+gan ji	肝积	61
+gan jing shi re zheng	肝经湿热证	61
+gan ju bing mei pian	甘桔冰梅片	61
+gan lou ju tang tai	甘露聚糖肽	61
+gan lou ju tang tai kou fu ye	甘露聚糖肽口服液	61
+gan lou tang gan mei	甘露糖苷酶	61
+gan mao xiao yan pian	感冒消炎片	61
+gan ning pian	肝宁片	61
+gan ran xing guan jie yan	感染性关节炎	61
+gan su kang jiao nang	肝速康胶囊	61
+gan zhu	肝著	61
+gan bing	疳病	48
+gan cao suan er an	甘草酸二铵	48
+gan cao suan er an zhu she ye	甘草酸二铵注射液	48
+gan cao suan er na	甘草酸二钠	48
+gan dan shi re zheng	肝胆湿热证	48
+gan du jing ke li	肝毒净颗粒	48
+gan fei zong he zheng	肝肺综合征	48
+gan jue	肝厥	48
+gan lan qiao nao xiao nao wei suo	橄榄桥脑小脑萎缩	48
+gan long jiao nang	肝龙胶囊	48
+gan lou ju tang tai pian	甘露聚糖肽片	48
+gan mao kang jiao nang	感冒康胶囊	48
+gan mao qing re kou fu ye	感冒清热口服液	48
+gan mao shu feng ke li	感冒疏风颗粒	48
+gan mao shu feng pian	感冒疏风片	48
+gan mao shu feng wan	感冒疏风丸	48
+gan mao xin pen wu ji	感冒欣喷雾剂	48
+gan mao zhi hai chong ji	感冒止咳冲剂	48
+gan rao dian liao fa	干扰电疗法	48
+gan su na ru gao	肝素钠乳膏	48
+gan su na ruan gao	肝素钠软膏	48
+gan wei yu re zheng	肝胃郁热证	48
+gan yan kang fu wan	肝炎康复丸	48
+gan yan ling zhu she ye	肝炎灵注射液	48
+gan you chun rong ye	甘油醇溶液	48
+gan you guan chang ji	甘油灌肠剂	48
+gan yu pi xu zheng	肝郁脾虚证	48
+gan yu xue xu zheng	肝郁血虚证	48
+gan zao xing jiao mo yan	干燥性角膜炎	48

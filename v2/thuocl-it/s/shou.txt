@@ -1,0 +1,38 @@
+shou hu jin cheng	守护进程	435
+shou hu xian cheng	守护线程	295
+shou ji liu lan qi	手机浏览器	252
+shou ji kai fa	手机开发	238
+shou hu cheng xu	守护程序	234
+shou xie dai ma	手写代码	215
+shou ji cao zuo xi tong	手机操作系统	214
+shou shi hua dong	手势滑动	198
+shou xie shu zi	手写数字	194
+shou quan biao	授权表	191
+shou xi jia gou shi	首席架构师	191
+shou shi shi bie qi	手势识别器	184
+shou ji ce shi	手机测试	181
+shou ji tong xun lu	手机通讯录	179
+shou bao hu zi yuan	受保护资源	168
+shou ji wang zhan	手机网站	165
+shou xie shu zi shi bie	手写数字识别	161
+shou xie shi bie	手写识别	160
+shou ji guan jia	手机管家	159
+shou ji an quan	手机安全	155
+shou shi jian ting	手势监听	154
+shou ji ye mian	手机页面	151
+shou ji wang ye	手机网页	148
+shou ji you xi kai fa	手机游戏开发	147
+shou ji yan zheng ma	手机验证码	139
+shou ji ying yong kai fa	手机应用开发	136
+shou kong fang wen	受控访问	130
+shou ji an quan wei shi	手机安全卫士	117
+shou ji wang you	手机网游	111
+shou cha yi chang	受查异常	108
+shou shi suo	手势锁	100
+shou kong dui xiang	受控对象	95
+shou you ce shi	手游测试	80
+shou gong jian ku	手工建库	79
+shou dong cha sha	手动查杀	71
+shou ji gong ju	手机工具	68
+shou ji shi pin kai fa	手机视频开发	56
+shou ji ruan jian ce shi	手机软件测试	53

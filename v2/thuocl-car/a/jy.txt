@@ -1,0 +1,5 @@
+jyc	经营处	198
+jywdb	机油温度表	70
+jygys	机油感应塞	59
+jyjzkg	机油加注口盖	45
+jylqqx	机油冷却器芯	37

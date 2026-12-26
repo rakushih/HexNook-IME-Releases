@@ -1,0 +1,3 @@
+heng ping shu ping	横屏竖屏	172
+heng ding bi te lv	恒定比特率	96
+heng xiang sao miao	横向扫描	92

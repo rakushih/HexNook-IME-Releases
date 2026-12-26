@@ -1,0 +1,26 @@
+hou tai xian cheng	后台线程	402
+hou tai jin cheng	后台进程	370
+hou tai zhi xing	后台执行	361
+hou jin xian chu	后进先出	341
+hou tai ren wu	后台任务	329
+hou zhui shu zu	后缀数组	277
+hou tai fu wu qi	后台服务器	262
+hou zhui biao da shi	后缀表达式	240
+hou tai xia zai	后台下载	236
+hou tai bo fang	后台播放	228
+hou duan fu wu	后端服务	224
+hou zhui shu	后缀树	220
+hou xu bian li	后续遍历	198
+hou zhui zi dong ji	后缀自动机	186
+hou tai zuo ye	后台作业	171
+hou tai yu yan	后台语言	167
+hou tai jian kong	后台监控	166
+hou xiang chuan bo	后向传播	151
+hou tai ding wei	后台定位	147
+hou tai kuang jia	后台框架	134
+hou tai mo ban	后台模板	130
+hou duan kuang jia	后端框架	120
+hou tai fen ye	后台分页	98
+hou yuan cun chu qi	后援存储器	82
+hou zhui shu zu	后缀树组	71
+hou tai guan li kuang jia	后台管理框架	56

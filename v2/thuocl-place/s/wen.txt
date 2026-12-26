@@ -1,0 +1,185 @@
+wen zhou shi	温州市	412
+wen hua guang chang	文化广场	403
+wen ling	温岭	331
+wen hua gong yuan	文化公园	329
+wen jiang	温江	321
+wen hua gong	文化宫	318
+wen ti ju	文体局	303
+wen ling shi	温岭市	302
+wen hua cheng	文化城	273
+wen shan zhou	文山州	271
+wen zhou shi lu cheng qu	温州市鹿城区	268
+wen quan du jia cun	温泉度假村	261
+wen ming lu	文明路	258
+wen zhou da xue	温州大学	249
+wen xin jia yuan	温馨家园	246
+wen zhou shi ou hai qu	温州市瓯海区	243
+wen yi lu	文艺路	242
+wen hua dong lu	文化东路	235
+wen chang lu	文昌路	229
+wen chang ge	文昌阁	228
+wen de lu	文德路	223
+wen quan zhi xiang	温泉之乡	220
+wen hua lu	文华路	219
+wen ming xiao qu	文明小区	211
+wen feng ta	文峰塔	206
+wen su	温宿	198
+wen chang men	文昌门	196
+wen shui lu	汶水路	195
+wen zhuang	文庄	195
+wen jia shi	文家市	194
+wen quan gong yuan	温泉公园	194
+wen quan shan zhuang	温泉山庄	193
+wen hua da xia	文化大厦	176
+wen quan hua yuan	温泉花园	175
+wen chang xian	文昌县	173
+wen xi lu	闻喜路	173
+wen chang gong	文昌宫	172
+wen jin bei lu	文锦北路	172
+wen yi bei lu	文艺北路	171
+wen yuan lu	文苑路	169
+wen ming jie	文明街	168
+wen chang jie	文昌街	166
+wen hua bu xing jie	文化步行街	166
+wen chang cun	文昌村	165
+wen tao lu	闻涛路	165
+wen chang bei lu	文昌北路	164
+wen jin zhong lu	文锦中路	161
+wen yuan xiao qu	文苑小区	161
+wen bo	温波	160
+wen shan xian	文山县	158
+wen de he	温德河	157
+wen hua shang cheng	文化商城	155
+wen chong jie	文冲街	152
+wen zhou jie	温州街	151
+wen hua zhong xue	文华中学	149
+wen jing gong yuan	文景公园	149
+wen shan cun	文山村	149
+wen ping	文屏	148
+wen quan feng jing qu	温泉风景区	148
+wen xia	文下	146
+wen hua qiao	文化桥	145
+wen hui da qiao dong	文晖大桥东	145
+wen chang hu tong	文昌胡同	144
+wen chong cun	文冲村	143
+wen deng xian	文登县	143
+wen tai	文太	142
+wen cun	文村	140
+wen miao hou jie	文庙后街	140
+wen miao ping	文庙坪	140
+wen zao	文灶	140
+wen jing yuan	文景苑	138
+wen dou cun	文斗村	137
+wen zhou da xia	温州大厦	137
+wen he	文河	136
+wen quan gong yu	温泉公寓	135
+wen cun	温村	134
+wen zhuang cun	文庄村	134
+wen qiong	文琼	133
+wen xi cun	文溪村	132
+wen yuan xiao xue	文苑小学	132
+wen er lu kou	文二路口	131
+wen san lu kou	文三路口	131
+wen xing qiao	文星桥	131
+wen de qiao	温德桥	130
+wen feng cun	文峰村	130
+wen jia xi	温家溪	128
+wen shi yuan	温师院	128
+wen cun	汶村	127
+wen hua hu tong	文华胡同	127
+wen hui xi lu	文汇西路	126
+wen jia yan	闻家堰	126
+wen quan lu kou	温泉路口	126
+wen chang xiao qu	文昌小区	125
+wen yi lu xue yuan lu kou	文一路学院路口	125
+wen zhu	瘟猪	125
+wen hua hua yuan	文华花园	123
+wen hua xiao qu	文华小区	123
+wen jia wan	文家湾	123
+wen dong jie dao	文东街道	122
+wen shan	温山	122
+wen xiu lu	文秀路	122
+wen feng da shi jie	文峰大世界	120
+wen shan li	文山里	120
+wen chun	温春	117
+wen you kong shui	稳油控水	117
+wen an yi zhen	文安驿镇	115
+wen bo xiang	温波乡	115
+wen fang	温坊	115
+wen ling zhong xue	温岭中学	115
+wen zhou fan dian	温州饭店	115
+wen quan zhi lu	温泉支路	113
+wen san xin cun	文三新村	113
+wen yi lu nan kou	文艺路南口	113
+wen de li cun	文德里村	110
+wen zhang hu tong	文章胡同	110
+wen cheng xiang	温城乡	108
+wen quan xin zhuang	温泉辛庄	108
+wen chang yuan	文昌苑	105
+wen hui dong lu	文汇东路	105
+wen ling xian	温岭县	105
+wen ping	文坪	105
+wen bu dang sang xiang	文布当桑乡	102
+wen quan miao pu	温泉苗圃	102
+wen ti jie	文体街	102
+wen feng bei lu	文峰北路	98
+wen hua hang li	文化巷里	98
+wen hui da qiao xi	文晖大桥西	98
+wen hui yuan she qu	文慧园社区	98
+wen ting	闻亭	98
+wen wo	文沃	98
+wen zhuang cun wei hui	温庄村委会	98
+wen cuo	温厝	93
+wen cuo cun	温厝村	93
+wen fang cun	温坊村	93
+wen feng fan dian	文峰饭店	93
+wen hui qiao nan	文慧桥南	93
+wen sheng chang	文圣常	93
+wen shui zhen	汶水镇	93
+wen tuo	温拖	93
+wen wu lu dong	文武路东	93
+wen yi lu pi fa shi chang	文艺路批发市场	93
+wen ze yuan	文泽园	93
+wen zhong	汶中	93
+wen dou er le tu zhen	温都尔勒图镇	87
+wen feng nan lu	文峰南路	87
+wen fu xiang	文复乡	87
+wen hui qiao bei	文慧桥北	87
+wen jia cun	温家村	87
+wen jia po	文家坡	87
+wen ping cun	文坪村	87
+wen sheng xiang	文升乡	87
+wen shui lu	文水路	87
+wen shui zhi lu	汶水支路	87
+wen tun	文屯	87
+wen tuo xiang	温拖乡	87
+wen ze lu xue lin jie kou	文泽路学林街口	87
+wen zhuang zi	温庄子	87
+wen bao xiang	温堡乡	77
+wen bu xiang	文布乡	77
+wen cheng xiang hu tong	文丞相胡同	77
+wen di lu kou	温迪路口	77
+wen geng zhen	温更镇	77
+wen guo bao	温国堡	77
+wen he cun	文河村	77
+wen hua yuan bin guan	文华园宾馆	77
+wen hua zhen	文华镇	77
+wen jia yuan zi	温家院子	77
+wen jiang lu	文江路	77
+wen jiang si xiang	温江寺乡	77
+wen mei cun	文美村	77
+wen ming hu tong	文明胡同	77
+wen qiao	温桥	77
+wen quan bei zhan	温泉北站	77
+wen quan nan qu	温泉南区	77
+wen quan wei	温泉圩	77
+wen su lu nan	文溯路南	77
+wen tai cun	文太村	77
+wen wang lu	文王路	77
+wen yin xiang	文印乡	77
+wen yuan feng qing	文苑风情	77
+wen yuan guang chang	文源广场	77
+wen zha zi cun	温栅子村	77
+wen zheng lu	文正路	77
+wen zhong cun	文中村	77
+wen zhou dao	温州道	77

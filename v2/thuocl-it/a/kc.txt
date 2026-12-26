@@ -1,0 +1,10 @@
+kcsx	可测试性	254
+kcdsb	可穿戴设备	220
+kc	可擦	175
+kck	开窗口	149
+kcxx	可串行性	120
+kczzl	空操作指令	97
+kcdyy	可穿戴应用	83
+kcsxsj	可测试性设计	81
+kcdjsj	可穿戴计算机	56
+kcxlx	可查询类型	56

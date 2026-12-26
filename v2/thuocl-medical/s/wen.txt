@@ -1,0 +1,17 @@
+wen cheng gong zhu	文成公主	348
+wen jing san han	温经散寒	224
+wen zhong san han	温中散寒	220
+wen di ya	文迪雅	186
+wen bing tiao bian	温病条辨	155
+wen bu ding	蚊不叮	149
+wen du xi shu	温度系数	144
+wen hua xiu ke	文化休克	131
+wen yu jin	温郁金	95
+wen wei shu jiao nang	温胃舒胶囊	82
+wen yi lun	温疫论	61
+wen di ya pian	文迪雅片	48
+wen du gan shou qi	温度感受器	48
+wen pi gu chang san	温脾固肠散	48
+wen shen qian lie jiao nang	温肾前列胶囊	48
+wen wei shu ke li	温胃舒颗粒	48
+wen ya jiao nang	稳压胶囊	48

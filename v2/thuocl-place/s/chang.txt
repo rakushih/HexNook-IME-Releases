@@ -1,0 +1,142 @@
+chang sha shi	长沙市	522
+chang chun shi	长春市	415
+chang de shi	常德市	361
+chang zhou shi	常州市	361
+chang jiang lu	长江路	315
+chang qing	长清	308
+chang ji zhou	昌吉州	289
+chang zheng lu	长征路	282
+chang shu shi	常熟市	278
+chang ji shi	昌吉市	277
+chang men kou	厂门口	270
+chang ping fa yuan	昌平法院	265
+chang jiang xi lu	长江西路	263
+chang an lu	长安路	254
+chang shou lu	长寿路	252
+chang xin dian	长辛店	243
+chang jiang xian	昌江县	236
+chang shun	长顺	233
+chang bu	场部	232
+chang yuan	长垣	227
+chang chun lu	长春路	223
+chang gou	长沟	220
+chang ning lu	长宁路	217
+chang chun jie	长椿街	212
+chang ma tou	常码头	198
+chang ping lu	昌平路	190
+chang mao tu	长毛兔	180
+chang zhuang	常庄	180
+chang sheng qiao	长生桥	178
+chang hua lu	昌化路	177
+chang xing jie	长兴街	176
+chang le po	长乐坡	175
+chang le fang	长乐坊	174
+chang bai lu	长白路	173
+chang zhou lu	常州路	172
+chang ping nan kou	昌平南口	171
+chang ping xi guan huan dao	昌平西关环岛	167
+chang ping qu yi yuan	昌平区医院	164
+chang zhou dao	常州到	163
+chang ping xi guan	昌平西关	162
+chang hai lu	长海路	158
+chang qing gong yuan	常青公园	158
+chang jiang dao	长江道	157
+chang li lu	昌里路	157
+chang qing si dui	长青四队	155
+chang jiao	常教	151
+chang ning xian	常宁县	150
+chang li	昌里	149
+chang he	常河	146
+chang ping dong guan	昌平东关	146
+chang li dong lu	昌里东路	145
+chang an	昌安	144
+chang bei lu kou	厂北路口	144
+chang she qu	厂社区	144
+chang qing yuan	常青园	143
+chang ling gang	长岭岗	141
+chang ping xin zhuang	昌平辛庄	141
+chang ping er zhong	昌平二中	138
+chang nan	厂南	137
+chang lu	昌路	136
+chang bei	厂北	135
+chang de xian	常德县	134
+chang dong	场东	133
+chang ping yi zhong	昌平一中	130
+chang qian lu	厂前路	127
+chang wa	厂洼	127
+chang ying min zu jia yuan	常营民族家园	127
+chang zhai	常寨	127
+chang yi xian	昌邑县	126
+chang sheng dong jie	昌盛东街	125
+chang sheng cun	常胜村	120
+chang tun xiang	常屯乡	120
+chang ping he ying zhan	昌平何营站	119
+chang shu xian	常熟县	119
+chang jia zhuang	常家庄	117
+chang le xiao qu	常乐小区	117
+chang ping feng shan	昌平凤山	117
+chang zhou da dao	昌州大道	117
+chang zhou dao	常州道	117
+chang gang zhong	昌岗中	115
+chang hua xin cun	昌化新村	113
+chang zhou xiang	昌洲乡	110
+chang jia wan	常家湾	108
+chang le si	常乐寺	108
+chang li hua yuan	昌里花园	108
+chang ping hu zhuang	昌平胡庄	108
+chang ping zhong xin gong yuan	昌平中心公园	108
+chang ping nan da jie	昌平南大街	105
+chang ping shui ni chang	昌平水泥厂	105
+chang ping zhong yi yuan	昌平中医院	105
+chang ying xi lu	常营西路	105
+chang dai	常袋	102
+chang ge xiang	唱歌乡	102
+chang lai	常赖	102
+chang ping gong an ju	昌平公安局	102
+chang sheng bei lu	昌盛北路	102
+chang shu dong nan kai fa qu	常熟东南开发区	102
+chang zhou jie	常州街	102
+chang zhou li	常州里	102
+chang ba zhen	场坝镇	98
+chang jiao	昌教	98
+chang ying bei lu	常营北路	98
+chang zhang xiang	常张乡	98
+chang zhao dai suo	厂招待所	98
+chang bao xiang	常堡乡	93
+chang bo xiang	昌波乡	93
+chang feng	昌锋	93
+chang gang lu zong zhan	昌岗路总站	93
+chang ping cui cun	昌平崔村	93
+chang ping huan bao ju	昌平环保局	93
+chang qiao hu tong	厂桥胡同	93
+chang ying min zu xiao qu	常营民族小区	93
+chang zhuang cun wei hui	常庄村委会	93
+chang chun lu	常春路	87
+chang li xiao qu	昌里小区	87
+chang long xiang	昌龙乡	87
+chang ma he xiang	昌麻河乡	87
+chang ping de shui ju	昌平地税局	87
+chang ping wu zhong	昌平五中	87
+chang qian jie dao	厂前街道	87
+chang sheng yuan she qu	昌盛园社区	87
+chang an dong cun	昌安东村	77
+chang chi xiang	苌池乡	77
+chang feng xiang	常丰乡	77
+chang fu feng hua yuan	常府风华苑	77
+chang fu zhen	昌付镇	77
+chang ji xian	昌吉县	77
+chang jia cun cun	常家村村	77
+chang le zhen	昌乐镇	77
+chang li ying cun	常里营村	77
+chang lian lu	场联路	77
+chang ping gu lou dong jie	昌平鼓楼东街	77
+chang ping gu lou xi jie	昌平鼓楼西街	77
+chang ping xi huan bei lu	昌平西环北路	77
+chang ping yong an lu	昌平永安路	77
+chang shan xiang	常山乡	77
+chang xin cun	常辛村	77
+chang yi yuan she qu	昌艺园社区	77
+chang ying bei zhan	常营北站	77
+chang zeng lu	常增路	77
+chang zhou dao chang zhou li	常州道常州里	77
+chang zhou dao jing tai li	常州道靖泰里	77

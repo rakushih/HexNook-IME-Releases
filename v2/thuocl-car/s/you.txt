@@ -1,0 +1,28 @@
+you ka er shou che wang	优卡二手车网	141
+you pin lei	油品类	81
+you ce za wu he	右侧杂物盒	69
+you tian zhuan yong che	油田专用车	68
+you qian yi zi ban	右前翼子板	67
+you qian men bo li	右前门玻璃	66
+you ke hao ma lun tai	优科豪马轮胎	64
+you qian ye zi ban	右前叶子板	63
+you jiao ta ban	右脚踏板	59
+you hou men bo li	右后门玻璃	57
+you hou ye zi ban	右后叶子板	51
+you xiao re xiao lv	有效热效率	51
+you hao chuan gan qi	油耗传感器	48
+you qian zhuan xiang deng	右前转向灯	46
+you hou yi zi ban	右后翼子板	45
+you ce chuang bo li	右侧窗玻璃	43
+you xiao ran you xiao hao lv	有效燃油消耗率	40
+you hou lun mei	右后轮眉	38
+you hou dang ni ban	右后挡泥板	35
+you qian che men bo li	右前车门玻璃	35
+you beng dan xiang fa	油泵单向阀	33
+you zhong bao	油中宝	31
+you hou ce wei	右后侧围	27
+you lu zong cheng ce shi ji	油路总成测试机	27
+you xiang fu tong	油箱浮筒	27
+you hou che men bo li	右后车门玻璃	23
+you qian ye zi ban nei chen	右前叶子板内衬	23
+you xiao mo ca mian ji	有效摩擦面积	23

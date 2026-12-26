@@ -1,0 +1,38 @@
+chun hua	春华	245
+chun feng lu	春风路	187
+chun tian hua yuan	春天花园	172
+chun jiang xin cheng	春江新城	171
+chun jiang hua yue	春江花月	166
+chun hui yuan	春晖园	163
+chun liu	春柳	162
+chun kou	淳口	158
+chun xi lu bei kou	春熙路北口	142
+chun jiang hua yuan	春江花园	136
+chun dou lu	春都路	135
+chun tian jia yuan	春天家园	135
+chun he lu	春和路	115
+chun yuan li	春园里	110
+chun bo xiao qu	春波小区	108
+chun jiang shi dai	春江时代	108
+chun hu	淳湖	105
+chun chao hua yuan	春潮花园	98
+chun lin cun	春临村	98
+chun liu he	春柳河	98
+chun mu xiang	椿木乡	98
+chun feng cun	春丰村	93
+chun feng yuan	春丰苑	93
+chun hai jie	春海街	93
+chun he shi chang	春和市场	93
+chun shu hu tong	椿树胡同	93
+chun shu ling	椿树岭	93
+chun tian bin guan	春天宾馆	93
+chun chao cun	春潮村	87
+chun dui xiang	春堆乡	77
+chun fu xiang	纯复乡	77
+chun he yuan	春合苑	77
+chun jiang cun	春江村	77
+chun jiang yuan	春江苑	77
+chun song hu tong	春松胡同	77
+chun tian gou	春天沟	77
+chun yi lu	春意路	77
+chun zheng lu	纯正路	77

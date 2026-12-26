@@ -1,0 +1,8 @@
+zrfw	自然范围	96
+zrmty	侏儒猫头鹰	80
+zrmxj	侏儒抹香鲸	79
+zrz	侏儒猪	73
+zrzmn	侏儒啄木鸟	73
+zrhtt	侏儒海棠兔	67
+zr	侏狨	62
+zryz	侏儒野猪	62

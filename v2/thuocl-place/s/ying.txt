@@ -1,0 +1,141 @@
+ying bin lu	迎宾路	295
+ying de shi	英德市	293
+ying bin da dao	迎宾大道	292
+ying ze	迎泽	282
+ying tan shi	鹰潭市	259
+ying kou shi	营口市	246
+ying cheng shi	应城市	241
+ying hua yuan	樱花园	234
+ying men kou	营门口	232
+ying zhou qu	颍州区	226
+ying yong ji shu xue yuan	应用技术学院	222
+ying tao yuan	樱桃园	216
+ying ji sha	英吉沙	207
+ying cheng zi	营城子	195
+ying ye chu	营业处	188
+ying cheng	英城	182
+ying bin lu kou	迎宾路口	178
+ying hua lu	樱花路	176
+ying ge wu	英歌舞	172
+ying hai	营海	171
+ying tuo hua yuan	樱驼花园	169
+ying hua guang chang	樱花广场	166
+ying kou lu	营口路	166
+ying pan shan	营盘山	161
+ying jia	英家	158
+ying ze jie dao	迎泽街道	158
+ying cheng jie dao	英城街道	157
+ying lin	英林	156
+ying wan lu	溁湾路	155
+ying tu	硬土	151
+ying bin qiao	迎宾桥	148
+ying tie cun	樱铁村	146
+ying di	鹰笛	145
+ying cai lu	英才路	144
+ying kou dao	营口道	144
+ying de xian	英德县	142
+ying quan qu	颖泉区	136
+ying xian	迎仙	135
+ying shang xian	颖上县	132
+ying yuan	营苑	132
+ying feng jie dao	迎丰街道	131
+ying ge zhen	莺歌镇	131
+ying sheng	迎胜	131
+ying tao cun	樱桃村	131
+ying hao xue xiao	英豪学校	130
+ying ta mu xiang	英塔木乡	130
+ying shi jie jie dao	营市街街道	128
+ying dong qu	颖东区	126
+ying zhou zhen	瀛洲镇	126
+ying jiang nong chang	盈江农场	125
+ying xiong cun	英雄村	125
+ying yang	迎阳	125
+ying chun yuan	迎春苑	123
+ying dong	瀛东	123
+ying xi	营西	123
+ying shan xian	应山县	122
+ying ba zha jie dao	英巴扎街道	120
+ying xin lu jie dao	迎新路街道	120
+ying chun cun	迎春村	119
+ying chun yuan	迎春园	119
+ying shan cun	英山村	119
+ying tian si	应天寺	119
+ying fang	营防	117
+ying men kou li jiao qiao bei	营门口立交桥北	117
+ying men kou li jiao qiao nan	营门口立交桥南	117
+ying rui	迎瑞	117
+ying tao hu tong	樱桃胡同	117
+ying xiong kai fa qu	英雄开发区	117
+ying ba ge xiang	英巴格乡	113
+ying hua yuan xi jie	樱花园西街	113
+ying jiang xiang	营江乡	113
+ying kou xian	营口县	113
+ying xi xiang	潆溪乡	113
+ying xia	营下	113
+ying yuan jie	影院街	113
+ying dong yao zu xiang	盈洞瑶族乡	110
+ying e bu zhen	英额布镇	110
+ying qian cun	营前村	110
+ying yang zhen	颖阳镇	110
+ying zui cun	鹰嘴村	108
+ying chuan he	颖川河	105
+ying men kou li jiao qiao dong	营门口立交桥东	105
+ying xi	营溪	105
+ying cheng xian	应城县	102
+ying ke guang chang	迎客广场	102
+ying xia lu	迎霞路	102
+ying zi li	营子里	102
+ying bin jiu dian	迎宾酒店	98
+ying dun	英墩	98
+ying ge zhuang	英各庄	98
+ying hui si	营慧寺	98
+ying jiang	瀛江	98
+ying jiang	英江	98
+ying nao	英脑	98
+ying shan	樱山	98
+ying shan jing hua	映山菁华	98
+ying shen	营什	98
+ying si cun	应寺村	98
+ying yuan	滢园	98
+ying zhong jie dao	郢中街道	98
+ying zhou wan	瀛洲湾	98
+ying bin lu li jiao qiao	迎宾路立交桥	93
+ying cheng jie dao	营城街道	93
+ying chun ting jie dao	迎春亭街道	93
+ying fu jie	膺福街	93
+ying jiang xiang	迎江乡	93
+ying jin	迎津	93
+ying tang	英塘	93
+ying wu cun	英武村	93
+ying zhou shi chang	瀛洲市场	93
+ying bin jie jian an li	迎宾街建安里	87
+ying chuan gang	营船港	87
+ying chun hua yuan	迎春花园	87
+ying ge zhuang cun	英各庄村	87
+ying guo zhen	营郭镇	87
+ying he xiang	营合乡	87
+ying hui lou	映辉楼	87
+ying jia shan	应家山	87
+ying lan chao xian zu xiang	迎兰朝鲜族乡	87
+ying nan jie dao	颍南街道	87
+ying qiao hui zu zhen	颍桥回族镇	87
+ying qiu zhen	营邱镇	87
+ying bin jie chen hui li	迎宾街晨晖里	77
+ying dun cun	英墩村	77
+ying hai gong ye qu	瀛海工业区	77
+ying hai zhuang	瀛海庄	77
+ying he xiao qu	迎和小区	77
+ying jin lu	英金路	77
+ying long shan	迎龙山	77
+ying lou cun	营楼村	77
+ying mai li zhen	英买里镇	77
+ying qian zhai	营前寨	77
+ying tang she qu	英塘社区	77
+ying tao zhen	樱桃镇	77
+ying wang xiang	英旺乡	77
+ying xi jie dao	颍西街道	77
+ying xiong jie dao	英雄街道	77
+ying yuan can ting	滢园餐厅	77
+ying yue xin cun	映月新村	77
+ying zhou qu	颖州区	77
+ying zi hu tong	英子胡同	77

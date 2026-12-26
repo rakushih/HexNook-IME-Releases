@@ -1,0 +1,74 @@
+jie yang shi	揭阳市	334
+jie dai zhong xin	接待中心	316
+jie fang guang chang	解放广场	312
+jie fang xi lu	解放西路	267
+jie fang bei lu	解放北路	263
+jie fang nan lu	解放南路	253
+jie xiu shi	介休市	249
+jie xin gong yuan	街心公园	247
+jie ke si luo fa ke	捷克斯洛伐克	246
+jie xin hua yuan	街心花园	243
+jie fang dong lu	解放东路	242
+jie fang gong yuan	解放公园	235
+jie shi	界石	225
+jie lu kou	街路口	223
+jie zhi zha	节制闸	222
+jie fang da lu	解放大路	221
+jie dong xian	揭东县	214
+jie fang gong yuan lu	解放公园路	209
+jie neng gong si	节能公司	192
+jie fang da qiao	解放大桥	191
+jie tai si	戒台寺	189
+jie fang lu yi duan	解放路一段	176
+jie mu xi xiang	借母溪乡	176
+jie dai si	接待寺	175
+jie he bing yi yuan	结核病医院	172
+jie fang xi jie	解放西街	167
+jie fang lu xiao xue	解放路小学	156
+jie fang jun zheng zhi xue yuan	解放军政治学院	149
+jie yang xian	揭阳县	149
+jie zhou zhen	解州镇	147
+jie long qiao	接龙桥	146
+jie dai cun	接待村	145
+jie fang si cun	解放四村	143
+jie fang da jie	解放大街	141
+jie jie dao	街街道	141
+jie fang xin cun	解放新村	122
+jie bei a li	杰贝阿里	120
+jie fang lu qiu tao lu kou	解放路秋涛路口	120
+jie ying	解营	120
+jie jia bao xiang	解家堡乡	117
+jie fang xi lu xiao xue	解放西路小学	115
+jie jia ri fa che	节假日发车	115
+jie xiu xian	介休县	115
+jie fang xi jie jie dao	解放西街街道	113
+jie xing zhen	杰兴镇	113
+jie yong	界涌	113
+jie fang nan lu kou	解放南路口	110
+jie fang bei lu yi duan	解放北路一段	108
+jie ting xiang	介廷乡	108
+jie duo xiang	结多乡	105
+jie dong	捷东	102
+jie er yan	姐儿堰	102
+jie gu xiang	节固乡	102
+jie he yi yuan	结核医院	102
+jie dou xiang	界都乡	98
+jie gui jie	接贵街	98
+jie shi xi	碣石溪	98
+jie yuan xiang	解元乡	98
+jie fang ba	解放坝	93
+jie kou yi yuan	街口医院	93
+jie shan cun	界山村	93
+jie si xiang	结斯乡	93
+jie fang lu wu shan lu kou	解放路吴山路口	87
+jie fang nan lu li jiao qiao	解放南路立交桥	87
+jie fu lu jie dao	介福路街道	87
+jie he kou zhen	界河口镇	87
+jie li jie dao	街里街道	87
+jie shou xian	界首县	87
+jie fang xi jie kou	解放西街口	77
+jie hu zhen	界湖镇	77
+jie kou xiao xue	街口小学	77
+jie xi he	界溪河	77
+jie yong gong ye qu	界涌工业区	77
+jie zhuang	解庄	77

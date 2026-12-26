@@ -1,0 +1,8 @@
+kzcs	控制措施	743
+kzlyw	抗肿瘤药物	331
+kzcry	控制传染源	319
+kzly	抗肿瘤药	269
+kzxxjb	扩张型心肌病	203
+kzlkss	抗肿瘤抗生素	91
+kzjbyc	可摘局部义齿	76
+kzxjy	控制性降压	76

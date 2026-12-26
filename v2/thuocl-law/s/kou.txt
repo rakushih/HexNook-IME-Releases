@@ -1,0 +1,5 @@
+kou chu wu jia yin su	扣除物价因素	109
+kou ya wu pin qing dan	扣押物品清单	95
+kou e fa	扣额法	36
+kou gong bu qiang gui ze	口供补强规则	32
+kou tou wei tuo xie yi	口头委托协议	23

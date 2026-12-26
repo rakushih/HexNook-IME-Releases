@@ -1,0 +1,127 @@
+hui zhan zhong xin	会展中心	417
+hui nong	惠农	400
+hui zhou shi	惠州市	391
+hui zhou da dao	徽州大道	252
+hui chun shi	珲春市	244
+hui li	会理	235
+hui long guan yi yuan	回龙观医院	232
+hui long guan de qu	回龙观地区	230
+hui xing	回兴	227
+hui min lu	惠民路	216
+hui min zhong xue	回民中学	207
+hui min xiao xue	回民小学	205
+hui tang wen quan	灰汤温泉	203
+hui long cun	回龙村	197
+hui xin xi jie nan kou	惠新西街南口	197
+hui long guan dong da jie	回龙观东大街	193
+hui kou	灰口	192
+hui quan guang chang	汇泉广场	188
+hui long qiao	回龙桥	180
+hui jing cheng	惠景城	176
+hui min xiao qu	惠民小区	175
+hui xin xi jie	惠新西街	173
+hui li	汇丽	169
+hui xin xi jie bei kou	惠新西街北口	162
+hui cheng men	会城门	161
+hui long pu	回龙埔	161
+hui long shan	回龙山	161
+hui min gong mu	回民公墓	160
+hui long si	回龙寺	157
+hui yu	汇宇	157
+hui zhong bei li	慧忠北里	157
+hui cheng zhen	会城镇	152
+hui yang xian	惠阳县	151
+hui ji yi lu	惠济一路	149
+hui lan ge	回澜阁	149
+hui yao	灰窑	149
+hui long guan xiao qu	回龙观小区	148
+hui huan jie dao	惠环街道	147
+hui long guan cheng bei shi chang	回龙观城北市场	145
+hui jin guang chang	汇金广场	144
+hui min cun	回民村	142
+hui yang shi	惠阳市	141
+hui yuan	汇园	140
+hui min qu zheng fu	回民区政府	137
+hui qiao	灰桥	137
+hui li xiang	会立乡	136
+hui zu zhen	回族镇	133
+hui long guan xi da jie	回龙观西大街	132
+hui min lu kou	惠民路口	130
+hui hui ying	回回营	128
+hui min qu jiao jing da dui	回民区交警大队	127
+hui shou cang ku	回收仓库	126
+hui da guang chang	汇达广场	125
+hui bu	挥部	122
+hui huang cun	辉煌村	122
+hui shan lu	徽山路	120
+hui wang ling	回王陵	119
+hui zhan yuan	汇展园	119
+hui min nan	惠民南	117
+hui jing xin yuan	汇景新苑	115
+hui long guan bei zhan	回龙观北站	113
+hui min ying	回民营	113
+hui xin dong qiao nan	惠新东桥南	113
+hui xin hua yuan	汇鑫花园	113
+hui xin yuan	汇鑫苑	113
+hui zhong lu dong kou	慧忠路东口	113
+hui long	廻龙	110
+hui long cun	廻龙村	110
+hui long guan dong zhan	回龙观东站	108
+hui min hua yuan	惠民花园	108
+hui tan xiang	汇滩乡	108
+hui xin dong qiao bei	惠新东桥北	108
+hui zhai	灰寨	108
+hui feng xiao qu	惠丰小区	105
+hui tou	汇头	105
+hui xin dong qiao xi	惠新东桥西	105
+hui yu	惠屿	105
+hui lin xiang	回林乡	102
+hui xian zhong xue	汇贤中学	102
+hui xin yuan	惠新苑	102
+hui cui shan zhuang	汇翠山庄	98
+hui dong xiang	汇东乡	98
+hui jing xiang	辉景乡	98
+hui nan cun	回南村	98
+hui xin dong qiao dong	惠新东桥东	98
+hui yu cun	惠屿村	98
+hui zhou lu	惠州路	98
+hui dun ban shi chu	灰墩办事处	93
+hui long guan di er xiao xue	回龙观第二小学	93
+hui long qiao	会龙桥	93
+hui long wan cun	回龙湾村	93
+hui lu tou	灰炉头	93
+hui min guo yuan	回民果园	93
+hui min yuan xiao qu	汇珉园小区	93
+hui qi le	汇其乐	93
+hui chang jie dao	会昌街道	87
+hui chun xian	珲春县	87
+hui cong yuan	慧聪园	87
+hui feng xin cun	汇丰新村	87
+hui gong li jiao qiao	惠工立交桥	87
+hui ji san lu	惠济三路	87
+hui ji xiang	惠济乡	87
+hui long chang xiang	回龙场乡	87
+hui long he ban shi chu	回龙河办事处	87
+hui long xin cun	惠龙新村	87
+hui min ha ni zu xiang	惠民哈尼族乡	87
+hui ping xiang	回坪乡	87
+hui su mu	辉苏木	87
+hui tong guang chang	汇通广场	87
+hui zheng lu	惠政路	87
+hui zhong bei li di yi she qu	慧忠北里第一社区	87
+hui zhong li di yi she qu	慧忠里第一社区	87
+hui an xiang	惠安乡	77
+hui bei cun	回北村	77
+hui cheng xin cun	汇城新村	77
+hui cun zhen	麾村镇	77
+hui hu	会湖	77
+hui ji si hu tong	会计司胡同	77
+hui lan nan yuan	洄澜南苑	77
+hui long cheng	惠龙城	77
+hui long guan xiao qu dong zhan	回龙观小区东站	77
+hui nan jia yuan	回南家园	77
+hui shui zhen	洄水镇	77
+hui tong lu kou	会同路口	77
+hui zhong li di er she qu	慧忠里第二社区	77
+hui zhong lu xi kou	慧忠路西口	77
+hui zhou zhuang cun	徽州庄村	77

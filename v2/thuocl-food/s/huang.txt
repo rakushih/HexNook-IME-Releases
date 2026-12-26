@@ -1,0 +1,50 @@
+huang fen	黄粉	325
+huang mian	黄面	252
+huang shan mao feng	黄山毛峰	247
+huang ze	黄则	221
+huang he li yu	黄河鲤鱼	216
+huang yuan jiao	黄原胶	191
+huang qiao shao bing	黄桥烧饼	170
+huang jia ka fei	皇家咖啡	161
+huang gao	黄糕	160
+huang jin jiao	黄金角	157
+huang ni luo	黄泥螺	155
+huang gui chou jiu	黄桂稠酒	152
+huang shan mao feng cha	黄山毛峰茶	150
+huang jin bao	黄金堡	148
+huang ling	皇岭	141
+huang jia	煌佳	137
+huang gui shi zi bing	黄桂柿子饼	128
+huang mi zong zi	黄米粽子	107
+huang shan dun ge	黄山炖鸽	107
+huang song gao	黄松糕	107
+huang shi gang bing	黄石港饼	101
+huang tan tang	黄坦糖	100
+huang jin dou fu	黄金豆腐	99
+huang dun	皇盾	95
+huang you qu qi	黄油曲奇	92
+huang shi xi mao feng	黄石溪毛峰	88
+huang dou dun zhu jiao	黄豆炖猪脚	87
+huang jin xiang rou pu	黄金香肉脯	87
+huang hou shuang pi nai	皇后双皮奶	83
+huang men gou rou	黄焖狗肉	83
+huang men man	黄焖鳗	81
+huang gua chao rou si	黄瓜炒肉丝	79
+huang hua cai shou rou tang	黄花菜瘦肉汤	77
+huang yu si	黄鱼丝	74
+huang shi cha	黄狮茶	71
+huang mi qie gao	黄米切糕	70
+huang guo dong	黄果冻	64
+huang zhou shao mei	黄州烧梅	64
+huang men ya gan	黄焖鸭肝	62
+huang shu kui jiao	黄蜀葵胶	62
+huang dou zhu gan tang	黄豆猪肝汤	56
+huang jing dun rou	黄精炖肉	56
+huang jin ka li jiao	黄金咖喱角	51
+huang yu yu du tang	黄鱼鱼肚汤	51
+huang dun hu la dou	黄墩湖腊豆	44
+huang gua ji za tang	黄瓜鸡杂汤	44
+huang hua su	黄花酥	44
+huang jian sun	黄尖笋	44
+huang jin rou wan	黄金肉丸	44
+huang qi nan zao huang shan tang	黄芪南枣黄鳝汤	44

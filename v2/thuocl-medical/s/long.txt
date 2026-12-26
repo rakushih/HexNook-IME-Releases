@@ -1,0 +1,22 @@
+long bi shu	隆鼻术	193
+long dan cao	龙胆草	192
+long dan xie gan wan	龙胆泻肝丸	181
+long dan xie gan tang	龙胆泻肝汤	124
+long ya zheng	聋哑症	114
+long zao jiao nang	龙枣胶囊	91
+long dan zi rong ye	龙胆紫溶液	82
+long xue jie jiao nang	龙血竭胶囊	82
+long zhu ruan gao	龙珠软膏	76
+long mu zhuang gu ke li	龙牡壮骨颗粒	69
+long bi shu jiao nang	癃闭舒胶囊	61
+long dan ku gan	龙胆苦苷	61
+long dan xie gan jiao nang	龙胆泻肝胶囊	61
+long dan xie gan kou fu ye	龙胆泻肝口服液	61
+long dan xie gan ruan jiao nang	龙胆泻肝软胶囊	61
+long gu jing zhui jiao nang	龙骨颈椎胶囊	61
+long jin tong lin jiao nang	龙金通淋胶囊	61
+long xue jie pian	龙血竭片	61
+long bi shu pian	癃闭舒片	48
+long dan tan suan qing na	龙胆碳酸氢钠	48
+long dan xie gan pian	龙胆泻肝片	48
+long ya gan tai jiao nang	龙牙肝泰胶囊	48

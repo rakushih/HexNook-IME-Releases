@@ -1,0 +1,74 @@
+xue fu lu	学府路	246
+xue jia dao	薛家岛	229
+xue cheng	薛城	202
+xue song lu	雪松路	189
+xue jia wan	薛家湾	175
+xue yuan lu kou	学院路口	170
+xue dao jie	学道街	167
+xue cun	薛村	166
+xue jia zhai	薛家寨	165
+xue qiang	薛强	164
+xue sheng fu wu zhong xin	学生服务中心	153
+xue yuan qiao	学院桥	153
+xue bao	雪堡	148
+xue ren shu dian	学人书店	146
+xue fu lu kou	学府路口	143
+xue zhuang	薛庄	137
+xue yuan hu tong	学院胡同	128
+xue guan zhen	薛关镇	127
+xue jia zhuang	薛家庄	127
+xue yan	雪堰	127
+xue qian dong lu	学前东路	123
+xue an	雪岸	122
+xue feng si	雪峰寺	122
+xue cun zhen	薛村镇	117
+xue tang yuan	学堂园	115
+xue xin zhuang	薛辛庄	115
+xue ying	薛营	115
+xue xiang cun	雪象村	113
+xue feng cun	雪峰村	110
+xue jia wan hu tong	薛家湾胡同	108
+xue zhuang xiang	学庄乡	108
+xue bu	薛埠	105
+xue ge jie dao	薛阁街道	105
+xue ling	薛岭	105
+xue yuan lu bei kou	学院路北口	105
+xue yuan qiao dong	学院桥东	105
+xue fang	穴坊	102
+xue hong	雪洪	102
+xue kou shan xiang	雪口山乡	102
+xue yu mei	薛玉梅	102
+xue lian nan lu	雪莲南路	98
+xue lian qiao	雪莲桥	98
+xue yuan lu wen er lu kou	学院路文二路口	98
+xue song jie dao	雪松街道	93
+xue tian bei yuan	学田北苑	93
+xue tian yuan	学田苑	93
+xue yuan lu tian mu shan lu kou	学院路天目山路口	93
+xue zhi yuan she qu	学知园社区	93
+xue chi hu tong	雪池胡同	87
+xue da ren zhuang cun	薛大人庄村	87
+xue fu jie xi kou	学府街西口	87
+xue fu yuan	学府园	87
+xue ge zhuang cun	学各庄村	87
+xue gong men zheng jie	学宫门正街	87
+xue jia he zhen	薛家河镇	87
+xue ku lve cun	薛圐圙村	87
+xue ku lve xiang	薛圐圙乡	87
+xue lin jie wen ze lu kou	学林街文泽路口	87
+xue tang dun	学堂墩	87
+xue yan da xia	学研大厦	87
+xue yuan qiao xi	学院桥西	87
+xue da ren zhuang	薛大人庄	77
+xue dong hang	雪洞巷	77
+xue feng ban shi chu	雪峰办事处	77
+xue fu da dao xi kou	学府大道西口	77
+xue jia qiao	薛家桥	77
+xue lin jie wen hui lu kou	学林街文汇路口	77
+xue lin jie wen lan lu kou	学林街文澜路口	77
+xue shan bei lu	雪山北路	77
+xue shi lu bei kou	学士路北口	77
+xue xia cun xiang	薛下村乡	77
+xue yuan shang chang	学苑商场	77
+xue zhan da pan ji	血站大盘鸡	77
+xue zhuang cun wei hui	薛庄村委会	77

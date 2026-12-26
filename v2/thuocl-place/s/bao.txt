@@ -1,0 +1,177 @@
+bao tou shi	包头市	352
+bao ji shi	宝鸡市	351
+bao ding shi	保定市	349
+bao shan shi	保山市	291
+bao an ji chang	宝安机场	253
+bao jian yuan	保健院	243
+bao sheng xiang	宝盛乡	236
+bao an qu zheng fu	宝安区政府	232
+bao ta shan	宝塔山	232
+bao ting xian	保亭县	232
+bao kang xian	保康县	229
+bao he da dao	包河大道	224
+bao shan lu	宝山路	223
+bao de	保德	216
+bao chu lu	保俶路	212
+bao long cheng shi guang chang	宝龙城市广场	209
+bao gu nao xiang	包谷垴乡	205
+bao dou	宝都	204
+bao hua lu	宝华路	201
+bao ji wen li xue yuan	宝鸡文理学院	200
+bao an xian	宝安县	196
+bao an cun	保安村	191
+bao ta qiao	宝塔桥	190
+bao en si	报恩寺	189
+bao yuan lu	宝源路	188
+bao hua shan	宝华山	181
+bao yang lu	宝杨路	180
+bao gang yi yuan	宝钢医院	167
+bao an qi che zhan	宝安汽车站	164
+bao zhuang cai liao chang	包装材料厂	163
+bao an nan lu	宝安南路	162
+bao shan de qu	保山地区	161
+bao an bei lu	宝安北路	155
+bao ding lu	保定路	155
+bao lian	保联	155
+bao en si jie	报恩寺街	153
+bao ping lu	宝平路	153
+bao ji zhong xue	宝鸡中学	152
+bao lin si	宝林寺	152
+bao ji zhi ye ji shu xue yuan	宝鸡职业技术学院	151
+bao shan qiao	宝善桥	149
+bao feng	保丰	147
+bao shan she qu	宝山社区	147
+bao chang lu	宝昌路	146
+bao di xian	宝坻县	146
+bao li ya	宝丽雅	146
+bao xiang	宝祥	146
+bao shen lu	宝深路	145
+bao chao hu tong	宝钞胡同	144
+bao shan xian	宝山县	142
+bao cheng lu	宝城路	141
+bao de yuan	宝地园	141
+bao fang hu tong	报房胡同	139
+bao ta qiao dong jie	宝塔桥东街	137
+bao tai lu	葆台路	135
+bao fu si	保福寺	133
+bao feng cun	保丰村	132
+bao ning	宝宁	132
+bao wei	宝威	132
+bao sheng li xiao qu	宝盛里小区	130
+bao an si	保安寺	126
+bao feng er lu	宝丰二路	126
+bao yuan she qu	宝源社区	126
+bao fu si qiao xi	保福寺桥西	125
+bao hua lu kou	宝华路口	125
+bao kang lu	保康路	125
+bao quan ling fen ju	宝泉岭分局	125
+bao ta lu jie dao	宝塔路街道	125
+bao lu shan zhuang	宝麓山庄	123
+bao mei	宝美	123
+bao ta xia	宝塔下	123
+bao li hong mian hua yuan	保利红棉花园	122
+bao shan yi yuan	宝山医院	122
+bao tou nan lu	包头南路	122
+bao ji juan yan chang	宝鸡卷烟厂	120
+bao ji shang chang	宝鸡商场	120
+bao wei cun	保卫村	120
+bao chan hu tong	宝产胡同	119
+bao ji xian	宝鸡县	119
+bao tou hu nong chang	包头湖农场	119
+bao zhou	宝洲	119
+bao ta gen	宝塔根	117
+bao fu lu	宝福路	115
+bao zhang qiao	保障桥	115
+bao ji dong ling ji tuan	宝鸡东岭集团	113
+bao jia cun	包家村	113
+bao jia qiao	鲍家桥	113
+bao jian cun	保健村	113
+bao shan fan dian	宝山饭店	113
+bao shan xian	保山县	113
+bao fu si qiao nan	保福寺桥南	110
+bao jia du	鲍家渡	110
+bao ma zhen	宝马镇	110
+bao zhuang	鲍庄	110
+bao gang da dao zong zhan	宝岗大道总站	108
+bao long gong yu xiao qu	宝隆公寓小区	108
+bao ning jie dao	保宁街道	108
+bao qiao cun	包桥村	108
+bao ri xi le zhen	宝日希勒镇	108
+bao sheng xiang	保升乡	108
+bao ta shan cun	宝塔山村	108
+bao an zhao jian yu	保安沼监狱	105
+bao han gong lu	宝汉公路	105
+bao ji shi you gang guan chang	宝鸡石油钢管厂	105
+bao xu xiang	鲍墟乡	105
+bao chao nan she qu	宝钞南社区	102
+bao guan tun zhen	鲍官屯镇	102
+bao guo cun	保国村	102
+bao hua	葆华	102
+bao ji shi you zhong xue	宝鸡石油中学	102
+bao le lu	保乐路	102
+bao long cun	抱龙村	102
+bao shan bin guan	宝山宾馆	102
+bao shan qiao jian guo lu kou	宝善桥建国路口	102
+bao shi xin cun	宝石新村	102
+bao zuo xiang	包座乡	102
+bao an guang chang	宝安广场	98
+bao dong lu	宝东路	98
+bao ji shi you ji xie chang	宝鸡石油机械厂	98
+bao ri hu ji er jie dao	宝日呼吉尔街道	98
+bao shan gong yu	宝善公寓	98
+bao shi xiang	保石乡	98
+bao ta he jie dao	宝塔河街道	98
+bao tong dao	宝通道	98
+bao tou dao	包头道	98
+bao cheng yi biao chang	宝成仪表厂	93
+bao dao feng lin chang	薄刀峰林场	93
+bao gu nao xiang	苞谷垴乡	93
+bao shan xia	宝山下	93
+bao sheng xi li	宝盛西里	93
+bao tou	堡头	93
+bao xiu lu	宝秀路	93
+bao yi	包伊	93
+bao zhu zhen	宝珠镇	93
+bao de qu	宝地区	87
+bao dou cun	宝都村	87
+bao gou cun	包沟村	87
+bao ji dong dao	宝鸡东道	87
+bao li cun	保力村	87
+bao li lu	宝丽路	87
+bao mei cun	宝美村	87
+bao shui qu bei men	保税区北门	87
+bao shui qu gang qu	保税区港区	87
+bao wang	保旺	87
+bao wu xiang	宝五乡	87
+bao yang lu qi che zhan	宝杨路汽车站	87
+bao yi hua yuan	宝仪花园	87
+bao zi ba xiang	堡子坝乡	87
+bao zi hu tong	报子胡同	87
+bao zi li jie dao	堡子里街道	87
+bao an da jie	保安大街	77
+bao an he	保安河	77
+bao an shang xia	宝安商厦	77
+bao cang xiang	宝藏乡	77
+bao chun xin cun	报春新村	77
+bao er tu mu chang	包尔图牧场	77
+bao feng yi zu xiang	宝峰彝族乡	77
+bao gai hu tong	宝盖胡同	77
+bao ge zhuang	薄各庄	77
+bao gu ping xiang	包谷坪乡	77
+bao he	堡河	77
+bao ji qiao liang chang	宝鸡桥梁厂	77
+bao jie cun	宝界村	77
+bao la wen dou meng gu zu xiang	包拉温都蒙古族乡	77
+bao ning qiao	保宁桥	77
+bao shan hua yuan	宝珊花园	77
+bao shan qu jie	宝山区界	77
+bao shan xi dao	保山西道	77
+bao shan zhuang	宝善庄	77
+bao shui qu xi men	保税区西门	77
+bao tai xiang	宝台乡	77
+bao tan cun	宝潭村	77
+bao tou hu tong	包头胡同	77
+bao xing zhuang	保兴庄	77
+bao yuan xiang	宝源乡	77
+bao zhou xiao shang pin shi chang	宝洲小商品市场	77
+bao zhu zi hu tong	宝珠子胡同	77

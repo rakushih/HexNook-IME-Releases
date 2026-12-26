@@ -1,0 +1,34 @@
+lu nao sun shang	颅脑损伤	789
+lu gu gu zhe	颅骨骨折	488
+lu di gu zhe	颅底骨折	339
+lu gen	芦根	300
+lu bin si tan	鲁宾斯坦	246
+lu gu que sun	颅骨缺损	220
+lu gan shi xi ji	炉甘石洗剂	213
+lu nei dong mai liu	颅内动脉瘤	212
+lu jiao jiao	鹿角胶	196
+lu nei ya zeng gao	颅内压增高	189
+lu yan guan liu	颅咽管瘤	164
+lu yu ming	卢煜明	156
+lu nei ya sheng gao	颅内压升高	153
+lu hui jiao nang	芦荟胶囊	129
+lu gai	颅盖	127
+lu fu sha xing	芦氟沙星	117
+lu gu xiu bu shu	颅骨修补术	112
+lu nei dong jing mai ji xing	颅内动静脉畸形	112
+lu rong can bian jiu	鹿茸参鞭酒	109
+lu tong ning ke li	颅痛宁颗粒	109
+lu jiao shuang	鹿角霜	106
+lu nei zhan wei xing bing bian	颅内占位性病变	99
+lu rong yang can pian	鹿茸洋参片	82
+lu shen jing sun hai	颅神经损害	76
+lu de ju	卤地菊	69
+lu lie	颅裂	69
+lu shou an shen ke li	鹿首安神颗粒	69
+lu yu dao	卢于道	69
+lu bian hui chun jiao nang	鹿鞭回春胶囊	61
+lu gu xian xing gu zhe	颅骨线形骨折	48
+lu gua duo tai zhu she ye	鹿瓜多肽注射液	48
+lu hui gan	芦荟苷	48
+lu jin zhuang gu jiu	鹿筋壮骨酒	48
+lu rong kou fu ye	鹿茸口服液	48

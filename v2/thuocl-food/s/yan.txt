@@ -1,0 +1,35 @@
+yan zhi hong	胭脂红	259
+yan wo zhou	燕窝粥	225
+yan xun pai gu	烟熏排骨	178
+yan la rou	腌腊肉	169
+yan yun lou	燕云楼	149
+yan bing	盐饼	148
+yan jing mian	眼镜面	145
+yan xun san wen yu	烟熏三文鱼	144
+yan jian rou	盐煎肉	142
+yan ju ji	盐局鸡	136
+yan wo su	燕窝酥	124
+yan shui cai xin	盐水菜心	116
+yan zhi chong hong	胭脂虫红	114
+yan chun jiu lou	宴春酒楼	108
+yan bian ping guo li	延边苹果梨	107
+yan suan liu an su	盐酸硫胺素	98
+yan dang mao feng cha	雁荡毛峰茶	96
+yan tai men zi	烟台焖子	94
+yan zhou gan cai ya	严州干菜鸭	94
+yan bing zi	盐饼子	91
+yan mian rou rou	燕面揉揉	89
+yan shui zhou hua er	盐水肘花儿	86
+yan pi si	燕皮丝	84
+yan ge zi dan	烟鸽子蛋	77
+yan dao yu	烟刀鱼	76
+yan he jin	燕禾金	66
+yan shou tang yao gao	延寿堂药糕	66
+yan rou dan mai man fen	烟肉蛋麦满分	64
+yan ju an chun dan	盐焗鹌鹑蛋	59
+yan wo dun xue li	燕窝炖雪梨	59
+yan zhou xue li	严州雪梨	59
+yan cai hui guo rou	盐菜回锅肉	56
+yan dang bai yun cha	雁荡白云茶	56
+yan xun san wen yu sha la	烟熏三文鱼沙拉	56
+yan ying jin shu	燕影金蔬	44

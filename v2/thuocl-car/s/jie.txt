@@ -1,0 +1,5 @@
+jie gou wan zheng xing	结构完整性	121
+jie che dan	接车单	64
+jie qi men kong zhi dan yuan	节气门控制单元	62
+jie bei shi jiao che	阶背式轿车	56
+jie qi men dian	节气门垫	31

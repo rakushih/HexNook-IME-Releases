@@ -1,0 +1,77 @@
+cha ling	茶陵	305
+cha kou	岔口	249
+cha dou	茶都	246
+cha ting	茶亭	234
+cha bu cha er xian	察布查尔县	222
+cha yuan xin qu	茶园新区	213
+cha bu cha er	察布查尔	184
+cha ha er lu	察哈尔路	182
+cha dian zi gong jiao zhan	茶店子公交站	179
+cha peng	茶棚	179
+cha lu kou	叉路口	171
+cha yuan shan	茶园山	161
+cha zi shan lu	茶子山路	159
+cha duan	茶段	153
+cha zhang cun	茶张村	146
+cha long	查龙	144
+cha bu cha er xi bo	察布查尔锡伯	143
+cha che chang	叉车厂	141
+cha ling jian yu	茶陵监狱	141
+cha ting gong yuan	茶亭公园	138
+cha yuan po lu	茶园坡路	137
+cha hui xiao qu	茶会小区	134
+cha gang xiang	插岗乡	133
+cha ge si qun dao	查戈斯群岛	133
+cha keng	茶坑	132
+cha ting cun	茶亭村	131
+cha hua cun	茶花村	130
+cha dian zi xi kou	茶店子西口	126
+cha guang cun	茶光村	123
+cha han cai kai xiang	查汗采开乡	122
+cha lu xiang	岔路乡	115
+cha yong	槎涌	115
+cha yuan hu tong	察院胡同	115
+cha ling lu	茶陵路	110
+cha dao kou cun	岔道口村	108
+cha li xiang	查理乡	108
+cha qiao cun	槎桥村	108
+cha ya	茶垭	108
+cha han wu su zhen	察汗乌苏镇	105
+cha kou	茶口	105
+cha luo xiang	茶洛乡	105
+cha an cun	茶庵村	102
+cha dan xiang	查旦乡	102
+cha dang xiang	查当乡	102
+cha ji	茶基	102
+cha yuan qiao	茶园桥	102
+cha bu xiang	察布乡	98
+cha er hu tong	茶儿胡同	98
+cha jia fen	茶家坟	98
+cha yuan ping	茶园坪	98
+cha an cun	岔鞍村	93
+cha ba la xiang	茶巴拉乡	93
+cha gan ha da	查干哈达	93
+cha ya shan xiang	嵖岈山乡	93
+cha ye kou zhen	茶叶口镇	93
+cha zha	茶扎	93
+cha jia cun	茶家村	87
+cha long xiang	查龙乡	87
+cha shi kou cun	岔石口村	87
+cha ting li	茶亭里	87
+cha wu xiang	查务乡	87
+cha ye gou	茶叶沟	87
+cha ye shi yan chang	茶叶实验场	87
+cha yuan si	茶院寺	87
+cha cha xiang ka nong chang	查查香卡农场	77
+cha dong cun	茶洞村	77
+cha er qi zhen	察尔其镇	77
+cha gan nao er zhen	查干淖尔镇	77
+cha guan hang	茶馆巷	77
+cha jin lu	茶金路	77
+cha la xiang	察拉乡	77
+cha pu qiao	槎浦桥	77
+cha shan gong ye qu	茶山工业区	77
+cha wu huo che zhan	茶坞火车站	77
+cha xi cun	茶西村	77
+cha yang cun	杈杨村	77
+cha zi hu tong	岔子胡同	77

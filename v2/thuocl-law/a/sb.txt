@@ -1,0 +1,17 @@
+sbly	设备利用	277
+sbzc	社保政策	142
+sbglzd	设备管理制度	119
+sbqzr	商标权转让	93
+sbzlht	设备租赁合同	80
+sbgjj	社保公积金	64
+sbctgf	双边冲突规范	53
+sbzlbq	商标专利版权	48
+sbfxjm	商标反向假冒	45
+sbsybd	商标使用不当	34
+sbjzq	商标禁止权	33
+sbfm	商标仿冒	32
+sbqlfw	商标权利范围	23
+sbpt	商标平台	22
+sbqsyq	商标权使用权	18
+sbqxz	商标权续展	16
+sbzccx	社保转出程序	12

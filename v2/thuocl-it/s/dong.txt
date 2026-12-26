@@ -1,0 +1,67 @@
+dong tai fen pei	动态分配	437
+dong tai jia zai	动态加载	432
+dong tai lian jie ku	动态链接库	425
+dong tai sheng cheng	动态生成	420
+dong tai chuang jian	动态创建	395
+dong tai tian jia	动态添加	385
+dong tai dai li	动态代理	378
+dong tai shu zu	动态数组	350
+dong tai bang ding	动态绑定	345
+dong tai nei cun	动态内存	323
+dong tai ye mian	动态页面	309
+dong tai wang ye	动态网页	306
+dong tai diao yong	动态调用	303
+dong tai fen pei nei cun	动态分配内存	300
+dong tai nei cun fen pei	动态内存分配	297
+dong tai zhu ce	动态注册	283
+dong tai xian shi	动态显示	270
+dong tai gui hua suan fa	动态规划算法	257
+dong tai bian yi	动态编译	250
+dong tai gui hua fa	动态规划法	225
+dong tai lian bian	动态联编	205
+dong jing fen li	动静分离	202
+dong tai diao shi	动态调试	188
+dong gui	动归	182
+dong tai cun chu fen pei	动态存储分配	178
+dong tai chu li	动态处理	173
+dong tai dai li mo shi	动态代理模式	172
+dong tai bu shu	动态部署	170
+dong tai shua xin	动态刷新	168
+dong tai ce shi	动态测试	164
+dong tai you xian ji	动态优先级	160
+dong tai you biao	动态游标	159
+dong tai bu ju	动态布局	158
+dong tai shu	动态树	157
+dong tai diao du	动态调度	156
+dong tai lian biao	动态链表	155
+dong tai yu ming	动态域名	155
+dong tai yu ming jie xi	动态域名解析	151
+dong zuo shi bie	动作识别	147
+dong tai mian ban	动态面板	146
+dong tai shu ju jiao huan	动态数据交换	145
+dong ci duan yu	动词短语	142
+dong tai shu ju yuan	动态数据源	140
+dong tai zhong ding wei	动态重定位	133
+dong tai cun chu guan li	动态存储管理	128
+dong tai gao du	动态高度	128
+dong tai wang luo	动态网络	125
+dong tai cun chu qi	动态存储器	113
+dong tai bao biao	动态报表	111
+dong tai lie	动态列	105
+dong tai zi yuan fen pei	动态资源分配	97
+dong tai huan chong qu	动态缓冲区	94
+dong tai huan chong	动态缓冲	88
+dong tai de zhi zhuan huan	动态地址转换	83
+dong tai dian fen zhi	动态点分治	78
+dong tai shun xu biao	动态顺序表	78
+dong tai cuo wu	动态错误	77
+dong tai gui hua zhuan ti	动态规划专题	76
+dong tai shu fen zhi	动态树分治	76
+dong tai zhong gou	动态重构	74
+dong tai bu chang	动态补偿	73
+dong zuo gui ze	动作规则	71
+dong tai biao ge	动态表格	61
+dong tai ji yi	动态记忆	61
+dong tai sheng cheng cheng xu	动态生成程序	59
+dong tai gui hua chu bu	动态规划初步	55
+dong tai ju jiao	动态聚焦	53

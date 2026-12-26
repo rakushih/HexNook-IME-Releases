@@ -1,0 +1,19 @@
+duan dian xu chuan	断点续传	322
+duan cuo wu	段错误	292
+duan kou ying she	端口映射	283
+duan di zhi	段地址	269
+duan kou zhuan fa	端口转发	235
+duan kou chong tu	端口冲突	217
+duan dian xia zai	断点下载	201
+duan kou sao miao	端口扫描	198
+duan xin yan zheng ma	短信验证码	188
+duan xin jie kou	短信接口	142
+duan xin lan jie	短信拦截	142
+duan suo	段锁	129
+duan fu gai	段覆盖	125
+duan kai ke hu	断开客户	104
+duan xin ke hu duan	短信客户端	84
+duan ti jiao xie yi	段提交协议	74
+duan qi diao du	短期调度	71
+duan yu jie gou yu fa	短语结构语法	59
+duan dui duan chuan song	端对端传送	58

@@ -1,0 +1,53 @@
+la sa shi	拉萨市	316
+la ke lu ni ya	拉科鲁尼亚	198
+la de fang si	拉德芳斯	172
+la ma miao	喇嘛庙	164
+la hu zu zi zhi xian	拉祜族自治县	153
+la bo	拉波	137
+la shan lu	腊山路	133
+la ma wan zhen	喇嘛湾镇	128
+la jia zhen	拉加镇	122
+la huo	拉豁	120
+la xi zhen	拉西镇	120
+la ma dian	喇嘛甸	119
+la sa luo ka de na si	拉萨罗卡德纳斯	119
+la wa	拉哇	113
+la bo xiang	拉波乡	110
+la bu da lin nong mu chang	拉布大林农牧场	110
+la da xiang	拉达乡	110
+la mu a jue xiang	拉木阿觉乡	110
+la zi kou xiang	腊子口乡	110
+la yu	拉域	108
+la ma zhao xiang	喇嘛昭乡	105
+la mi xiang	拉咪乡	105
+la ren guan xiang	拉仁关乡	105
+la ma ya xiang	喇嘛垭乡	102
+la seng miao zhen	拉僧庙镇	102
+la yi su	拉依苏	102
+la bao er gang	腊包尔港	98
+la ku hu tong	腊库胡同	98
+la shu cun	蜡树村	98
+la ba gou men cun	喇叭沟门村	93
+la ba hu tong	喇叭胡同	93
+la mo xiang	拉莫乡	93
+la seng zhong jie dao	拉僧仲街道	93
+la shu xia	腊树下	93
+la xi de gang	拉希德港	93
+la xi wa zhen	拉西瓦镇	93
+la yu xiang	拉玉乡	93
+la zhi chang	蜡纸厂	93
+la bai xiang	拉白乡	87
+la cang xiang	拉藏乡	87
+la tuo xiang	拉妥乡	87
+la fa jie dao	拉法街道	77
+la lang xiang	拉浪乡	77
+la ma xiang	拉马乡	77
+la pu xiang	拉普乡	77
+la rang xiang	拉让乡	77
+la sa dao	拉萨道	77
+la sui xiang	拉绥乡	77
+la wa xiang	拉哇乡	77
+la wo xiang	腊窝乡	77
+la yi mu xiang	拉一木乡	77
+la yi su liang zhong chang	拉依苏良种场	77
+la zi xiang	拉孜乡	77

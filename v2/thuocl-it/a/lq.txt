@@ -1,0 +1,4 @@
+lqszjk	乐器数字接口	83
+lqbbs	蓝桥杯比赛	76
+lqbss	蓝桥杯省赛	75
+lqbds	蓝桥杯大赛	61

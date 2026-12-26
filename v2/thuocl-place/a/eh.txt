@@ -1,0 +1,15 @@
+ehl	二环路	366
+ehq	二号桥	186
+ehldwd	二环路东五段	174
+ehldsd	二环路东三段	170
+eh	鹅湖	162
+ehldyd	二环路东一段	162
+ehlbed	二环路北二段	159
+ehldsd	二环路东四段	157
+ehlnsd	二环路南四段	155
+ehcz	二号船闸	149
+ehtx	恶虎滩乡	119
+ehqsc	二号桥市场	113
+eh	二画	105
+ehmc	恩和牧场	87
+ehnlk	二环南路口	87

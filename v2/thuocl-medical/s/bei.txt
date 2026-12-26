@@ -1,0 +1,25 @@
+bei dong xi yan	被动吸烟	434
+bei mu	贝母	338
+bei sha shen	北沙参	200
+bei dong mian yi	被动免疫	194
+bei shi zhang	贝时璋	173
+bei dong yun dong	被动运动	161
+bei miao	贝苗	159
+bei ye zheng ci	北野政次	150
+bei wu wei zi	北五味子	99
+bei nang	被囊	87
+bei dou gen pian	北豆根片	76
+bei pi dao	备皮刀	76
+bei dou gen jiao nang	北豆根胶囊	69
+bei qi wu jia pian	北芪五加片	69
+bei zhuang er	杯状耳	69
+bei li chai san lang	北里柴三郎	61
+bei mu pi pa tang jiang	贝母枇杷糖浆	61
+bei ta mi song wu suan zhi	倍他米松戊酸酯	61
+bei xiong	背胸	61
+bei jing kou qiang yi xue	北京口腔医学	48
+bei ke zhi	贝克痣	48
+bei ling jiao nang	贝羚胶囊	48
+bei mei li pian	倍美力片	48
+bei ta mi long	倍他米隆	48
+bei ye si ding li	贝叶斯定理	48

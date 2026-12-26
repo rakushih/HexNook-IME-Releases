@@ -1,0 +1,114 @@
+liang shan zhou	凉山州	342
+liang lu kou	两路口	273
+liang you shi chang	粮油市场	244
+liang he kou	两河口	231
+liang jia hang	梁家巷	208
+liang guan suo	粮管所	200
+liang shui jing	凉水井	188
+liang xiang yi yuan	良乡医院	182
+liang jiao	良教	173
+liang zhu wen hua cun	良渚文化村	173
+liang shi jia gong chang	粮食加工厂	171
+liang jiang si hu	两江四湖	169
+liang cheng lu	凉城路	168
+liang jiang guo ji ji chang	两江国际机场	168
+liang xiang zhen	良乡镇	168
+liang fan chang	良繁场	167
+liang jia cun	梁家村	165
+liang zhong fan yu chang	良种繁育场	157
+liang lin xiang	两林乡	153
+liang chun	梁春	152
+liang cheng xin cun	凉城新村	150
+liang ting ao xiang	凉亭坳乡	149
+liang xiang da xue cheng	良乡大学城	148
+liang quan	凉泉	141
+liang shui kou zhen	凉水口镇	139
+liang fa ting	良法庭	138
+liang jiang xiang	两江乡	138
+liang shi	梁市	136
+liang jia tan xiang	梁家潭乡	135
+liang tou	梁头	135
+liang xia	梁霞	135
+liang hua	良化	134
+liang xiao	粮校	132
+liang an tian	良安田	131
+liang xiang bei guan	良乡北关	131
+liang xiang ying ju yuan	良乡影剧院	130
+liang jia wu	梁家务	127
+liang gong an	梁公庵	126
+liang zhong zhan	良种站	126
+liang jia zi cun	两家子村	123
+liang bao si zhen	梁宝寺镇	122
+liang san zhen	凉伞镇	122
+liang xi da qiao	梁溪大桥	122
+liang xiang nan guan	良乡南关	122
+liang cuo	梁厝	119
+liang gou	梁沟	117
+liang jing	凉井	117
+liang shui jing shui ku	凉水井水库	117
+liang xiang xi men	良乡西门	117
+liang cha xiang	两岔乡	115
+liang cheng gong yuan	凉城公园	115
+liang ge zhuang	良各庄	115
+liang ji chang	粮机厂	115
+liang tian jie dao	良田街道	115
+liang zhong chang	良种厂	115
+liang jian fang xiang	两间房乡	113
+liang shui miao zu xiang	两水苗族乡	113
+liang xiao min	梁小敏	113
+liang jia ba	梁家坝	110
+liang xiang dong guan	良乡东关	110
+liang yuan xiang	亮源乡	110
+liang shan zhuang	良善庄	108
+liang dong cun	梁东村	105
+liang feng jie	粮丰街	105
+liang ge zhuang	梁各庄	105
+liang shan kou	两山口	105
+liang ba	良坝	102
+liang jia wu cun	梁家务村	102
+liang qu	良区	102
+liang shui he qiao bei	凉水河桥北	102
+liang tian lu kou	良田路口	102
+liang xiang wei ye jia yuan	良乡伟业家园	102
+liang you ji xie chang	粮油机械厂	102
+liang yuan xiang	梁原乡	102
+liang zhuang zi cun	良庄子村	102
+liang cheng mei jing	良城美景	98
+liang jia ping xiang	梁家坪乡	98
+liang qing lu	梁青路	98
+liang qiu	梁邱	98
+liang shui he qiao nan	凉水河桥南	98
+liang xiang su zhuang	良乡苏庄	98
+liang xiang tao ci chang	良乡陶瓷厂	98
+liang xiang xi lu	良乡西路	98
+liang zhu gong yuan	梁祝公园	98
+liang er zhuang xiang	梁二庄乡	93
+liang guan lu	良官路	93
+liang guo chang hu tong	亮果厂胡同	93
+liang ji xiang	梁集乡	93
+liang qiu ju fu ren you er yuan	梁銶琚夫人幼儿园	93
+liang ren	良仁	93
+liang shui chao xian zu xiang	凉水朝鲜族乡	93
+liang xi cun	梁西村	93
+liang xiang gong ye kai fa qu	良乡工业开发区	93
+liang yuan xiao qu	梁园小区	93
+liang qiu ju zhong xue	梁銶琚中学	87
+liang shan	粱山	87
+liang shi qiao	梁石桥	87
+liang xiang bei guan bei zhan	良乡北关北站	87
+liang xiang bei guan huan dao	良乡北关环岛	87
+liang xiang yan cun qiao	良乡闫村桥	87
+liang cai jie dao	梁才街道	77
+liang cun cun	良村村	77
+liang feng nong chang	良丰农场	77
+liang jia dian	梁家店	77
+liang jia tai xiang	亮甲台乡	77
+liang li dao	亮丽道	77
+liang ma xiang	良马乡	77
+liang ping cun	亮坪村	77
+liang xiang huo che zhan	良乡火车站	77
+liang xiang nan guan cun	良乡南关村	77
+liang xiang wu dian cun	良乡吴店村	77
+liang xiang xiao zhuang	良乡肖庄	77
+liang yan zhen	亮岩镇	77
+liang yi cun	梁乙村	77

@@ -1,0 +1,14 @@
+tpls	头皮裂伤	333
+tpzjs	糖皮质激素	331
+tppz	胎盘屏障	157
+tpsy	头皮瘙痒	147
+tpsts	头皮撕脱伤	135
+tpss	头皮损伤	131
+tpfdkl	铁皮枫斗颗粒	114
+tpygm	拓扑异构酶	106
+tps	汤佩松	99
+tpdt	胎盘多肽	61
+tpfdjn	铁皮枫斗胶囊	61
+tpla	天普洛安	48
+tprtjn	替普瑞酮胶囊	48
+tpxa	托品酰胺	48

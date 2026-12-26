@@ -1,0 +1,15 @@
+zx	志翔	269
+zxldjx	最小离地间隙	213
+zxzyc	专项作业车	133
+zxfdc	自卸翻斗车	111
+zxzwzj	最小转弯直径	96
+zxdkg	转向灯开关	84
+zxzlg	转向直拉杆	57
+zxclb	转向齿轮泵	43
+zxddp	转向灯灯泡	41
+zxjq	转向节前	40
+zxgzzc	转向管柱总成	37
+zxldwy	转向轮定位仪	33
+zxds	锥形堵塞	23
+zxqcbz	中兴汽车标志	23
+zxqccy	中兴汽车驰野	23

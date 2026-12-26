@@ -1,0 +1,32 @@
+zhai tang	斋堂	226
+zhai xiang zi	窄巷子	192
+zhai nei	宅内	182
+zhai shang	寨上	178
+zhai nei	寨内	177
+zhai qiao	寨桥	153
+zhai kou	寨口	150
+zhai zi cun	寨子村	147
+zhai hou	寨后	140
+zhai shang cun	寨上村	137
+zhai wai	寨外	136
+zhai ding	寨顶	122
+zhai ke	宅科	122
+zhai bian	宅边	115
+zhai ping	寨坪	115
+zhai jia zhuang	翟家庄	113
+zhai tang zhen zheng fu	斋堂镇政府	113
+zhai li cun	翟里村	110
+zhai po xiang	寨坡乡	105
+zhai bei xiang	宅北乡	102
+zhai ge ta xiang	寨圪塔乡	102
+zhai hou cun	寨后村	102
+zhai dan dan	翟丹丹	98
+zhai zai	寨仔	93
+zhai qian cun	寨前村	87
+zhai xi	宅西	87
+zhai zi gang	寨子岗	87
+zhai zi ta	寨子塔	87
+zhai jia gou cun	翟家沟村	77
+zhai shan shi chang	翟山市场	77
+zhai wan cun	寨湾村	77
+zhai zhuang cun wei hui	翟庄村委会	77

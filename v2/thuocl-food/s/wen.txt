@@ -1,0 +1,18 @@
+wen chang ji	文昌鸡	253
+wen quan ji	温泉鸡	130
+wen lou tang bao	文楼汤包	102
+wen xi bing	闻喜饼	97
+wen ding tai er yang hua lv	稳定态二氧化氯	96
+wen jun cha	文君茶	94
+wen lou xie huang tang bao	文楼蟹黄汤包	85
+wen ha bing	文蛤饼	81
+wen chang an ba	文昌按粑	78
+wen quan cai	温泉菜	73
+wen shan ji ding	文山鸡丁	71
+wen jiang su tang	温江酥糖	59
+wen chang kong xin jian dui	文昌空心煎堆	56
+wen cheng la mian	文成拉面	56
+wen jiang cheng chao shou	温江程抄手	56
+wen zhou huang tang cha	温州黄汤茶	51
+wen jing cha	问荆茶	44
+wen jiu zui xia	温酒醉虾	44

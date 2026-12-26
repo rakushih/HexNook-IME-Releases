@@ -1,0 +1,37 @@
+he zuo yi liao	合作医疗	634
+he gu	颌骨	371
+he ci gong zhen cheng xiang	核磁共振成像	314
+he jia shu	褐家鼠	168
+he tun du	河豚毒	140
+he gan suan xu lie	核苷酸序列	137
+he qi	何启	122
+he gu gu sui yan	颌骨骨髓炎	114
+he bing shang	合并伤	106
+he suan nei qie mei	核酸内切酶	106
+he ye jian	荷叶碱	103
+he che da zao wan	河车大造丸	99
+he li qing xu liao fa	合理情绪疗法	95
+he xia lin ba jie	颌下淋巴结	95
+he xing bai hua you	和兴白花油	87
+he mian bu jian xi gan ran	颌面部间隙感染	82
+he dan pian	荷丹片	76
+he tang ti dan bai	核糖体蛋白	76
+he cao fen	鹤草酚	69
+he tang he gan suan	核糖核苷酸	69
+he tang he suan mei	核糖核酸酶	69
+he xue ming mu pian	和血明目片	69
+he ban	合瓣	61
+he gan suan mei	核苷酸酶	61
+he gu fa yu bu quan	颌骨发育不全	48
+he huang su lin suan na	核黄素磷酸钠	48
+he lao kou fu ye	核酪口服液	48
+he luo shu gan jiao nang	和络舒肝胶囊	48
+he ruo yu	何若愚	48
+he suan wai qie mei	核酸外切酶	48
+he tang mei su	核糖霉素	48
+he wei zheng chang wan	和胃整肠丸	48
+he xian ceng dan bai	核纤层蛋白	48
+he xue jiao nang	和血胶囊	48
+he ye diao zhi cha	荷叶调脂茶	48
+he zao duo tang liu suan zhi	褐藻多糖硫酸酯	48
+he zhong li pi wan	和中理脾丸	48
