@@ -93,7 +93,7 @@ jobs:
               return request("GET", GH+path, timeout=(10, 45)).json()
 
 
-          def verify(files, tag, suffix, root):
+          def verify(files, tag, suffix, root, signature=None):
               stem = "setup"+suffix
               exe = "CorspiiIME-Setup"+suffix+"-x64.exe"
               group = [exe, stem+".txt", stem+".sig"]
@@ -102,7 +102,7 @@ jobs:
               pub = root/"public.der"
               pub.write_bytes(KEY)
               subprocess.run(["openssl", "dgst", "-sha256", "-keyform", "DER", "-verify", str(pub),
-                              "-signature", str(files[group[2]]), str(files[group[1]])], check=True)
+                              "-signature", str(signature or files[group[2]]), str(files[group[1]])], check=True)
               data = files[exe].read_bytes()
               expected = ["format 1", "version "+tag[1:], f"file {len(data)} {sha(data)}"]
               for i in range(0, len(data), 4194304):
@@ -223,7 +223,15 @@ jobs:
                           request("POST", API+endpoint, params={"access_token":token},
                                   files={"file":(n,stream)}, attempts=1, timeout=(budget,budget), allow_redirects=False)
                   def read():
-                      return request("GET", PUBLIC+tag+"/"+quote(n), timeout=(30,180)).content
+                      data = request("GET", PUBLIC+tag+"/"+quote(n), timeout=(30,180)).content
+                      if WINDOWS.fullmatch(tag) and n.endswith(".sig") and data != path.read_bytes():
+                          # ECDSA may be regenerated over the identical manifest by the setup branch job.
+                          other = path.parent/"remote.der"
+                          other.write_bytes(data)
+                          verify(files, tag, "-win7" if n == "setup-win7.sig" else "", path.parent, other)
+                          print("alternate signature verified against identical signed manifest")
+                          return path.read_bytes()
+                      return data
                   ensure(path, lambda: n in listing(), upload, read)
 
 
