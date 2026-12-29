@@ -7,236 +7,256 @@ on:
       tag:
         description: tag
         required: true
+  schedule:
+    - cron: '23 * * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/mirror-gitee.yml']
 
+permissions:
+  contents: read
 concurrency:
-  group: mirror-gitee-${{ github.event.release.tag_name || inputs.tag }}
+  group: mirror-gitee-${{ github.event.release.tag_name || inputs.tag || github.event_name }}
   cancel-in-progress: false
 
 jobs:
   mirror:
+    if: github.event_name != 'push' || contains(github.event.head_commit.message, '[repair-0793]')
     runs-on: [self-hosted, tokyo]
-    timeout-minutes: 60
+    timeout-minutes: 170
     steps:
-      - name: download
-        id: dl
+      - name: Verify published assets, mirror R2, reconcile Gitee
         env:
-          GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.event.release.tag_name || inputs.tag }}
-        run: |
-          set -euo pipefail
-          if [[ "$TAG" == engine-* ]]; then
-            echo "跳过引擎发布 $TAG（客户端不从 Gitee 下载引擎包）"
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          echo "skip=false" >> "$GITHUB_OUTPUT"
-          rm -rf dist && mkdir -p dist
-          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" > release.json
-          if [[ "$TAG" == models-* || "$TAG" == android-v* ]]; then
-            gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir dist
-          else
-            for pat in CorspiiIME-Setup-x64.exe CorspiiIME-Setup-win7-x64.exe setup.txt setup.sig setup-win7.txt setup-win7.sig; do
-              gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern "$pat" --dir dist || true
-            done
-          fi
-          ls -lh dist
-
-      - name: sync r2
-        if: steps.dl.outputs.skip != 'true'
-        continue-on-error: true
-        env:
+          EVENT: ${{ github.event_name }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag || 'v0.9.79.3' }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
-          TAG: ${{ github.event.release.tag_name || inputs.tag }}
-        run: |
-          pip install -q boto3
-          python3 - <<'PY'
-          import json, os, boto3
-          from botocore.config import Config
-          tag = os.environ["TAG"]
-          bucket = os.environ["R2_BUCKET"]
-          s3 = boto3.client(
-              "s3",
-              endpoint_url=f"https://{os.environ['R2_ACCOUNT_ID']}.r2.cloudflarestorage.com",
-              aws_access_key_id=os.environ["R2_ACCESS_KEY_ID"],
-              aws_secret_access_key=os.environ["R2_SECRET_ACCESS_KEY"],
-              region_name="auto",
-              config=Config(retries={"max_attempts": 3, "mode": "standard"}),
-          )
-          with open("release.json", encoding="utf-8") as fh:
-              assets = {a["name"] for a in json.load(fh).get("assets", [])}
-          files = [f for f in sorted(os.listdir("dist")) if f in assets and os.path.isfile(os.path.join("dist", f))]
-          if not files:
-              raise SystemExit("dist empty, nothing to sync to R2")
-          for f in files:
-              p = os.path.join("dist", f)
-              key = f"{tag}/{f}"
-              print(f"UPLOAD r2://{bucket}/{key} ({os.path.getsize(p)} bytes)...", flush=True)
-              s3.upload_file(p, bucket, key)
-              print(f"OK {key}", flush=True)
-          PY
-
-      - name: prune old gitee attachments
-        if: steps.dl.outputs.skip != 'true'
-        env:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
-          TAG: ${{ github.event.release.tag_name || inputs.tag }}
         run: |
-          pip install -q requests
           python3 - <<'PY'
-          import os, re, requests
-          token = os.environ['GITEE_TOKEN']; tag = os.environ['TAG']
-          base = 'https://gitee.com/api/v5/repos/corspii/corspii-ime-releases'
-          def ver(t):
-              m = re.fullmatch(r'(?:android-)?v(\d+)\.(\d+)\.(\d+)', t or '')
-              return tuple(map(int, m.groups())) if m else None
-          def kind(t):
-              if re.fullmatch(r'v\d+\.\d+\.\d+', t or ''): return 'windows'
-              if re.fullmatch(r'android-v\d+\.\d+\.\d+', t or ''): return 'android'
-              return None
-          releases = []
-          for page in range(1, 21):
-              r = requests.get(f'{base}/releases', params={'access_token': token, 'page': page, 'per_page': 100}, timeout=60)
-              print('list releases', page, r.status_code)
-              if r.status_code != 200: break
-              batch = r.json() or []
-              releases += batch
-              if len(batch) < 100: break
-          keep = {tag}
-          for k in ('windows', 'android'):
-              cand = [x for x in releases if kind(x.get('tag_name')) == k]
-              if not cand: continue
-              latest = max(cand, key=lambda x: ver(x['tag_name']))
-              if kind(tag) == k and ver(tag) > ver(latest['tag_name']):
-                  continue
-              keep.add(latest['tag_name'])
-          print('keep releases:', sorted(keep))
-          deleted = 0
-          for rel in releases:
-              t = rel.get('tag_name')
-              if t in keep or kind(t) is None: continue
-              rid = rel['id']
-              r = requests.get(f'{base}/releases/{rid}/attach_files', params={'access_token': token}, timeout=60)
-              if r.status_code != 200:
-                  print('list attach failed', t, r.status_code, r.text[:200]); continue
-              for f in r.json() or []:
-                  name = f.get('name', '')
-                  if not name.lower().endswith(('.exe', '.apk')): continue
-                  d = requests.delete(f"{base}/releases/{rid}/attach_files/{f['id']}", params={'access_token': token}, timeout=60)
-                  print('DELETE', t, name, d.status_code)
-                  if d.status_code in (200, 204): deleted += 1
-          print('pruned old attachments:', deleted)
-          PY
-      - name: sync gitee
-        if: steps.dl.outputs.skip != 'true'
-        env:
-          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
-          TAG: ${{ github.event.release.tag_name || inputs.tag }}
-        run: |
-          pip install -q requests
-          python3 - <<'PY'
-          import json, os, subprocess, time, requests
-          from urllib.parse import urlencode
+          import datetime as dt
+          import fcntl
+          import hashlib
+          import os
+          import re
+          import subprocess
+          import tempfile
+          import time
+          from pathlib import Path
+          from urllib.parse import quote
+          import requests
 
-          token = os.environ["GITEE_TOKEN"]
-          tag = os.environ["TAG"]
-          owner, repo = "corspii", "corspii-ime-releases"
-          api = f"https://gitee.com/api/v5/repos/{owner}/{repo}"
+          GH = "https://api.github.com/repos/rakushih/HexNook-IME-Releases/releases"
+          API = "https://gitee.com/api/v5/repos/corspii/corspii-ime-releases/releases"
+          PUBLIC = "https://gitee.com/corspii/corspii-ime-releases/releases/download/"
+          KEY = bytes.fromhex("3059301306072a8648ce3d020106082a8648ce3d03010703420004fc0e0811f88dbefadb25097a68a7811f2f90f9d326dd32b0b7f441426ceadeff088300517b425f7ad9f6b3bfaad6b2267c47d72dbc7546f671657a6ec2797be7")
+          WINDOWS = re.compile(r"v[0-9]+(?:[.][0-9]+){2,3}")
+          sha = lambda data: hashlib.sha256(data).hexdigest()
 
-          def call(method, url, **kwargs):
-              last = None
-              for attempt in range(1, 5):
+
+          class Stop(Exception):
+              pass
+
+
+          def request(method, url, *, missing=False, attempts=3, **kw):
+              for i in range(attempts):
+                  delay = 5 * 2**i
                   try:
-                      return requests.request(method, url, timeout=30, **kwargs)
-                  except requests.RequestException as e:
-                      last = e
-                      print(f"retry {attempt}/4 {method} {url}: {e}", flush=True)
-                      time.sleep(3 * attempt)
-              raise last
+                      r = requests.request(method, url, **kw)
+                  except requests.RequestException:
+                      code = 0
+                  else:
+                      code = r.status_code
+                      if 200 <= code < 300:
+                          return r
+                      if missing and code == 404:
+                          return None
+                      if code in (401, 403):
+                          raise Stop("authorization HTTP %d" % code)
+                      if code in (400, 413):
+                          reason = "quota" if "配额" in r.text or "quota" in r.text.lower() else "size or invalid request"
+                          raise Stop("HTTP %d: %s; no automatic deletion" % (code, reason))
+                      if code not in (408, 429) and code < 500:
+                          raise Stop("HTTP %d" % code)
+                      wait = r.headers.get("Retry-After", "")
+                      if wait.isdigit():
+                          delay = max(delay, min(120, int(wait)))
+                  print("transient status", code, "attempt", i+1, flush=True)
+                  if i+1 < attempts:
+                      time.sleep(delay)
+              raise TimeoutError("retry budget exhausted")
 
-          with open("release.json", "r", encoding="utf-8") as fh:
-              gh_rel = json.load(fh)
-          name = gh_rel.get("name") or tag
-          body = gh_rel.get("body") or tag
-          prerelease = bool(gh_rel.get("prerelease", False))
 
-          r = call("GET", f"{api}/releases/tags/{tag}", params={"access_token": token})
-          rel = r.json() if r.ok else None
-          if isinstance(rel, dict) and rel.get("id"):
-              pr = call(
-                  "PATCH",
-                  f"{api}/releases/{rel['id']}",
-                  data={
-                      "access_token": token,
-                      "tag_name": tag,
-                      "name": name,
-                      "body": body,
-                      "prerelease": str(prerelease).lower(),
-                  },
-              )
-              print("PATCH release:", pr.status_code, flush=True)
-          else:
-              cr = call(
-                  "POST",
-                  f"{api}/releases",
-                  data={
-                      "access_token": token,
-                      "tag_name": tag,
-                      "name": name,
-                      "body": body,
-                      "prerelease": str(prerelease).lower(),
-                      "target_commitish": "master",
-                  },
-              )
-              print("CREATE release:", cr.status_code, cr.text[:200] if not cr.ok else "OK", flush=True)
-              cr.raise_for_status()
-              rel = cr.json()
+          def gh(path):
+              return request("GET", GH+path, timeout=(10, 45)).json()
 
-          existing = {}
-          ar = call(
-              "GET",
-              f"{api}/releases/{rel['id']}/attach_files",
-              params={"access_token": token, "per_page": 100},
-          )
-          if ar.ok and isinstance(ar.json(), list):
-              for a in ar.json():
-                  existing[a["name"]] = a["id"]
 
-          files = sorted(os.listdir("dist"), key=lambda x: -os.path.getsize(os.path.join("dist", x)))
-          from concurrent.futures import ThreadPoolExecutor
-          def upload(f):
-              p = os.path.join("dist", f)
-              size = os.path.getsize(p)
-              if size > 99 * 1024 * 1024:
-                  print(f"SKIP {f} ({size} bytes > 99 MiB Gitee limit)", flush=True)
-                  return
-              if f in existing:
-                  print(f"EXISTS {f}, skip", flush=True)
-                  return
-              print(f"UPLOAD {f} ({size} bytes)...", flush=True)
-              cmd = [
-                  "curl", "-sS", "-w", "\n%{http_code}",
-                  "--http1.1",
-                  "-H", "Expect:",
-                  "--connect-timeout", "120",
-                  "--max-time", "600",
-                  "--retry", "3",
-                  "--retry-delay", "10",
-                  "--retry-max-time", "900",
-                  "--retry-all-errors",
-                  f"{api}/releases/{rel['id']}/attach_files?{urlencode({'access_token': token})}",
-                  "-F", f"file=@{p};filename={f}",
-              ]
-              out = subprocess.check_output(cmd, text=True)
-              lines = out.strip().splitlines()
-              code = int(lines[-1]) if lines and lines[-1].isdigit() else 0
-              print(f"{f} -> HTTP {code}", flush=True)
-              if code < 200 or code >= 300:
-                  print(out[:400], flush=True)
+          def verify(files, tag, suffix, root):
+              stem = "setup"+suffix
+              exe = "CorspiiIME-Setup"+suffix+"-x64.exe"
+              group = [exe, stem+".txt", stem+".sig"]
+              if not all(n in files for n in group):
+                  return []
+              pub = root/"public.der"
+              pub.write_bytes(KEY)
+              subprocess.run(["openssl", "dgst", "-sha256", "-keyform", "DER", "-verify", str(pub),
+                              "-signature", str(files[group[2]]), str(files[group[1]])], check=True)
+              data = files[exe].read_bytes()
+              expected = ["format 1", "version "+tag[1:], f"file {len(data)} {sha(data)}"]
+              for i in range(0, len(data), 4194304):
+                  part = data[i:i+4194304]
+                  expected.append(f"part {len(part)} {sha(part)}")
+              if files[group[1]].read_text().splitlines() != expected:
+                  raise Stop("signed version or digest mismatch")
+              return group
+
+
+          def download(rel, root):
+              tag = rel["tag_name"]
+              files = {}
+              for a in rel["assets"]:
+                  n = a["name"]
+                  if WINDOWS.fullmatch(tag) and not re.fullmatch(r"CorspiiIME-Setup(-win7)?-x64[.]exe|setup(-win7)?[.](txt|sig)", n):
+                      continue
+                  if not n or Path(n).name != n or n in (".", "..", "public.der") or a["state"] != "uploaded":
+                      continue
+                  digest = a.get("digest") or ""
+                  if not re.fullmatch("sha256:[0-9a-f]{64}", digest) or not a["size"]:
+                      raise Stop("missing GitHub digest or empty asset")
+                  url = "https://github.com/rakushih/HexNook-IME-Releases/releases/download/"+tag+"/"+quote(n)
+                  data = request("GET", url, timeout=(20, 180)).content
+                  if len(data) != a["size"] or digest != "sha256:"+sha(data):
+                      raise Stop("GitHub asset mismatch")
+                  files[n] = root/n
+                  files[n].write_bytes(data)
+              if WINDOWS.fullmatch(tag):
+                  standard = verify(files, tag, "", root)
+                  if not standard:
+                      raise Stop("standard trio not ready")
+                  legacy = verify(files, tag, "-win7", root)
+                  if not legacy:
+                      print("Win7 pending; scheduled reconciliation enabled")
+                  files = {n: files[n] for n in standard+legacy}
+              if not files:
+                  raise Stop("no complete assets")
+              return files
+
+
+          def r2(tag, files):
+              import boto3
+              from botocore.exceptions import ClientError
+              from botocore.config import Config
+              env = os.environ
+              client = boto3.client("s3", endpoint_url="https://"+env["R2_ACCOUNT_ID"]+".r2.cloudflarestorage.com",
+                                    aws_access_key_id=env["R2_ACCESS_KEY_ID"], aws_secret_access_key=env["R2_SECRET_ACCESS_KEY"],
+                                    region_name="auto", config=Config(retries={"max_attempts":3,"mode":"standard"}))
+              for n, path in files.items():
+                  args = dict(Bucket=env["R2_BUCKET"], Key=tag+"/"+n)
+                  digest = sha(path.read_bytes())
+                  try:
+                      head = client.head_object(**args)
+                  except ClientError as e:
+                      if e.response["ResponseMetadata"]["HTTPStatusCode"] != 404:
+                          raise
+                  else:
+                      if head["ContentLength"] == path.stat().st_size and head["Metadata"].get("sha256") == digest:
+                          continue
+                  client.upload_file(str(path), args["Bucket"], args["Key"], ExtraArgs={"Metadata":{"sha256":digest}})
+                  if client.head_object(**args)["ContentLength"] != path.stat().st_size:
+                      raise Stop("R2 length mismatch")
+              print("R2 ready", tag, flush=True)
+
+
+          def ensure(path, present, upload, read):
+              digest = sha(path.read_bytes())
+              for i in range(3):
+                  if i:
+                      time.sleep(15 * 2**(i-1))
+                  if not present():
+                      start = time.monotonic()
+                      try:
+                          upload()
+                      except TimeoutError:
+                          print("uncertain upload; checking before retry", flush=True)
+                      print(path.name, path.stat().st_size, "bytes, elapsed", round(time.monotonic()-start, 1), flush=True)
+                  for pause in (0, 5, 15):
+                      if pause:
+                          time.sleep(pause)
+                      if present():
+                          if sha(read()) != digest:
+                              raise Stop("existing attachment hash mismatch; retained")
+                          print("verified", path.name, flush=True)
+                          return
+              raise Stop("upload retry budget exhausted")
+
+
+          def gitee(rel, files):
+              tag = rel["tag_name"]
+              token = os.environ["GITEE_TOKEN"]
+              def query(path, missing=False):
+                  return request("GET", API+path, params={"access_token":token,"per_page":100},
+                                 allow_redirects=False, missing=missing, timeout=(15, 45))
+              found = query("/tags/"+tag, True)
+              if found is None:
+                  if os.environ["EVENT"] == "push":
+                      raise Stop("repair requires existing Gitee release")
+                  found = request("POST", API, data={"access_token":token, "tag_name":tag,
+                                  "target_commitish":"master", "name":rel.get("name") or tag,
+                                  "body":rel.get("body") or tag, "prerelease":str(rel["prerelease"]).lower()},
+                                  attempts=1, timeout=(20, 60), allow_redirects=False)
+              endpoint = "/"+str(int(found.json()["id"]))+"/attach_files"
+              def listing():
+                  rows = query(endpoint).json()
+                  if not isinstance(rows,list) or len(rows)>=100:
+                      raise Stop("incomplete attachment inventory")
+                  return {a["name"]:a for a in rows}
+              old = listing()
+              print(tag, "current tag bytes reported", sum(int(a.get("size") or 0) for a in old.values()),
+                    "requested additional bytes", sum(p.stat().st_size for n,p in files.items() if n not in old))
+              for n, path in files.items():
+                  def upload():
+                      with path.open("rb") as stream:
+                          # 81.9 MB exceeded 600 s. Allow 32 KiB/s plus server processing.
+                          budget = min(3000, max(150, 120+path.stat().st_size//32768))
+                          request("POST", API+endpoint, params={"access_token":token},
+                                  files={"file":(n,stream)}, attempts=1, timeout=(budget,budget), allow_redirects=False)
+                  def read():
+                      return request("GET", PUBLIC+tag+"/"+quote(n), timeout=(30,180)).content
+                  ensure(path, lambda: n in listing(), upload, read)
+
+
+          def recent(rows, now):
+              return [r["tag_name"] for r in rows if not r["draft"] and WINDOWS.fullmatch(r["tag_name"])
+                      and 0 <= now-dt.datetime.fromisoformat(r["published_at"].replace("Z","+00:00")).timestamp() < 14400]
+
+
+          def main():
+              event = os.environ["EVENT"]
+              tags = recent(gh("?per_page=100"), time.time()) if event == "schedule" else [os.environ["TAG"]]
+              failures = []
+              for tag in tags:
+                  if not (WINDOWS.fullmatch(tag) or re.fullmatch(r"(android-v|models-)[A-Za-z0-9._-]+",tag)):
+                      continue
+                  try:
+                      rel = gh("/tags/"+tag)
+                      if rel["draft"] or rel["tag_name"] != tag:
+                          raise Stop("not published")
+                      with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
+                          files = download(rel, Path(tmp))
+                          r2(tag, files)
+                          # No shared dist or release.json. Serialize only Gitee mutations on Tokyo.
+                          with (Path.home()/".corspii-gitee.lock").open("a") as lock:
+                              fcntl.flock(lock, fcntl.LOCK_EX)
+                              gitee(rel, files)
+                  except Exception as e:
+                      failures.append(tag)
+                      print("::error::", tag, str(e) if isinstance(e, Stop) else type(e).__name__)
+              if failures:
                   raise SystemExit(1)
 
-          with ThreadPoolExecutor(max_workers=4) as ex:
-              list(ex.map(upload, files))
+
+          if __name__ == "__main__":
+              main()
           PY
