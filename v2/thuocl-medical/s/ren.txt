@@ -1,0 +1,74 @@
+ren min yi yuan	人民医院	1838
+ren gong shou jing	人工授精	500
+ren gong liu chan	人工流产	486
+ren gong guan jie	人工关节	346
+ren xue bai dan bai	人血白蛋白	311
+ren ru tou liu bing du	人乳头瘤病毒	284
+ren chu gong huan chuan ran bing	人畜共患传染病	273
+ren zhong xue	人中穴	268
+ren ti jie pou xue	人体解剖学	259
+ren wei zai hai	人为灾害	255
+ren lei mian yi que xian bing du	人类免疫缺陷病毒	246
+ren gong jing ti zhi ru shu	人工晶体植入术	234
+ren lei yi chuan xue	人类遗传学	231
+ren zao qi guan	人造器官	224
+ren gong kuan guan jie	人工髋关节	212
+ren gong niu huang	人工牛黄	211
+ren zhi shen jing ke xue	认知神经科学	211
+ren gong she xiang	人工麝香	207
+ren gong gu	人工骨	203
+ren zhi xing wei zhi liao	认知行为治疗	191
+ren ti qu xian	人体曲线	187
+ren yi dao su	人胰岛素	187
+ren gong ban mo	人工瓣膜	157
+ren mian yi qiu dan bai	人免疫球蛋白	157
+ren xue qing bai dan bai	人血清白蛋白	156
+ren gong pi	人工皮	147
+ren gong gu gu tou zhi huan shu	人工股骨头置换术	145
+ren shen shui zhong	妊娠水肿	145
+ren shen he bing xin zang bing	妊娠合并心脏病	140
+ren can jian pi wan	人参健脾丸	133
+ren tai pan zu zhi ye	人胎盘组织液	127
+ren ge xin li xue	人格心理学	123
+ren qing chang jue	仁青常觉	123
+ren can feng wang jiang	人参蜂王浆	118
+ren qun yi gan xing	人群易感性	118
+ren ti xing tai xue	人体形态学	116
+ren can yang rong wan	人参养荣丸	113
+ren can zai zao wan	人参再造丸	110
+ren lei ji bing dong wu mo xing	人类疾病动物模型	105
+ren can gui pi wan	人参归脾丸	101
+ren qing mang jue	仁青芒觉	101
+ren gong niu huang jia xiao zuo	人工牛黄甲硝唑	94
+ren can shou wu jiao nang	人参首乌胶囊	90
+ren ti bing li xue	人体病理学	90
+ren ti ce liang xue	人体测量学	86
+ren ti ji sheng chong xue	人体寄生虫学	86
+ren can yang rong tang	人参养荣汤	81
+ren ning xue mei yuan fu he wu	人凝血酶原复合物	81
+ren ti jie gou xue	人体结构学	81
+ren xue bai dan bai zhu she ye	人血白蛋白注射液	81
+ren ben chun mi	壬苯醇醚	75
+ren can yao jiu	人参药酒	75
+ren ti jie pou sheng li xue	人体解剖生理学	75
+ren zhi jiang tang jiao nang	人知降糖胶囊	75
+ren can ha jie san	人参蛤蚧散	68
+ren zhi ling wu liao fa	认知领悟疗法	68
+ren ben chun mi mo	壬苯醇醚膜	60
+ren ben chun mi ning jiao	壬苯醇醚凝胶	60
+ren can kou fu ye	人参口服液	60
+ren can tian ma yao jiu	人参天麻药酒	60
+ren tai pan pian	人胎盘片	60
+ren xue bing zhong qiu dan bai	人血丙种球蛋白	60
+ren ying qiu	任应秋	60
+ren can dai pao cha	人参袋泡茶	48
+ren can duo tang zhu she ye	人参多糖注射液	48
+ren can gu ben wan	人参固本丸	48
+ren can hu tao tang	人参胡桃汤	48
+ren can jing ye zao gan	人参茎叶皂苷	48
+ren dong gan mao ke li	忍冬感冒颗粒	48
+ren gong bao li tai pan shu	人工剥离胎盘术	48
+ren gong po mo shu	人工破膜术	48
+ren shen he bing lan wei yan	妊娠合并阑尾炎	48
+ren ti huang jin fen ge	人体黄金分割	48
+ren xian wei dan bai yuan	人纤维蛋白原	48

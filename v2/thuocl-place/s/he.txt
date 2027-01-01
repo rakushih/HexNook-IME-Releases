@@ -1,0 +1,405 @@
+he yuan shi	河源市	343
+he ping lu	和平路	313
+he ze shi	菏泽市	309
+he chi shi	河池市	302
+he jian	合建	295
+he lin	和林	289
+he zhou shi	贺州市	280
+he xie jia yuan	和谐家园	273
+he bei sheng tang shan shi	河北省唐山市	272
+he tian shi	和田市	271
+he bi shi	鹤壁市	270
+he bei sheng heng shui shi	河北省衡水市	267
+he bei sheng zhang jia kou shi	河北省张家口市	264
+he bei sheng lang fang shi	河北省廊坊市	261
+he ping cun	和平村	256
+he shan shi	鹤山市	256
+he qu	河渠	252
+he bei sheng cheng de shi	河北省承德市	246
+he jiang	合江	244
+he ping gong yuan	和平公园	241
+he jin shi	河津市	240
+he ping jie	和平街	235
+he gang shi	鹤岗市	234
+he bei lu	河北路	231
+he nan lu	河南路	231
+he bu ke sai er xian	和布克赛尔县	228
+he ping guang chang	和平广场	228
+he ping nan lu	和平南路	225
+he pu	合浦	225
+he bei sheng cang zhou shi	河北省沧州市	224
+he kou xian	河口县	220
+he jiang ting	合江亭	218
+he yan	河沿	218
+he fei lu	合肥路	216
+he hua yuan	荷花园	216
+he bin gong yuan	河滨公园	215
+he an	和安	214
+he ping she qu	和平社区	214
+he long ti yu guan	贺龙体育馆	212
+he nan sheng yong cheng shi	河南省永城市	211
+he zuo hua lu	合作化路	209
+he ping bei lu	和平北路	208
+he xi	河溪	208
+he bei sheng zhang jia kou	河北省张家口	204
+he cao	河槽	204
+he ping da jie	和平大街	203
+he ping xin cun	和平新村	201
+he chun	和春	200
+he jian shi	河间市	200
+he ping zhong	和平中	199
+he tao yuan	核桃园	199
+he pu	河浦	197
+he shan shi	合山市	197
+he bei sheng xiang he xian	河北省香河县	196
+he bei sheng qin huang dao	河北省秦皇岛	194
+he hua tang	荷花塘	193
+he tuo xiang	禾驮乡	193
+he bei sheng ba zhou shi	河北省霸州市	192
+he bei sheng fu ning xian	河北省抚宁县	190
+he ping qiao	和平桥	189
+he po	河坡	188
+he bei sheng yong qing xian	河北省永清县	186
+he jia cun	何家村	186
+he pu	和铺	182
+he bei sheng he jian shi	河北省河间市	181
+he lin ge er	和林格尔	181
+he ping xiao qu	和平小区	179
+he hua shi chang	荷花市场	177
+he fang kou	河防口	175
+he bei sheng da cheng xian	河北省大城县	174
+he bei sheng wen an xian	河北省文安县	174
+he ping xi qiao	和平西桥	173
+he bei sheng huang hua shi	河北省黄骅市	172
+he bei sheng lai shui xian	河北省涞水县	172
+he bei sheng yu tian xian	河北省玉田县	171
+he bin	贺斌	171
+he mu xin cun	和睦新村	171
+he ping li bei jie	和平里北街	171
+he bei sheng zao qiang xian	河北省枣强县	169
+he nan bei lu	河南北路	169
+he bei sheng gu cheng xian	河北省故城县	166
+he bei sheng po tou shi	河北省泊头市	166
+he ze	荷泽	166
+he nan dong lu	河南东路	165
+he qu	河区	163
+he bi shi he shan qu	鹤壁市鹤山区	161
+he bei sheng qing yuan xian	河北省清苑县	159
+he chuan lu	合川路	159
+he liu	何柳	159
+he bei sheng cang xian	河北省沧县	158
+he bei sheng ren qiu shi	河北省任丘市	158
+he bei sheng xu shui xian	河北省徐水县	158
+he cuo	何厝	158
+he kan	河坎	157
+he ping cun	和坪村	157
+he cun cun	和村村	156
+he nan lu qiao	河南路桥	156
+he nan sheng nan le xian	河南省南乐县	155
+he jia cun	贺家村	153
+he bei	河背	152
+he bei sheng ping quan xian	河北省平泉县	152
+he nan sheng wu zhi xian	河南省武陟县	150
+he chi de qu	河池地区	149
+he xin cun	合心村	149
+he jia wan	何家湾	148
+he bei sheng rao yang xian	河北省饶阳县	147
+he hui jie	和会街	147
+he tao yuan cun	核桃园村	147
+he bei sheng yan shan xian	河北省盐山县	145
+he ping dou hui	和平都会	145
+he bei da jie	河北大街	144
+he bao dao	荷包岛	143
+he jian lu	河间路	143
+he hua yuan	荷花苑	142
+he mu cun	和睦村	142
+he shi	河市	141
+he zhuang	何庄	141
+he dong dian zhen	河东店镇	140
+he pan hua yuan	河畔花园	140
+he tian	贺田	140
+he bei sheng ding xing xian	河北省定兴县	139
+he bei sheng kuan cheng xian	河北省宽城县	139
+he chuan shi	合川市	139
+he keng	河坑	139
+he bei sheng nan pi xian	河北省南皮县	138
+he di gong yuan	河堤公园	138
+he zhuang cun	何庄村	138
+he bin hua yuan	河滨花园	137
+he zhuang	贺庄	137
+he jia long	何家垅	136
+he ping bin guan	和平宾馆	136
+he cun	荷村	135
+he ping xi jie	和平西街	135
+he bei sheng dong guang xian	河北省东光县	134
+he jia zhuang	何家庄	134
+he ge zhuang	何各庄	132
+he mu xiao qu	和睦小区	132
+he zheng	何正	132
+he bei sheng lu long xian	河北省卢龙县	131
+he xia a wa ti xiang	和夏阿瓦提乡	131
+he tian lu	和田路	130
+he xin cun	河心村	130
+he yan cun	河沿村	130
+he rong	和蓉	129
+he bei zhuang	河北庄	128
+he jian cun	合建村	128
+he nan xin cun	河南新村	128
+he qiao	何桥	128
+he shang qiao	和尚桥	128
+he hui	河会	127
+he jia hang	何家巷	127
+he jia tian xiang	贺家田乡	127
+he ya	河崖	127
+he an cun	和安村	125
+he bei sheng feng run xian	河北省丰润县	125
+he hua jie dao ban shi chu	荷花街道办事处	125
+he jia zhai	贺家寨	125
+he ping	河坪	125
+he qun cun	合群村	125
+he shan cun	河山村	125
+he bei li	河北里	124
+he chuan xian	合川县	124
+he hua di	荷花堤	124
+he jia qiao	何家桥	124
+he tian jie jie dao	和田街街道	124
+he xing cun	和兴村	124
+he yun xiao	河运校	124
+he zuo qiao xiang	合作桥乡	124
+he cheng an chang	合成氨厂	123
+he jia ying	何家营	123
+he jian xian	河间县	123
+he lu dao	河路道	123
+he ping dong qiao nan	和平东桥南	123
+he bei ba zhou shi sheng fang zhen	河北霸州市胜芳镇	121
+he gong	何公	121
+he ka zhen	河卡镇	121
+he zhai	何宅	121
+he chun lian	何春莲	120
+he li huo	荷李活	120
+he xing lu	禾兴路	120
+he zhang xiang	合漳乡	120
+he gang	何岗	118
+he jin xian	河津县	118
+he ping li nan jie	和平里南街	118
+he po jie dao	河婆街道	118
+he dao gong yuan	河岛公园	117
+he dong shi chang	河东市场	117
+he dong zhen	禾洞镇	117
+he jia zhuang zhen	和家庄镇	117
+he mei	河美	117
+he mei cun	和美村	117
+he bao	河包	115
+he bei zhen zheng fu	河北镇政府	115
+he jia zhuang	贺家庄	115
+he nan shi	河南市	115
+he pai	河排	115
+he ze shi	荷泽市	115
+he hua li	荷花里	113
+he jia shan yuan zhong chang	贺家山原种场	113
+he jia yuan zi	何家院子	113
+he jia zhai	何家寨	113
+he long lin ye ju	和龙林业局	113
+he ni xiang	禾尼乡	113
+he peng xiang	河蓬乡	113
+he yan yuan	和燕园	113
+he yi nan zhan	和义南站	113
+he yuan xian	河源县	113
+he kou zhong xue	河口中学	111
+he tan gong lu	河滩公路	111
+he tao wan	核桃湾	111
+he zhou bei	鹤洲北	111
+he dong nan lu	河东南路	108
+he jia zhuang xiang	贺家庄乡	108
+he lin cun	鹤林村	108
+he long xian	和龙县	108
+he nan	合南	108
+he sheng bao xiang	合盛堡乡	108
+he wa	河洼	108
+he xing lu jie dao	和兴路街道	108
+he chuan zhen	和川镇	106
+he dong bei lu	河东北路	106
+he lan shan xi lu jie dao	贺兰山西路街道	106
+he le jie	和乐街	106
+he lin cun	和林村	106
+he liu	何留	106
+he ming qing	何明清	106
+he ping hang	和平巷	106
+he qing yuan	荷清苑	106
+he shi	合石	106
+he tan xiang	禾滩乡	106
+he tao lin chang	核桃林场	106
+he xing lu	合兴路	106
+he yang cun	河阳村	106
+he ze xian	菏泽县	106
+he bin gong yu	河滨公寓	103
+he bu ke sai er	和布克塞尔	103
+he chang tang	和畅堂	103
+he er yuan she qu	核二院社区	103
+he feng lu	和风路	103
+he jia tu jie dao	贺家土街道	103
+he lin yuan	鹤林苑	103
+he long lu	和龙路	103
+he qun xin cun	合群新村	103
+he shan xian	鹤山县	103
+he shi xiang	合室乡	103
+he wan cun wei hui	河湾村委会	103
+he xi cun	合溪村	103
+he xi xin cun	河西新村	103
+he xing	禾兴	103
+he yang	贺洋	103
+he yi cun	河一村	103
+he guan	何官	100
+he jia chuan zhen	贺家川镇	100
+he lin	合林	100
+he ling zhen	鹤龄镇	100
+he lu	禾路	100
+he ping li nan kou	和平里南口	100
+he shu an de lie si	荷属安的列斯	100
+he tao yuan xiang	核桃园乡	100
+he tou yuan	河头源	100
+he wan cun cun wei hui	河湾村村委会	100
+he xi yang	河西洋	100
+he xian	何仙	100
+he xie jia yuan er qu xi men	和谐家园二区西门	100
+he xie jia yuan yi qu xi men	和谐家园一区西门	100
+he yan hua yuan	和燕花苑	100
+he yan lu	河沿路	100
+he yi dong li di san she qu	和义东里第三社区	100
+he zhai cun	何宅村	100
+he zi hu tong	盒子胡同	100
+he ao	河岙	96
+he ao cun	荷坳村	96
+he bei sheng feng nan xian	河北省丰南县	96
+he bo luo xiang	贺波洛乡	96
+he cun cun	何村村	96
+he gang	合港	96
+he hua chi gong yu	荷花池公寓	96
+he hua li xiao qu	荷花里小区	96
+he hua tang cun	荷花塘村	96
+he jia tun	何家屯	96
+he jia yao	贺家窑	96
+he jin lu	和进路	96
+he kou liang ku	河口粮库	96
+he mei cun	河美村	96
+he ping bei jie	和平北街	96
+he ping jie bei kou	和平街北口	96
+he pu jie dao	河浦街道	96
+he shan cun	何山村	96
+he shu xia	荷树下	96
+he si ge wu la mu chang	贺斯格乌拉牧场	96
+he xiao xi	何小溪	96
+he yan da jie	河沿大街	96
+he yu	河峪	96
+he zhi xiang	河支乡	96
+he bo ling lin chang	河伯岭林场	91
+he chi xian	河池县	91
+he de xiang	河地乡	91
+he de yun	何德云	91
+he dian hua yuan	核电花园	91
+he dong shui ku	河东水库	91
+he hu ling ken zhi chang	禾斛岭垦殖场	91
+he lang zhen	河塱镇	91
+he le miao zu xiang	合乐苗族乡	91
+he nan tou	河南头	91
+he nan zhong nan ji xie chang	河南中南机械厂	91
+he ping ju wei hui	和平居委会	91
+he ping li huo che zhan	和平里火车站	91
+he ping xi qiao bei	和平西桥北	91
+he qiao cun	河桥村	91
+he shang cun	河上村	91
+he shang tian	和尚田	91
+he shu ao	荷树坳	91
+he shun cun	和顺村	91
+he tao yuan dong jie	核桃园东街	91
+he tu cun	河图村	91
+he wu	荷屋	91
+he xi ying cun	河西营村	91
+he xie jia yuan yi qu bei men	和谐家园一区北门	91
+he yang	河洋	91
+he yuan xiang	荷源乡	91
+he zhi feng	何志锋	91
+he bei sha he shi bai ta zhen	河北沙河市白塔镇	84
+he bei sheng zhang yuan xian	河北省长垣县	84
+he cheng gong she qu	合成公社区	84
+he chun cun	和春村	84
+he dai	河岱	84
+he dong nong lin chang	禾洞农林场	84
+he dong xiang	河洞乡	84
+he fei dao	合肥道	84
+he hai xin cun	河海新村	84
+he hai zhong lu	河海中路	84
+he jia ao cun	何家坳村	84
+he jia gou	贺家沟	84
+he jia yu	何家峪	84
+he jian lou she qu	合建楼社区	84
+he jing hua yuan	河景花园	84
+he lan lu	贺兰路	84
+he li jie dao	河沥街道	84
+he nan cun	贺南村	84
+he nan xin zhuang	河南辛庄	84
+he nan zhuang cun wei hui	河南庄村委会	84
+he ping dong qiao bei	和平东桥北	84
+he ping guan qu	和平管区	84
+he po chang	河泊厂	84
+he pu cun	和铺村	84
+he qing bao suo she qu	核情报所社区	84
+he shang tang	和尚塘	84
+he sheng cun	和胜村	84
+he shu pai	荷树排	84
+he tian zhong xue	河田中学	84
+he wan cun	河万村	84
+he xing jie dao	和兴街道	84
+he yang qiao	河洋桥	84
+he ying xiang	贺营乡	84
+he yong bing	何勇兵	84
+he yong jie dao	河雍街道	84
+he zhong cun	河众村	84
+he zhou dong	鹤洲东	84
+he bei ju wei hui	河北居委会	75
+he bei qian an shi cai yuan zhen	河北迁安市蔡园镇	75
+he bei sheng cang zhou xin hua qu	河北省沧州新华区	75
+he bei tou cun	河北头村	75
+he bei xiang he xian shu yang zhen	河北香河县淑阳镇	75
+he bei zhen you ju	河北镇邮局	75
+he bian xiang	河边乡	75
+he cheng xin cun	贺丞新村	75
+he chi yuan	鹤池苑	75
+he feng bu yi zu miao zu xiang	禾丰布依族苗族乡	75
+he gang xiao qu	和钢小区	75
+he hua dong lu	荷花东路	75
+he hua yi lu	荷花一路	75
+he jia hui xiang	贺家会乡	75
+he jia wan xiang	贺家湾乡	75
+he jin ying	河津营	75
+he kou tun	河口屯	75
+he lie xin cun	河埒新村	75
+he lou xiang	河楼乡	75
+he ping cun da jie	和平村大街	75
+he ping jie ju wei hui	和平街居委会	75
+he ping lu ju wei hui	和平路居委会	75
+he ping shang ye da xia	和平商业大厦	75
+he ping xi cun	和平溪村	75
+he ping xiang	何坪乡	75
+he po chang hu tong	河泊厂胡同	75
+he qiu cun	河丘村	75
+he qun qiao	合群桥	75
+he rong cun	合荣村	75
+he shan qiao	河山桥	75
+he shan xiang	禾山乡	75
+he shao cun	贺韶村	75
+he sheng xiang	和胜乡	75
+he shi cun	河市村	75
+he tan ju wei hui	河滩居委会	75
+he tan zhang tu qi che zhan	河滩长途汽车站	75
+he tao zhuang xiang	核桃庄乡	75
+he xi keng	河西坑	75
+he yan bei lu	河沿北路	75
+he yan dao	河沿道	75
+he yang hua yuan	河阳花苑	75
+he yang jie dao	河阳街道	75
+he yuan nong	鹤园弄	75
+he ze lu	荷泽路	75
+he zhang zi xiang	贺杖子乡	75
+he zhao xiang	贺钊乡	75
+he zhuang cun wei hui	贺庄村委会	75

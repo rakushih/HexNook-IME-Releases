@@ -1,0 +1,9 @@
+bang ding shi jian	绑定事件	328
+bang zhu lei	帮助类	303
+bang ding fu wu	绑定服务	259
+bang ding bian liang	绑定变量	254
+bang zhu ming ling	帮助命令	215
+bang zhu shou ce	帮助手册	215
+bang ding yu ming	绑定域名	184
+bang zhu cheng xu	帮助程序	164
+bang zhu liu lan qi	帮助浏览器	131

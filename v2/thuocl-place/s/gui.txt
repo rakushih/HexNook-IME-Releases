@@ -1,0 +1,112 @@
+gui yang shi	贵阳市	395
+gui lin shi	桂林市	331
+gui gang shi	贵港市	270
+gui xi shi	贵溪市	244
+gui lin lu	桂林路	221
+gui xi	桂溪	217
+gui hua lu	桂花路	212
+gui chi	贵池	209
+gui zhou lu	贵州路	204
+gui hua cun	桂花村	200
+gui hua gang	桂花岗	188
+gui lin dian zi ke ji da xue	桂林电子科技大学	188
+gui tang	圭塘	187
+gui zhou sheng wei ning xian	贵州省威宁县	187
+gui shan dao	桂山岛	181
+gui gu da jie	硅谷大街	179
+gui lin ren	桂林人	175
+gui zhou	桂洲	175
+gui gang shi gang nan qu	贵港市港南区	174
+gui xi jie dao	桂溪街道	173
+gui lin gong yuan	桂林公园	166
+gui lin wan bao	桂林晚报	166
+gui hua lin	桂花林	165
+gui xi gong jiao zhan	桂溪公交站	165
+gui gang shi gang bei qu	贵港市港北区	163
+gui hua cheng	桂花城	161
+gui ping lu	桂平路	158
+gui lin cun	桂林村	156
+gui shan dao	龟山岛	156
+gui tang lu	圭塘路	153
+gui kun tie lu	贵昆铁路	149
+gui lin jie	桂林街	148
+gui lin yi xue yuan	桂林医学院	143
+gui miao xin cun	桂庙新村	143
+gui tang zhen	桂塘镇	141
+gui hu lu	龟湖路	137
+gui hua san lu	规划三路	137
+gui wang qiao	桂王桥	137
+gui lin ri bao	桂林日报	134
+gui yuan xiao xue	桂园小学	133
+gui zi shi ku	龟兹石窟	133
+gui shan han mu	龟山汉墓	130
+gui gang shi gang bei	贵港市港北	129
+gui lu	桂路	129
+gui chuan guang chang	妫川广场	128
+gui gu xiao qu	硅谷小区	127
+gui xi xian	贵溪县	127
+gui yang cun	桂阳村	127
+gui yuan lu	桂元路	127
+gui gang shi gang nan	贵港市港南	124
+gui huo mao	鬼火冒	121
+gui lin xi jie	桂林西街	121
+gui ping xian	桂平县	121
+gui zhou zhong xue	桂洲中学	121
+gui hua jing	桂花井	120
+gui shan cun	龟山村	118
+gui yuan lu	桂苑路	118
+gui feng	贵峰	117
+gui hua yuan xiang	桂花园乡	117
+gui ji	桂集	117
+gui lin gong xue yuan	桂林工学院	115
+gui lin zhong xue	桂林中学	113
+gui hua bing	桂花并	111
+gui lin dong jie	桂林东街	111
+gui tou cun	贵头村	111
+gui cheng jia you zhan	桂城加油站	106
+gui hua bin jiang lu	规划滨江路	106
+gui pan lu	桂畔路	106
+gui yang	桂洋	106
+gui yang shi he bin gong yuan	贵阳市河滨公园	106
+gui guo zhen	桂果镇	103
+gui lin lv you xue yuan	桂林旅游学院	100
+gui min xiang	贵民乡	100
+gui yuan xiao qu	贵园小区	100
+gui chi xian	贵池县	96
+gui feng cun	贵峰村	96
+gui guo lu	桂果路	96
+gui hang xin cun	桂巷新村	96
+gui hua ren xing tian qiao	规划人行天桥	96
+gui liu he zhen	归流河镇	96
+gui pan xiao xue	桂畔小学	96
+gui yang shi qian ling gong yuan	贵阳市黔灵公园	96
+gui yang shi shi ba zhong	贵阳市十八中	91
+gui dou lu	贵都路	84
+gui hua bei	桂花北	84
+gui jing lu	桂菁路	84
+gui lin bin guan	桂林宾馆	84
+gui lin lu tian lin lu	桂林路田林路	84
+gui pu	桂埔	84
+gui shan da jiu dian	桂山大酒店	84
+gui tou shan	鬼头山	84
+gui yang lu ji li hua yuan	贵阳路吉利花园	84
+gui yang shi shi yan er zhong	贵阳市实验二中	84
+gui yuan nan li	贵园南里	84
+gui zhou kai yang xian jin zhong zhen	贵州开阳县金中镇	84
+gui chang lu	归昌路	75
+gui hang lu	归航路	75
+gui hua cun	桂华村	75
+gui hua hu tong	桂花胡同	75
+gui hua shi san hao lu	规划十三号路	75
+gui jia cun	桂家村	75
+gui jia zhai	桂家宅	75
+gui lin nan lu	桂林南路	75
+gui ping xiao qu	桂平小区	75
+gui ping zhen	桂平镇	75
+gui shan she qu	桂山社区	75
+gui xiang lou	桂香楼	75
+gui yang shi huan xi xiao xue	贵阳市环西小学	75
+gui yang shi shi jiu zhong	贵阳市十九中	75
+gui yuan dong li	贵园东里	75
+gui yuan jie	桂圆街	75
+gui zhou zhang	桂洲长	75

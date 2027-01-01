@@ -1,0 +1,96 @@
+cai dian	蔡甸	294
+cai chan bao xian gong si	财产保险公司	260
+cai liao chang	材料厂	244
+cai fu guang chang	财富广场	233
+cai e lu	蔡锷路	219
+cai jia po	蔡家坡	208
+cai yuan ba huo che zhan	菜园坝火车站	207
+cai ting	财厅	195
+cai mao xue xiao	财贸学校	193
+cai shui xue yuan	财税学院	188
+cai yuan ba zhang jiang da qiao	菜园坝长江大桥	181
+cai bao	财保	170
+cai tang	蔡塘	165
+cai hu ying nan lu	菜户营南路	164
+cai hong yi yuan	彩虹医院	162
+cai jia cun	蔡家村	160
+cai gen xiang	菜根香	158
+cai jia hang	蔡家巷	157
+cai hua jie	才华街	155
+cai jia gang	蔡家岗	155
+cai qiao	蔡桥	149
+cai hong zhong xue	彩虹中学	146
+cai jia wa	蔡家洼	146
+cai jia zui	蔡家嘴	144
+cai jia hu	蔡家湖	143
+cai he xin cun	采荷新村	134
+cai liang	财粮	134
+cai liao pi fa shi chang	材料批发市场	132
+cai he xiao qu	采荷小区	131
+cai jia gou	蔡家沟	131
+cai hu ying qiao nan	菜户营桥南	129
+cai jia zhan	蔡家站	129
+cai xia ling she qu	彩霞岭社区	129
+cai hong nan lu	彩虹南路	128
+cai mao jie	才茂街	128
+cai hong yi lu	彩虹一路	125
+cai hu ying qiao dong	菜户营桥东	124
+cai jia ba	蔡家坝	124
+cai jia zhuang	蔡家庄	124
+cai tai	菜台	124
+cai jia hu zhen	蔡家湖镇	123
+cai shi gu min ju	蔡氏古民居	121
+cai guan chang	彩管厂	118
+cai he	踩河	118
+cai hong bei lu	彩虹北路	118
+cai jia ya xiang	蔡家崖乡	118
+cai he lu kou	采荷路口	115
+cai hong bin guan	彩虹宾馆	115
+cai zhai	蔡宅	115
+cai chang	菜厂	113
+cai cuo	蔡厝	113
+cai he ren jia	采荷人家	113
+cai hai	蔡海	111
+cai hu ying qiao bei	菜户营桥北	111
+cai hu ying qiao xi	菜户营桥西	111
+cai mao gan xiao	财贸干校	111
+cai sheng jie	才盛街	108
+cai ting	菜亭	106
+cai yu kai fa qu	采育开发区	106
+cai feng xiang	才丰乡	103
+cai he dong qu	采荷东区	103
+cai he xiang	蔡和乡	103
+cai ling lu	采菱路	103
+cai jia qiao cun	蔡家桥村	100
+cai shen miao jie dao	财神庙街道	100
+cai xi cun	蔡西村	100
+cai cuo cun	蔡厝村	96
+cai jing cun	蔡径村	96
+cai shi kou hu tong	菜市口胡同	96
+cai zhi da xia	财智大厦	96
+cai chang hu tong	菜厂胡同	91
+cai da she qu	财大社区	91
+cai guo	菜粿	91
+cai keng	菜坑	91
+cai keng	蔡坑	91
+cai chang ping	菜场坪	84
+cai cun cun wei hui	蔡村村委会	84
+cai ha xiang	采哈乡	84
+cai jia hu tong	蔡家胡同	84
+cai jia yuan zi	蔡家院子	84
+cai jia zha zhen	蔡家榨镇	84
+cai tang cun	菜堂村	84
+cai yuan keng	菜园坑	84
+cai yuan qiao	菜园桥	84
+cai bu zhuang	蔡埠庄	75
+cai cuo she qu	蔡厝社区	75
+cai dian she qu	彩电社区	75
+cai dong cun	蔡东村	75
+cai fu ming cheng	财富名城	75
+cai guan hang gong yu	蔡官巷公寓	75
+cai hua cun	菜花村	75
+cai jiang xiang	蔡江乡	75
+cai ri ma xiang	采日玛乡	75
+cai shi jie jia yuan	彩世界家园	75
+cai yuan xiao qu	财苑小区	75
+cai zhuang cun wei hui	蔡庄村委会	75

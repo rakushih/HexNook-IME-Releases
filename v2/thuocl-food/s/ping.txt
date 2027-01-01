@@ -1,0 +1,22 @@
+ping yao niu rou	平遥牛肉	201
+ping guo pu	苹果脯	142
+ping hu zao dan	平湖糟蛋	115
+ping guo dan gao	苹果蛋糕	112
+ping guo pi jiu	苹果啤酒	100
+ping guo ruan tang	苹果软糖	99
+ping an cha	平安茶	86
+ping guo dong	苹果冻	84
+ping yao wan tuo ze	平遥碗脱则	84
+ping zhuang jin zhen gu	瓶装金针菇	81
+ping xiang hua guo	萍乡花果	79
+ping guo ma ti ni	苹果马提尼	75
+ping yin li wan zi	平阴梨丸子	74
+ping guo dun yu	苹果炖鱼	72
+ping dou niu rou song	平都牛肉松	67
+ping pang guo	乒乓馃	65
+ping zong die ying	萍踪叠影	58
+ping guo bo luo sheng jiang zhi	苹果菠萝生姜汁	55
+ping guo bai lan de ka fei	苹果白兰地咖啡	44
+ping guo sha si guan tou	苹果沙司罐头	44
+ping guo su mi ji rou geng	苹果粟米鸡肉羹	44
+ping yao shu niu rou	平遥熟牛肉	44

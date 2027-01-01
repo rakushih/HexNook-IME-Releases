@@ -1,0 +1,17 @@
+xun dian	寻甸	240
+xun dian xian	寻甸县	236
+xun te jing zhi dui	巡特警支队	232
+xun dao jie	巡道街	128
+xun zhong	浔中	113
+xun mei gong ye qu	浔美工业区	100
+xun jiang lu	浔江路	96
+xun liao zhen	巽寮镇	96
+xun yang lu	洵阳路	96
+xun mei	浔美	91
+xun mei she qu	浔美社区	91
+xun pu	浔埔	91
+xun qiao	汛桥	91
+xun pu she qu	浔埔社区	84
+xun xiang zhi lu	熏香之路	84
+xun zhai zhen	寻寨镇	84
+xun zhong cun	浔中村	75

@@ -1,0 +1,31 @@
+shou yi zhan	兽医站	256
+shou dou tu shu guan	首都图书馆	255
+shou fu wu lu mu qi	首府乌鲁木齐	243
+shou ning	寿宁	215
+shou gang yi yuan	首钢医院	179
+shou rong jiao yu suo	收容教育所	173
+shou zhua rou	手抓肉	170
+shou guang xian	寿光县	144
+shou xing jie	寿星街	137
+shou feng	首峰	136
+shou gang chang dong men	首钢厂东门	135
+shou pa kou nan jie	手帕口南街	132
+shou bao zhuang	寿宝庄	120
+shou gang xiao qu	首钢小区	117
+shou bao zhuang cun	寿宝庄村	106
+shou le zhen	寿乐镇	100
+shou dou shi fan da xue bei men	首都师范大学北门	96
+shou gang jiao hua chang	首钢焦化厂	96
+shou bi hu tong	寿比胡同	91
+shou pa hu tong	手帕胡同	91
+shou shan si xiang	寿山寺乡	91
+shou shui xiang	收水乡	91
+shou ti nan lu nan kou	首体南路南口	91
+shou gang shi yan chang	首钢试验厂	84
+shou hu shan lin chang	守虎山林场	84
+shou min lu	寿民路	84
+shou rong cun	受荣村	84
+shou bao xiang	寿保乡	75
+shou bao zhuang bei zhan	寿宝庄北站	75
+shou yu bai hu tong	寿逾百胡同	75
+shou yuan li	寿园里	75

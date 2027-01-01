@@ -1,0 +1,124 @@
+er tong yi yuan	儿童医院	411
+er huan lu	二环路	371
+er tong fu li yuan	儿童福利院	342
+er da dui	二大队	335
+er yi yuan	二医院	301
+er tong gong yuan	儿童公园	281
+er ma lu	二马路	252
+er ke yi yuan	儿科医院	245
+er tong cun	儿童村	242
+er fu zhong	二附中	239
+er qi guang chang	二七广场	234
+er tong yi xue zhong xin	儿童医学中心	231
+er lian hao te shi	二连浩特市	222
+er xian qiao	二仙桥	219
+er dao qiao	二道桥	209
+er qi xin cun	二七新村	192
+er shi si zhong	二十四中	190
+er hao qiao	二号桥	185
+er lang miao	二郎庙	184
+er an	二案	179
+er shi bu he	二十埠河	179
+er shi li pu	二十里铺	177
+er dao jie	二道街	175
+er huan lu dong wu duan	二环路东五段	173
+er xiao men	二校门	171
+er huan lu dong san duan	二环路东三段	168
+er dao gou	二道沟	167
+er ge zhai	二戈寨	167
+er huan lu dong yi duan	二环路东一段	160
+er mu chang	二牧场	159
+er dao he	二道河	158
+er huan lu bei er duan	二环路北二段	158
+er du	二渡	157
+er huan lu dong si duan	二环路东四段	156
+er huan lu nan si duan	二环路南四段	154
+er long lu	二龙路	153
+er xian qiao bei lu	二仙桥北路	153
+er fu zhuang	二府庄	152
+er gang	二钢	152
+er li zhuang	二里庄	150
+er shi li pu cun	二十里铺村	149
+er you xiang	二酉乡	149
+er hao chuan zha	二号船闸	148
+er xian qiao bei er lu	二仙桥北二路	148
+er bu	二补	146
+er xian qiao jie dao	二仙桥街道	146
+er pu	二铺	145
+er shi wu zhong xue	二十五中学	143
+er bai mu	二百亩	141
+er huan lu ke hua lu kou	二环路科华路口	141
+er qiao lu	二桥路	141
+er huan lu jiu li di lu kou	二环路九里堤路口	140
+er yi yi yuan	二一医院	140
+er you miao zu xiang	二酉苗族乡	139
+er fu jie	二府街	136
+er liao	二疗	133
+er shi li dian	二十里店	132
+er shi san zhong xue	二十三中学	132
+er jia cun	二甲村	127
+er li gang jie dao	二里岗街道	125
+er huan lu shao ling lu kou	二环路少陵路口	124
+er gong jie dao	二工街道	120
+er gang	二港	115
+er liu yi yi yuan	二六一医院	113
+er hao qiao shi chang	二号桥市场	111
+er xian qiao bei er lu zhong	二仙桥北二路中	111
+er fang ji zong chang	二纺机总厂	108
+er fang ping xiang	二坊坪乡	108
+er li he	二里河	108
+er li qiao	二里桥	108
+er gong huo che zhan	二宫火车站	106
+er huan lu xi yi duan nan	二环路西一段南	106
+er kou	儿口	106
+er sheng miao	二圣庙	106
+er tiao jie cun	二条街村	106
+er bo zi xin cun	二拨子新村	103
+er hua	二画	103
+er ba tai nong chang	二八台农场	100
+er dao qiao xiang	二道桥乡	100
+er liu san yi yuan	二六三医院	100
+er shi si jie fang	二十四街坊	100
+er tong yi yuan tian qiao	儿童医院天桥	100
+er zhi he mu chang	二支河牧场	100
+er duo yan hu tong	耳朵眼胡同	96
+er huan lu bei si duan zhong	二环路北四段中	96
+er li gou dong kou	二里沟东口	96
+er li zhuang bei kou	二里庄北口	96
+er yuan zi	二塬子	96
+er cai chang	二菜场	91
+er dao qu xiang	二道渠乡	91
+er dian xiao qu	二电小区	91
+er dong xiang	二洞乡	91
+er dou cun	二都村	91
+er li	尔力	91
+er bo zi xin cun dong	二拨子新村东	84
+er fu ying cun	二府营村	84
+er huan nan lu kou	二环南路口	84
+er li gou xi kou	二里沟西口	84
+er ping tai cun	二平台村	84
+er qing da lou	二轻大楼	84
+er quan jing xiang	二泉井乡	84
+er sai xiang	尔赛乡	84
+er si cun	二司村	84
+er wai yu	二外语	84
+er dao wan cun	二道湾村	75
+er fu ping	二府坪	75
+er ga li xiang	二嘎里乡	75
+er ge zhai jie dao	二戈寨街道	75
+er gong cun wu dui	二工村五队	75
+er hao da jie rao cheng gao jia	二号大街绕城高架	75
+er jiang si qiao	二江寺桥	75
+er jiu ling nong chang	二九零农场	75
+er li jie xiang	二里界乡	75
+er li qiao she qu	二里桥社区	75
+er li zhuang nan kou	二里庄南口	75
+er long lu xi jie	二龙路西街	75
+er miao xiang	二庙乡	75
+er qi san yi yuan	二七三医院	75
+er qi shen zhuang chang	二汽莘庄场	75
+er shi jia zi man zu zhen	二十家子满族镇	75
+er tong yi yuan lu kou xi	儿童医院路口西	75
+er wu san yi yuan	二五三医院	75
+er xian qiao xi lu bei	二仙桥西路北	75
+er zhan xiang	二站乡	75

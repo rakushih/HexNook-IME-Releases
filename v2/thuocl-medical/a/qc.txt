@@ -1,0 +1,14 @@
+qc	铅尘	251
+qcj	驱虫剂	226
+qcs	清创术	156
+qcx	曲池穴	144
+qc	切创	86
+qcbjj	驱虫斑鸠菊	86
+qc	前肠	68
+qcccj	芪参虫草酒	68
+qcjn	芪参胶囊	68
+qcxsp	驱虫消食片	68
+qcy	青草油	60
+qcld	青藏龙胆	48
+qcm	炔雌醚	48
+qcsz	茜草双酯	48

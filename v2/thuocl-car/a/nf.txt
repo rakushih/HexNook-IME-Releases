@@ -1,0 +1,4 @@
+nfkg	暖风开关	82
+nfdj	暖风电机	81
+nfjzc	暖风机总成	52
+nfjcfk	暖风机出风口	23

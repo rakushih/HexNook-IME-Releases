@@ -1,0 +1,88 @@
+yan zi	晏子	821
+yan xi shan	阎锡山	804
+yan fu	严复	482
+yan zi	晏紫	391
+yan cheng xu	言承旭	387
+yan kuan	严宽	331
+yan ya lun	炎亚纶	318
+yan qing	燕青	315
+yan ji ci	严济慈	307
+yan dan chen	颜丹晨	306
+yan feng ying	严凤英	305
+yan po	鄢颇	301
+yan shu	晏殊	290
+yan an	阎安	289
+yan zheng	严政	274
+yan ying	晏婴	273
+yan cong	严从	269
+yan yu	阎宇	250
+yan tao	严涛	249
+yan zhi tui	颜之推	249
+yan li ben	阎立本	241
+yan wen jing	严文井	241
+yan dao	严道	234
+yan ming	晏明	230
+yan qin	闫勤	219
+yan zi li san	燕子李三	219
+yan xiao hua	颜晓华	217
+yan hui zhu	言慧珠	215
+yan du	盐渎	210
+yan zhao wang	燕昭王	210
+yan yan	严颜	207
+yan hui qing	颜惠庆	205
+yan jing yao	严景耀	205
+yan kang	延康	202
+yan li si	延历寺	202
+yan liang	颜良	199
+yan jian	严健	196
+yan xi	延熹	193
+yan yan zhi	颜延之	190
+yan ju peng	言菊朋	186
+yan lv nan	严律南	186
+yan chen	严辰	182
+yan guang	延光	178
+yan shi fan	严世蕃	178
+yan si qi	颜思齐	178
+yan zheng hua	严正花	178
+yan heng	严恒	169
+yan yuan	颜元	169
+yan yue long	闫跃龙	165
+yan du he	严独鹤	159
+yan tian da ming	岩田达明	159
+yan wen qing	闫文清	153
+yan yu tang	严裕棠	153
+yan gao qing	颜杲卿	146
+yan hui wang	燕惠王	138
+yan jia lu	颜嘉璐	138
+yan qing yu	阎青妤	138
+yan ben xun	岩本薰	128
+yan dai tai lang	岩代太郎	128
+yan hao	严颢	128
+yan qing ling	严庆龄	128
+yan shu ming	严淑明	128
+yan song le	岩松了	128
+yan wei	严蔚	128
+yan wen qing	阎文清	128
+yan xia zhi ma	岩下志麻	128
+yan yue	严岳	128
+yan an lan	晏安澜	116
+yan cheng	严澄	116
+yan chu	延初	116
+yan ke jun	严可均	116
+yan xiang	阎象	116
+yan xiao long	闫晓龙	116
+yan bai hu	严白虎	97
+yan ci	厌次	97
+yan er mei	阎尔梅	97
+yan gang	严纲	97
+yan guan	严观	97
+yan guang min	颜光敏	97
+yan mu jiang	言穆江	97
+yan nan tian	燕南天	97
+yan ru yi	严如熤	97
+yan sheng sun	严绳孙	97
+yan tian guang yang	岩田光央	97
+yan xing bang	阎兴邦	97
+yan yan	严衍	97
+yan zong lin	阎宗临	97
+yan zuo zhen you zi	岩佐真悠子	97

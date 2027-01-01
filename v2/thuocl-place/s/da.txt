@@ -1,0 +1,816 @@
+da lian shi	大连市	374
+da le	大乐	312
+da zhou shi	达州市	312
+da guang gao su	大广高速	296
+da li zhou	大理州	283
+da qing shi	大庆市	281
+da tang	大塘	272
+da run fa chao shi	大润发超市	262
+da xiong bao dian	大雄宝殿	256
+da fo si	大佛寺	253
+da qing lu	大庆路	251
+da tang fu rong yuan	大唐芙蓉园	250
+da xian	达县	249
+da dong men	大东门	248
+da feng shi	大丰市	240
+da lu kou	大路口	240
+da wei shan	大围山	239
+da sha	大沙	238
+da xing fa yuan	大兴法院	236
+da xiong mao qi xi de	大熊猫栖息地	234
+da bao en si	大报恩寺	231
+da lian lu	大连路	231
+da zu xian	大足县	229
+da yuan	大源	228
+da tun	大屯	226
+da tan sha	大坦沙	224
+da yan ta bei guang chang	大雁塔北广场	223
+da yang bai huo	大洋百货	221
+da gu he	大沽河	219
+da ci si	大慈寺	217
+da huang shan	大黄山	216
+da xi men	大西门	213
+da shi qiao shi	大石桥市	211
+da xin	达新	211
+da tong xian	大通县	207
+da qiao cun	大桥村	206
+da nan gou cun	大南沟村	205
+da xue yuan qu	大学园区	203
+da fen cun	大芬村	202
+da shang ji tuan	大商集团	202
+da he kou	大河口	201
+da sha tou	大沙头	201
+da tian cun	大田村	201
+da liu shu	大柳树	200
+da yao	大瑶	200
+da yu	大峪	200
+da cha shi	大差市	199
+da xue cheng nan	大学城南	199
+da zhong	达中	199
+da jue si	大觉寺	198
+da shan cun	大山村	198
+da zhai lu	大寨路	197
+da ping cun	大坪村	196
+da he cun	大河村	195
+da xiang	大乡	195
+da yuan cun	大源村	195
+da qing shi you guan li ju	大庆石油管理局	194
+da tong cun	大同村	194
+da xing cun	大兴村	194
+da hua xian	大化县	192
+da shan zi	大山子	192
+da xue cheng bei	大学城北	192
+da xiang cun	大乡村	191
+da yang gou	大阳沟	191
+da chong cun	大冲村	190
+da gu ling	打鼓岭	190
+da lian da xue	大连大学	190
+da gu shan	大孤山	189
+da liao	大寮	189
+da mu qiao lu	大木桥路	189
+da pu qiao	打浦桥	189
+da bei yao	大北窑	188
+da shi he	大石河	188
+da du he lu	大渡河路	187
+da pu lu	打浦路	187
+da yan ta nan guang chang	大雁塔南广场	184
+da qing shi you	大庆石油	182
+da xiu chang	大修厂	182
+da hua jin xiu hua cheng	大华锦绣华城	181
+da wa zi	达瓦孜	181
+da liu ta zhen	大柳塔镇	180
+da tang xi yu ji	大唐西域记	180
+da ba cun	大坝村	179
+da bai shu	大柏树	179
+da xin zhuang	大辛庄	179
+da dou lu	大兜路	177
+da yu shu	大榆树	177
+da deng dao	大嶝岛	176
+da lian huo che zhan	大连火车站	176
+da ming cheng	大名城	176
+da qiao tou	大桥头	176
+da yuan	大远	176
+da bei men	大北门	175
+da he lu	大河路	175
+da ri	达日	175
+da wan cun	大湾村	175
+da yuan	大原	175
+da gu lu	大沽路	174
+da lian jiao tong da xue	大连交通大学	174
+da lian xi lu	大连西路	174
+da tun lu dong zhan	大屯路东站	174
+da wang cun	大王村	174
+da zhou cun	大洲村	173
+da shui gou	大水沟	172
+da hui chang	大灰厂	171
+da tie guan	打铁关	171
+da hong men qiao	大红门桥	170
+da jing men	大境门	170
+da jing	大径	169
+da tang jie	大塘街	169
+da wu	大吴	168
+da xing shan si	大兴善寺	168
+da zha lan xi jie	大栅栏西街	168
+da zhang	大章	167
+da hu shan lu	打虎山路	166
+da yu	大豫	166
+da rong	大荣	165
+da guan xiao qu	大关小区	163
+da lian min zu xue yuan	大连民族学院	163
+da ming	大铭	163
+da xia po	大下坡	163
+da chong kou	大冲口	162
+da ning lu	大宁路	162
+da cuo	大厝	161
+da jian shan	大尖山	161
+da mu cang hu tong	大木仓胡同	161
+da tang fu rong yuan nan men	大唐芙蓉园南门	161
+da ban	大坂	160
+da dong guan	大东关	160
+da pu qu	大埔区	160
+da qing shi you xue yuan	大庆石油学院	160
+da qing you tian gong si	大庆油田公司	160
+da guo cun	大郭村	159
+da mian zhen	大面镇	159
+da wang cun	大望村	159
+da jiang hu tong	大江胡同	158
+da xi cun	大溪村	158
+da an cun	大安村	157
+da bao	大堡	157
+da he nan	大河南	157
+da pu cun	大埔村	157
+da sun ge zhuang	大孙各庄	157
+da ming gong jian cai shi chang	大明宫建材市场	156
+da hu	达浒	155
+da sha jie	大沙街	154
+da yu	大屿	154
+da feng xian	大丰县	153
+da mao	大茅	153
+da pai lou	大牌楼	153
+da sha tou ma tou	大沙头码头	153
+da wang zhuang	大王庄	153
+da fen	大汾	152
+da gu nan lu	大沽南路	152
+da li cun	大李村	152
+da yuan cun	大园村	151
+da ce	大策	150
+da miao cun	大庙村	149
+da po cun	大坡村	149
+da xing jie	大兴街	149
+da hua san lu	大华三路	148
+da jian ma tou	大件码头	148
+da lan	大栏	148
+da shan tou	大山头	148
+da guan ying	达官营	147
+da he ping xiang	大合坪乡	147
+da xing qu yi yuan	大兴区医院	147
+da zhai gou	大寨沟	147
+da zhou cun	大周村	147
+da shu cun	大树村	146
+da tun ying	大屯营	146
+da chen cun	大陈村	145
+da huang cun	大黄村	145
+da wu cun	大吴村	145
+da ya men	大衙门	145
+da cai shi	大菜市	144
+da ming gong jian cai jia ju cheng	大明宫建材家居城	144
+da an lu	大安路	143
+da ling shan lin chang	大岭山林场	143
+da sha cun	大沙村	143
+da xu	大徐	143
+da xu	大许	143
+da mi ai ta	达米埃塔	142
+da hu cun	大湖村	141
+da li	达理	141
+da tang fu rong yuan xi men	大唐芙蓉园西门	141
+da wu	大坞	141
+da yan cun	大堰村	141
+da yong qiao jie dao	大庸桥街道	141
+da keng cun	大坑村	140
+da tang xin cun	大塘新村	140
+da jian xiang	打尖乡	139
+da hua er lu	大华二路	138
+da jia wa	大家洼	138
+da li jia cheng	大利嘉城	138
+da fang jia hu tong	大方家胡同	137
+da gang cun	大港村	137
+da mai dao	大麦岛	137
+da qing shi fan xue yuan	大庆师范学院	137
+da dun zi	大墩子	136
+da hong men fu zhuang cheng	大红门服装城	136
+da wu cun	大屋村	136
+da qian	大乾	135
+da qiao zhen zheng fu	大桥镇政府	135
+da qing wang	大庆网	135
+da lu xia	大路下	133
+da zhuang ke	大庄科	133
+da zuo	大岞	133
+da ao	大凹	132
+da gao ping miao zu xiang	大高坪苗族乡	132
+da hong liu xia xiang	大红柳峡乡	132
+da shi qiao cun	大石桥村	132
+da tang chong	大塘冲	132
+da yan cun	大岩村	132
+da ying bi	大影壁	132
+da jiang cun	大江村	131
+da jin zhang	打金章	131
+da sha mao hu tong	大纱帽胡同	131
+da xin lu kou	大新路口	131
+da chen zhuang	大陈庄	130
+da cheng cun	大成村	130
+da cheng si	大乘寺	130
+da chun qiao	大椿桥	130
+da fu cun	大福村	130
+da li cun	大里村	130
+da ping zi xiang	大坪子乡	130
+da jiao ting qiao nan	大郊亭桥南	129
+da zhu cun	大竹村	129
+da zuo cun	大岞村	129
+da cao zhuang	大曹庄	128
+da duan	大塅	128
+da han ji	大韩继	128
+da hua yi lu	大华一路	128
+da nan gou	大南沟	128
+da qing nan lu	大庆南路	128
+da wang ling	大王岭	128
+da xing zhai	大兴寨	128
+da yang cun	大洋村	128
+da guan zhuang	大官庄	127
+da jiao ting qiao xi	大郊亭桥西	127
+da jun shan	大军山	127
+da ruan fu hu tong	大阮府胡同	127
+da zhi qiao hu tong	达智桥胡同	127
+da zhu yuan cun	大竹园村	127
+da bao cun	大堡村	125
+da guan nan yuan	大关南苑	125
+da ji xiang	大漈乡	125
+da shan zhuang	大山庄	125
+da shi dong	大石东	125
+da wa yao cun	大瓦窑村	125
+da wan jie dao	大弯街道	125
+da zhong gong jiao	大众公交	125
+da du she	大杜社	124
+da fan pu	大饭铺	124
+da lu jie	大路街	124
+da peng cun	大彭村	124
+da shi jie you le chang	大世界游乐场	124
+da tan cun	大滩村	124
+da tang tou	大塘头	124
+da tang zhuang	大唐庄	124
+da yang tian	大洋田	124
+da ying zi cun	大营子村	124
+da yong xian	大庸县	124
+da bai yang cun	大白杨村	123
+da fan xiang	大畈乡	123
+da guan yuan	大关苑	123
+da he miao zu xiang	大河苗族乡	123
+da hua xin cun	大华新村	123
+da ji tou	大基头	123
+da ma	达马	123
+da xi zhuang	大西庄	123
+da ye xian	大冶县	123
+da ao	大岙	121
+da guan lu kou	大关路口	121
+da jiao ting qiao dong	大郊亭桥东	121
+da lang kan xiang	达浪坎乡	121
+da liu zhuang cun	大刘庄村	121
+da ping she qu	大坪社区	121
+da shi gu	大石古	121
+da shi shan	打石山	121
+da wang jia hang	大王家巷	121
+da xi xiang	大锡乡	121
+da xing zhuang	大兴庄	121
+da xue lu she qu	大学路社区	121
+da zhong qi xiu chang	大众汽修厂	121
+da ba lu	大坝路	120
+da can lin yao dian	大参林药店	120
+da cao po	大草坡	120
+da de zhan	大地站	120
+da er hu tong	大耳胡同	120
+da he cun	大禾村	120
+da ku lian xiang	大库联乡	120
+da qing bei lu	大庆北路	120
+da tun ying xiang	大屯营乡	120
+da xi tou	大溪头	120
+da xing yi zhong	大兴一中	120
+da yan zhen	大研镇	120
+da dan	大淡	118
+da gu quan xiang	打鼓泉乡	118
+da jin si hu tong	大金丝胡同	118
+da lang	大塱	118
+da lang zhen	大崀镇	118
+da qing ri bao	大庆日报	118
+da qing wan bao	大庆晚报	118
+da shan ping jie dao	大山坪街道	118
+da shui tian cun	大水田村	118
+da sun cun	大孙村	118
+da xi cun	大西村	118
+da bu cun	大埠村	117
+da chan si	大禅寺	117
+da fang jia she qu	大方家社区	117
+da ga xiang	达嘎乡	117
+da gu bei lu	大沽北路	117
+da hong men dong qiao	大红门东桥	117
+da lian jie dao	搭连街道	117
+da pu	达埔	117
+da tian shui jing hu tong	大甜水井胡同	117
+da xing xi lu she qu	大兴西路社区	117
+da yan dong xiang	大岩洞乡	117
+da zhong cun	大中村	117
+da ban jie hu tong	大半截胡同	115
+da bei	大备	115
+da ci yao zhen	大磁窑镇	115
+da duan zhen	大塅镇	115
+da hua yi yuan	大化医院	115
+da huang shan kuang	大黄山矿	115
+da hui chang xi zhan	大灰厂西站	115
+da jiang gong si	大江公司	115
+da shi qiao hu tong	大石桥胡同	115
+da tan xiang	大滩乡	115
+da tong shi chang	大同市场	115
+da xi yang xin cheng nan men	大西洋新城南门	115
+da zhong si shi chang	大钟寺市场	115
+da bu da er xiang	达布达尔乡	113
+da cun cun wei hui	大村村委会	113
+da fa lu	大发路	113
+da guan qiao xi	大关桥西	113
+da hang zi	大巷子	113
+da hua er cun	大华二村	113
+da kan cun	大勘村	113
+da mai xiang	达麦乡	113
+da pan zhen	大潘镇	113
+da shan cun	达山村	113
+da sheng zhuang	大生庄	113
+da shi hu hu tong	大石虎胡同	113
+da tian wa xiang	大田洼乡	113
+da tie zhuang	打铁庄	113
+da tong hua yuan	大通花园	113
+da tu	大凸	113
+da xiao he zhuo	大小和卓	113
+da yang yi bin hu tong	大羊宜宾胡同	113
+da ye	大液	113
+da yin	大殷	113
+da ba ju	大坝咀	111
+da bei zhuang	大北庄	111
+da chen ge zhuang	大陈各庄	111
+da chi nong chang	大池农场	111
+da dao de	大道地	111
+da guai bang hu tong	大拐棒胡同	111
+da guan xi san yuan	大关西三苑	111
+da jia cun	大家村	111
+da lang cun	大浪村	111
+da lian wan bao she	大连晚报社	111
+da ling xia	大岭下	111
+da lu kou cun	大路口村	111
+da ma zhuang	大马庄	111
+da ping shan	大平山	111
+da she	大畲	111
+da shi bei hu tong	大石碑胡同	111
+da shi ling	大石岭	111
+da suo qiao	打索桥	111
+da tie dang	打铁垱	111
+da wan luo xiang	大湾罗乡	111
+da xing hu tong	大兴胡同	111
+da yuan hu tong	大院胡同	111
+da zhi he yi bei	大治河以北	111
+da bai lou cun	大白楼村	108
+da de hao ting	大地豪庭	108
+da dong liu miao pu	大东流苗圃	108
+da fu tang	大夫堂	108
+da fu yuan chao shi	大福源超市	108
+da guan nan liu yuan	大关南六苑	108
+da he ta xiang	大河塔乡	108
+da hong gou xiang	大红沟乡	108
+da hong men qiao bei	大红门桥北	108
+da hu shan	大湖山	108
+da huang wei xiang	大黄巍乡	108
+da jiang she qu	大江社区	108
+da jing hu tong	大井胡同	108
+da liu zhai	大刘寨	108
+da sha he shui ku	大沙河水库	108
+da shan	达山	108
+da su cun	大苏村	108
+da xing ba zhong	大兴八中	108
+da xing er zhong	大兴二中	108
+da xue lu bei kou	大学路北口	108
+da yu cun	大羽村	108
+da zhang cun	大章村	108
+da dong guan jie dao	大东关街道	106
+da fen bao	大坟包	106
+da fu shan	大富山	106
+da guan dong liu yuan	大关东六苑	106
+da guan dong wu yuan	大关东五苑	106
+da guan xi liu yuan	大关西六苑	106
+da he bei	大河背	106
+da hong men xi li	大红门西里	106
+da jian xiang	大涧乡	106
+da liu zhuang xiang	大刘庄乡	106
+da miao nong	大庙弄	106
+da sheng cun	大生村	106
+da shi ji hua yuan	大世纪花园	106
+da tang jie dao	大塘街道	106
+da tang kou	大塘口	106
+da tang li	大塘里	106
+da ting	大亭	106
+da xing ying ju yuan	大兴影剧院	106
+da xing zhang tu zhan	大兴长途站	106
+da ya bao hu tong	大雅宝胡同	106
+da ya bao she qu	大雅宝社区	106
+da zhai cun wei hui	大寨村委会	106
+da zhang cun	大樟村	106
+da bang xiang	打帮乡	103
+da bei guan	大北关	103
+da cheng xiao qu	大成小区	103
+da cun cun	大村村	103
+da guan dong jiu yuan	大关东九苑	103
+da guan yan	大观堰	103
+da han zhuang	大韩庄	103
+da jiang jia hu tong	大蒋家胡同	103
+da ju hu tong	大菊胡同	103
+da lang xiang	达浪乡	103
+da ming hua yuan	大明花园	103
+da ning shan zhuang	大宁山庄	103
+da sa xiang	达萨乡	103
+da sha xi	大沙西	103
+da ting zi	大亭子	103
+da tong qiao she qu	大通桥社区	103
+da wai lang ying hu tong	大外廊营胡同	103
+da xin zhai	大辛寨	103
+da yang mao hu tong	大羊毛胡同	103
+da yu	大虞	103
+da yuan cun	大袁村	103
+da an lan ying hu tong	大安澜营胡同	100
+da an lan ying she qu	大安澜营社区	100
+da bei wu	大北坞	100
+da cang si	大藏寺	100
+da cuo cun	大厝村	100
+da dan	大旦	100
+da fang cun	大房村	100
+da fang zi cun	大房子村	100
+da fo si xiang	大佛寺乡	100
+da guan ting xiang	大官亭乡	100
+da guan yuan xi	大观园西	100
+da guan yuan xi men	大观园西门	100
+da hu ying	大胡营	100
+da jiang shi chang	大江市场	100
+da jiao zhen	大交镇	100
+da jin kou	大津口	100
+da kuai tian	大块田	100
+da lai nuo ri zhen	达来诺日镇	100
+da li xian	大理县	100
+da lian cun	大联村	100
+da lian zhen	大磏镇	100
+da long hua xiang	大龙华乡	100
+da lu dian dong jie	大鲁店东街	100
+da ma xiang	达马乡	100
+da mei cun	大美村	100
+da mu si xiang	达木斯乡	100
+da nan yu xiang	大南峪乡	100
+da pan du	大盘肚	100
+da pi ying	大皮营	100
+da qing da xue	大庆大学	100
+da qiu	大坵	100
+da quan ta ta er zu xiang	大泉塔塔尔族乡	100
+da ren zhuang xiang	大仁庄乡	100
+da shan cun wei hui	大山村委会	100
+da shi yao cun	大石窑村	100
+da shi zi jie dao	大十字街道	100
+da shu ao xiang	大树坳乡	100
+da shu tou	大树头	100
+da tan shui tang	大潭水塘	100
+da tang hua yuan	大唐花园	100
+da tang zhuang cun	大唐庄村	100
+da tian liu cun	大田刘村	100
+da wan qi nong chang	大宛其农场	100
+da xi han xiang	大西韩乡	100
+da xi yang she qu	大西洋社区	100
+da xia mei	大霞美	100
+da xiang ge zhuang xiang	大相各庄乡	100
+da xin feng	大辛峰	100
+da xing bin guan	大兴宾馆	100
+da xing qiao bei	大兴桥北	100
+da zhao yu jie dao	大赵峪街道	100
+da zhi gu xi lu	大直沽西路	100
+da zhi shi	大治市	100
+da an xian	大安县	96
+da cheng xian	大成县	96
+da chi	打赤	96
+da ding jie dao	大定街道	96
+da dong zhen	大洞镇	96
+da fa cun	大发村	96
+da ge	大葛	96
+da guan dong er yuan	大关东二苑	96
+da guan dong yi yuan	大关东一苑	96
+da guan nan ba yuan	大关南八苑	96
+da guan xiao qu bei	大关小区北	96
+da hai huan	大海环	96
+da hu tou	大湖头	96
+da hu yang	大湖洋	96
+da huang mu chang cun	大黄木厂村	96
+da jia wa jie dao	大家洼街道	96
+da jiang lu kou	大江路口	96
+da ju xiang	达居乡	96
+da ka xiang	达卡乡	96
+da ku	大堀	96
+da li li	大沥里	96
+da long qiao	大龙桥	96
+da long zhen	大陇镇	96
+da lu cao xiang	大路槽乡	96
+da lu ping	大路坪	96
+da lun she qu	大仑社区	96
+da ma tou jie dao ban shi chu	大码头街道办事处	96
+da nan zhuang	大南庄	96
+da pan pai gu	大盘排骨	96
+da pei	大培	96
+da ping po	大坪坡	96
+da ping tai xiang	大平台乡	96
+da qing	大卿	96
+da qu cun	大渠村	96
+da shan qiao dong	大山桥东	96
+da shi bu yi zu xiang	大石布依族乡	96
+da shi yao xiang	打石腰乡	96
+da shui long	大水垅	96
+da tang fang hu tong	大糖房胡同	96
+da tang gou	大塘沟	96
+da tang zhuang zhen	大唐庄镇	96
+da tian yi yuan	大田医院	96
+da wan kou	大湾口	96
+da wan zi cun	大湾子村	96
+da xian cun	大仙村	96
+da xin xi	大新西	96
+da xing xi lu xi duan	大兴西路西段	96
+da xing xiao ying	大兴小营	96
+da yao cun	大尧村	96
+da you tian yuan	大有恬园	96
+da yu chen xiang	打渔陈乡	96
+da zhi gu ba hao lu	大直沽八号路	96
+da zhuang qiao	大庄桥	96
+da an lan ying	大安澜营	91
+da an tou	大安头	91
+da ao xi	大岙溪	91
+da ba xiang	达巴乡	91
+da bei wang zhen	大北汪镇	91
+da bei wu cun	大北坞村	91
+da bi zhuang cun	大毕庄村	91
+da cai hui zu xiang	大才回族乡	91
+da cang xiang	大藏乡	91
+da cao zhuang xiang	大曹庄乡	91
+da chang dong jie	大场东街	91
+da chu qiao	大褚桥	91
+da fu shan	大浮山	91
+da fu tuo	大浮坨	91
+da guan dong san yuan	大关东三苑	91
+da guan dong si yuan	大关东四苑	91
+da guan nan er yuan	大关南二苑	91
+da guan xi qi yuan	大关西七苑	91
+da guan xi si yuan	大关西四苑	91
+da he zhuang	大贺庄	91
+da hong men ji mei jia ju	大红门集美家居	91
+da kang du jia cun	大康度假村	91
+da ku lun xiang	大库伦乡	91
+da li yao	大李窑	91
+da lian dao	大连道	91
+da lian jing xiao	大连警校	91
+da lin	大淋	91
+da ling bei	大岭背	91
+da liu shu nan zhan	大柳树南站	91
+da lu gou xiang	大路沟乡	91
+da mei	大眉	91
+da meng cun zhen	大孟村镇	91
+da nan keng	大南坑	91
+da po zi	大坡子	91
+da qing lu jie dao ban shi chu	大庆路街道办事处	91
+da qing shu yuan	大庆书苑	91
+da qing yi zhong	大庆一中	91
+da qu	大屈	91
+da qu deng hu tong	大取灯胡同	91
+da rong cun	大荣村	91
+da sha chang	大沙场	91
+da sha xi lu	大沙西路	91
+da she tou xiang	大蛇头乡	91
+da sun xiang	大孙乡	91
+da tang mian	大塘面	91
+da tie guan xin cun	打铁关新村	91
+da tun cun wei hui	大屯村委会	91
+da wang wu	大旺务	91
+da wei xi xiang	大渭溪乡	91
+da xi hu cun	大西湖村	91
+da xi yang xin cheng dong men	大西洋新城东门	91
+da xia cun	大厦村	91
+da xin kai lu	大新开路	91
+da xing qiao nan	大兴桥南	91
+da xing wu zi yun shu gong si	大型物资运输公司	91
+da xing xin dian cun	大兴辛店村	91
+da xing zhuang xiang	大邢庄乡	91
+da xiong cheng shi hua yuan	大雄城市花园	91
+da xu zhuang cun	大徐庄村	91
+da xue xin cun	大学新村	91
+da yan bei xiang	大严备乡	91
+da yan cun	大演村	91
+da you zhuang she qu	大有庄社区	91
+da yu xiang	大禹乡	91
+da yu zi	大峪子	91
+da zhi gu zhong lu	大直沽中路	91
+da zhong qiao	大众桥	91
+da ba cun wei hui	大坝村委会	84
+da ban cun	大坂村	84
+da bang xiang	达帮乡	84
+da bei xiang	大悲乡	84
+da bo ge hu tong	大鹁鸽胡同	84
+da cang cun	大仓村	84
+da chang xian yi yuan	大厂县医院	84
+da cheng gou hu tong	大秤钩胡同	84
+da cheng hu tong	大乘胡同	84
+da cheng yuan	大成苑	84
+da ci ge xiao qu	大慈阁小区	84
+da dou pu xiang	大豆铺乡	84
+da du he lu tong chuan lu	大渡河路铜川路	84
+da fa yao zu xiang	大发瑶族乡	84
+da fang hu tong	大方胡同	84
+da gao xin cun	大稿新村	84
+da geng	大梗	84
+da guan nan qi yuan	大关南七苑	84
+da guan nan san yuan	大关南三苑	84
+da guan nan si yuan	大关南四苑	84
+da guan xi ba yuan	大关西八苑	84
+da guan xi wu yuan	大关西五苑	84
+da han qi shi er feng	大汉七十二峰	84
+da he dao xiang	大河道乡	84
+da he dian xiang	大河店乡	84
+da he zhong lu jie dao	大河中路街道	84
+da hong qiao cun	大虹桥村	84
+da hou shan cun	大后山村	84
+da huang zhuang qiao dong	大黄庄桥东	84
+da huang zhuang qiao xi	大黄庄桥西	84
+da hui chang she qu	大灰厂社区	84
+da hui si lu xi kou	大慧寺路西口	84
+da jue she qu	大觉社区	84
+da keng tou	大坑头	84
+da lang fa cun	大狼垡村	84
+da ling gou cun	大岭沟村	84
+da ling shang	大岭上	84
+da ling shui ku	大岭水库	84
+da liu hao zhen	大六号镇	84
+da long ping	大龙坪	84
+da long shi chang	大龙市场	84
+da lou cun wei hui	大楼村委会	84
+da lu cun	大芦村	84
+da lu jiao	大路脚	84
+da luo xiang	达洛乡	84
+da min cun	达民村	84
+da mu qiao lu xie tu lu	大木桥路斜土路	84
+da niu fang	大牛房	84
+da ping wei	大坪尾	84
+da ping yao zu xiang	大平瑶族乡	84
+da qi jia hu tong	大齐家胡同	84
+da qian cun	大乾村	84
+da qian cun	大前村	84
+da qian xiang	达前乡	84
+da qing gou cun	大青沟村	84
+da qing shi hua zong chang	大庆石化总厂	84
+da qiu yuan nong zhuang	大丘园农庄	84
+da qu jie dao	大渠街道	84
+da shan hou she qu	大山后社区	84
+da shi jie shang ye guang chang	大世界商业广场	84
+da shi keng	打石坑	84
+da shi ling xiang	大石岭乡	84
+da shi nan lu ju le lu kou	大石南路菊乐路口	84
+da shi xi lu zhong	大石西路中	84
+da shui ping	大水坪	84
+da su ji xiang	大苏吉乡	84
+da tai xiang	大台乡	84
+da ting cun	大庭村	84
+da tong dao	大同道	84
+da tong yao xiang	大同夭乡	84
+da tou cun	大头村	84
+da tun nan	大屯南	84
+da wei shan lin chang	大沩山林场	84
+da wo long	大卧龙	84
+da xi hu tong	大席胡同	84
+da xiang feng hu tong	大翔凤胡同	84
+da xiao si	大小寺	84
+da xin zhuang cun wei hui	大辛庄村委会	84
+da xin zhuang she qu	大辛庄社区	84
+da xing huan dao	大兴环岛	84
+da xing qiao dong	大兴桥东	84
+da xing qiao xi	大兴桥西	84
+da xing zhong yi yuan	大兴中医院	84
+da yin xiang	打引乡	84
+da yuan de	大园地	84
+da yuan shang	大苑上	84
+da yun he shui meng yuan	大运河水梦园	84
+da ze xiang	大则乡	84
+da zhai cun	大宅村	84
+da zhao zhuang cun	大赵庄村	84
+da zheng cun	大正村	84
+da an hu tong	大安胡同	75
+da bai xiang	大白乡	75
+da bao di	大堡底	75
+da bao ding jie dao	大宝鼎街道	75
+da bu qiao jie dao	大埠桥街道	75
+da cang lu	大仓路	75
+da cao chang	大草厂	75
+da cao zhuang nong chang	大曹庄农场	75
+da cha cun	大茶村	75
+da chang san cun	大厂三村	75
+da cheng jie dao	大成街道	75
+da cheng xi xiang	大城西乡	75
+da cui ge zhuang	大崔各庄	75
+da dai xiang	大岱乡	75
+da dang yang cun	大荡漾村	75
+da dao pu	大道埔	75
+da de cun	达德村	75
+da de shan lin chang	大德山林场	75
+da de shui zu xiang	达地水族乡	75
+da dong ge zhuang cun	大东各庄村	75
+da dong ying	大东营	75
+da fen ba	大坟坝	75
+da feng dong ma lu	大丰东马路	75
+da gang zhen xing lu	大港振兴路	75
+da gong lu	大工路	75
+da gong qiao jie dao	大公桥街道	75
+da gu cun	大姑村	75
+da gun xiang	打滚乡	75
+da guo cun cun wei hui	大郭村村委会	75
+da he hua hang	大荷花巷	75
+da he keng	大禾坑	75
+da he tang	大河塘	75
+da he wa	大河洼	75
+da he zhen	大合镇	75
+da hei he xiang	大黑河乡	75
+da hei sha tu zhen	大黑沙土镇	75
+da hong luo chang xi kou	大红罗厂西口	75
+da hua chang	大华厂	75
+da huang shan yuan pan dao	大黄山圆盘道	75
+da ji xiang	大际乡	75
+da jia le chao shi	大家乐超市	75
+da jia run gou wu guang chang	大家润购物广场	75
+da jian chang	大碱厂	75
+da jian si	大鉴寺	75
+da jiang fang hu tong	大酱房胡同	75
+da jiao yuan	大蕉园	75
+da jie cun wei hui	大街村委会	75
+da jie dong she qu	大街东社区	75
+da jie xi she qu	大街西社区	75
+da jing cun wei hui	大井村委会	75
+da jiu hao cun	大九号村	75
+da kai ling cun	大开岭村	75
+da kou qin man zu zhen	大口钦满族镇	75
+da la tu zu xiang	达拉土族乡	75
+da lao zi yi cun	大老子一村	75
+da li cun	达理村	75
+da li hu tong	大力胡同	75
+da li sha mao hu tong	大李纱帽胡同	75
+da lian zhuang	大练庄	75
+da liu ge zhuang cun	大刘各庄村	75
+da liu shu bei zhan	大柳树北站	75
+da liu shu huan dao nan	大柳树环岛南	75
+da liu shu huan dao xi	大柳树环岛西	75
+da long ba	大龙坝	75
+da lu mao	大路峁	75
+da lu zhen	大菉镇	75
+da ma an shui ku	大马鞍水库	75
+da men zhuang	大门庄	75
+da miao li cun	大庙李村	75
+da ming dao	大明道	75
+da ming guan zhuang	大明官庄	75
+da mu luo ba zu xiang	达木珞巴族乡	75
+da mu xia xiang	达木夏乡	75
+da nan zhen	大楠镇	75
+da pan cun	大潘村	75
+da pen hu tong	大盆胡同	75
+da po tian	大坡田	75
+da qin hui zu xiang	大秦回族乡	75
+da qing cun	大卿村	75
+da qing nong chang	大庆农场	75
+da qing zui zhen	大青嘴镇	75
+da qu di xiang	大曲堤乡	75
+da ren zhen	达仁镇	75
+da sha he lin chang	大沙河林场	75
+da shan jiang jie dao	大山江街道	75
+da shi jie jia ju guang chang	大世界家具广场	75
+da shi xin hu tong	大市新胡同	75
+da shi zuo hu tong	大石作胡同	75
+da shu wan zhen	大树湾镇	75
+da shuang cun	大双村	75
+da ting cun	大厅村	75
+da wen cun	大文村	75
+da wu nv zhen	大五女镇	75
+da wu shan	大乌山	75
+da xian chang	大线场	75
+da xin cun	达新村	75
+da xin kai hu tong	大新开胡同	75
+da xing da yang fang	大兴大羊坊	75
+da xing hu tong	大星胡同	75
+da xing xi zhuang	大兴西庄	75
+da xing zhuang zhen zheng fu	大兴庄镇政府	75
+da xiong shan guo you lin chang	大熊山国有林场	75
+da yang fang bei cun	大羊坊北村	75
+da ye he	大液河	75
+da zhai ke	大宅科	75
+da zhi gu jie dao	大直沽街道	75
+da zhi gu liu hao lu	大直沽六号路	75
+da zhi gu shi hao lu	大直沽十号路	75
+da zhong si dong	大钟寺东	75
+da zhou ge zhuang cun	大周各庄村	75
+da zi qiao	鞑子桥	75

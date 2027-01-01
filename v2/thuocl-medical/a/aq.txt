@@ -1,0 +1,10 @@
+aqfw	安全范围	514
+aqxxw	安全性行为	323
+aqzs	安全注射	260
+aqn	氨曲南	148
+aq	鞍区	139
+aqmskl	阿奇霉素颗粒	131
+aqmsjn	阿奇霉素胶囊	116
+aqmsp	阿奇霉素片	110
+aqt	奥曲肽	81
+aqka	阿曲库铵	60

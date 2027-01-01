@@ -1,0 +1,587 @@
+nan chang shi	南昌市	401
+nan ning shi	南宁市	364
+nan ping	南坪	360
+nan yang shi	南阳市	337
+nan jing shi fan da xue	南京师范大学	326
+nan chong shi	南充市	322
+nan tou	南投	315
+nan yue	南岳	302
+nan tou	南头	299
+nan jing dong lu	南京东路	291
+nan ping shi	南平市	287
+nan jing nong ye da xue	南京农业大学	281
+nan bin lu	南滨路	278
+nan jing gong ye da xue	南京工业大学	276
+nan jing lin ye da xue	南京林业大学	269
+nan feng	南丰	267
+nan guan	南关	263
+nan hu lu	南湖路	260
+nan cheng qu	南城区	256
+nan jing cai jing da xue	南京财经大学	255
+nan xiao dao	南小岛	255
+nan hu gong yuan	南湖公园	252
+nan pu da qiao	南浦大桥	249
+nan chang lu	南昌路	248
+nan xiong shi	南雄市	246
+nan huan lu	南环路	240
+nan jiang tie lu	南疆铁路	237
+nan ling cun	南岭村	236
+nan jiao gong yuan	南郊公园	229
+nan tong da xue	南通大学	229
+nan xin	南新	229
+nan da ke ta zhou	南达科他州	227
+nan hu guang chang	南湖广场	224
+nan yuan ji chang	南苑机场	221
+nan hai qu zheng fu	南海区政府	220
+nan shan gong an fen ju	南山公安分局	219
+nan shan yi yuan	南山医院	218
+nan xiao jie	南小街	213
+nan kun shan	南昆山	208
+nan hu da lu	南湖大路	207
+nan nong da	南农大	205
+nan da dao	南大道	204
+nan li shi lu	南礼士路	204
+nan mo fang	南磨房	203
+nan bei zhu gan dao	南北主干道	201
+nan shan da dao	南山大道	199
+nan fang da xia	南方大厦	197
+nan hu hua yuan	南湖花园	197
+nan kang shi	南康市	195
+nan men qiao	南门桥	194
+nan tai	南台	194
+nan yun he	南运河	194
+nan bei da jie	南北大街	193
+nan ma tou	南码头	193
+nan shan fa yuan	南山法院	192
+nan fang hua yuan	南方花园	191
+nan hu cun	南湖村	188
+nan yuan xiao qu	南苑小区	188
+nan cai yuan	南菜园	185
+nan chi zi	南池子	185
+nan hou jie	南后街	184
+nan hu nan lu	南湖南路	184
+nan ying	南英	184
+nan men li	南门里	183
+nan shan shi chang	南山市场	183
+nan yuan men	南院门	183
+nan fa xin	南法信	181
+nan jian xian	南涧县	181
+nan jing nan jie	南京南街	181
+nan ge	南各	180
+nan jing xian lin da xue cheng	南京仙林大学城	179
+nan san lu	南三路	179
+nan bai xiang	南白象	178
+nan hang gong si	南航公司	177
+nan qiao	南谯	177
+nan tun	南屯	177
+nan chi zi da jie	南池子大街	176
+nan hu da qiao	南湖大桥	174
+nan tou zhong xue	南头中学	173
+nan xiao hang	南小巷	173
+nan ping cun	南坪村	172
+nan xin zhuang	南辛庄	172
+nan jin guan	南津关	171
+nan lian cun	南联村	171
+nan yang hu	南阳湖	171
+nan hu xiao qu	南湖小区	170
+nan hai xian	南海县	169
+nan hua yuan	南花园	169
+nan mo fang xiang	南磨房乡	169
+nan xi xian	南溪县	169
+nan xin lu	南新路	169
+nan shan wen ti zhong xin	南山文体中心	168
+nan shao	南邵	168
+nan dan dong lu	南丹东路	167
+nan mu cun	楠木村	167
+nan tang cun	南塘村	167
+nan an cun	南岸村	165
+nan hu xin cun	南湖新村	165
+nan yan	南岩	165
+nan er lu	南二路	164
+nan luo	南洛	164
+nan pu cun	南浦村	163
+nan keng cun	南坑村	161
+nan qu	南渠	161
+nan shan she qu	南山社区	161
+nan yang zhong xue	南洋中学	160
+nan fang shang cheng	南方商城	159
+nan hai shi yan zhong xue	南海实验中学	159
+nan hu dong yuan	南湖东园	159
+nan men jie	南门街	159
+nan jie she qu	南街社区	157
+nan xing qiao	南星桥	157
+nan tian cun	南田村	156
+nan wei lu	南纬路	156
+nan yan	南堰	156
+nan yue cun	南岳村	156
+nan yue miao	南岳庙	155
+nan che zhan lu	南车站路	154
+nan xi shan	南溪山	154
+nan xiu cun	南秀村	154
+nan ao zhou	南澳洲	153
+nan tong zhong xue	南通中学	153
+nan yang jie	南阳街	153
+nan jiao	南窖	152
+nan wei	南位	152
+nan an gong yuan	南岸公园	151
+nan shan nong pi	南山农批	151
+nan zhan xi lu	南站西路	151
+nan zhou jie dao	南洲街道	151
+nan bei gao su	南北高速	150
+nan xi cun	南溪村	150
+nan xi he	南溪河	150
+nan bai	南白	149
+nan yi lou	南一楼	149
+nan yuan xiao qu	南园小区	149
+nan zhang cun	南张村	149
+nan mu lin	楠木林	148
+nan qiao cun	南桥村	148
+nan yang cun	南洋村	147
+nan heng jie	南横街	146
+nan liang po	南梁坡	146
+nan mu pu xiang	楠木铺乡	146
+nan chuan shi	南川市	145
+nan er lou	南二楼	145
+nan hai yi yuan	南海医院	145
+nan jin	南金	145
+nan pu	南埔	145
+nan sha cun	南沙村	145
+nan yuan cun	南园村	145
+nan men wai da jie	南门外大街	144
+nan you da xia	南油大厦	144
+nan feng cun	南丰村	143
+nan hu shan zhuang	南湖山庄	143
+nan shan xia	南山下	143
+nan xiao jie san cun	南小街三村	143
+nan ao zhen	南澳镇	142
+nan ping da qiao	南屏大桥	142
+nan zhuang yi yuan	南庄医院	142
+nan he tan	南河滩	141
+nan hua cun	南华村	141
+nan kai da xue jing ji xi	南开大学经济系	141
+nan er men	南二门	140
+nan fang ruan jian yuan	南方软件园	140
+nan jiang cun	南江村	140
+nan ma zhuang	南马庄	140
+nan shi li ju	南十里居	140
+nan suo	南所	140
+nan hu xin cun zhong jie	南湖新村中街	139
+nan nei huan qiao xi	南内环桥西	139
+nan dian zi	南店子	138
+nan li zhuang	南李庄	138
+nan yuan she qu	南园社区	138
+nan hu yu chang	南湖渔场	137
+nan hui xian	南汇县	137
+nan jiang bin gong yuan	南江滨公园	137
+nan ping jie kou	南屏街口	137
+nan shan yuan	南山园	137
+nan ling lu	南陵路	136
+nan yao tou	南窑头	136
+nan yuan xin cun	南苑新村	136
+nan hu xi yuan	南湖西园	135
+nan ping xian	南坪县	135
+nan xiong xian	南雄县	134
+nan er she qu	南二社区	133
+nan ge zhuang	南各庄	133
+nan chang lu kou	南昌路口	132
+nan dian cun	南店村	132
+nan hua xi jie dao	南华西街道	132
+nan jiao san gong li	南郊三公里	132
+nan kang xin cun	南康新村	132
+nan shan xiao xue	南山小学	132
+nan kou nong chang	南口农场	131
+nan ping zhuang	南平庄	131
+nan yang xian	南阳县	131
+nan an xian	南安县	130
+nan hua yuan	南华苑	130
+nan jing	南景	130
+nan xin zhuang jie dao	南辛庄街道	130
+nan yang you tian	南阳油田	130
+nan yang zhi ye ji shu xue yuan	南洋职业技术学院	130
+nan da hong men	南大红门	129
+nan tong huo che zhan	南通火车站	129
+nan xing cun	南星村	129
+nan cun cun	南村村	128
+nan cun jie dao	南村街道	128
+nan ding cun	南顶村	128
+nan gong xian	南宫县	128
+nan guan ban shi chu	南关办事处	128
+nan san men	南三门	128
+nan yuan bei li	南苑北里	128
+nan chun	南春	127
+nan kai san ma lu	南开三马路	127
+nan kou tie lu yi yuan	南口铁路医院	127
+nan wa cun	南洼村	127
+nan yao	南瑶	127
+nan jing lu wai tan	南京路外滩	125
+nan xiao jie xi li	南小街西里	125
+nan zhai	南宅	125
+nan hai gong an ju	南海公安局	124
+nan shi li pu cun	南十里铺村	124
+nan shu	南墅	124
+nan xiao bu xiao qu	南肖埠小区	124
+nan yuan jie dao	南源街道	124
+nan jing dong lu wai tan	南京东路外滩	123
+nan kou yi yuan	南口医院	123
+nan lin cun	南林村	123
+nan yang zhuang	南杨庄	123
+nan you jiu dian	南油酒店	123
+nan ba cun	南坝村	121
+nan gong shi chang	南宫市场	121
+nan hu gang	南湖港	121
+nan hua shi chang	南华市场	121
+nan ping ke ji yuan	南屏科技园	121
+nan xiao shun hu tong	南晓顺胡同	121
+nan xin zhuang	南新庄	121
+nan chong xian	南充县	120
+nan guan cun cun wei hui	南关村村委会	120
+nan men gang	南门岗	120
+nan pu cun	南埔村	120
+nan pu gong yuan	南浦公园	120
+nan shan bin guan	南山宾馆	120
+nan shi zhen	南市镇	120
+nan xiao he	南小河	120
+nan zhan huo chang	南站货场	120
+nan bin hua yuan	南滨花园	118
+nan hua cheng	南华城	118
+nan lian lu	南联路	118
+nan mo	南莫	118
+nan ping gong ye yuan	南屏工业园	118
+nan ying tao yuan	南樱桃园	118
+nan dun	南墩	117
+nan ling yi yuan	南岭医院	117
+nan ma cun	南马村	117
+nan ping qiao	南屏桥	117
+nan ping zhong xue	南屏中学	117
+nan qi jia zhuang cun	南七家庄村	117
+nan sheng jie dao	南盛街道	117
+nan shi cun	南石村	117
+nan ya	南垭	117
+nan bu	南埠	115
+nan chuan xian	南川县	115
+nan jiao xiang	南湫乡	115
+nan li cun	南李村	115
+nan mu ping xiang	楠木坪乡	115
+nan shan men kou	南山门口	115
+nan tong xian	南通县	115
+nan yun he nan lu	南运河南路	115
+nan zheng cun	南郑村	115
+nan zhou she qu	南洲社区	115
+nan zhu gan hu tong	南竹杆胡同	115
+nan zhu shan cun	楠竹山村	115
+nan ban bi dian	南半壁店	113
+nan chan shan	南禅山	113
+nan cheng	南埕	113
+nan dou cun	南斗村	113
+nan fang ka si te de mao	南方喀斯特地貌	113
+nan gong nan zhan	南宫南站	113
+nan gong xin yuan xiao qu	南宫新苑小区	113
+nan guo men	南郭门	113
+nan hu da shan	南湖大山	113
+nan hua zhen	南化镇	113
+nan jiang cun	南姜村	113
+nan jing	南井	113
+nan men cang hu tong	南门仓胡同	113
+nan miao cun	南庙村	113
+nan qi jia	南七家	113
+nan san lou	南三楼	113
+nan shan kuang	南山矿	113
+nan xin bao cun	南辛堡村	113
+nan yan zhu zhen	南燕竹镇	113
+nan yuan xi lu	南苑西路	113
+nan chao	南巢	111
+nan gou yan	南沟沿	111
+nan guan fang hu tong	南官房胡同	111
+nan hu xi li	南湖西里	111
+nan kai san wei lu	南开三纬路	111
+nan nian feng cun	南年丰村	111
+nan tang she qu	南塘社区	111
+nan tong fu yuan	南通附院	111
+nan wu	南坞	111
+nan xin bao	南辛堡	111
+nan yao tou dong qu	南窑头东区	111
+nan dou hua yuan	南都花园	108
+nan dun cun	南墩村	108
+nan ge zhuang cun	南各庄村	108
+nan gui qiao	南桂桥	108
+nan hu hua yuan	南湖花苑	108
+nan ji xiang hu tong	南吉祥胡同	108
+nan liang cun	南梁村	108
+nan tian si	南天寺	108
+nan tou lian jian zhan	南头联检站	108
+nan yao cun	南姚村	108
+nan ban jie hu tong	南半截胡同	106
+nan gong dong zhan	南宫东站	106
+nan jie cun	南界村	106
+nan jie ju wei hui	南街居委会	106
+nan jing cun	南景村	106
+nan kai er wei lu	南开二纬路	106
+nan ling	南凌	106
+nan mei cun	南美村	106
+nan men cang	南门仓	106
+nan pu zhu zhai qu	南浦住宅区	106
+nan shui xin cun	南水新村	106
+nan su	南塑	106
+nan xi zhuang	南西庄	106
+nan yang cun	南杨村	106
+nan yao	南尧	106
+nan zhuang	南幢	106
+nan zu	南组	106
+nan ao shan	南澳山	103
+nan diao jie dao	南调街道	103
+nan en jie dao	南恩街道	103
+nan ge xiang	南阁乡	103
+nan guan zhuang	南官庄	103
+nan he cun	南何村	103
+nan hua xin cun	南化新村	103
+nan jiao chang	南较场	103
+nan jin cun	南金村	103
+nan jin gong lu	南金公路	103
+nan kai er ma lu	南开二马路	103
+nan kou bei zhan	南口北站	103
+nan men jiang	南门江	103
+nan pu gong ye qu	南埔工业区	103
+nan shan kuang qu	南山矿区	103
+nan xian ge	南线阁	103
+nan xiang li	南香里	103
+nan yao zi cun	南窑子村	103
+nan zhai zhuang hu cun	南宅庄户村	103
+nan da hong men cun	南大红门村	100
+nan du le he	南独乐河	100
+nan gong jiang ying hu tong	南弓匠营胡同	100
+nan hao zhuang cun	南郝庄村	100
+nan hua ge zhuang	南化各庄	100
+nan liu lou	南六楼	100
+nan lu er she qu	南路二社区	100
+nan lu san she qu	南路三社区	100
+nan meng	南孟	100
+nan qing xiang	南箐乡	100
+nan shang le	南尚乐	100
+nan tong bo wu yuan	南通博物院	100
+nan xiao jie er cun	南小街二村	100
+nan xin ping hu tong	南新平胡同	100
+nan xin xiao qu	南新小区	100
+nan ying zi cun	南营子村	100
+nan you hua yuan	南油花园	100
+nan yu lin xiang	南榆林乡	100
+nan yuan lu guo yuan	南苑路果园	100
+nan bai gao su	南百高速	96
+nan bei li she qu	南北里社区	96
+nan chai	南柴	96
+nan che lu	南车路	96
+nan cheng cun	南埕村	96
+nan gao zhuang cun	南高庄村	96
+nan hai shi jie	南海食街	96
+nan huan lu xi	南环路西	96
+nan kang xian	南康县	96
+nan men cang she qu	南门仓社区	96
+nan men yang	南门洋	96
+nan mu da xiang	南木达乡	96
+nan mu xiang	南木乡	96
+nan pan cun	南潘村	96
+nan qiang wan	南墙湾	96
+nan shui guan hu tong	南水关胡同	96
+nan tang	南汤	96
+nan tian hua yuan	南天花园	96
+nan wen chang hu tong	南文昌胡同	96
+nan xiao jie dong li	南小街东里	96
+nan xiao jie yi cun	南小街一村	96
+nan xin zhuang hu cun	南辛庄户村	96
+nan yan cun	南岩村	96
+nan zhuang cun cun wei hui	南庄村村委会	96
+nan bai er ji	南百二级	91
+nan cheng mei jing	南城美境	91
+nan dian zi zhen	南甸子镇	91
+nan dong cun	南冬村	91
+nan feng ao	南峰凹	91
+nan guo zhuang cun	南郭庄村	91
+nan han jie dao	南寒街道	91
+nan hao qian	南壕堑	91
+nan hu li yuan	南湖俪苑	91
+nan hua yuan san qu	南华园三区	91
+nan huan zhong lu	南环中路	91
+nan jiao er gong li	南郊二公里	91
+nan jiao liu gong li	南郊六公里	91
+nan kai da xue xi nan cun	南开大学西南村	91
+nan kai si wei lu	南开四纬路	91
+nan kai wu ma lu	南开五马路	91
+nan kai wu wei lu	南开五纬路	91
+nan keng shui ku	南坑水库	91
+nan kou huan dao	南口环岛	91
+nan li	南李	91
+nan li xiang	南里乡	91
+nan ma ji	南马集	91
+nan mei she qu	南美社区	91
+nan ming jie dao	南明街道	91
+nan nei huan dong kou	南内环东口	91
+nan pai fang hu tong	南牌坊胡同	91
+nan pu zhen	南浦镇	91
+nan qiang	南羌	91
+nan sai xiang	南赛乡	91
+nan she ling	南蛇岭	91
+nan sun zhuang xiang	南孙庄乡	91
+nan wang lu	南王路	91
+nan xiao gong yuan	南效公园	91
+nan xiao jie zhong li	南小街中里	91
+nan xin dian yi cun	南辛店一村	91
+nan xing gong yu	南星公寓	91
+nan yang hu tong	南阳胡同	91
+nan yi	南驿	91
+nan yong cun	南庸村	91
+nan yu xiang	南峪乡	91
+nan yun he bei lu	南运河北路	91
+nan zhi cun	南枝村	91
+nan zhu gan she qu	南竹杆社区	91
+nan zhu xi da jie	南珠西大街	91
+nan an ming zhu	南岸明珠	84
+nan ba bao hu tong	南八宝胡同	84
+nan bei gang shui chan chang	南北港水产场	84
+nan bu cun	南埠村	84
+nan cheng jiao	南城脚	84
+nan chuan yuan	南川园	84
+nan di si dong cun	南堤寺东村	84
+nan di si xi cun	南堤寺西村	84
+nan dian yuan	南甸苑	84
+nan dong ting lu wei chang	南洞庭芦苇场	84
+nan fan zhen	南凡镇	84
+nan feng da jiu dian	南风大酒店	84
+nan gang zi she qu	南岗子社区	84
+nan gao xiang zheng fu	南皋乡政府	84
+nan gou lin chang	南沟林场	84
+nan hai hua yuan	楠海花园	84
+nan hang lan cui yuan	南航揽翠苑	84
+nan hu shi yan xiao xue	南湖实验小学	84
+nan hu yuan zhong chang	南湖原种场	84
+nan hua yuan si qu	南华园四区	84
+nan huan li she qu	南环里社区	84
+nan jing mai gao qiao chuang ye yuan	南京迈皋桥创业园	84
+nan keng wei	南坑尾	84
+nan kou zhen cun	南口镇村	84
+nan lu cao yuan hu tong	南芦草园胡同	84
+nan lu yi she qu	南路一社区	84
+nan luo ping cun	南洛平村	84
+nan mei la hu zu xiang	南美拉祜族乡	84
+nan ping shui ku	南屏水库	84
+nan ping xiao qu	南屏小区	84
+nan qiang feng she qu	南墙缝社区	84
+nan shan an zhi qu	南山安置区	84
+nan she keng	南蛇坑	84
+nan shi cao	南石槽	84
+nan shi da jie	南市大街	84
+nan shui che zhan	南水车站	84
+nan shui shi chang	南水市场	84
+nan sun zhuang cun	南孙庄村	84
+nan tai chang si	南太常寺	84
+nan tun ji zhen	南屯基镇	84
+nan wa fang	南瓦坊	84
+nan wan hu jun ken nong chang	南湾湖军垦农场	84
+nan wan zi hu tong	南湾子胡同	84
+nan wu lao hu tong	南五老胡同	84
+nan xia mei cun	南霞美村	84
+nan xiang yu cun	南香峪村	84
+nan xiao zhuang	南小庄	84
+nan xin lu kou	南新路口	84
+nan xin xin cun	南新新村	84
+nan xing dao	南兴道	84
+nan xu cun xiang	南徐村乡	84
+nan ya xin cun	南雅新村	84
+nan ying zi	南营子	84
+nan yuan bei ma lu	南苑北马路	84
+nan zhou da qiao	南洲大桥	84
+nan zhu dong da jie	南珠东大街	84
+nan zhuang cun	南幢村	84
+nan bang cun	南浜村	75
+nan bei da jie bei yang xin li	南北大街北洋新里	75
+nan cang dao	南仓道	75
+nan cang qiao	南仓桥	75
+nan cha fang tong da nan zhan	南茶坊通达南站	75
+nan cha gou	南岔沟	75
+nan chang shi chao yang nong chang	南昌市朝阳农场	75
+nan chuan dong lu jie dao	南川东路街道	75
+nan da an hu tong	南大安胡同	75
+nan da hu cun	南大湖村	75
+nan da jie cun	南大街村	75
+nan da jie ju wei hui	南大街居委会	75
+nan da shan man zu xiang	南大山满族乡	75
+nan da ting	南大亭	75
+nan ding lu she qu	南顶路社区	75
+nan dong fang zhen	南东坊镇	75
+nan fang yao chang	南方药厂	75
+nan fen jiang hu tong	南粉浆胡同	75
+nan feng hu tong	南丰胡同	75
+nan feng zhen	南峰镇	75
+nan fu hang	南福巷	75
+nan gan chi cun	南甘池村	75
+nan gao ya xiang	南高崖乡	75
+nan gao zhuang cun cun wei hui	南高庄村村委会	75
+nan gou yan hu tong	南沟沿胡同	75
+nan guan ling zhen	南关岭镇	75
+nan guang yang cheng	南广阳城	75
+nan hai da xia	南海大厦	75
+nan hao zhuang	南郝庄	75
+nan he xi	南河西	75
+nan hu da fan dian	南湖大饭店	75
+nan hu dong yuan ju wei hui	南湖东园居委会	75
+nan hu jing yuan	南湖景苑	75
+nan hu lu bei kou	南湖路北口	75
+nan hu nan lu bei kou	南湖南路北口	75
+nan huo shan hu tong	南火扇胡同	75
+nan jia gou	南家沟	75
+nan jiang yuan	南江苑	75
+nan jin lu jie dao	南津路街道	75
+nan kai da xue bei cun	南开大学北村	75
+nan kai liu ma lu	南开六马路	75
+nan kai miao zu yi zu xiang	南开苗族彝族乡	75
+nan keng xiang	南坑乡	75
+nan kou li zhuang	南口李庄	75
+nan li yuan	南梨园	75
+nan lian xin cun	南炼新村	75
+nan lou di xiang	南娄底乡	75
+nan lu ban shi chu	南禄办事处	75
+nan ni xiang	南尼乡	75
+nan nong she qu	南农社区	75
+nan ping he	南坪河	75
+nan ping jie	南平街	75
+nan pu zhou ying cun	南蒲州营村	75
+nan qi li zhan jie dao	南七里站街道	75
+nan qiao cun	南侨村	75
+nan qu di er she qu	南区第二社区	75
+nan quan qu	南泉区	75
+nan quan xin cun	南泉新村	75
+nan san li she qu	南三里社区	75
+nan sha gang	南沙岗	75
+nan shan lou	南山楼	75
+nan shi li bao	南十里堡	75
+nan shi li ju bei zhan	南十里居北站	75
+nan shi qiao cun	南石桥村	75
+nan song nian hu tong	南颂年胡同	75
+nan sun cun	南孙村	75
+nan tan cun	南坛村	75
+nan ti lu	南体路	75
+nan tian xiang	南田乡	75
+nan tou zong zhan	南头总站	75
+nan wa xiang	南瓦乡	75
+nan wan hu ban shi chu	南湾湖办事处	75
+nan wei lu she qu	南纬路社区	75
+nan wu xiang	南武乡	75
+nan xia wa zi hu tong	南下洼子胡同	75
+nan xiang feng hu tong	南翔凤胡同	75
+nan xiao qu she qu	南小区社区	75
+nan xun cun	南浔村	75
+nan ya shui ku	南雅水库	75
+nan ya yi yuan	南亚医院	75
+nan yang xin cun	南扬新村	75
+nan yao tou xiao qu	南窑头小区	75
+nan ying jie dao	南营街道	75
+nan ying tao yuan lu kou bei	南樱桃园路口北	75
+nan ying tao yuan lu kou nan	南樱桃园路口南	75
+nan ying tao yuan lu kou xi	南樱桃园路口西	75
+nan yuan xiang	南垣乡	75
+nan yuan xiang	南塬乡	75
+nan yuan yi cun	南苑一村	75
+nan yue si	南岳寺	75
+nan zhai cun wei hui	南寨村委会	75
+nan zhan dang xiao	南站党校	75
+nan zhang dai cun	南张岱村	75
+nan zhang ke cun	南章客村	75
+nan zhuang jie dao	南庄街道	75

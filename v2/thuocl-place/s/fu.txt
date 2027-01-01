@@ -1,0 +1,425 @@
+fu pin ban	扶贫办	381
+fu you bao jian yuan	妇幼保健院	363
+fu ji ni ya zhou	弗吉尼亚州	342
+fu yang shi	阜阳市	335
+fu zhou shi	抚州市	300
+fu chan yi yuan	妇产医院	288
+fu rong lu	芙蓉路	287
+fu shun shi	抚顺市	286
+fu xing lu	复兴路	281
+fu qing shi	福清市	265
+fu ding shi	福鼎市	261
+fu yuan	富源	260
+fu ke lan qun dao	福克兰群岛	253
+fu yuan	附院	246
+fu rong nan lu	芙蓉南路	245
+fu an shi	福安市	244
+fu yang shi	富阳市	244
+fu jian sheng pu tian shi	福建省莆田市	243
+fu yu cun	富裕村	243
+fu jian sheng ning de shi	福建省宁德市	241
+fu shun lu	抚顺路	239
+fu cheng	阜城	238
+fu er yi yuan	妇儿医院	238
+fu rong bei lu	芙蓉北路	238
+fu yuan	抚远	238
+fu xin shi	阜新市	234
+fu tian bao shui qu	福田保税区	225
+fu wai yi yuan	阜外医院	225
+fu lin	福临	218
+fu xi gong si	福喜公司	217
+fu ying yi yuan	妇婴医院	217
+fu yi yi yuan	附一医院	213
+fu you yi yuan	妇幼医院	209
+fu yu lu	富裕路	208
+fu cun	富村	207
+fu cheng	涪城	206
+fu er yi	附二医	206
+fu min lu	富民路	205
+fu shi pin shi chang	副食品市场	205
+fu you jie	府右街	205
+fu chun shan ju	富春山居	204
+fu chuan	富川	200
+fu xing dong lu	复兴东路	196
+fu gui shan	富贵山	195
+fu jian gong cheng xue yuan	福建工程学院	194
+fu cheng	附城	193
+fu jian sheng an xi xian	福建省安溪县	193
+fu shi	浮石	193
+fu bao yuan	妇保院	192
+fu he	福和	190
+fu yuan	福园	190
+fu bu he lu	阜埠河路	189
+fu jian lu	福建路	189
+fu cheng lu	阜成路	187
+fu rong dong	芙蓉洞	187
+fu tian gong mu	福田公墓	184
+fu yu xian	扶余县	183
+fu xin	福新	182
+fu qiang lu	富强路	181
+fu sen mei jia ju	富森美家居	181
+fu sui	扶绥	180
+fu qiang lu	福强路	177
+fu tian qi che zhan	福田汽车站	177
+fu hua san lu	福华三路	176
+fu meng xian	阜蒙县	176
+fu xue hu tong	府学胡同	175
+fu de	富地	173
+fu tian cun	福田村	172
+fu qiang cun	富强村	171
+fu bao yi yuan	妇保医院	169
+fu jin shi	富锦市	169
+fu yang de qu	阜阳地区	169
+fu zhou zong yuan	福州总院	169
+fu rong yuan	芙蓉苑	168
+fu yu shi	扶余市	168
+fu xing	富兴	167
+fu tian zhong yi yuan	福田中医院	166
+fu you lu	福佑路	166
+fu li	富里	165
+fu qiu shan xiang	浮邱山乡	165
+fu xing dao	复兴岛	165
+fu chuan xian	富川县	163
+fu gui niao	富贵鸟	163
+fu rong cun	芙蓉村	163
+fu de cun	福德村	162
+fu li you yi cheng	富力又一城	162
+fu wai da jie	阜外大街	162
+fu tong dong da jie	阜通东大街	160
+fu zhou ruan jian yuan	福州软件园	160
+fu nan xin qu	府南新区	159
+fu sheng	富盛	159
+fu wen miao	府文庙	159
+fu jian zhong lu	福建中路	158
+fu qing lu san duan	府青路三段	158
+fu rong xin cheng	芙蓉新城	158
+fu hai jie dao	福海街道	157
+fu jia zhou	傅家洲	157
+fu jin xian	富锦县	157
+fu shun shi xin fu qu	抚顺市新抚区	157
+fu la er ji	富拉尔基	156
+fu tian gong si	福田公司	156
+fu xin xian	阜新县	156
+fu shan cun	福山村	155
+fu an	阜安	154
+fu yang	福阳	154
+fu hua yi lu	福华一路	153
+fu jian shi da fu zhong	福建师大附中	152
+fu jian yi da	福建医大	152
+fu yuan xiao qu	福苑小区	152
+fu xi	福溪	151
+fu xing cun	福星村	151
+fu li hua da jiu dian	富丽华大酒店	150
+fu mei	福美	150
+fu zhou gao ji zhong xue	福州高级中学	150
+fu jia	符家	149
+fu le zhi hui	福乐智慧	149
+fu li shan zhuang	富丽山庄	149
+fu bo shan	伏波山	148
+fu de	扶地	148
+fu er huo dong zhong xin	妇儿活动中心	148
+fu jia zhuang	付家庄	148
+fu cun	傅村	147
+fu ling	福岭	147
+fu xing xi lu	复兴西路	147
+fu zhou de qu	抚州地区	147
+fu min xin cun	福民新村	146
+fu fa	富发	145
+fu ning hang	抚宁巷	145
+fu xin lu	阜新路	144
+fu guang	福光	143
+fu qin xiao qu	抚琴小区	143
+fu xing she qu	复兴社区	143
+fu bo	付波	142
+fu gao	福高	141
+fu ning jie jie dao	富宁街街道	141
+fu zi jie	福字街	141
+fu cheng jie dao	附城街道	140
+fu ji	福基	140
+fu li ban dao hua yuan	富力半岛花园	139
+fu dong	福东	138
+fu jian guang bo ying shi ji tuan	福建广播影视集团	138
+fu nan jie dao	府南街道	138
+fu zhou wai guo yu xue xiao	福州外国语学校	138
+fu hua da xia	富华大厦	137
+fu zhuang cun	付庄村	137
+fu shun xiang	富顺乡	136
+fu shan cun	浮山村	135
+fu jian bei lu	福建北路	133
+fu li hua yuan	富丽花园	132
+fu min xiao qu	富民小区	132
+fu tie	福铁	132
+fu ya ping	富雅坪	132
+fu kang hua yuan	富康花园	131
+fu shan xiao qu	浮山校区	131
+fu an da jie	福安大街	130
+fu jian nan lu	福建南路	130
+fu jian xing zheng xue yuan	福建行政学院	129
+fu xin hua yuan	府新花园	129
+fu chun	福春	128
+fu qing jie	福庆街	128
+fu shan xian	福山县	128
+fu keng	富坑	127
+fu shui ping	付水平	127
+fu shui wan xiang	洑水湾乡	127
+fu tian ke ji guang chang	福田科技广场	127
+fu xing yi cun	复兴一村	127
+fu yang xian	富阳县	127
+fu yong zhen	福永镇	127
+fu zhang jie	福长街	127
+fu cun lu	府村路	125
+fu hua xin cun	福华新村	125
+fu li jia yuan	富丽家园	125
+fu yang xian	阜阳县	125
+fu hou jie jie dao	府后街街道	124
+fu lian you er yuan	妇联幼儿园	124
+fu qing xian	福清县	124
+fu xi jie dao	福溪街道	124
+fu xiang hu tong	福祥胡同	124
+fu zhi xiang	抚志乡	124
+fu tian si	福田寺	123
+fu cheng jie dao	福城街道	121
+fu da dong men	福大东门	121
+fu hai jian yu	福海监狱	121
+fu kou	富口	121
+fu qiang hu tong	富强胡同	121
+fu shi	福石	121
+fu xing nan yuan	复兴南苑	121
+fu you huo dong zhong xin	妇幼活动中心	121
+fu yuan xin cun	府苑新村	121
+fu ding xian	福鼎县	120
+fu he lu	府河路	120
+fu ji	福机	120
+fu jian jin jiang shi an hai zhen	福建晋江市安海镇	120
+fu rong li xiao qu	芙蓉里小区	120
+fu you	府又	120
+fu zheng jie	府正街	120
+fu cun	浮村	118
+fu gui lu	富贵路	118
+fu ma zhuang	驸马庄	118
+fu jian gong ye xue xiao	福建工业学校	117
+fu qiao cun	浮桥村	117
+fu quan xian	福泉县	117
+fu xi cun	富溪村	117
+fu ge zhuang	富各庄	115
+fu guang cun	福光村	115
+fu he yuan xiao qu	富河园小区	115
+fu hu cun	伏虎村	115
+fu ji chang	辅机厂	115
+fu xi	阜西	115
+fu yuan men she qu	福缘门社区	115
+fu de lang xiang bie shu	复地朗香别墅	113
+fu dun	浮墩	113
+fu hua jie jie dao	福华街街道	113
+fu le bei li she qu	富乐北里社区	113
+fu li nong chang	福利农场	113
+fu lin cun	福林村	113
+fu rong dao	芙蓉岛	113
+fu xian	复县	113
+fu xing tou zi qu	福兴投资区	113
+fu zhan	府站	113
+fu guo li she qu	富国里社区	111
+fu ling xian	涪陵县	111
+fu rong qiao bai zu xiang	芙蓉桥白族乡	111
+fu tian ji tuan	福田集团	111
+fu xing dao gong yuan	复兴岛公园	111
+fu yong lu kou xi	阜永路口西	111
+fu zhuang gong ye qu	服装工业区	111
+fu an xian	福安县	108
+fu hua si lu	福华四路	108
+fu jiang	符江	108
+fu li you yi cheng nan qu	富力又一城南区	108
+fu lin jie	福临街	108
+fu min cun	福民村	108
+fu min guang chang	富民广场	108
+fu xing lu bei kou	复兴路北口	108
+fu bei she qu	复北社区	106
+fu hua guang chang	富华广场	106
+fu jia hang	傅家巷	106
+fu li cun	福利村	106
+fu ping	富坪	106
+fu sheng jie	福胜街	106
+fu shou cun	福寿村	106
+fu tu jiang xiang	浮图讲乡	106
+fu wen	付雯	106
+fu xi cun	洑溪村	106
+fu xian zhen	服先镇	106
+fu yang	福洋	106
+fu zhai	阜寨	106
+fu zhou guang chang	福州广场	106
+fu an gong ye qu	富安工业区	103
+fu bian xiang	抚边乡	103
+fu jian long hai shi shi ma zhen	福建龙海市石码镇	103
+fu li xin cun	福利新村	103
+fu qin xi lu dong	抚琴西路东	103
+fu qin xi lu xi	抚琴西路西	103
+fu shan	付山	103
+fu shou lu	福寿路	103
+fu tang xiang	富塘乡	103
+fu xi lu	福熙路	103
+fu ying jiu dian	福盈酒店	103
+fu an ban shi chu	阜安办事处	100
+fu da bei men	福大北门	100
+fu jia yan xiang	傅家堰乡	100
+fu jian jin jiang shi ci zao zhen	福建晋江市磁灶镇	100
+fu jian nan an shi shui tou zhen	福建南安市水头镇	100
+fu le xiao qu	富乐小区	100
+fu lv	扶闾	100
+fu ming	府明	100
+fu shan	符山	100
+fu sheng hua yuan	福盛花园	100
+fu shi cun	福石村	100
+fu shun	府顺	100
+fu xin lu kou	福新路口	100
+fu xing long	福兴隆	100
+fu xing zhong lu ma dang lu	复兴中路马当路	100
+fu yu lu kou dong	阜玉路口东	100
+fu bin xin cun	福滨新村	96
+fu chun jiang hua yuan	富春江花园	96
+fu jian jin jiang shi chen dai zhen	福建晋江市陈埭镇	96
+fu jian li gong xue xiao	福建理工学校	96
+fu jian lian you chang	福建炼油厂	96
+fu jian shi shi shi hong shan zhen	福建石狮市鸿山镇	96
+fu kang xian	阜康县	96
+fu le she qu	富乐社区	96
+fu le xiang	富乐乡	96
+fu li yuan	富丽苑	96
+fu lin xiang	福临乡	96
+fu lu miao zu xiang	富禄苗族乡	96
+fu pu	福埔	96
+fu qiao she qu	浮桥社区	96
+fu quan cun	福全村	96
+fu shi guang chang	富仕广场	96
+fu ting	福庭	96
+fu tu dian xiang	浮图店乡	96
+fu wai xi kou	阜外西口	96
+fu wai xi she qu	阜外西社区	96
+fu xi gong ye yuan qu	富溪工业园区	96
+fu xiao cao chang	附小操场	96
+fu xing bei yuan	复兴北苑	96
+fu you dao	富有道	96
+fu yuan hang	福源巷	96
+fu zi shi	夫子石	96
+fu cheng ao zong zhan	辅城坳总站	91
+fu da zhen	扶大镇	91
+fu jia chuan zhen	符家川镇	91
+fu jian hui an xian chong wu zhen	福建惠安县崇武镇	91
+fu jian jin jiang shi jin jing zhen	福建晋江市金井镇	91
+fu jian jin jiang shi yong he zhen	福建晋江市永和镇	91
+fu jian nan an shi guan qiao zhen	福建南安市官桥镇	91
+fu jian shi shi shi han jiang zhen	福建石狮市蚶江镇	91
+fu jing cun	福井村	91
+fu kan xiang	福坎乡	91
+fu le bei li	富乐北里	91
+fu lei de guang chang	福雷德广场	91
+fu li de bao yun shi keng	弗里德堡陨石坑	91
+fu ling cun	福岭村	91
+fu mei cun	福美村	91
+fu min jing ji kai fa qu	富民经济开发区	91
+fu min qu	富民区	91
+fu nan	复南	91
+fu pu she qu	福埔社区	91
+fu qiang dao	富强道	91
+fu qin nan lu	抚琴南路	91
+fu qiu shan xiang	浮丘山乡	91
+fu shan zhuang xiang	福善庄乡	91
+fu sheng she qu	福盛社区	91
+fu shou qiao	福寿桥	91
+fu si zhong	福四中	91
+fu tang cun	浮塘村	91
+fu tong xi da jie xi kou	阜通西大街西口	91
+fu xi cun	福溪村	91
+fu xing da	福星大	91
+fu xing hua yuan she qu	福星花园社区	91
+fu yang nong min cheng	富阳农民城	91
+fu yu shi chang	富裕市场	91
+fu yu yuan she qu	馥郁苑社区	91
+fu zhou dian shi zhong xin	福州电视中心	91
+fu zhuang zhen	富庄镇	91
+fu zi ling cun	父子岭村	91
+fu chun cun	福春村	84
+fu da guang chang	富达广场	84
+fu da xin qu dong men	福大新区东门	84
+fu de cun	福地村	84
+fu dong cun	福东村	84
+fu dong hang	府东巷	84
+fu dong jie	富东街	84
+fu feng	阜峰	84
+fu hua lu kou	富华路口	84
+fu hui lu	福辉路	84
+fu jian an xi xian feng cheng zhen	福建安溪县凤城镇	84
+fu jian fu ding shi bai lin zhen	福建福鼎市白琳镇	84
+fu jian jin jiang shi shen hu zhen	福建晋江市深沪镇	84
+fu jian shi shi shi ling xiu zhen	福建石狮市灵秀镇	84
+fu jian shi shi shi xiang zhi zhen	福建石狮市祥芝镇	84
+fu jiang lu	福姜路	84
+fu jin jia yuan she qu	富锦嘉园社区	84
+fu le cun	复乐村	84
+fu li da pi fa shi chang	福利达批发市场	84
+fu li ji zhen	符离集镇	84
+fu lian cun	福联村	84
+fu long yao zu xiang	福龙瑶族乡	84
+fu min dong lu	富民东路	84
+fu qian nong chang	福前农场	84
+fu qiu shan lin chang	浮邱山林场	84
+fu rong nan lu xi kou	芙蓉南路西口	84
+fu rong nan lu zhong duan	芙蓉南路中段	84
+fu run she qu	富润社区	84
+fu tie cun	福铁村	84
+fu xi gong ye qu	福溪工业区	84
+fu xing dong lu wai tan	复兴东路外滩	84
+fu xing zhuang	复兴庄	84
+fu yang cun	福洋村	84
+fu yang cun	福阳村	84
+fu yuan dong qu	福苑东区	84
+fu zhou guo lu chang	福州锅炉厂	84
+fu zhou zhan lan cheng	福州展览城	84
+fu zhuang	富庄	84
+fu zhuo yuan she qu	富卓苑社区	84
+fu ao lin he wan	富奥临河湾	75
+fu chang	福场	75
+fu chang lu	福场路	75
+fu chang si	福昌寺	75
+fu chen hua yuan	府琛花园	75
+fu dong li she qu	府东里社区	75
+fu dou cun	福斗村	75
+fu dou cun	福都村	75
+fu ge zhuang	付各庄	75
+fu gong jie	富工街	75
+fu guan zhuang xiang	富官庄乡	75
+fu hai zhen	富海镇	75
+fu he yuan bei men	富河园北门	75
+fu hui hua yuan	福慧花园	75
+fu jia tan lin chang	傅家坛林场	75
+fu jian an xi xian cheng xiang zhen	福建安溪县城厢镇	75
+fu jian de hua xian long xun zhen	福建德化县龙浔镇	75
+fu jian hu tong	富建胡同	75
+fu jian jin jiang shi chi dian zhen	福建晋江市池店镇	75
+fu jian jin jiang shi long hu zhen	福建晋江市龙湖镇	75
+fu jian long hai shi jiao mei zhen	福建龙海市角美镇	75
+fu jian shen xue yuan	福建神学院	75
+fu jiang cun	洑江村	75
+fu jiang dao	涪江道	75
+fu lian ju wei hui	妇联居委会	75
+fu long xiang	福隆乡	75
+fu lu xiang	福录乡	75
+fu lu zhen	富路镇	75
+fu meng nong chang	阜蒙农场	75
+fu min jie dao	富民街道	75
+fu pin lou	扶贫楼	75
+fu ping	浮坪	75
+fu qiang nan li she qu	富强南里社区	75
+fu qiao jie	浮桥街	75
+fu rao xiang	富饶乡	75
+fu shui zhen	敷水镇	75
+fu tai long guang chang	福泰隆广场	75
+fu xin cun	福新村	75
+fu xing bao jie dao	富兴堡街道	75
+fu xing lu shui xi yuan	复兴路水西园	75
+fu xing xin cun	福星新村	75
+fu yong lu kou nan	阜永路口南	75
+fu yu xin cun	福屿新村	75
+fu yuan bei qu	福苑北区	75
+fu zhi cun	福址村	75
+fu zhong cun	福中村	75
+fu zhou ying cai zhong xue	福州英才中学	75

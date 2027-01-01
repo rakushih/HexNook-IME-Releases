@@ -1,0 +1,7 @@
+gui ke hua she	龟壳花蛇	99
+gui bao long	瑰宝龙	95
+gui wen piao chong	龟纹瓢虫	87
+gui guan feng tou ying wu	鲑冠凤头鹦鹉	79
+gui zun yu yang zhi ji shu	鲑鳟鱼养殖技术	66
+gui de hei qiu pi yang	贵德黑裘皮羊	61
+gui shu	鱥属	61

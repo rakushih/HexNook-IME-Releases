@@ -1,0 +1,15 @@
+jue dui lu jing	绝对路径	578
+jue ce shu suan fa	决策树算法	216
+jue ce han shu	决策函数	194
+jue ce wen ti	决策问题	189
+jue ce gui ze	决策规则	158
+jue ce zhi chi xi tong	决策支持系统	158
+jue ce biao	决策表	152
+jue ce zhi ding	决策制定	134
+jue ce dan diao xing	决策单调性	93
+jue ce kong zhi	决策控制	79
+jue ce dan diao	决策单调	75
+jue ce shu xi tong	决策树系统	72
+jue ce zhun ze	决策准则	72
+jue ce ju zhen	决策矩阵	68
+jue ce yu ju	决策语句	55

@@ -1,0 +1,32 @@
+di fang bing	地方病	463
+di mi du zhi dan bai	低密度脂蛋白	288
+di ti zhong er	低体重儿	288
+di yan yin shi	低盐饮食	254
+di ba yin	蒂巴因	243
+di qi dong wu	底栖动物	237
+di gao xin	地高辛	230
+di xue tang zheng	低血糖症	198
+di chong xing yin dao yan	滴虫性阴道炎	197
+di gu pi	地骨皮	194
+di bi ji	滴鼻剂	184
+di fu zi	地肤子	176
+di yan ji	滴眼剂	163
+di gu gu zhe	骶骨骨折	157
+di fen zi gan su	低分子肝素	137
+di bing zhong qiu dan bai xue zheng	低丙种球蛋白血症	113
+di tong bi yan shui	滴通鼻炎水	113
+di er ji	滴耳剂	108
+di bai dan bai xue zheng	低白蛋白血症	101
+di qia guan jie yan	骶髂关节炎	90
+di wei bu cuo shang	骶尾部挫伤	86
+di fen zi you xuan tang gan	低分子右旋糖酐	81
+di er xin hao xi tong	第二信号系统	75
+di chong xing niao dao yan	滴虫性尿道炎	68
+di se su xing pin xue	低色素性贫血	68
+di yan yong li fu ping	滴眼用利福平	68
+di ding qu xian	滴定曲线	60
+di yi xin hao xi tong	第一信号系统	60
+di chong xing qian lie xian yan	滴虫性前列腺炎	48
+di fen zi liang gan su	低分子量肝素	48
+di jiao	骶角	48
+di lu ya xing tou tong	低颅压性头痛	48

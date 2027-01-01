@@ -1,0 +1,13 @@
+jndm	颈内动脉	250
+jn	精囊	242
+jnjm	颈内静脉	231
+jny	精囊炎	211
+jnjn	健脑胶囊	94
+jn	假怒	48
+jnbsw	健脑补肾丸	48
+jnexzl	精囊恶性肿瘤	48
+jnf	金诺芬	48
+jnfjzs	睑内翻矫正术	48
+jnyqp	健脑益气片	48
+jnyy	金牛眼药	48
+jnzyt	解脲支原体	48

@@ -1,0 +1,342 @@
+fu zhu ren yi shi	副主任医师	1015
+fu zhu sheng zhi ji shu	辅助生殖技术	474
+fu ying yi yuan	妇婴医院	334
+fu mo tou xi	腹膜透析	332
+fu he shang	复合伤	305
+fu he wei sheng su	复合维生素	295
+fu shan	傅山	285
+fu she sun shang	辐射损伤	276
+fu fang dan can pian	复方丹参片	271
+fu wei	腹围	268
+fu zhu ren yao shi	副主任药师	263
+fu shi	复视	258
+fu zheng gu ben	扶正固本	257
+fu rong xue xing hu jun	副溶血性弧菌	252
+fu shang han	副伤寒	249
+fu fang dan can di wan	复方丹参滴丸	246
+fu pai suan	氟哌酸	245
+fu qiang gan ran	腹腔感染	245
+fu fang gan cao pian	复方甘草片	243
+fu nan zuo tong	呋喃唑酮	241
+fu you dong wu	浮游动物	240
+fu gu gou shan	腹股沟疝	236
+fu jiao gan shen jing	副交感神经	233
+fu bu sun shang	腹部损伤	216
+fu qiang ji ye	腹腔积液	211
+fu qiang jing dan nang qie chu shu	腹腔镜胆囊切除术	201
+fu gu zheng	氟骨症	200
+fu gu gou lin ba jie	腹股沟淋巴结	194
+fu fang lin suan ke dai yin	复方磷酸可待因	191
+fu zhu dong mai liu	腹主动脉瘤	189
+fu nan xi lin	呋喃西林	182
+fu fang a jiao jiang	复方阿胶浆	181
+fu ma di bi ye	呋麻滴鼻液	174
+fu yi xian an	氟乙酰胺	167
+fu lie	腹裂	163
+fu fang teng	扶芳藤	160
+fu fang xin nuo ming	复方新诺明	160
+fu hua pao mo	氟化泡沫	160
+fu gu bing	氟骨病	147
+fu ke qian jin pian	妇科千金片	147
+fu fang an fen wan an jiao nang	复方氨酚烷胺胶囊	145
+fu fang ban lan gen ke li	复方板蓝根颗粒	144
+fu fang a mi san qin pian	复方阿米三嗪片	140
+fu fang gan cao he ji	复方甘草合剂	140
+fu he ji	复合剂	140
+fu nan tuo yin	呋喃妥因	140
+fu mo tou xi ye	腹膜透析液	137
+fu fang cha jian ma huang jian pian	复方茶碱麻黄碱片	135
+fu qing song ruan gao	肤轻松软膏	135
+fu fang li xue ping pian	复方利血平片	133
+fu fang dang gui zhu she ye	复方当归注射液	131
+fu fang hao jia mi	复方蒿甲醚	129
+fu fang jiang ya pian	复方降压片	129
+fu zi li zhong wan	附子理中丸	127
+fu fang an ji suan	复方氨基酸	125
+fu fang de fen nuo zhi pian	复方地芬诺酯片	125
+fu fang gan mao ling pian	复方感冒灵片	125
+fu luo sha xing	氟罗沙星	125
+fu nei shan	腹内疝	125
+fu gu gou shan xiu bu shu	腹股沟疝修补术	121
+fu ke qian jin jiao nang	妇科千金胶囊	121
+fu fang a si pi lin	复方阿司匹林	118
+fu mo hou xue zhong	腹膜后血肿	118
+fu fang cao shan hu han pian	复方草珊瑚含片	116
+fu jiao gan shen jing xi tong	副交感神经系统	116
+fu ling duo tang	茯苓多糖	116
+fu fang an fen wan an	复方氨酚烷胺	113
+fu fang an fen wan an pian	复方氨酚烷胺片	113
+fu fang huang lian su pian	复方黄连素片	113
+fu pai suan jiao nang	氟哌酸胶囊	113
+fu fang gan cao kou fu rong ye	复方甘草口服溶液	110
+fu fang ju wei tong dian cha ji	复方聚维酮碘搽剂	110
+fu kang zuo jiao nang	氟康唑胶囊	110
+fu mo te luo	福莫特罗	110
+fu sai mi zhu she ye	呋塞米注射液	110
+fu fang gan cao kou fu ye	复方甘草口服液	105
+fu fang de fen nuo zhi	复方地芬诺酯	101
+fu kang pian	妇康片	101
+fu kang zuo zhu she ye	氟康唑注射液	101
+fu nan zuo tong pian	呋喃唑酮片	101
+fu wen xue	肤纹学	101
+fu fang bi yan gao	复方鼻炎膏	98
+fu fang bie jia ruan gan pian	复方鳖甲软肝片	98
+fu fang huang an jia e zuo	复方磺胺甲恶唑	98
+fu fang ma yi huo luo jiao nang	复方蚂蚁活络胶囊	98
+fu yang ke li	肤痒颗粒	98
+fu bi xia dong mai	腹壁下动脉	94
+fu fang an ji suan zhu she ye	复方氨基酸注射液	94
+fu fang jia yang na ming jiao nang	复方甲氧那明胶囊	94
+fu fang qing yang hua lv pian	复方氢氧化铝片	94
+fu fang gu tai zhu she ye	复方骨肽注射液	90
+fu fang lu gan shi xi ji	复方炉甘石洗剂	90
+fu fang xian zhu li ye	复方鲜竹沥液	90
+fu fang xiao hua mei jiao nang	复方消化酶胶囊	90
+fu bi cheng xing shu	腹壁成形术	86
+fu fang gan jin gao pian	复方肝浸膏片	86
+fu fang ku can zhu she ye	复方苦参注射液	86
+fu fang qing dai wan	复方青黛丸	86
+fu fang xiao hua mei	复方消化酶	86
+fu fang xue shuan tong jiao nang	复方血栓通胶囊	86
+fu gai yi chi xiu fu	覆盖义齿修复	86
+fu he an ji suan	复合氨基酸	86
+fu hong xi bao ti bing	附红细胞体病	86
+fu ma suan kui liu ping pian	富马酸喹硫平片	86
+fu qiang chuan ci shu	腹腔穿刺术	86
+fu zheng hua yu jiao nang	扶正化瘀胶囊	86
+fu zheng hua yu pian	扶正化瘀片	86
+fu bi zheng xing shu	腹壁整形术	81
+fu fang du zhong jian gu ke li	复方杜仲健骨颗粒	81
+fu fang lu hui jiao nang	复方芦荟胶囊	81
+fu fang que nuo tong pian	复方炔诺酮片	81
+fu ge lie bo tang	伏格列波糖	81
+fu hou	腹厚	81
+fu ke shi wei pian	妇科十味片	81
+fu ming jiao nang	复明胶囊	81
+fu ming pian	复明片	81
+fu mo hou chu xue	腹膜后出血	81
+fu nv yang xue wan	妇女养血丸	81
+fu shen jing jie liu	副神经节瘤	81
+fu yan jing pian	妇炎净片	81
+fu fang an wei jiao nang	复方氨维胶囊	75
+fu fang dang can pian	复方党参片	75
+fu fang du zhong jiao nang	复方杜仲胶囊	75
+fu fang gan cao suan gan pian	复方甘草酸苷片	75
+fu fang gan mao ling ke li	复方感冒灵颗粒	75
+fu fang hong dou shan jiao nang	复方红豆杉胶囊	75
+fu fang lv suan bi pian	复方铝酸铋片	75
+fu fang tai zi can ke li	复方太子参颗粒	75
+fu fang xuan ju jiao nang	复方玄驹胶囊	75
+fu fang yi zhi hao ke li	复方一枝蒿颗粒	75
+fu fang zhang nao ding	复方樟脑酊	75
+fu ma suan bi suo luo er pian	富马酸比索洛尔片	75
+fu ma suan ya tie	富马酸亚铁	75
+fu mai tang	复脉汤	75
+fu pi	副脾	75
+fu biao zheng hong hua you	斧标正红花油	68
+fu chan ke hu li xue	妇产科护理学	68
+fu fa xing duo ruan gu yan	复发性多软骨炎	68
+fu fang dan can zhu she ye	复方丹参注射液	68
+fu fang gan cao han pian	复方甘草含片	68
+fu fang gan cao ma huang jian pian	复方甘草麻黄碱片	68
+fu fang gan jin gao jiao nang	复方肝浸膏胶囊	68
+fu fang gong ying jiao nang	复方公英胶囊	68
+fu fang huang an jia e zuo pian	复方磺胺甲恶唑片	68
+fu fang liang mian zhen han pian	复方两面针含片	68
+fu fang lv hua na	复方氯化钠	68
+fu fang mi fei si tong pian	复方米非司酮片	68
+fu fang peng sha rong ye	复方硼砂溶液	68
+fu fang shuang hua pian	复方双花片	68
+fu fang tu jin pi ding	复方土槿皮酊	68
+fu fang yi mu kou fu ye	复方益母口服液	68
+fu fang yu xing cao he ji	复方鱼腥草合剂	68
+fu fang zhen zhu kou chuang ke li	复方珍珠口疮颗粒	68
+fu fang zuo que nuo yun tong	复方左炔诺孕酮	68
+fu fen nai jing	氟奋乃静	68
+fu ke zhi dai pian	妇科止带片	68
+fu ke zhi yang jiao nang	妇科止痒胶囊	68
+fu ma suan fu mo te luo	富马酸福莫特罗	68
+fu nan guo tang gan mei	呋喃果糖苷酶	68
+fu nian bing du	副粘病毒	68
+fu ning jiao nang	妇宁胶囊	68
+fu ping jiao nang	妇平胶囊	68
+fu shen ning jiao nang	复肾宁胶囊	68
+fu xi de suan na	夫西地酸钠	68
+fu xin pu li na pian	福辛普利钠片	68
+fu biao qu feng you	斧标驱风油	60
+fu da la bin	氟达拉滨	60
+fu duo si tan	福多司坦	60
+fu fang bao he nao ruan gao	复方薄荷脑软膏	60
+fu fang bei mu lv hua an pian	复方贝母氯化铵片	60
+fu fang ben jia suan ding	复方苯甲酸酊	60
+fu fang cang hong hua you	复方藏红花油	60
+fu fang chuan bei jing pian	复方川贝精片	60
+fu fang dan can ke li	复方丹参颗粒	60
+fu fang dan can wan	复方丹参丸	60
+fu fang de sai mi song ru gao	复方地塞米松乳膏	60
+fu fang gan cao suan gan	复方甘草酸苷	60
+fu fang gang ren pian	复方岗稔片	60
+fu fang ha qing jiao nang	复方蛤青胶囊	60
+fu fang hai chuan jiao nang	复方咳喘胶囊	60
+fu fang ka tuo pu li pian	复方卡托普利片	60
+fu fang liu ju pian	复方柳菊片	60
+fu fang liu suan xin mei su	复方硫酸新霉素	60
+fu fang mu ni zi qi ke li	复方木尼孜其颗粒	60
+fu fang pu gong ying zhu she ye	复方蒲公英注射液	60
+fu fang qu an nai de ru gao	复方曲安奈德乳膏	60
+fu fang qu chong ban jiu ju wan	复方驱虫斑鸠菊丸	60
+fu fang san qi jiao nang	复方三七胶囊	60
+fu fang tan suan gai ke li	复方碳酸钙颗粒	60
+fu fang tong kang zuo ru gao	复方酮康唑乳膏	60
+fu fang tong kang zuo ruan gao	复方酮康唑软膏	60
+fu fang wei dan bai mei ke li	复方胃蛋白酶颗粒	60
+fu fang wei dan bai mei san	复方胃蛋白酶散	60
+fu fang wei ning jiao nang	复方胃宁胶囊	60
+fu fang xi ling jie du pian	复方西羚解毒片	60
+fu fang xin mei su ruan gao	复方新霉素软膏	60
+fu fang xing xiang tu er feng	复方杏香兔耳风	60
+fu fang yi mu cao gao	复方益母草膏	60
+fu fang zao ren jiao nang	复方枣仁胶囊	60
+fu gu gou ren dai	腹股沟韧带	60
+fu ji dong dan bai	辅肌动蛋白	60
+fu ke fen qing wan	妇科分清丸	60
+fu ke qian jin xi ye	妇科千金洗液	60
+fu ke zai zao wan	妇科再造丸	60
+fu lv xi lin na	氟氯西林钠	60
+fu mo hou nong zhong	腹膜后脓肿	60
+fu nan liu an pian	呋喃硫胺片	60
+fu nan tuo yin chang rong pian	呋喃妥因肠溶片	60
+fu nan xi lin rong ye	呋喃西林溶液	60
+fu qiang jing pi qie chu shu	腹腔镜脾切除术	60
+fu ru qie chu shu	副乳切除术	60
+fu shou jiao nang	福寿胶囊	60
+fu ta an pian	氟他胺片	60
+fu yan kang fu pian	妇炎康复片	60
+fu yan xiao kou fu ye	妇炎消口服液	60
+fu zheng san jie he ji	扶正散结合剂	60
+fu an ding	氟安定	48
+fu bao mi ding pian	氟胞嘧啶片	48
+fu ding suan	氟啶酸	48
+fu fa xing a fu ta kui yang	复发性阿弗他溃疡	48
+fu fang a si pi lin pian	复方阿司匹林片	48
+fu fang an fen wan an ke li	复方氨酚烷胺颗粒	48
+fu fang an min hu zhang jiao nang	复方氨敏虎杖胶囊	48
+fu fang bai bu zhi hai tang jiang	复方百部止咳糖浆	48
+fu fang ban mao jiao nang	复方斑蝥胶囊	48
+fu fang bao he nao	复方薄荷脑	48
+fu fang bei wu wei zi pian	复方北五味子片	48
+fu fang ben hai la ming cha ji	复方苯海拉明搽剂	48
+fu fang ben jia suan ruan gao	复方苯甲酸软膏	48
+fu fang ben zuo ka yin ning jiao	复方苯佐卡因凝胶	48
+fu fang ben zuo ka yin ruan gao	复方苯佐卡因软膏	48
+fu fang bu gu zhi ke li	复方补骨脂颗粒	48
+fu fang cha jian ma huang jian	复方茶碱麻黄碱	48
+fu fang chai hu an shen ke li	复方柴胡安神颗粒	48
+fu fang chen xiang wei pian	复方陈香胃片	48
+fu fang chong cao kou fu ye	复方虫草口服液	48
+fu fang chuan xin lian pian	复方穿心莲片	48
+fu fang cu suan fu qing song ding	复方醋酸氟轻松酊	48
+fu fang de fu kou fu ye	复方地茯口服液	48
+fu fang e shu you ruan jiao nang	复方莪术油软胶囊	48
+fu fang feng shi ning pian	复方风湿宁片	48
+fu fang fu mi song ruan gao	复方氟米松软膏	48
+fu fang gan jin gao tang jiang	复方肝浸膏糖浆	48
+fu fang gan mao jiao nang	复方感冒胶囊	48
+fu fang gan mao ling jiao nang	复方感冒灵胶囊	48
+fu fang gan mao pian	复方感冒片	48
+fu fang gu an xian an	复方谷氨酰胺	48
+fu fang gu an xian an ke li	复方谷氨酰胺颗粒	48
+fu fang he xue wan	复方和血丸	48
+fu fang huang bai ye	复方黄柏液	48
+fu fang huang lian su pian	复方黄莲素片	48
+fu fang huang song xi ye	复方黄松洗液	48
+fu fang huang teng xi ye	复方黄藤洗液	48
+fu fang ji xiang cao han pian	复方吉祥草含片	48
+fu fang jia de yun tong pian	复方甲地孕酮片	48
+fu fang jia xiao zuo yin dao shuan	复方甲硝唑阴道栓	48
+fu fang jiao cai suan zhi shuan	复方角菜酸酯栓	48
+fu fang jin yin hua ke li	复方金银花颗粒	48
+fu fang jing jie xun xi ji	复方荆芥熏洗剂	48
+fu fang ju geng zhi hai pian	复方桔梗止咳片	48
+fu fang kang na le shuang	复方康纳乐霜	48
+fu fang ku can xi ji	复方苦参洗剂	48
+fu fang ku mu xiao yan pian	复方苦木消炎片	48
+fu fang kui ning zhu she ye	复方奎宁注射液	48
+fu fang lin suan ke dai yin pian	复方磷酸可待因片	48
+fu fang ling jiao jiang ya pian	复方羚角降压片	48
+fu fang liu huang ru gao	复方硫黄乳膏	48
+fu fang lu ding pian	复方芦丁片	48
+fu fang lu gan shi wai yong san	复方炉甘石外用散	48
+fu fang lu xian cao ke li	复方鹿仙草颗粒	48
+fu fang luo bu ma pian	复方罗布麻片	48
+fu fang lv hua na zhu she ye	复方氯化钠注射液	48
+fu fang lv yi ding han shu ye	复方氯已定含漱液	48
+fu fang lv zuo sha zong pian	复方氯唑沙宗片	48
+fu fang mu xiang xiao bo jian pian	复方木香小檗碱片	48
+fu fang nan ban lan gen ke li	复方南板蓝根颗粒	48
+fu fang pei gan tie an pian	复方胚肝铁铵片	48
+fu fang pu qin pian	复方蒲芩片	48
+fu fang qian zheng gao	复方牵正膏	48
+fu fang qing guo ke li	复方青果颗粒	48
+fu fang re fu san	复方热敷散	48
+fu fang san qi pian	复方三七片	48
+fu fang shan lang dang jian ruan gao	复方山莨菪碱软膏	48
+fu fang she dan chuan bei mo	复方蛇胆川贝末	48
+fu fang she dan chuan bei san	复方蛇胆川贝散	48
+fu fang shi suan ru gan jun pian	复方嗜酸乳杆菌片	48
+fu fang shi wei jiao nang	复方石韦胶囊	48
+fu fang shou can yi zhi jiao nang	复方手参益智胶囊	48
+fu fang shui yang suan rong ye	复方水杨酸溶液	48
+fu fang tong ye shao shang you	复方桐叶烧伤油	48
+fu fang wan nian qing jiao nang	复方万年青胶囊	48
+fu fang wei mo su jiao nang	复方胃膜素胶囊	48
+fu fang wu wei zi ding	复方五味子酊	48
+fu fang xiong dan yi gan jiao nang	复方熊胆乙肝胶囊	48
+fu fang xue shuan tong ruan jiao nang	复方血栓通软胶囊	48
+fu fang yi gan wan	复方益肝丸	48
+fu fang yi xian shui yang suan	复方乙酰水杨酸	48
+fu fang yin qiao an min jiao nang	复方银翘氨敏胶囊	48
+fu fang yu xing cao jiao nang	复方鱼腥草胶囊	48
+fu fang yu xing cao ruan jiao nang	复方鱼腥草软胶囊	48
+fu fang zhang nao ru gao	复方樟脑乳膏	48
+fu gan lin kou fu ye	馥感啉口服液	48
+fu ge lie bo tang jiao nang	伏格列波糖胶囊	48
+fu guan	腹管	48
+fu gui qin	氟桂嗪	48
+fu he chao sheng xin dong tu	负荷超声心动图	48
+fu he ru suan jun jiao nang	复合乳酸菌胶囊	48
+fu he xing kui yang	复合性溃疡	48
+fu kang ning jiao nang	妇康宁胶囊	48
+fu ke bai dai gao	妇科白带膏	48
+fu ke bai feng jiao nang	妇科白凤胶囊	48
+fu ke zhi dai jiao nang	妇科止带胶囊	48
+fu li kang zuo pian	伏立康唑片	48
+fu liang	伏梁	48
+fu luo sha xing zhu she ye	氟罗沙星注射液	48
+fu ma suan kui liu ping	富马酸喹硫平	48
+fu ma suan tong ti fen	富马酸酮替芬	48
+fu ma suan yi bing bi lun pian	富马酸异丙吡仑片	48
+fu ma xi ni	氟马西尼	48
+fu mai ding jiao nang	复脉定胶囊	48
+fu mo hou chong qi zao ying	腹膜后充气造影	48
+fu mo hou e xing zhong liu	腹膜后恶性肿瘤	48
+fu mo wai pou gong chan shu	腹膜外剖宫产术	48
+fu nan jia quan	呋喃甲醛	48
+fu nan liu an	呋喃硫胺	48
+fu nan tan ding	呋喃坦啶	48
+fu nv tong jing wan	妇女痛经丸	48
+fu pai ding chun pian	氟哌啶醇片	48
+fu pei bin	傅培彬	48
+fu qin	茯芩	48
+fu she kang shuan mei	蝮蛇抗栓酶	48
+fu she xing bai nei zhang	辐射性白内障	48
+fu xin pu li na	福辛普利钠	48
+fu xin pu li pian	福辛普利片	48
+fu xue kang ke li	妇血康颗粒	48
+fu xue kou fu ye	富血口服液	48
+fu yan kang fu jiao nang	妇炎康复胶囊	48
+fu yan kang pian	妇炎康片	48
+fu yan kang wan	妇炎康丸	48
+fu yan tai ke li	妇炎泰颗粒	48
+fu yue kang jiao nang	妇月康胶囊	48
+fu zheng nv zhen su	扶正女贞素	48

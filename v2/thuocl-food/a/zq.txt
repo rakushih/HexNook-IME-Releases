@@ -1,0 +1,9 @@
+zqhg	重庆火锅	304
+zqlhg	重庆老火锅	124
+zqlzj	重庆辣子鸡	123
+zqszy	重庆水煮鱼	115
+zqmxw	重庆毛血旺	94
+zqdsb	长清大素包	65
+zqksj	重庆口水鸡	65
+zqhgy	重庆火锅鱼	55
+zqfmdg	长崎蜂蜜蛋糕	50

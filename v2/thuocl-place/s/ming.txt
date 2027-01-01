@@ -1,0 +1,95 @@
+ming ni su da zhou	明尼苏达州	302
+ming zhu guang chang	明珠广场	252
+ming guang lu	明光路	244
+ming hu	明湖	241
+ming xing cun	明星村	228
+ming yuan	明园	218
+ming shan xian	名山县	207
+ming zhu hua yuan	明珠花园	198
+ming dou da jiu dian	名都大酒店	184
+ming zhu xue xiao	明珠学校	173
+ming de xue xiao	明德学校	170
+ming fa shang ye guang chang	明发商业广场	170
+ming zhu gong ye yuan	明珠工业园	167
+ming fa bin jiang xin cheng	明发滨江新城	163
+ming lian	明廉	162
+ming xi kou zhen	明溪口镇	154
+ming luo	名罗	149
+ming zhu dao	明珠道	149
+ming de men xiao qu	明德门小区	148
+ming li xiang	明礼乡	147
+ming yue gang wan	明月港湾	147
+ming guang cun	明光村	144
+ming de guang chang	明德广场	141
+ming qing huang jia ling qin	明清皇家陵寝	141
+ming huang la xiang gong	明皇蜡像宫	138
+ming zhu yuan	明珠苑	137
+ming huang	鸣凰	132
+ming hua xin cun	明华新村	131
+ming zhu lu kou	明珠路口	130
+ming yu	明峪	129
+ming zhu bin guan	明珠宾馆	128
+ming zhong xiang	明中乡	127
+ming ri guang chang	明日广场	124
+ming dou jiu dian	名都酒店	123
+ming xing cheng	明星城	123
+ming cheng gang wan	名城港湾	120
+ming ri xin cheng	明日新城	120
+ming shi yuan	名仕园	120
+ming gong lu jie dao	铭功路街道	115
+ming ya yuan	铭雅苑	115
+ming zhai	明斋	115
+ming zhu xin cun	明珠新村	115
+ming gu gong yuan	明故宫苑	113
+ming shi jia yuan	名仕家园	113
+ming liu hua yuan	名流花园	111
+ming zhu gong yu	明珠公寓	111
+ming jia hua yuan	名佳花园	108
+ming cheng hua yuan	名城花园	106
+ming hu shan zhuang	明湖山庄	106
+ming hui hua yuan	明辉花园	106
+ming zhu er lu	明珠二路	106
+ming hu	铭湖	103
+ming sha nao xiang	明沙淖乡	103
+ming sheng lu	明胜路	103
+ming shi jia yuan	名仕嘉园	103
+ming ai	铭爱	100
+ming jiang zhen	明姜镇	100
+ming qing lu	明清路	100
+ming zhu da shi chang	明珠大市场	100
+ming dai yang cheng ba jing	明代羊城八景	96
+ming guang qiao bei	明光桥北	96
+ming hu ya ju	名湖雅居	96
+ming lu xiang	鸣鹿乡	96
+ming yue dian	明月店	96
+ming zhen gong	明真宫	96
+ming zhou zhen	洺州镇	96
+ming dou ya yuan	明都雅苑	91
+ming guang qiao nan	明光桥南	91
+ming jue	名珏	91
+ming ting gong yuan	名亭公园	91
+ming yi he xiang	鸣矣河乡	91
+ming yue gong yuan	明月公园	91
+ming zhu ying ju yuan	明珠影剧院	91
+ming de man zu xiang	明德满族乡	84
+ming guang cun xi zhan	明光村西站	84
+ming hu jie dao	明湖街道	84
+ming jia jia yuan	名嘉佳园	84
+ming jiu xiang	鸣鹫乡	84
+ming liang hu tong	明亮胡同	84
+ming long zhen	鸣龙镇	84
+ming xin cun	明新村	84
+ming cheng zuo an hua yuan	名城左岸花园	75
+ming gao xiang	鸣皋乡	75
+ming guan dian xiang	明官店乡	75
+ming guang qiao dong	明光桥东	75
+ming jie hua yuan	名街花园	75
+ming jue xiang	明觉乡	75
+ming kou zhen	洺口镇	75
+ming liu hua yuan she qu	名流花园社区	75
+ming lou xin cun	明楼新村	75
+ming shan xiang	名山乡	75
+ming shui man zu xiang	明水满族乡	75
+ming yu fang	鸣玉坊	75
+ming zhu xian hong qiao lu zhan	明珠线虹桥路站	75
+ming zhu zhuang shi shi chang	明珠装饰市场	75

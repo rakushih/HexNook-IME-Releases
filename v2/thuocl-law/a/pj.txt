@@ -1,0 +1,13 @@
+pjsx	判决生效	368
+pjzy	瓶颈制约	270
+pjzx	判决执行	212
+pj	姘居	192
+pjwz	票据伪造	70
+pjdzzq	判决定罪准确	68
+pjhywx	判决婚姻无效	43
+pjskr	票据收款人	42
+pjcdr	票据承兑人	36
+pjlj	判决理据	25
+pjpczy	普及破产主义	23
+pjhxy	平均化效应	21
+pjyf	票据议付	12

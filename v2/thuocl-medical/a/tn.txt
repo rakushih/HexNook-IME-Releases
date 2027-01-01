@@ -1,0 +1,12 @@
+tnbsb	糖尿病肾病	309
+tnbqq	糖尿病前期	293
+tnx	推拿学	243
+tnx	天南星	218
+tnlyc	糖耐量异常	197
+tnl	泰诺林	175
+tnph	体内平衡	150
+tnbhm	糖尿病昏迷	125
+tnbxsb	糖尿病性肾病	118
+tnljn	糖尿乐胶囊	113
+tnnsp	托尼萘酸片	48
+tnzlx	推拿治疗学	48

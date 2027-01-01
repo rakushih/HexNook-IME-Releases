@@ -1,0 +1,8 @@
+lin shi dui xiang	临时对象	358
+lin jie ju zhen	邻接矩阵	346
+lin jie biao	邻接表	341
+lin jie zi yuan	临界资源	258
+lin shi biao kong jian	临时表空间	244
+lin jie guan xi	邻接关系	176
+lin jie biao jie gou	邻接表结构	107
+lin jie kong zhi	临界控制	62

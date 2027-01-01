@@ -1,0 +1,213 @@
+xing zheng zhong xin	行政中心	341
+xing zheng fu wu zhong xin	行政服务中心	331
+xing tai shi	邢台市	323
+xing fu lu	幸福路	277
+xing yang shi	荥阳市	263
+xing hua shi	兴化市	258
+xing hua cun	杏花村	251
+xing yi shi	兴义市	248
+xing hua ling	杏花岭	243
+xing ping shi	兴平市	240
+xing ye lu	兴业路	238
+xing fa	兴发	230
+xing da	兴达	229
+xing qing lu	兴庆路	220
+xing long cun	兴隆村	219
+xing zheng ban gong lou	行政办公楼	216
+xing fu da jie	幸福大街	207
+xing long jie	兴隆街	203
+xing fu guang chang	幸福广场	198
+xing fu xiao qu	幸福小区	198
+xing fu hua yuan	幸福花园	195
+xing hua lu	兴华路	195
+xing fu jia	幸福家	193
+xing bin	兴宾	187
+xing du	星都	183
+xing guang cun	星光村	183
+xing hai guang chang	星海广场	182
+xing zhi zhong xue	行知中学	181
+xing zhou	兴州	181
+xing guo lu	兴国路	179
+xing fu xin cun	幸福新村	177
+xing hai wan	星海湾	177
+xing huo cun	星火村	177
+xing fu zhong lu	幸福中路	176
+xing hua bei jie	兴华北街	174
+xing hai ming cheng	星海名城	173
+xing tai shi qiao dong qu	邢台市桥东区	171
+xing gang	兴港	169
+xing ye gong si	兴业公司	169
+xing gang	星港	168
+xing shou	兴寿	167
+xing ning xian	兴宁县	166
+xing hai da dao	兴海大道	163
+xing qing gong yuan	兴庆公园	163
+xing wang cun	兴旺村	158
+xing dong ji chang	兴东机场	156
+xing hua lu	兴化路	156
+xing shan si xi jie	兴善寺西街	156
+xing hai gong yuan	星海公园	152
+xing fu lu kou	幸福路口	151
+xing shan	星山	151
+xing han lu	星汉路	150
+xing hua yuan	兴华园	150
+xing hui dong lu	星辉东路	150
+xing he guo ji	星河国际	149
+xing lin xiao qu	杏林小区	149
+xing tang si xiang	兴唐寺乡	148
+xing han lu	兴汉路	147
+xing han men	兴汉门	147
+xing long zhuang	兴隆庄	147
+xing sheng	兴胜	145
+xing wei	兴卫	145
+xing yang	兴阳	145
+xing yu hua fu	星雨华府	145
+xing hua zhong xue	兴华中学	144
+xing long jia yuan	兴隆家园	144
+xing shan	杏山	143
+xing shan si dong jie	兴善寺东街	143
+xing hua cun	兴华村	141
+xing fu san cun	幸福三村	138
+xing yang xian	荥阳县	138
+xing hua xiao qu	兴华小区	137
+xing tan zhen zheng fu	杏坛镇政府	137
+xing he	兴河	136
+xing hua bin guan	兴华宾馆	136
+xing hua nan xiao qu	兴华南小区	135
+xing ye xi lu	兴业西路	135
+xing hua gong si	兴华公司	131
+xing li	兴礼	129
+xing cheng shang xia	星城商厦	128
+xing guang hua yuan	星光花园	128
+xing ping xian	兴平县	128
+xing dou hua yuan	兴都花园	127
+xing fu yi cun	幸福一村	127
+xing hua jie dao	杏花街道	127
+xing hua lu jie dao	兴华路街道	127
+xing yuan jia yuan	兴元嘉园	127
+xing ye da jie	兴业大街	125
+xing shan lu	杏山路	124
+xing dong	杏东	123
+xing long qu	兴隆区	123
+xing nan	杏南	123
+xing bei	兴北	121
+xing zhou hua yuan	星洲花园	121
+xing hua xian	兴化县	120
+xing xi	行西	120
+xing cheng xian	兴城县	118
+xing hu lu	兴湖路	118
+xing hua ling jie dao	杏花岭街道	118
+xing shou zhen zheng fu	兴寿镇政府	118
+xing tan xiao xue	杏坛小学	118
+xing fu er cun	幸福二村	117
+xing shi	行实	117
+xing bo	邢博	115
+xing kou zhen	邢口镇	115
+xing long tun	兴隆屯	115
+xing ming lu	星明路	115
+xing hang	杏杭	113
+xing long tai xi bo zu zhen	兴隆台锡伯族镇	113
+xing shan cun	杏山村	113
+xing ge zhuang cun	邢各庄村	111
+xing huan	兴环	111
+xing qiao	兴乔	111
+xing qiao cun	星桥村	111
+xing shou cun	兴寿村	111
+xing zhai xiang	杏寨乡	111
+xing ge zhuang	邢各庄	108
+xing min cun	星民村	108
+xing sheng she qu	兴胜社区	108
+xing zuo shang xia	星座商厦	108
+xing fu dian ying yuan	幸福电影院	106
+xing gong xiao qu	行宫小区	106
+xing hai xue xiao	兴海学校	106
+xing long zhai	兴隆寨	106
+xing qiao jie	星桥街	106
+xing sheng cun	兴胜村	106
+xing yun xiao qu	兴云小区	106
+xing da ji tuan	兴达集团	103
+xing fu mei de	幸福美地	103
+xing gang da dao	兴港大道	103
+xing hua hu tong	兴华胡同	103
+xing hui cun	星辉村	103
+xing huo dong hang	星火东巷	103
+xing jia qiao	邢家桥	103
+xing ning qiao dong	兴宁桥东	103
+xing tian	杏田	103
+xing yi xian	兴义县	103
+xing hua	兴花	100
+xing lian cun	星联村	100
+xing shou zhan	兴寿站	100
+xing dou yuan xiao qu	兴都苑小区	96
+xing fu da jiu dian	幸福大酒店	96
+xing ge zhuang nan zhan	邢各庄南站	96
+xing hou	杏后	96
+xing tan jiao tong zhong xin	杏坛交通中心	96
+xing xi xiang	星溪乡	96
+xing yao zhen	星耀镇	96
+xing ye zhong lu	兴业中路	96
+xing fu dong qu	幸福东区	91
+xing fu tun	幸福屯	91
+xing hua er lu	兴华二路	91
+xing huo da xia	星火大厦	91
+xing kao	行考	91
+xing lian zhong xue	杏联中学	91
+xing meng meng gu zu xiang	兴蒙蒙古族乡	91
+xing qing gong yuan bei men	兴庆公园北门	91
+xing shan cun	兴山村	91
+xing wang hu tong	兴旺胡同	91
+xing wu lin cun	兴武林村	91
+xing ye dong lu	兴业东路	91
+xing zheng jie xi kou	兴政街西口	91
+xing an bao cun	兴安堡村	84
+xing an bin guan	兴安宾馆	84
+xing cun cun	杏村村	84
+xing gong hua yuan	行宫花园	84
+xing gong lu kou	行宫路口	84
+xing gong she qu	行宫社区	84
+xing hai guan li qu	兴海管理区	84
+xing hai yu chang	星海浴场	84
+xing hua cun	星华村	84
+xing jia wu cun	邢家坞村	84
+xing jia yao xiang	邢家要乡	84
+xing ling zi xiang	杏岭子乡	84
+xing long miao zu xiang	兴隆苗族乡	84
+xing qiao zhen	星桥镇	84
+xing shan si xi jie xi kou	兴善寺西街西口	84
+xing sheng jie xi kou	兴盛街西口	84
+xing wei cun	兴围村	84
+xing zhai	杏宅	84
+xing zheng qu she qu	行政区社区	84
+xing ban she qu	杏坂社区	75
+xing can yi yuan	星灿医院	75
+xing cuo cun	型厝村	75
+xing dou jia yuan	星都家园	75
+xing fang dong li she qu	兴房东里社区	75
+xing feng bei da jie	兴丰北大街	75
+xing feng jie nan kou	兴丰街南口	75
+xing fu he qiao	幸福河桥	75
+xing fu jie kou	幸福街口	75
+xing fu san cun she qu	幸福三村社区	75
+xing fu ying yuan	幸福影院	75
+xing ge zhuang bei zhan	邢各庄北站	75
+xing ge zhuang cun	兴各庄村	75
+xing guan lu jie dao	兴关路街道	75
+xing he chao xian zu xiang	兴和朝鲜族乡	75
+xing he ju wei hui	星河居委会	75
+xing he lu dong	星河路东	75
+xing he lu xi	星河路西	75
+xing hua shui zu xiang	兴华水族乡	75
+xing hua tian hu tong	杏花天胡同	75
+xing hua xi li she qu	杏花西里社区	75
+xing huo chao xian zu xiang	星火朝鲜族乡	75
+xing jia xiao qu	兴家小区	75
+xing ju wei hui	星居委会	75
+xing kang bei lu	兴康北路	75
+xing lin ma luan wan	杏林马銮湾	75
+xing ma xiang	兴马乡	75
+xing ming hu du jia cun	星明湖度假村	75
+xing shan jie dao	杏山街道	75
+xing sheng da xia	兴盛大厦	75
+xing shou dai chang	兴手袋厂	75
+xing tian she qu	杏田社区	75
+xing yuan cun wei hui	杏元村委会	75

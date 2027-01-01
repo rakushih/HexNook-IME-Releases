@@ -1,0 +1,68 @@
+you xian dui lie	优先队列	400
+you xu ji he	有序集合	342
+you jian fu wu qi	邮件服务器	318
+you xu shu zu	有序数组	312
+you xu biao	有序表	285
+you xiang wu huan tu	有向无环图	282
+you fu hao shu	有符号数	275
+you xian ji dui lie	优先级队列	275
+you xiao wei	有效位	267
+you xu guang bo	有序广播	254
+you wai lian jie	右外连接	253
+you xi kai fa zhe	游戏开发者	237
+you ming guan dao	有名管道	227
+you xi fu wu qi	游戏服务器	227
+you xi kuang jia	游戏框架	225
+you xu lian biao	有序链表	225
+you hua ji qiao	优化技巧	224
+you xian zhuang tai ji	有限状态机	224
+you xiao zi fu	有效字符	221
+you sun ya suo	有损压缩	218
+you jian du xue xi	有监督学习	213
+you hua cao zuo	优化操作	208
+you xiu cheng xu yuan	优秀程序员	206
+you xiao zhuang tai	有效状态	199
+you xiao xing jian cha	有效性检查	195
+you zhi	右值	194
+you xiang yan zheng	邮箱验证	186
+you xian ji diao du	优先级调度	181
+you xian ji fan zhuan	优先级反转	167
+you ju xie yi	邮局协议	166
+you hua li lun	优化理论	158
+you xi ke hu duan	游戏客户端	157
+you xi kai fa shang	游戏开发商	155
+you xi jiao ben	游戏脚本	152
+you xiao qing qiu	有效请求	151
+you xian zi dong ji	有限自动机	149
+you xi kai fa kuang jia	游戏开发框架	148
+you hua fan hui	右滑返回	144
+you can han shu	有参函数	140
+you xiao shu ru	有效输入	140
+you xu ying she	有序映射	137
+you xiao jie dian	有效节点	135
+you xian zhuang tai	有限状态	133
+you xi fu wu duan	游戏服务端	127
+you xian ji kong zhi	优先级控制	127
+you xian ji xuan ze	优先级选择	126
+you jian qun fa	邮件群发	117
+you xian ji zhong duan	优先级中断	116
+you xi jia gou	游戏架构	114
+you qiong zi dong ji	有穷自动机	112
+you xian yuan fen xi	有限元分析	110
+you xian ji diao zheng	优先级调整	107
+you xi fen xi	游戏分析	106
+you xi gong ju	游戏工具	106
+you xian quan dui lie	优先权队列	106
+you xi suan fa	游戏算法	99
+you xiang hu	有向弧	99
+you xi kai fa jiao cheng	游戏开发教程	97
+you xiao guo cheng	有效过程	89
+you xiang fei xun huan tu	有向非循环图	80
+you xian dian ji	有限点集	79
+you xi yin qing she ji	游戏引擎设计	72
+you xiao xiang	有效项	71
+you xian xing wen fa	右线性文法	65
+you xu sou suo	有序搜索	65
+you jian guan li yuan	邮件管理员	62
+you dao zhuo mian ci dian	有道桌面词典	57
+you yuan cheng xu ji	友元程序集	53

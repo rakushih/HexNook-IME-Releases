@@ -1,0 +1,16 @@
+ti wen guo di	体温过低	324
+ti xuan	体癣	234
+ti wei xing di xue ya	体位性低血压	214
+ti wai chong ji bo sui shi	体外冲击波碎石	153
+ti nei ping heng	体内平衡	150
+ti wai ji sheng chong	体外寄生虫	150
+ti wai pei yu niu huang	体外培育牛黄	137
+ti xi bao tu bian	体细胞突变	94
+ti shi	体虱	86
+ti mi sha tan pian	替米沙坦片	60
+ti wai fan bo zhi liao	体外反搏治疗	60
+ti xiang zhang ai	体像障碍	60
+ti zhi xing ai xiao	体质性矮小	60
+ti mi sha tan jiao nang	替米沙坦胶囊	48
+ti pu rui tong jiao nang	替普瑞酮胶囊	48
+ti xiao zuo shuan	替硝唑栓	48

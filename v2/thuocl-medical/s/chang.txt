@@ -1,0 +1,45 @@
+chang dao chuan ran bing	肠道传染病	498
+chang chu xue xing da chang gan jun	肠出血性大肠杆菌	454
+chang wei bing	肠胃病	400
+chang dao bing du	肠道病毒	387
+chang ya	长牙	348
+chang chuan kong	肠穿孔	303
+chang tou	长头	290
+chang jiao	长角	233
+chang yi ji zong he zheng	肠易激综合征	217
+chang zhan lian	肠粘连	217
+chang tao die	肠套叠	204
+chang dao bing du gan ran	肠道病毒感染	193
+chang lou	肠瘘	191
+chang rong jiao nang	肠溶胶囊	188
+chang gan jun	肠杆菌	179
+chang qiang xue	长强穴	156
+chang run cha	常润茶	147
+chang niu zhuan	肠扭转	142
+chang wai lou	肠外瘘	142
+chang dao ji sheng chong bing	肠道寄生虫病	140
+chang xi mo shang dong mai	肠系膜上动脉	140
+chang gong neng wen luan	肠功能紊乱	129
+chang tan ju	肠炭疽	125
+chang xi mo shang jing mai	肠系膜上静脉	121
+chang kang jiao nang	肠康胶囊	98
+chang sun shang	肠损伤	98
+chang yan ning jiao nang	肠炎宁胶囊	94
+chang mo can zhao ce yan	常模参照测验	90
+chang yan ning ke li	肠炎宁颗粒	90
+chang jian ji zheng chu li	常见急症处理	86
+chang yong hu li ji shu	常用护理技术	86
+chang nian lian song jie shu	肠粘连松解术	81
+chang wei ning pian	肠胃宁片	75
+chang bing xing zhi duan pi yan	肠病性肢端皮炎	68
+chang wei shu jiao nang	肠胃舒胶囊	68
+chang liu	肠瘤	60
+chang niu jie	肠扭结	60
+chang xi mo xia jing mai	肠系膜下静脉	60
+chang nei ying yang hun xuan ye	肠内营养混悬液	48
+chang nei ying yang ru ji	肠内营养乳剂	48
+chang rong kong xin jiao nang	肠溶空心胶囊	48
+chang shen jing guan neng zheng	肠神经官能症	48
+chang xi mo lin ba jie jie he	肠系膜淋巴结结核	48
+chang xi mo xia dong mai	肠系膜下动脉	48
+chang yu	肠郁	48

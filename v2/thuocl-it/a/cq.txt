@@ -1,0 +1,16 @@
+cqsd	存取速度	295
+cqff	存取方法	251
+cqd	重启动	222
+cqsj	存取时间	215
+cqkz	存取控制	173
+cqxk	存取许可	129
+cq	尺取	101
+cqlx	存取类型	92
+cqf	词切分	82
+cqjz	存取矩阵	78
+cqb	存取臂	73
+cqjb	存取级别	67
+cqkzjz	存取控制机制	64
+cqdl	存取队列	63
+cqfc	存取范畴	62
+cqct	存取冲突	53

@@ -1,0 +1,25 @@
+mi yao dui	密钥对	300
+mi ma kuang	密码框	255
+mi ma shu ru kuang	密码输入框	242
+mi ma xiu gai	密码修改	233
+mi yao zhang du	密钥长度	233
+mi yao jiao huan	密钥交换	217
+mi yao guan li	密钥管理	216
+mi ma po jie	密码破解	188
+mi ma qiang du	密码强度	168
+mi ma ti zhi	密码体制	162
+mi ma an quan	密码安全	161
+mi ma xi tong	密码系统	157
+mi ma ji shu	密码技术	142
+mi ma fen xi	密码分析	141
+mi mi mi yao	秘密密钥	137
+mi yao zheng shu	密钥证书	119
+mi yao fu wu qi	密钥服务器	83
+mi yao jian li	密钥建立	79
+mi wen fan kui	密文反馈	76
+mi yao fen pei zhong xin	密钥分配中心	76
+mi wen fen zu lian jie	密文分组链接	71
+mi yao tuo guan	密钥托管	69
+mi ma fen xi gong ji	密码分析攻击	55
+mi yao jia mi mi yao	密钥加密密钥	55
+mi yao duan yu	密钥短语	53

@@ -1,0 +1,86 @@
+pi po lie	脾破裂	328
+pi guan	皮管	318
+pi fu yi zhi	皮肤移植	280
+pi pa ye	枇杷叶	271
+pi fu tan ju	皮肤炭疽	262
+pi lao zong he zheng	疲劳综合征	256
+pi xuan	皮癣	253
+pi pa gao	枇杷膏	242
+pi fu nian mo	皮肤粘膜	220
+pi ban yi zhi	皮瓣移植	204
+pi fu se su	皮肤色素	204
+pi fu kui yang	皮肤溃疡	199
+pi fu bing xue	皮肤病学	197
+pi fu se su chen zhe	皮肤色素沉着	192
+pi pa lu	枇杷露	186
+pi fu zhong liu	皮肤肿瘤	184
+pi fu xing bing xue	皮肤性病学	183
+pi fu wei suo	皮肤萎缩	180
+pi shen yang xu	脾肾阳虚	177
+pi shu	脾俞	173
+pi wei shi re	脾胃湿热	168
+pi wei hou tian zhi ben	脾为后天之本	166
+pi shui	皮水	156
+pi nei zhu she	皮内注射	148
+pi man	痞满	145
+pi dao	劈刀	140
+pi shen shuang bu wan	脾肾双补丸	133
+pi jiao	皮角	129
+pi yan ya sheng jun	皮炎芽生菌	125
+pi zhi xian nang zhong	皮脂腺囊肿	121
+pi han	脾寒	118
+pi ban yi zhi shu	皮瓣移植术	113
+pi xia chu xue dian	皮下出血点	110
+pi fu ke yong yao	皮肤科用药	108
+pi fu song chi zheng	皮肤松弛症	108
+pi wei sheng tan zhi yuan	脾为生痰之源	108
+pi fu chu xue dian	皮肤出血点	105
+pi fu fu shu qi	皮肤附属器	105
+pi fu bing xue du wan	皮肤病血毒丸	101
+pi fu yi zhi shu	皮肤移植术	101
+pi bing	脾病	98
+pi kai qiao yu kou	脾开窍于口	98
+pi yan ping ruan gao	皮炎平软膏	94
+pi fu hua hen zheng	皮肤划痕症	90
+pi fu mo xue shu	皮肤磨削术	90
+pi te kai en qun dao	皮特凯恩群岛	90
+pi zhi mang	皮质盲	90
+pi fu zhen jun bing	皮肤真菌病	86
+pi zang sun shang	脾脏损伤	86
+pi xia nang zhong	皮下囊肿	81
+pi fu xian wei liu	皮肤纤维瘤	75
+pi xi zao e shi	脾喜燥恶湿	75
+pi chuan hui gui re	蜱传回归热	68
+pi fu hei re bing	皮肤黑热病	68
+pi yan xi ji	皮炎洗剂	68
+pi duo mo de kou fu ye	匹多莫德口服液	60
+pi fei qi xu zheng	脾肺气虚证	60
+pi fu ying qu bing	皮肤蝇蛆病	60
+pi fu yuan wei ai	皮肤原位癌	60
+pi mo lin	匹莫林	60
+pi nang zhong	脾囊肿	60
+pi wei shi re zheng	脾胃湿热证	60
+pi wei xu han zheng	脾胃虚寒证	60
+pi zhi xing bai nei zhang	皮质性白内障	60
+pi an tai kou fu dong gan fen	脾氨肽口服冻干粉	48
+pi bi	皮痹	48
+pi duo mo de fen san pian	匹多莫德分散片	48
+pi duo mo de ke li	匹多莫德颗粒	48
+pi fu lin ba xi bao liu	皮肤淋巴细胞瘤	48
+pi fu mian yi xi tong	皮肤免疫系统	48
+pi fu xing wei zheng	皮肤行为症	48
+pi fu xuan jun bing	皮肤癣菌病	48
+pi fu zai sheng bu liang	皮肤再生不良	48
+pi jie he	脾结核	48
+pi jiu hua jin gao	啤酒花浸膏	48
+pi pa zhi hai ke li	枇杷止咳颗粒	48
+pi te ke en dao	皮特克恩岛	48
+pi wei qi xu zheng	脾胃气虚证	48
+pi wei shu wan	脾胃舒丸	48
+pi xu shi kun zheng	脾虚湿困证	48
+pi xu shi re zheng	脾虚湿热证	48
+pi xu shi sheng zheng	脾虚湿盛证	48
+pi ya jie xue pai	皮亚杰学派	48
+pi yi zhi	脾移植	48
+pi zhi que fa zheng	皮脂缺乏症	48
+pi zhi xian zeng sheng	皮脂腺增生	48

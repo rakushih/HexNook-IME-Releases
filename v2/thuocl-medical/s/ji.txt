@@ -1,0 +1,185 @@
+ji jiu che	急救车	1187
+ji bing yu fang kong zhi zhong xin	疾病预防控制中心	1033
+ji jiu zhong xin	急救中心	1013
+ji ben yao wu	基本药物	990
+ji sui hui zhi yan	脊髓灰质炎	526
+ji xie xing zhi xi	机械性窒息	507
+ji xing bai xue bing	急性白血病	499
+ji xing chuan ran bing	急性传染病	470
+ji zhui dong wu	脊椎动物	468
+ji bing kong zhi zhong xin	疾病控制中心	421
+ji hua mian yi	计划免疫	412
+ji xing wei chang yan	急性胃肠炎	411
+ji bing jian ce	疾病监测	385
+ji xing lan wei yan	急性阑尾炎	385
+ji xing yi xian yan	急性胰腺炎	385
+ji zhu yan	脊柱炎	364
+ji jiu yuan	急救员	347
+ji xing shen shuai jie	急性肾衰竭	343
+ji ya shang	挤压伤	336
+ji yin zhen duan	基因诊断	328
+ji re	积热	303
+ji xing chu xue xing jie mo yan	急性出血性结膜炎	299
+ji dan hua	鸡蛋花	284
+ji xing jiu jing zhong du	急性酒精中毒	283
+ji wei suo ce suo ying hua	肌萎缩侧索硬化	282
+ji guan hua	鸡冠花	280
+ji xie xing sun shang	机械性损伤	280
+ji ya zong he zheng	挤压综合征	277
+ji yi zhang ai	记忆障碍	268
+ji xing zhi qi guan yan	急性支气管炎	267
+ji zhen yi xue	急诊医学	267
+ji sui yan	脊髓炎	264
+ji tu	棘突	262
+ji zao	即早	259
+ji wei jiu liao fa	鸡尾酒疗法	251
+ji sheng chong gan ran	寄生虫感染	250
+ji xing dan nang yan	急性胆囊炎	248
+ji tai liu	畸胎瘤	247
+ji xing shen sun shang	急性肾损伤	247
+ji zhui bing	脊椎病	245
+ji xing xin li shuai jie	急性心力衰竭	244
+ji sheng xing	寄生性	233
+ji zhui yan	脊椎炎	232
+ji xing jie mo yan	急性结膜炎	231
+ji xing fei shui zhong	急性肺水肿	229
+ji di dong mai	基底动脉	227
+ji chu dai xie lv	基础代谢率	226
+ji yi jian tui	记忆减退	223
+ji li	蒺藜	222
+ji xing yan yan	急性咽炎	219
+ji xing gan shuai jie	急性肝衰竭	218
+ji xing gan gong neng shuai jie	急性肝功能衰竭	217
+ji xing shen shuai	急性肾衰	213
+ji guang zhi liao yi	激光治疗仪	211
+ji xing nao xue guan bing	急性脑血管病	211
+ji xue teng	鸡血藤	211
+ji fa xing dian xian	继发性癫痫	207
+ji xing ru xian yan	急性乳腺炎	207
+ji hui gan ran	机会感染	204
+ji xing bian tao ti yan	急性扁桃体炎	201
+ji xing wei kuo zhang	急性胃扩张	198
+ji fa xing gao xue ya	继发性高血压	195
+ji zhong qu shi	集中趋势	194
+ji xing chang geng zu	急性肠梗阻	193
+ji xing zhong er yan	急性中耳炎	191
+ji xing yan hou yan	急性咽喉炎	190
+ji xing qing guang yan	急性青光眼	188
+ji xing ying ji fan ying	急性应激反应	188
+ji chu hua xue	基础化学	187
+ji fa xing gan ran	继发性感染	186
+ji xing hou yan	急性喉炎	186
+ji xing fu mo yan	急性腹膜炎	185
+ji liang fan ying	剂量反应	181
+ji xi ci fen	己烯雌酚	181
+ji xing qian lie xian yan	急性前列腺炎	180
+ji su ti dai liao fa	激素替代疗法	178
+ji fa xing fei jie he	继发性肺结核	177
+ji fa xing qing guang yan	继发性青光眼	176
+ji xing gao yuan bing	急性高原病	176
+ji xing li xi bao bai xue bing	急性粒细胞白血病	176
+ji xing xin ji yan	急性心肌炎	174
+ji di xi bao ai	基底细胞癌	172
+ji gu cao	鸡骨草	172
+ji jin mo yan	肌筋膜炎	171
+ji xing bi dou yan	急性鼻窦炎	171
+ji xing xun ma zhen	急性荨麻疹	169
+ji fa xing tong jing	继发性痛经	166
+ji xing qi guan yan	急性气管炎	161
+ji yin kuo zeng	基因扩增	161
+ji yin zuo	基因座	154
+ji xiang cao	吉祥草	153
+ji xing bi jiao xing qing guang yan	急性闭角型青光眼	153
+ji xing pen qiang yan	急性盆腔炎	153
+ji xing pai chi fan ying	急性排斥反应	151
+ji suan ji ying yong ji chu	计算机应用基础	150
+ji suo liu	脊索瘤	150
+ji xing bang guang yan	急性膀胱炎	150
+ji xing mi man xing fu mo yan	急性弥漫性腹膜炎	147
+ji chu sheng ming zhi chi	基础生命支持	145
+ji xing shen yu shen yan	急性肾盂肾炎	144
+ji qiang zhi	肌强直	139
+ji yin ding wei	基因定位	139
+ji xing hui yan yan	急性会厌炎	137
+ji fa xing pin xue	继发性贫血	131
+ji jie xing	季节型	131
+ji xing qi guan zhi qi guan yan	急性气管支气管炎	131
+ji xing xin bao yan	急性心包炎	131
+ji xing shen xiao qiu shen yan	急性肾小球肾炎	129
+ji xing ya sui yan	急性牙髓炎	127
+ji fa xing bi jing	继发性闭经	123
+ji xing hua nong xing zhong er yan	急性化脓性中耳炎	123
+ji xing zuo xin shuai jie	急性左心衰竭	123
+ji qiu you bing	棘球蚴病	121
+ji xing shen xiao guan huai si	急性肾小管坏死	121
+ji xing bing du xing gan yan	急性病毒性肝炎	118
+ji xing huang dan xing gan yan	急性黄疸型肝炎	118
+ji luo ci ji yin zi	集落刺激因子	113
+ji xing dan guan yan	急性胆管炎	110
+ji de sheng she yao pian	季德胜蛇药片	108
+ji de sheng she yao	季德胜蛇药	101
+ji xing gen jian zhou yan	急性根尖周炎	101
+ji e xing tong zheng	饥饿性酮症	98
+ji fa xing tang niao bing	继发性糖尿病	98
+ji gan pu tao tang zhu she ye	肌苷葡萄糖注射液	98
+ji xing yin dao yan	急性阴道炎	98
+ji di shen jing jie	基底神经节	94
+ji sheng shen qi wan	济生肾气丸	90
+ji xie xing chang geng zu	机械性肠梗阻	90
+ji xing ka ta xing jie mo yan	急性卡他性结膜炎	90
+ji xing xin yin xing fan ying	急性心因性反应	90
+ji yin zhong zu yi miao	基因重组疫苗	90
+ji sheng zhui feng ye	寄生追风液	86
+ji xing gu sui yan	急性骨髓炎	86
+ji xing wei nian mo bing bian	急性胃粘膜病变	86
+ji chu hu li xue	基础护理学	81
+ji xing chu xue xing chang yan	急性出血性肠炎	81
+ji xing lin ba jie yan	急性淋巴结炎	81
+ji xing mi lan xing wei yan	急性糜烂性胃炎	81
+ji gan zhu she ye	肌苷注射液	75
+ji xing feng wo zhi yan	急性蜂窝织炎	75
+ji xing zi gong nei mo yan	急性子宫内膜炎	75
+ji zhi	肌质	75
+ji di xi bao liu	基底细胞瘤	68
+ji fa xing mian yi que xian	继发性免疫缺陷	68
+ji gan suan na	肌苷酸钠	68
+ji gu cao jiao nang	鸡骨草胶囊	68
+ji shang pi xi bao	肌上皮细胞	68
+ji suan ji ti ceng she ying	计算机体层摄影	68
+ji xing chu xue xing yi xian yan	急性出血性胰腺炎	68
+ji xing duo fa xing shen jing yan	急性多发性神经炎	68
+ji xing feng shi re	急性风湿热	68
+ji xing guan zhou yan	急性冠周炎	68
+ji xing hua nong xing dan guan yan	急性化脓性胆管炎	68
+ji xing ka ta xing zhong er yan	急性卡他性中耳炎	68
+ji xing su li xing fei jie he	急性粟粒性肺结核	68
+ji xing wai er dao yan	急性外耳道炎	68
+ji chuan jian	济川煎	60
+ji di xi bao shang pi liu	基底细胞上皮瘤	60
+ji fa xing fei dong mai gao ya	继发性肺动脉高压	60
+ji he ping jun shu	几何平均数	60
+ji ming san	鸡鸣散	60
+ji suan ji wen hua ji chu	计算机文化基础	60
+ji wan ci fen	己烷雌酚	60
+ji wu li wei xiang	肌无力危象	60
+ji xing fu gao yan	急性附睾炎	60
+ji xing jia zhuang xian yan	急性甲状腺炎	60
+ji xing lei nang yan	急性泪囊炎	60
+ji yin zu wen ku	基因组文库	60
+ji an tai gan zhu she ye	肌氨肽苷注射液	48
+ji chu hu li ji shu	基础护理技术	48
+ji chu yao li xue	基础药理学	48
+ji dong yao	激动药	48
+ji er xi ci fen	己二烯雌酚	48
+ji guang tuo mao shu	激光脱毛术	48
+ji hua xing fei yan	机化性肺炎	48
+ji ji you sheng xue	积极优生学	48
+ji jian yan zhang shu	肌腱延长术	48
+ji xi ci fen pian	己烯雌酚片	48
+ji xing hua nong xing bi dou yan	急性化脓性鼻窦炎	48
+ji xing jian xie xing bu lin bing	急性间歇性卟啉病	48
+ji xing luan chao yan	急性卵巢炎	48
+ji xing shen yan zong he zheng	急性肾炎综合征	48
+ji xing xing gu yan	畸形性骨炎	48
+ji yin gong cheng gan rao su	基因工程干扰素	48
+ji zhong zheng hu li xue	急重症护理学	48

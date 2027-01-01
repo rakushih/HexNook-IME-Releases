@@ -1,0 +1,75 @@
+pan zhi hua shi	攀枝花市	312
+pan jin shi	盘锦市	255
+pan xi jiu jia	泮溪酒家	196
+pan yu lu	番禺路	179
+pan qiao	潘桥	176
+pan jia cun	潘家村	171
+pan shan dao	盘山道	167
+pan jin shi shuang tai zi qu	盘锦市双台子区	157
+pan long cun	盘龙村	152
+pan jia yuan qiao	潘家园桥	149
+pan jia zhuang	潘家庄	145
+pan yang	盘阳	142
+pan tang	盘塘	140
+pan gu lu	盘古路	137
+pan long cun	蟠龙村	136
+pan huo	潘火	135
+pan long shan zhuang	盘龙山庄	133
+pan dian	潘店	132
+pan jia yuan dong lu	潘家园东路	132
+pan jing cun	潘径村	125
+pan shan	潘山	120
+pan shan cun	潘山村	117
+pan cun	泮村	115
+pan feng	蟠凤	113
+pan tu	潘涂	111
+pan hong xing	潘红星	108
+pan tian	潘田	108
+pan jia yuan lu xi kou	潘家园路西口	106
+pan qian lu	潘骞路	106
+pan shi xian	磐石县	106
+pan tang zong zhan	泮塘总站	106
+pan yuan	潘苑	106
+pan zhai	潘宅	106
+pan ao	潘岙	103
+pan dao miao	潘道庙	103
+pan dian cun	潘店村	103
+pan keng	潘坑	103
+pan xi cun	磻溪村	103
+pan ban	潘板	100
+pan jin hua yuan	盘锦花园	100
+pan tang	畔塘	100
+pan dun zhong xin xiao xue	潘墩中心小学	96
+pan ji zhai xue xiao	潘集寨学校	96
+pan jia yuan dong	潘家园东	96
+pan jia yuan qiao xi	潘家园桥西	96
+pan tian cun	潘田村	96
+pan zhou jie dao	潘州街道	96
+pan dai	潘岱	91
+pan dong jie dao	磐东街道	91
+pan chang xiang	潘昶乡	84
+pan hu	潘湖	84
+pan jia qiao	潘家桥	84
+pan jia yuan qiao bei	潘家园桥北	84
+pan jia yuan qiao dong	潘家园桥东	84
+pan nei cun	潘内村	84
+pan tao cun	蟠桃村	84
+pan xi cun	潘溪村	84
+pan xian te qu	盘县特区	84
+pan zhuang cun wei hui	潘庄村委会	84
+pan an cun	潘安村	75
+pan ci	潘祠	75
+pan cun cun	潘村村	75
+pan cuo cun	潘厝村	75
+pan dao gou cun	盘道沟村	75
+pan du xiang	潘度乡	75
+pan hu cun	潘湖村	75
+pan jia ma fang cun	潘家马房村	75
+pan jia yuan cun	潘家园村	75
+pan jia yuan dong li she qu	潘家园东里社区	75
+pan jiang hua yuan	畔江花园	75
+pan keng	磻坑	75
+pan li nan cun	潘礼南村	75
+pan ping	潘坪	75
+pan xiang gou	盘香沟	75
+pan zhuang cun cun wei hui	潘庄村村委会	75

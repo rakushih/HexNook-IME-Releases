@@ -1,0 +1,11 @@
+slds	四轮碟刹	211
+sltof	赛拉图欧风	200
+slhl	手拉葫芦	195
+sldwy	四轮定位仪	162
+slhbsq	双离合变速器	153
+slzx	双龙主席	120
+slkc	少林客车	91
+slhw	四轮换位	82
+sldph	四轮动平衡	80
+sllqqc	水陆两栖汽车	78
+slby	四轮保养	60

@@ -1,0 +1,49 @@
+shui guo dan gao	水果蛋糕	216
+shui fa hai shen	水发海参	198
+shui jing fen	水晶粉	192
+shui guo pai	水果派	176
+shui yang suan jia zhi	水杨酸甲酯	174
+shui jing bing	水晶饼	163
+shui jing zhou zi	水晶肘子	159
+shui jing xia jiao	水晶虾饺	149
+shui jing yao rou	水晶肴肉	143
+shui guo ta	水果塔	139
+shui chan guan tou	水产罐头	135
+shui fen bao chi ji	水分保持剂	135
+shui pen yang rou	水盆羊肉	131
+shui jian bao zi	水煎包子	116
+shui jing dan gao	水晶蛋糕	110
+shui zhu yang rou	水煮羊肉	109
+shui jing su	水晶酥	101
+shui jing ruan tang	水晶软糖	100
+shui ci ba	水糍粑	97
+shui pao bing gan	水泡饼干	94
+shui guo nai you dan gao	水果奶油蛋糕	92
+shui guan mian	水管面	88
+shui pen da rou	水盆大肉	88
+shui zhu sun guan tou	水煮笋罐头	88
+shui jing nan gua	水晶南瓜	87
+shui dou gu	水豆鼓	84
+shui zhu yu tou	水煮鱼头	84
+shui jing xie fen juan	水晶蟹粉卷	77
+shui zhu ti hua	水煮蹄花	73
+shui guo yi pin	水果一品	72
+shui jing yin ju gao	水晶银菊糕	72
+shui guo jia xin dan gao	水果夹心蛋糕	65
+shui hu rou	水浒肉	63
+shui jing kou rou	水晶扣肉	63
+shui jing mei hua bao	水晶梅花包	61
+shui jing fei cui jiao	水晶翡翠饺	58
+shui jing pi pa	水晶枇杷	58
+shui jing ti bang xiang yao rou	水晶蹄膀香肴肉	58
+shui jing ming xia qiu	水晶明虾球	55
+shui zhu bai zha rou	水煮白扎肉	55
+shui jiao dou sha jian bing	水饺豆沙煎饼	50
+shui jing ju hua su	水晶菊花酥	50
+shui jing tuan zi	水晶团子	50
+shui zhu hui tou yu	水煮回头鱼	50
+shui jiao yuan	水饺元	44
+shui pao yu yuan	水泡鱼元	44
+shui tao su	水桃酥	44
+shui zhi shi	水芝士	44
+shui zhu feng pian	水煮凤片	44

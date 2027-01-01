@@ -1,0 +1,14 @@
+expx	恶性贫血	167
+exgxy	恶性高血压	133
+exjjb	二硝基甲苯	131
+exjb	二硝基苯	94
+exjtl	恶性畸胎瘤	94
+exyw	二溴乙烷	90
+exktm	儿泻康贴膜	81
+exlbw	二溴氯丙烷	81
+ex	腭腺	75
+expfzl	恶性皮肤肿瘤	75
+exsjql	恶性神经鞘瘤	68
+ext	二仙汤	68
+exqgy	恶性青光眼	60
+exyybl	恶性营养不良	48

@@ -1,0 +1,17 @@
+lin diao	林雕	144
+lin chi mu you chong	鳞翅目幼虫	111
+lin gui	林龟	108
+lin yuan	磷源	102
+lin chi mu ye e ke	鳞翅目夜蛾科	94
+lin chi mu ming e ke	鳞翅目螟蛾科	93
+lin ken jun juan mao pi zhu	林肯郡卷毛皮猪	87
+lin bai ling	林百灵	78
+lin huang	林蝗	74
+lin ran ke	林蚺科	74
+lin chi mu deng e ke	鳞翅目灯蛾科	72
+lin dian ji	林甸鸡	72
+lin wei wu shu ke	鳞尾鼯鼠科	69
+lin diao xiao	林雕鸮	61
+lin fu lv zhuo mu niao	鳞腹绿啄木鸟	61
+lin fu zhuo mu niao	鳞腹啄木鸟	61
+lin qu hong zun yu	临朐虹鳟鱼	61

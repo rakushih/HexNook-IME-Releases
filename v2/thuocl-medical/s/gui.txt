@@ -1,0 +1,25 @@
+gui kou guan li	归口管理	529
+gui suan	硅酸	290
+gui xiang jiao	硅橡胶	240
+gui ban	龟板	199
+gui tou yan	龟头炎	174
+gui jia jiao	龟甲胶	133
+gui fu de huang wan	桂附地黄丸	113
+gui lin xi gua shuang	桂林西瓜霜	110
+gui shao de huang wan	归芍地黄丸	86
+gui zhi fu ling wan	桂枝茯苓丸	86
+gui bie wan	龟鳖丸	81
+gui li qin	桂利嗪	75
+gui long hai chuan ning	桂龙咳喘宁	75
+gui yu jiang gai su	鲑鱼降钙素	75
+gui yuan qiong yu chong ji	桂圆琼玉冲剂	68
+gui long hai chuan ning pian	桂龙咳喘宁片	60
+gui pu shen qing jiao nang	桂蒲肾清胶囊	60
+gui zhi fu ling jiao nang	桂枝茯苓胶囊	60
+gui fu li zhong wan	桂附理中丸	48
+gui lu er jiao wan	龟鹿二胶丸	48
+gui lu er xian gao	龟鹿二仙膏	48
+gui pi quan	桂皮醛	48
+gui yu jiang gai su zhu she ye	鲑鱼降钙素注射液	48
+gui yuan jian nao pian	归元健脑片	48
+gui zhi ren can tang	桂枝人参汤	48

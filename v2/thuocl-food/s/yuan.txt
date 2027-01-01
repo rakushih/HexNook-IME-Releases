@@ -1,0 +1,20 @@
+yuan ke bao yu	原壳鲍鱼	135
+yuan tong bing qi lin	圆筒冰淇淋	118
+yuan ping guo kui	原平锅魁	107
+yuan bao su	元宝酥	102
+yuan yang su	鸳鸯酥	96
+yuan he tang mi jian	源和堂蜜饯	93
+yuan yang bing	鸳鸯饼	93
+yuan long yu zan	原笼玉簪	88
+yuan yang yu zao	鸳鸯鱼枣	81
+yuan ye bing hong cha	原叶冰红茶	81
+yuan wei shuang pi nai	原味双皮奶	69
+yuan yang huo guo di	鸳鸯火锅底	65
+yuan long niu rou	原笼牛肉	63
+yuan wei a zhi liao	原味腌制料	63
+yuan bai cai chao la rou	圆白菜炒腊肉	58
+yuan yang jia xin bing	鸳鸯夹心饼	58
+yuan zhi mu gua dun xue ha	原只木瓜炖雪蛤	58
+yuan zhong dun bei gu	原盅炖北菇	50
+yuan huang dan gao	圆黄蛋糕	44
+yuan yang bu ru	鸳鸯哺乳	44

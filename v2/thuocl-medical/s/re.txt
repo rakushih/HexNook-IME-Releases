@@ -1,0 +1,14 @@
+re dai nong ye	热带农业	363
+re xiu ke dan bai	热休克蛋白	196
+re lin	热淋	147
+re du ning zhu she ye	热毒宁注射液	140
+re shao shang	热烧伤	127
+re que xue shi jian	热缺血时间	94
+re bi	热痹	90
+re yan ning ke li	热炎宁颗粒	75
+re du ping ke li	热毒平颗粒	68
+re du zheng	热毒症	68
+re fei cha ji	热痱搽剂	48
+re lin qing ke li	热淋清颗粒	48
+re lin qing pian	热淋清片	48
+re yan ning he ji	热炎宁合剂	48

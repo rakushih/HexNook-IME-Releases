@@ -1,0 +1,34 @@
+dai miao	岱庙	174
+dai yi jiao	带一脚	164
+dai yun	戴云	161
+dai jia	代家	158
+dai zhuang	戴庄	155
+dai jia hang	戴家巷	153
+dai qun	代群	150
+dai dao an	岱道庵	145
+dai jia cun	戴家村	144
+dai yun shan	戴云山	144
+dai tou cun	埭头村	125
+dai ge zhuang	戴戈庄	124
+dai he lu	带河路	121
+dai shan xian zheng fu	岱山县政府	115
+dai wang jie dao	待王街道	113
+dai wan	戴湾	106
+dai zhai	戴宅	106
+dai jia zhuang	戴家庄	103
+dai ling xiang	岱岭乡	103
+dai zai cun	岱仔村	100
+dai jia lin	戴家林	96
+dai xi	戴溪	96
+dai bian cun	埭边村	84
+dai jia hu tong	戴家胡同	84
+dai jia yuan zi	代家院子	84
+dai li ji zhen	代力吉镇	84
+dai nan cun	戴南村	84
+dai shan cun	戴山村	84
+dai tou she qu	埭头社区	84
+dai yue xiang	岱岳乡	84
+dai bei cun	戴北村	75
+dai jia yuan zi	戴家院子	75
+dai zhuang cun wei hui	戴庄村委会	75
+dai zi ying xiang	代字营乡	75

@@ -1,0 +1,167 @@
+shan tou shi	汕头市	366
+shan wei shi	汕尾市	282
+shan yi	山一	279
+shan xi sheng yun cheng shi	山西省运城市	258
+shan xi sheng zhang zhi shi	山西省长治市	254
+shan dong sheng de zhou shi	山东省德州市	252
+shan xi sheng bao ji shi	陕西省宝鸡市	252
+shan xi sheng da tong shi	山西省大同市	229
+shan xi sheng yang quan shi	山西省阳泉市	227
+shan yan	山岩	226
+shan dou	山都	224
+shan mei	山美	223
+shan mu hui yuan dian	山姆会员店	210
+shan xi bei lu	陕西北路	209
+shan da er yuan	山大二院	201
+shan xi lu	陕西路	198
+shan dong sheng ning jin xian	山东省宁津县	191
+shan dong sheng qing yun xian	山东省庆云县	187
+shan dong sheng yang gu xian	山东省阳谷县	187
+shan xi li gong xue yuan	陕西理工学院	186
+shan xi sheng li quan xian	陕西省礼泉县	186
+shan tou cun	山头村	185
+shan dong sheng peng lai shi	山东省蓬莱市	183
+shan hu ba	珊瑚坝	177
+shan keng	山坑	175
+shan dong sheng yu cheng shi	山东省禹城市	174
+shan er	山二	172
+shan ge zhuang	善各庄	167
+shan xi sheng ling shi xian	山西省灵石县	167
+shan dong sheng le ling shi	山东省乐陵市	159
+shan hai guan lu	山海关路	158
+shan tang cun	山塘村	157
+shan dong zhong lu	山东中路	155
+shan hou cun	山后村	154
+shan xi cun	山西村	151
+shan bei cun	山背村	147
+shan he cun	山河村	147
+shan xi	鳝溪	147
+shan hu sha shui ku	珊瑚沙水库	145
+shan bian cun	山边村	143
+shan tou lu	汕头路	143
+shan xi sheng ning wu xian	山西省宁武县	143
+shan qian cun	山前村	141
+shan ya	山雅	141
+shan dong sheng wu lian xian	山东省五莲县	140
+shan xi bei lu	山西北路	140
+shan dui	山堆	139
+shan shui da jiu dian	山水大酒店	139
+shan shi da zhang an xiao qu	陕师大长安校区	137
+shan wei gang	汕尾港	136
+shan po cun	山坡村	134
+shan yi cun	山一村	133
+shan lin cun	山林村	132
+shan shui yuan	山水苑	132
+shan wei zhi ye ji shu xue yuan	汕尾职业技术学院	132
+shan wei cun	山尾村	130
+shan xi xiang	善溪乡	130
+shan dong zhuang	山东庄	129
+shan xi zhi ye ji shu xue yuan	陕西职业技术学院	128
+shan zao xiang	山枣乡	128
+shan mei cun	山美村	127
+shan xi bao she	山西报社	127
+shan feng cun	山峰村	124
+shan zhen	山针	124
+shan zi tou	山子头	124
+shan dong huan tai xian ma qiao zhen	山东桓台县马桥镇	121
+shan dong yi xian	山东峄县	118
+shan long	山垄	118
+shan tan	善坛	118
+shan shu xia	杉树下	117
+shan cheng cun	山城村	115
+shan yang cun	山阳村	115
+shan dong zhong xue	山东中学	113
+shan xi ying	山西营	113
+shan xia	山霞	113
+shan ba xiang	山巴乡	111
+shan dong zhuang cun	山东庄村	111
+shan gu li	扇骨里	111
+shan shan cun	杉山村	111
+shan shui ju rong	山水句容	111
+shan xi cun	山溪村	111
+shan bao she	陕报社	108
+shan mu xiao zhen	山姆小镇	108
+shan shui ya yuan	山水雅苑	108
+shan dou	山兜	106
+shan ge	山格	106
+shan ge zhuang xi zhan	善各庄西站	106
+shan nei cun	山内村	106
+shan ping jie	山屏街	106
+shan qi zong chang	陕汽总厂	106
+shan qu lin chang	山区林场	106
+shan yan xiang	山岩乡	106
+shan jia fen	善家坟	103
+shan ling cun	山岭村	103
+shan mei	汕美	103
+shan shui fang zhou	山水方舟	103
+shan yang chong	山羊冲	103
+shan yu jian	山语间	103
+shan zhong xiang	山中乡	103
+shan da nan men	山大南门	100
+shan ge cun	山格村	100
+shan yi	善益	100
+shan dan nong chang	山丹农场	96
+shan dong zao zhuang shi yi cheng qu	山东枣庄市峄城区	96
+shan liao	山寮	96
+shan ling xiang	杉岭乡	96
+shan ping cun	山坪村	96
+shan xia cun	山峡村	96
+shan xia cun	山霞村	96
+shan xian cun	善贤村	96
+shan yao zhen	山腰镇	96
+shan dong bei lu	山东北路	91
+shan dong lu li jiao qiao	山东路立交桥	91
+shan er cun	山二村	91
+shan feng lin chang	山峰林场	91
+shan gan xiang	善感乡	91
+shan ge zhen	山阁镇	91
+shan huang lin chang	山黄林场	91
+shan lao hu tong	山老胡同	91
+shan long	山陇	91
+shan min cun	山民村	91
+shan mu shi xue fu dian	山姆士学府店	91
+shan yi cun	善益村	91
+shan bei	山陂	84
+shan dian he xiang	闪电河乡	84
+shan dong long kou shi dong jiang zhen	山东龙口市东江镇	84
+shan dong zao zhuang yi cheng	山东枣庄峄城	84
+shan dou cun	山都村	84
+shan he hua yuan	山河花园	84
+shan jia cun	山家村	84
+shan mei jie dao	山美街道	84
+shan shui hu bin	山水湖滨	84
+shan tan cun	善坛村	84
+shan wei zhong xue	汕尾中学	84
+shan xi cun	善溪村	84
+shan xi nan cun	山西南村	84
+shan xi nong chang	鳝溪农场	84
+shan xian lu	善贤路	84
+shan yin cheng zhen	山阴城镇	84
+shan zai she qu	山仔社区	84
+shan zui tou	山嘴头	84
+shan bi cun	山碧村	75
+shan cha cun	山茶村	75
+shan dong jiao nan shi yin zhu zhen	山东胶南市隐珠镇	75
+shan dong ping du shi nan cun zhen	山东平度市南村镇	75
+shan dong rong cheng shi hu shan zhen	山东荣成市虎山镇	75
+shan dong rong cheng shi ren he zhen	山东荣成市人和镇	75
+shan dou cun	山兜村	75
+shan jiang xiang	山江乡	75
+shan ju zi zhen	山咀子镇	75
+shan ling tou	山岭头	75
+shan peng	山蓬	75
+shan ping cun	珊屏村	75
+shan quan cun wei	山泉村委	75
+shan tan	山坛	75
+shan tou dian cun	山头店村	75
+shan tou she	山头社	75
+shan xi ao	山西岙	75
+shan xi chai you ji chang	陕西柴油机厂	75
+shan xi yu xian nan lou zhen	山西盂县南娄镇	75
+shan xi yun gang shi ku	山西云岗石窟	75
+shan xia lin chang	山下林场	75
+shan ya cun	山雅村	75
+shan yao cun	山腰村	75
+shan zai li	山仔里	75
+shan zhou ling	山洲岭	75
+shan zi xia	山子下	75

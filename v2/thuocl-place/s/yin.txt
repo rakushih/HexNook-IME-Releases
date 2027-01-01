@@ -1,0 +1,106 @@
+yin chuan shi	银川市	383
+yin di an na zhou	印第安纳州	277
+yin ran chang	印染厂	226
+yin liao chang	饮料厂	203
+yin du ci da liu	印度次大陆	194
+yin ma he	饮马河	191
+yin hu qi che zhan	银湖汽车站	188
+yin yi	银亿	187
+yin ding qiao	银锭桥	186
+yin he lu	银河路	182
+yin hua chang	印花厂	173
+yin pen lu	银盆路	160
+yin cheng jiu dian	银城酒店	158
+yin shua shi chang	印刷市场	158
+yin xing yuan	银杏苑	158
+yin xing cun	银杏村	157
+yin xing xue xiao	银行学校	157
+yin bei	银北	153
+yin dou hua yuan	银都花园	152
+yin jia bao	殷家堡	150
+yin cheng hua yuan	银城花园	148
+yin gu lu jie dao	银古路街道	148
+yin yang jie	阴阳界	148
+yin he she qu	银河社区	141
+yin xing cun	银星村	141
+yin ge zhuang cun	尹各庄村	135
+yin jia cun	殷家村	135
+yin keng cun	银坑村	133
+yin de jia yuan	银地家园	130
+yin cheng xi di guo ji	银城西堤国际	129
+yin shi ya yuan	银石雅园	129
+yin duo	银多	128
+yin xing lu	银兴路	127
+yin jia wan	尹家湾	125
+yin chuan lu jie dao	银川路街道	124
+yin he da jie	银河大街	124
+yin jia lin	殷家林	121
+yin zhuang cun	殷庄村	121
+yin he wan zi yuan	银河湾紫苑	120
+yin qian	殷谦	120
+yin jia hang	尹家巷	117
+yin tan lu jie dao	银滩路街道	117
+yin cun zhen	因村镇	115
+yin gong shan zhuang	银贡山庄	115
+yin gui lu	银桂路	115
+yin hong yuan	饮虹园	115
+yin xing xiao qu	银杏小区	115
+yin dou xin cun	银都新村	113
+yin xia guang chang	银厦广场	113
+yin xi	尹西	111
+yin cheng da xia	银城大厦	108
+yin jia he cun	尹家河村	108
+yin jia zhuang	殷家庄	106
+yin zha hu tong	银闸胡同	106
+yin shi ming	尹世明	103
+yin xi cun	银溪村	103
+yin xin hua yuan	银鑫花园	103
+yin dou zhen	印斗镇	100
+yin hua xin cun	银桦新村	100
+yin ji chang	印机厂	100
+yin jia fu	尹家府	100
+yin jia he	尹家河	100
+yin ling zhi zhen	尹灵芝镇	100
+yin ma jing cun	饮马井村	100
+yin tie xiang	银铁乡	100
+yin ding qiao hu tong	银锭桥胡同	96
+yin hai xin cun	银海新村	96
+yin he guo ji guang chang	银河国际广场	96
+yin jia da yuan	殷家大院	96
+yin jie	殷婕	96
+yin tai shang xia	银泰商厦	96
+yin gen su mu	银根苏木	91
+yin hai gong ye qu	银海工业区	91
+yin hai jie	银海街	91
+yin hu xiao qu	银湖小区	91
+yin jia wei cun	尹家圩村	91
+yin keng wei	银坑圩	91
+yin ma an cun	饮马鞍村	91
+yin tian xiang	阴田乡	91
+yin chang xiang	银厂乡	84
+yin cheng bao chuan ting tao	银城宝船听涛	84
+yin da xiang	银达乡	84
+yin de da xia	银地大厦	84
+yin hai she qu	银海社区	84
+yin he shang cheng	银河商城	84
+yin hua yuan	银花苑	84
+yin jia fan cun	尹家畈村	84
+yin keng xiang	银坑乡	84
+yin xiao qu	音小区	84
+yin xiu yuan	隐秀苑	84
+yin yuan xin cun	银苑新村	84
+yin duo xiang	银多乡	75
+yin he wan xing yuan	银河湾星苑	75
+yin he zhen	音河镇	75
+yin jian lu	银建路	75
+yin jiang an xin cun	尹江岸新村	75
+yin jiang cun	隐将村	75
+yin keng ren	银坑人	75
+yin lu xiang	银鹿乡	75
+yin pu hang	引铺巷	75
+yin sheng xiang	引胜乡	75
+yin shi cun	吟诗村	75
+yin shi ya yuan	银石雅苑	75
+yin tun	殷屯	75
+yin xian zhong xin qu	鄞县中心区	75
+yin yuan shi chang	银苑市场	75

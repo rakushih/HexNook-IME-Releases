@@ -1,0 +1,189 @@
+qi xiang tai	气象台	607
+qi che nan zhan	汽车南站	300
+qi che zong zhan	汽车总站	296
+qi che dong zhan	汽车东站	287
+qi qi ha er shi	齐齐哈尔市	284
+qi che bei zhan	汽车北站	283
+qi che xi zhan	汽车西站	283
+qi chun	蕲春	262
+qi zhi	启智	251
+qi xia shan	栖霞山	242
+qi jiang xian	綦江县	240
+qi xing gang	七星岗	228
+qi tai he shi	七台河市	226
+qi pei shi chang	汽配市场	222
+qi xia si	栖霞寺	214
+qi pu lu	七浦路	210
+qi xing yan	七星岩	209
+qi pei chang	汽配厂	200
+qi zhi xue xiao	启智学校	200
+qi lian shan lu	祁连山路	196
+qi shu yan	戚墅堰	194
+qi li zhuang	七里庄	192
+qi che guang chang	汽车广场	191
+qi xing guan	七星关	189
+qi bao zhen	七宝镇	188
+qi lin shan zhuang	麒麟山庄	181
+qi yi jiang yuan	七一酱园	179
+qi pan cun	棋盘村	174
+qi ao dao	淇澳岛	171
+qi lin shan	麒麟山	171
+qi wei	其尾	171
+qi xia lu	栖霞路	171
+qi che ke yun dong zhan	汽车客运东站	169
+qi fang	七纺	167
+qi li cun	七里村	167
+qi che ke yun xi zhan	汽车客运西站	165
+qi jia	祁家	165
+qi ma lu	七马路	165
+qi tai lu	奇台路	164
+qi feng lu	栖凤路	163
+qi che chan ye kai fa qu	汽车产业开发区	160
+qi xin cun	齐心村	155
+qi xun kou	旗汛口	155
+qi li dian	七里店	153
+qi lin	其林	153
+qi jia	七甲	152
+qi shan cun	岐山村	150
+qi che yan jiu suo	汽车研究所	149
+qi tou	欺头	148
+qi qi ha er lu	齐齐哈尔路	145
+qi jia	戚家	143
+qi li qu	七里渠	143
+qi lin cun	麒麟村	143
+qi jia huo zi	祁家豁子	139
+qi ling	岐岭	137
+qi sai	齐赛	136
+qi gan	棋杆	134
+qi shan xiang	七山乡	134
+qi cai xing cheng	七彩星城	133
+qi lin hua yuan	麒麟花园	133
+qi jian kai xuan xiao qu	旗舰凯旋小区	132
+qi chang	漆厂	131
+qi tang	七塘	131
+qi yi cun	七一村	130
+qi wang cun	齐王村	129
+qi du	七渡	128
+qi le wu ze ke xiang	齐勒乌泽克乡	128
+qi che zhan jie dao	汽车站街道	127
+qi dao yan	七道堰	127
+qi jia zha cun	七甲闸村	123
+qi yuan	栖园	123
+qi ming bei lu	启明北路	121
+qi feng lu	起凤路	120
+qi jia shan	戚家山	118
+qi xia xian	栖霞县	118
+qi tiao hang	七条巷	117
+qi xing shi chang	七星市场	117
+qi che huo yun zhan	汽车货运站	115
+qi jia shan jie dao	戚家山街道	115
+qi jun	齐郡	115
+qi li jie dao	七里街道	115
+qi bin qu jiu zhou lu	淇滨区九州路	113
+qi che xi bu	汽车西部	113
+qi jia cun	齐家村	113
+qi li dian jie dao	七里甸街道	113
+qi sheng lu	七圣路	113
+qi yun si	汽运司	113
+qi jia cun	戚家村	111
+qi ming xiao qu	启明小区	111
+qi xia shan zhuang	栖霞山庄	111
+qi feng cha	崎峰茶	108
+qi jia zhuang	齐家庄	108
+qi shan kuang	旗山矿	108
+qi xi	企西	108
+qi cun	祁村	106
+qi dao ling xiang	七道岭乡	106
+qi dong xian	启东县	106
+qi jiao jing zhen	七角井镇	106
+qi qian	七前	106
+qi tou	奇头	106
+qi xing	启兴	106
+qi hao ma tou	七号码头	103
+qi hua	七画	103
+qi jia ji zhen	祁家集镇	103
+qi keng	其坑	103
+qi lian zhuang	七连庄	103
+qi mo xiang	绮陌乡	103
+qi ta si	七塔寺	103
+qi xing cun	旗星村	103
+qi yang cun	岐阳村	103
+qi cai xiao kang cheng	七彩小康城	100
+qi chao lu	启潮路	100
+qi cun zhen	綦村镇	100
+qi feng shi ke qun	祈风石刻群	100
+qi hua xin cun	栖化新村	100
+qi ling	崎岭	100
+qi luo gou xiang	骑骡沟乡	100
+qi na li	气哪里	100
+qi an	骑岸	96
+qi feng	崎峰	96
+qi gai chang	汽改厂	96
+qi jia qiao	戚家桥	96
+qi lian zhen	祁连镇	96
+qi nian da jie bei kou	祈年大街北口	96
+qi shan zhen	碁山镇	96
+qi sheng miao	七圣庙	96
+qi shi gong yuan	骑士公园	96
+qi xing cun	齐星村	96
+qi yuan lin chang	奇源林场	96
+qi zhong kou xiang	其中口乡	96
+qi ha ma xiang	齐哈玛乡	91
+qi keng	砌坑	91
+qi li fan	七里畈	91
+qi li shan yuan yi chang	七里山园艺场	91
+qi lin su jing	琪林苏井	91
+qi ming jie dao	启明街道	91
+qi pan xin cun	棋盘新村	91
+qi quan xiang	桤泉乡	91
+qi shan lu	齐山路	91
+qi sheng nan lu	七圣南路	91
+qi shi	岐石	91
+qi wu	起坞	91
+qi xian qiao	七贤桥	91
+qi xing	旗星	91
+qi yan suo	汽研所	91
+qi ye ling	契爷岭	91
+qi fan	奇饭	84
+qi jia ling	齐家岭	84
+qi jia wu	齐家务	84
+qi jiang xian ren min zheng fu	綦江县人民政府	84
+qi jing hu tong	七井胡同	84
+qi li dun jie dao	七里墩街道	84
+qi lian xin cun	祁连新村	84
+qi lin bei hu tong	麒麟碑胡同	84
+qi lin qiao	麒麟桥	84
+qi nong chang	七农场	84
+qi ping zhan	气瓶站	84
+qi shan she qu	岐山社区	84
+qi wen hua yuan	启文花园	84
+qi an cun	启安村	75
+qi che lou	汽车楼	75
+qi feng cha cun	崎峰茶村	75
+qi ge cun	七格村	75
+qi guan cun	七管村	75
+qi jia po	齐家坡	75
+qi jia qiao	齐家桥	75
+qi jian xiang	七建乡	75
+qi jie dao	戚街道	75
+qi keng cun	崎坑村	75
+qi keng cun	砌坑村	75
+qi leng xiang	碛楞乡	75
+qi li gou jie dao	七里沟街道	75
+qi li hu jie dao	七里湖街道	75
+qi li qu xi qiao	七里渠西桥	75
+qi li ting cun	七里亭村	75
+qi lu shan zhen	祁禄山镇	75
+qi ma lu kou	齐马路口	75
+qi nian da jie nan kou	祈年大街南口	75
+qi qi jie	七七街	75
+qi shan cun	祈山村	75
+qi shan xiang	碁山乡	75
+qi shi er tuan chang	七十二团场	75
+qi ting zhen	屺亭镇	75
+qi tou shan	岐头山	75
+qi wu xiang	起坞乡	75
+qi xing qiao cun	七星桥村	75
+qi xing yuan bei she qu	七星园北社区	75
+qi xing yuan nan she qu	七星园南社区	75
+qi zhuang	戚庄	75

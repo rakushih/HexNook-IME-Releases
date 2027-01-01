@@ -1,0 +1,148 @@
+lin ye ju	林业局	449
+lin fen shi	临汾市	334
+lin yi shi	临沂市	324
+lin xiang shi	临湘市	284
+lin ye zhan	林业站	274
+lin zhou shi	林州市	264
+lin cang shi	临沧市	263
+lin ping	临平	256
+lin ye da xue	林业大学	256
+lin an shi	临安市	253
+lin shui	邻水	253
+lin xia zhou	临夏州	248
+lin hai shi	临海市	243
+lin jiang men	临江门	234
+lin qing shi	临清市	230
+lin xian	林县	230
+lin ye ke xue yan jiu yuan	林业科学研究院	214
+lin dian	林甸	213
+lin feng	林丰	213
+lin zhang	临漳	213
+lin he jie	临河街	207
+lin gui xian	临桂县	205
+lin gui	临桂	204
+lin tan	临潭	198
+lin shan	林山	191
+lin bian	林边	189
+lin yin jie	林荫街	186
+lin xi	林西	181
+lin cui lu	林萃路	180
+lin yuan	林源	174
+lin ze xu ji nian guan	林则徐纪念馆	174
+lin ke suo	林科所	169
+lin he xi	林和西	167
+lin fen de qu	临汾地区	165
+lin he	林河	162
+lin zhai	林宅	161
+lin ji lu	林基路	160
+lin cang de qu	临沧地区	157
+lin qing xian	临清县	157
+lin yi lu	临沂路	154
+lin ge	林格	153
+lin kong jing ji yuan qu	临空经济园区	152
+lin huai lu	临淮路	151
+lin shan zhai jie dao	林山寨街道	149
+lin xiang xian	临湘县	149
+lin he shi	临河市	148
+lin jia cun	林家村	146
+lin mei	林美	145
+lin yin zhong jie	林荫中街	145
+lin jiang zhi lu	临江支路	143
+lin jiang men da qiao	临江门大桥	137
+lin ping bei lu	临平北路	137
+lin qiao	林桥	137
+lin jiang hua yuan	临江花园	135
+lin tong xian	临潼县	135
+lin wu	林屋	133
+lin he jie dao	林和街道	132
+lin jiang ma tou	临江码头	132
+lin ping nan zhan	临平南站	132
+lin zhou	林周	132
+lin xiao lu	林校路	131
+lin yi xian	临沂县	130
+lin chan pin shi chang	林产品市场	129
+lin ling	林岭	128
+lin zi	林梓	127
+lin an xian	临安县	125
+lin yu jie dao	邻玉街道	125
+lin da bei lu dong kou	林大北路东口	124
+lin keng	林坑	124
+lin chuan xian	临川县	123
+lin hai xian	临海县	123
+lin keng cun	林坑村	123
+lin chong xiang	林冲乡	120
+lin jia ping zhen	林家坪镇	120
+lin wan cun	林湾村	120
+lin ying xian	临颖县	120
+lin yi xin cun	临沂新村	118
+lin jia ba	林家坝	117
+lin zhuang cun	林庄村	117
+lin fen xian	临汾县	115
+lin he kai fa qu	林河开发区	115
+lin tou cun	林头村	115
+lin ying	临颖	115
+lin chang gong si	林场公司	113
+lin cuo	林厝	113
+lin gao cun	蔺高村	113
+lin tao jie jie dao	临洮街街道	113
+lin pu zhen	临濮镇	111
+lin ru xian	临汝县	111
+lin zhi xian ba yi zhen	林芝县八一镇	111
+lin feng cun	林丰村	108
+lin gui lu	临桂路	108
+lin miao pu	林苗圃	108
+lin cha ban	林查班	106
+lin kou cun	林口村	106
+lin miao	林庙	106
+lin wan gong jiao zhan	林湾公交站	106
+lin yu	临渝	106
+lin he xian	临河县	103
+lin ping bei zhan	临平北站	103
+lin shan cun	林山村	103
+lin tan zhen	林坦镇	103
+lin ka xiang	林卡乡	100
+lin kou lin ye ju	林口林业局	100
+lin ao	林岙	96
+lin dong cun	林东村	96
+lin hai jie	林海街	96
+lin hai xiao xue	临海小学	96
+lin jia wan	林家湾	96
+lin ping gui hua cheng	临平桂花城	96
+lin ping xin tian de	临平新天地	96
+lin pu shui zha	林浦水闸	96
+lin quan shan zhuang	林泉山庄	96
+lin xi he bai zu xiang	淋溪河白族乡	96
+lin he xiang	蔺河乡	91
+lin hu jie dao	临湖街道	91
+lin nong zhen	林农镇	91
+lin shan ju wei hui	林山居委会	91
+lin wu lu	临五路	91
+lin zhang men	临漳门	91
+lin bao xiang	林堡乡	84
+lin bing cun	林柄村	84
+lin gao xiang	林皋乡	84
+lin he cun cun wei hui	临河村村委会	84
+lin he de	林和地	84
+lin ting kou zhen	林亭口镇	84
+lin xia lin chang	林下林场	84
+lin yuan cun	林园村	84
+lin chuan xiang	林川乡	75
+lin de cun	林地村	75
+lin di xiang	林堤乡	75
+lin ding lu jian ding lu kou	临丁路笕丁路口	75
+lin ge zhuang	林格庄	75
+lin hu xue sheng gong yu	临湖学生公寓	75
+lin jia ci	林家祠	75
+lin jie xiang	林街乡	75
+lin kou she qu	林口社区	75
+lin li xiang	林里乡	75
+lin ling cun	林岭村	75
+lin mu zhong miao chang	林木种苗场	75
+lin qing cun	临清村	75
+lin shui dao	临水道	75
+lin tou shi chang	林头市场	75
+lin yang zhen	林垟镇	75
+lin yin jia yuan she qu	林荫家园社区	75
+lin zhao lu	林兆路	75
+lin zhe yu xiang	林遮峪乡	75
+lin zhi yu jia yuan	林之语嘉园	75

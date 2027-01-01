@@ -1,0 +1,12 @@
+cdcrb	肠道传染病	498
+cdbd	肠道病毒	387
+cdb	蚕豆病	237
+cdbdgr	肠道病毒感染	193
+cdxel	传导性耳聋	144
+cdm	尺动脉	142
+cdjscb	肠道寄生虫病	140
+cdhs	传递函数	127
+cdx	陈定信	116
+cdbsn	醋碘苯酸钠	60
+cdblf	超短波疗法	48
+cdxa	醋氮酰胺	48

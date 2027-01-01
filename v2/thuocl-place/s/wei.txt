@@ -1,0 +1,143 @@
+wei sheng ting	卫生厅	463
+wei hai shi	威海市	313
+wei sheng jian du ju	卫生监督局	277
+wei si kang xing zhou	威斯康星州	277
+wei sheng xue xiao	卫生学校	265
+wei duo li ya gang	维多利亚港	258
+wei san lu	纬三路	238
+wei lai cheng	未来城	228
+wei qi lu	纬七路	227
+wei er lu	纬二路	225
+wei bin	渭滨	221
+wei shan	沩山	221
+wei hui shi	卫辉市	220
+wei ni si shui cheng	威尼斯水城	218
+wei shan	微山	216
+wei dong	卫东	214
+wei dou	魏都	204
+wei chuang li	伟创力	200
+wei xing guang chang	卫星广场	196
+wei gong cun	魏公村	194
+wei cheng	潍城	190
+wei shan xian	巍山县	182
+wei nan de qu	渭南地区	180
+wei yang xi lu	渭阳西路	170
+wei jia zhuang	魏家庄	169
+wei gou	苇沟	168
+wei qu nan zhan	韦曲南站	167
+wei shan zhuang	魏善庄	166
+wei hong	卫红	161
+wei xing zhan	卫星站	161
+wei xing cun	卫星村	158
+wei he he di	渭河河堤	155
+wei jia cun	魏家村	155
+wei ning lu	威宁路	154
+wei ni si hua yuan	威尼斯花园	152
+wei shen jie	纬什街	150
+wei qiu	位邱	149
+wei ting zhen	唯亭镇	149
+wei cheng qiao	渭城桥	147
+wei guo dao	卫国道	147
+wei jin lu	卫津路	147
+wei tou cun	围头村	147
+wei di dao	围堤道	145
+wei xi xiang	威溪乡	143
+wei fang xin cun	潍坊新村	142
+wei bin gong yuan	渭滨公园	139
+wei yang lu	渭阳路	138
+wei jia hu tong	魏家胡同	137
+wei yang dong lu	渭阳东路	137
+wei er shi jiu jie	纬二十九街	136
+wei tang	圩塘	136
+wei jia nian	韦家碾	135
+wei qiang hang	围墙巷	135
+wei zhou zhen	涠洲镇	135
+wei tian	围田	134
+wei dao jiang hu	味道江湖	133
+wei wu er yu qi wen xiang	维吾尔玉其温乡	133
+wei rui	魏瑞	132
+wei jia tan zhen	魏家滩镇	129
+wei shan xiang	维山乡	129
+wei ming	威明	127
+wei qu xi jie	韦曲西街	127
+wei ye lu kou	伟业路口	124
+wei he dian chang	渭河电厂	123
+wei li	围里	123
+wei xin cun	维新村	123
+wei ying hu tong	未英胡同	123
+wei zi li	围子里	123
+wei ye xing cheng	伟业星城	121
+wei zai	围仔	121
+wei zhai	围寨	121
+wei ge zhuang cun	魏各庄村	120
+wei lou cun	魏楼村	120
+wei hu liang jie dao	苇湖梁街道	117
+wei nan xian	渭南县	117
+wei qu bei zhan	韦曲北站	117
+wei jia wan	魏家湾	115
+wei jian bin	魏建斌	115
+wei ken zhi hui bu	围垦指挥部	115
+wei zi yu cun	苇子峪村	115
+wei ge zhuang	魏各庄	113
+wei jia wan	韦家湾	113
+wei lan xi	威兰西	113
+wei ning lu	卫宁路	111
+wei sheng bu she qu	卫生部社区	111
+wei xi	尾溪	111
+wei cheng xiang	维城乡	108
+wei gong qiao	为公桥	108
+wei hu zhuang	苇湖庄	108
+wei lian si ta de	威廉斯塔德	108
+wei ma xiang	喂马乡	108
+wei zai	圩仔	108
+wei du	围肚	106
+wei feng xiang	渭丰乡	106
+wei gong lu	渭工路	106
+wei jia po	魏家坡	106
+wei kun qiao	卫昆桥	106
+wei pai	威派	103
+wei wa ke	威瓦克	103
+wei xiao fu shu yi yuan	卫校附属医院	103
+wei xiao tang shang xia	微笑堂商厦	103
+wei bin	卫滨	100
+wei fang shi cun	潍坊十村	100
+wei fen zhen	蔚汾镇	100
+wei keng hu tong	苇坑胡同	100
+wei fang feng zheng bo wu guan	潍坊风筝博物馆	96
+wei jia tun	魏家屯	96
+wei keng	苇坑	96
+wei qiao nan hang	卫桥南航	96
+wei yu xiang	卫峪乡	96
+wei yuan	苇园	96
+wei ge zhuang zhong xin cun	魏各庄中心村	91
+wei gu xiang	维古乡	91
+wei hu liang fa dian chang	苇湖梁发电厂	91
+wei hu tong	卫胡同	91
+wei jia ying	魏家营	91
+wei lai da jie	威莱大街	91
+wei lou	魏楼	91
+wei pang xiang	威旁乡	91
+wei shui dao	渭水道	91
+wei zhuang xiang	尉庄乡	91
+wei ba hu tong	尾巴胡同	84
+wei gang jie dao	卫岗街道	84
+wei jia po	尉家坡	84
+wei qu zhen	韦曲镇	84
+wei shan lu yan zhang xian	微山路延长线	84
+wei shui yuan du jia cun	渭水园度假村	84
+wei si jie dao	纬四街道	84
+wei xin zhuang	魏辛庄	84
+wei yang qu jiao tong ju	未央区交通局	84
+wei ying xiang	韦营乡	84
+wei zhuang cun	韦庄村	84
+wei dun xin cun	圩墩新村	75
+wei guo xiang	尉郭乡	75
+wei he dao	渭河道	75
+wei jia dian	魏家店	75
+wei li cun	韦里村	75
+wei shan zhuang cun	魏善庄村	75
+wei sheng da xia	威盛大厦	75
+wei wang zhan	威王站	75
+wei yang cun	尾洋村	75
+wei zhou lu jie dao	潍州路街道	75
+wei zhuang cun wei hui	魏庄村委会	75

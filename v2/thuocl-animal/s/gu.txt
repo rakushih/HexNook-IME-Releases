@@ -1,0 +1,28 @@
+gu bei	古杯	112
+gu cheng hu da zha xie	固城湖大闸蟹	104
+gu dai pa xing dong wu	古代爬行动物	101
+gu dai ying guo mu yang quan	古代英国牧羊犬	99
+gu dai zhang xu mu yang quan	古代长须牧羊犬	98
+gu dian mu yang quan	古典牧羊犬	93
+gu jing ya mu	古鲸亚目	92
+gu jia	鼓甲	86
+gu jiao ya mu	古脚亚目	86
+gu jiao long	古角龙	83
+gu chong dong wu men	古虫动物门	82
+gu ge	孤鸽	82
+gu zhong hua ye niu	古中华野牛	82
+gu zhang jing lu	古长颈鹿	81
+gu cang mao tou ying	谷仓猫头鹰	80
+gu bei dong wu	古杯动物	77
+gu dian ying guo mu yang quan	古典英国牧羊犬	77
+gu mo yi long	古魔翼龙	74
+gu lao ying guo dou niu quan	古老英国斗牛犬	72
+gu ci tai sheng ya	孤雌胎生蚜	69
+gu fang chui	古纺锤	66
+gu nian chong	谷粘虫	66
+gu ou ti shou	古偶蹄兽	66
+gu ba yao juan	古巴咬鹃	61
+gu chi shou ci mu	古齿兽次目	61
+gu da hu hou	古大狐猴	61
+gu fu si kui	鼓腹咝蝰	61
+gu jia yu ya gang	骨甲鱼亚纲	61

@@ -1,0 +1,78 @@
+kang bing du yao wu	抗病毒药物	580
+kang fu hu li	康复护理	501
+kang fu gong cheng	康复工程	350
+kang zhong liu yao wu	抗肿瘤药物	327
+kang she du xue qing	抗蛇毒血清	293
+kang zhong liu yao	抗肿瘤药	267
+kang bing du kou fu ye	抗病毒口服液	258
+kang bing du jiao nang	抗病毒胶囊	204
+kang fu zhi liao ji shu	康复治疗技术	199
+kang du su	抗毒素	182
+kang jing shen bing yao	抗精神病药	178
+kang fu she du xue qing	抗蝮蛇毒血清	172
+kang fu ping ding	康复评定	168
+kang suan yao	抗酸药	162
+kang xue qing	抗血清	162
+kang kuang quan bing xue qing	抗狂犬病血清	161
+kang gu zhi zeng sheng wan	抗骨质增生丸	153
+kang jing zi kang ti	抗精子抗体	148
+kang li niao ji su	抗利尿激素	147
+kang yan jing she du xue qing	抗眼镜蛇毒血清	142
+kang yi dan bai mei	抗胰蛋白酶	137
+kang gu zeng sheng pian	抗骨增生片	131
+kang bing du ke li	抗病毒颗粒	129
+kang shuan jiao nang	抗栓胶囊	129
+kang lai te zhu she ye	康莱特注射液	125
+kang suan gan jun	抗酸杆菌	118
+kang yin huan she du xue qing	抗银环蛇毒血清	118
+kang wu bu she du xue qing	抗五步蛇毒血清	113
+kang xue xiao ban yao	抗血小板药	113
+kang fu hu li ji shu	康复护理技术	108
+kang li long	康力龙	98
+kang yuan kang ti fan ying	抗原抗体反应	98
+kang fu yan jiao nang	抗妇炎胶囊	94
+kang xiong xian xi bao qiu dan bai	抗胸腺细胞球蛋白	94
+kang xin lin zhi kang ti	抗心磷脂抗体	90
+kang zhong liu kang sheng su	抗肿瘤抗生素	90
+kang lin zhi kang ti	抗磷脂抗体	86
+kang sheng wu su dan bai	抗生物素蛋白	86
+kang jun xiao yan jiao nang	抗菌消炎胶囊	81
+kang xue you bing qiu dan bai	抗血友病球蛋白	81
+kang ai zhu she ye	康艾注射液	75
+kang fu gong neng ping ding	康复功能评定	75
+kang fu hu li xue	康复护理学	75
+kang gan jie du ke li	抗感解毒颗粒	75
+kang tui chou jin gao gai pian	抗腿抽筋高钙片	75
+kang bi ma la se jun	糠秕马拉色菌	68
+kang fu ling jiao nang	康妇灵胶囊	68
+kang gan ke li	抗感颗粒	68
+kang gan ling pian	抗感灵片	68
+kang gong yan pian	抗宫炎片	68
+kang ji wei suo dan bai	抗肌萎缩蛋白	68
+kang jun xiao yan pian	抗菌消炎片	68
+kang lin zhi zong he zheng	抗磷脂综合症	68
+kang shuan zai zao wan	抗栓再造丸	68
+kang bing du ju jue pian	抗病毒咀嚼片	60
+kang feng shi yao jiu	抗风湿药酒	60
+kang ning xue mei que fa	抗凝血酶缺乏	60
+kang suan mo mi song	糠酸莫米松	60
+kang suan mo mi song ru gao	糠酸莫米松乳膏	60
+kang fu xiao yan shuan	康妇消炎栓	48
+kang fu xin li xue	康复心理学	48
+kang fu yan jiao nang	康妇炎胶囊	48
+kang fu yi xue gai lun	康复医学概论	48
+kang gan jiao nang	抗感胶囊	48
+kang gan pao teng pian	抗感泡腾片	48
+kang gong yan jiao nang	抗宫炎胶囊	48
+kang gu zeng sheng jiao nang	抗骨增生胶囊	48
+kang gu zeng sheng wan	抗骨增生丸	48
+kang huai xue suan yang hua mei	抗坏血酸氧化酶	48
+kang huai xue suan zong lv suan zhi	抗坏血酸棕榈酸酯	48
+kang li xin jiao nang	康力欣胶囊	48
+kang nao shuai jiao nang	抗脑衰胶囊	48
+kang shuai lao kou fu ye	抗衰老口服液	48
+kang tan ju xue qing	抗炭疽血清	48
+kang ti duo yang xing	抗体多样性	48
+kang ti yi zhi xing	抗体异质性	48
+kang xin jiao nang	康欣胶囊	48
+kang yuan jue ding cu	抗原决定簇	48

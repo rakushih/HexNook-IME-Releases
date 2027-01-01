@@ -1,0 +1,43 @@
+ha er bin shi	哈尔滨市	395
+ha mi shi	哈密市	273
+ha er bin lu	哈尔滨路	219
+ha de li	哈德利	189
+ha er bin shi a cheng qu	哈尔滨市阿城区	188
+ha er bin dao	哈尔滨道	179
+ha da qi gong ye zou lang	哈大齐工业走廊	152
+ha la qi xiang	哈拉奇乡	144
+ha de liang zhang cheng	哈德良长城	137
+ha la bu la ke xiang	哈拉布拉克乡	134
+ha da qi	哈大齐	132
+ha la gou	哈拉沟	123
+ha er mu si ta de	哈尔姆斯塔德	121
+ha yi	哈依	118
+ha la he shao xiang	哈拉合少乡	115
+ha qu xiang	哈曲乡	111
+ha bi ri ga zhen	哈毕日嘎镇	108
+ha da tu	哈达图	108
+ha la dao kou	哈拉道口	108
+ha li ha xiang	哈里哈乡	108
+ha mi dao	哈密道	108
+ha gan xiang	哈甘乡	103
+ha la he xiang	哈喇河乡	103
+ha shu	哈数	103
+ha duo he zhen	哈多河镇	100
+ha gu wei	蛤蛄围	100
+ha la gai tu nong mu chang	哈拉盖图农牧场	100
+ha mi xian	哈密县	100
+ha ri gao bi ga cha	哈日高毕嘎查	96
+ha sha tu	哈沙图	96
+ha ma wen tai	蛤蟆文太	91
+ha yi da wu yuan	哈医大五院	91
+ha bi ga xiang	哈咇嘎乡	84
+ha er nao xiang	哈尔脑乡	84
+ha luo xiang	哈洛乡	84
+ha xian xiang	哈岘乡	84
+ha ba ge xi xiang	哈巴格希乡	75
+ha da yang zhen	哈达阳镇	75
+ha er dun xiang	哈尔墩乡	75
+ha ha xiang	哈哈乡	75
+ha la hei zhen	哈拉黑镇	75
+ha teng tao hai nong chang	哈腾套海农场	75
+ha tu qi meng gu zu xiang	哈吐气蒙古族乡	75

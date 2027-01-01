@@ -1,0 +1,14 @@
+ran se ti yi chang	染色体异常	366
+ran se ti ji bian	染色体畸变	237
+ran se ti bing	染色体病	182
+ran se ti fen xi	染色体分析	125
+ran se ti duan lie	染色体断裂	121
+ran liao ji guang qi	染料激光器	94
+ran se ti bu fen li	染色体不分离	94
+ran se ti diu shi	染色体丢失	90
+ran se ti gong cheng	染色体工程	81
+ran se ti duo tai xing	染色体多态性	68
+ran se ti zhong pai	染色体重排	60
+ran se ti zhong fu	染色体重复	48
+ran se ti zu xing	染色体组型	48
+ran xue feng	冉雪峰	48

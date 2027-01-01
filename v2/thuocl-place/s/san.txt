@@ -1,0 +1,345 @@
+san ya shi	三亚市	398
+san huan lu	三环路	361
+san da dui	三大队	323
+san ming shi	三明市	292
+san men xia shi	三门峡市	279
+san xin	三新	273
+san min	三民	266
+san xia guang chang	三峡广场	264
+san qing shan	三清山	259
+san lin	三林	258
+san zhi dui	三支队	258
+san he shi	三河市	256
+san cha lu kou	三岔路口	250
+san jiang kou	三江口	243
+san yi yuan	三医院	242
+san jie	三解	238
+san li he	三里河	231
+san yang lu	三阳路	231
+san dong lou	三栋楼	230
+san xia ba qu	三峡坝区	229
+san bao	三堡	226
+san ma lu	三马路	214
+san gang	三港	213
+san yan qiao	三眼桥	213
+san zao	三灶	213
+san dao guan	三道关	212
+san xi cun	三溪村	212
+san cha ji da qiao	三汊矶大桥	202
+san guan tang	三官堂	201
+san jiang bing liu	三江并流	199
+san jiang xian	三江县	199
+san guan miao	三官庙	198
+san qi gong si	三汽公司	195
+san yi	三义	194
+san zuo qiao	三座桥	191
+san cha he	三岔河	190
+san lian cun	三联村	190
+san shan dao	三山岛	186
+san xia xue yuan	三峡学院	184
+san fan shi	三藩市	181
+san jiao shan	三角山	181
+san yuan cun	三元村	180
+san jiao hu	三角湖	179
+san shi si zhong	三十四中	178
+san xing jiu dian	三星酒店	178
+san shi jiu zhong	三十九中	177
+san jiao hua yuan	三角花园	176
+san xing	三兴	176
+san yan	三沿	175
+san yang	三垟	173
+san jiang hui liu	三江汇流	172
+san jing jie	三经街	171
+san shi li pu	三十里铺	171
+san xing cun	三星村	171
+san qiao cun	三桥村	168
+san an	三岸	167
+san hao lu	三号路	167
+san jiao cun	三角村	167
+san kong qiao	三孔桥	165
+san wan cun	三湾村	164
+san shi liu zhong	三十六中	161
+san jiang cun	三江村	160
+san xian zhou da qiao	三县洲大桥	159
+san guan miao cun	三官庙村	158
+san quan lu	三泉路	157
+san ta lu	伞塔路	156
+san guan cun	三官村	155
+san sheng jie	三圣街	153
+san min cun	三民村	152
+san shan cun	三山村	152
+san wang jie	三王街	152
+san jiao chi	三角池	151
+san li zhuang	三里庄	151
+san yi miao	三义庙	149
+san dao wan	三道湾	148
+san guan dian	三官殿	147
+san wu	三吴	147
+san jie fang	三街坊	145
+san xing jie	三兴街	145
+san xiu lu	三秀路	145
+san ban qiao	三板桥	143
+san jia guan xiang	三家馆乡	143
+san long cun	三龙村	143
+san shan ling yuan	三山陵园	143
+san zhao cun	三兆村	143
+san yi cun	三义村	142
+san ying men	三营门	142
+san bu	三埠	141
+san xia bin guan	三峡宾馆	141
+san you dong	三游洞	140
+san tai jie	三泰街	139
+san zhou cun	三洲村	139
+san ba cun	三八村	137
+san hong qi	三洪奇	137
+san shui xian	三水县	137
+san tang xiao qu	三塘小区	137
+san tang zhu yuan	三塘竹苑	137
+san huan gong si	三环公司	136
+san jiao xiang	三交乡	136
+san dao gou cun	三道沟村	135
+san gao lu	三高路	135
+san gei cun	三给村	135
+san he zhuang	三合庄	135
+san zhou yi jie dao	三洲驿街道	133
+san li cun	三里村	132
+san jia zhuang	三家庄	131
+san keng cun	三坑村	131
+san lang miao	三廊庙	131
+san ling	三岭	131
+san sen guo ji jia ju	三森国际家居	131
+san zhong jin shan xiao qu	三中金山校区	131
+san huan lu kou	三环路口	130
+san ling cun	三岭村	130
+san xin cun	三新村	130
+san ba guang chang	三八广场	129
+san shan men	三山门	128
+san ta si	三塔寺	128
+san wang cun	三王村	128
+san xia yi yuan	三峡医院	128
+san li ting xiao qu	三里亭小区	127
+san wei cun	三围村	127
+san zhang zhen	三张镇	127
+san gong jie dao	三工街道	124
+san zao yi yuan	三灶医院	124
+san lin zhong xue	三林中学	123
+san qiu tian	三丘田	123
+san shi tou xiang	三十头乡	123
+san wei qiao	三维桥	123
+san yuan jie	三元街	123
+san yang cun	三阳村	121
+san jiao ba	三角坝	120
+san jiu yi yuan	三九医院	120
+san li long	三里垅	120
+san mei	三梅	120
+san men zhong xue	三门中学	120
+san dian cun	三殿村	118
+san guo xiang	三锅乡	118
+san tang gong yu	三塘公寓	118
+san cha gou	三岔沟	117
+san duo qiao	三多桥	117
+san gui cun	三桂村	117
+san shi liu cun	三十六村	117
+san cha jie xin cun	三叉街新村	115
+san dun cun	三墩村	115
+san gui jie	三贵街	115
+san li he dong lu nan kou	三里河东路南口	115
+san nong chang	三农场	115
+san sheng si	三圣寺	115
+san yan qiao jie dao	三眼桥街道	115
+san bao she qu	三堡社区	113
+san cun cun	三村村	113
+san he jie	三合街	113
+san he kou	三合口	113
+san huan lu lan tian li jiao qiao	三环路蓝天立交桥	113
+san tang nan cun	三塘南村	113
+san wang zhuang cun	三王庄村	113
+san wei cun	三卫村	113
+san cha cun	三叉村	111
+san jiao dao	三角道	111
+san men cun	三门村	111
+san jiang da dao	三江大道	108
+san jie xiao xue	三街小学	108
+san pu jie	伞铺街	108
+san yan jing hu tong	三眼井胡同	108
+san bu lao hu tong	三不老胡同	106
+san jia	三浃	106
+san jia dian huo che zhan	三家店火车站	106
+san jiao de di er she qu	三角地第二社区	106
+san qiao nan an	三桥南岸	106
+san qu she qu	三区社区	106
+san xia nong xing	三峡农行	106
+san xia zhen	三峡镇	106
+san xiang cun	三乡村	106
+san xiang hai shang hua yuan	三湘海尚花园	106
+san xing zhuang	三星庄	106
+san yao	三窑	106
+san zhou shi chang	三洲市场	106
+san bei	三陂	103
+san dao ling kuang qu	三道岭矿区	103
+san er san yi yuan	三二三医院	103
+san gu xiang	三古乡	103
+san guang cun	三广村	103
+san he cun cun wei hui	三合村村委会	103
+san he cun wei hui	三合村委会	103
+san ling	三凌	103
+san men li	三门里	103
+san ou	三欧	103
+san shui wan cai chang	三水湾菜场	103
+san ying men she qu	三营门社区	103
+san yuan qiao dong zhan	三元桥东站	103
+san dao qiao zhen	三道桥镇	100
+san dao zha lan hu tong	三道栅栏胡同	100
+san dong qiao jie dao	三洞桥街道	100
+san dun zhen zheng fu	三墩镇政府	100
+san fu zhuang	三福庄	100
+san he kou xiang	三河口乡	100
+san jiao chang	三角场	100
+san jing hu tong	三井胡同	100
+san lin cun	三林村	100
+san min jie	三民街	100
+san qiao nong mao shi chang	三桥农贸市场	100
+san tang wen yuan	三塘汶苑	100
+san tiao dun	三条墩	100
+san yi miao she qu	三义庙社区	100
+san gao gong si	三高公司	96
+san he ba xiang	三河坝乡	96
+san hui zhen	三会镇	96
+san jia dian jie dao	三家店街道	96
+san jiang hua yuan	三江花园	96
+san jiao de di yi she qu	三角地第一社区	96
+san li dun	三里墩	96
+san li he dong kou	三里河东口	96
+san li wan jie dao	三里湾街道	96
+san lu li zhen	三路里镇	96
+san shan xin xin jia yuan	三山新新家园	96
+san shui dao	三水道	96
+san tan	散滩	96
+san tang ying yuan	三塘樱园	96
+san wang po	三望坡	96
+san xi shui ku	三溪水库	96
+san xing da xia	三星大厦	96
+san yan	三雁	96
+san yang cun	三洋村	96
+san yuan qiao bei	三元桥北	96
+san zhang cun	三长村	96
+san zuo qiao hu tong	三座桥胡同	96
+san ba zhen	三八镇	91
+san bei fang hu lin dai	三北防护林带	91
+san cheng ju cun	三成局村	91
+san he kai fa qu	三和开发区	91
+san he nan li	三合南里	91
+san jia xiang	三嘉乡	91
+san jiao men	三角门	91
+san lang qiao	三郎桥	91
+san li dong jie dao	三里洞街道	91
+san li ting cun	三里亭村	91
+san nong yao zu xiang	三弄瑶族乡	91
+san qian lu	三千路	91
+san qing cun	三青村	91
+san shan qiao	三善桥	91
+san shi bu da qiao	三十埠大桥	91
+san shi li jiao qiao	三市立交桥	91
+san tang gui yuan	三塘桂园	91
+san tian men cun	三天门村	91
+san wu yi yi chang	三五一一厂	91
+san xia juan yan chang	三峡卷烟厂	91
+san xing qiao	三星桥	91
+san xing zhuang cun	三星庄村	91
+san yi gong si	三益公司	91
+san yuan ju wei hui	三元居委会	91
+san zao jie	三灶街	91
+san zhu	三朱	91
+san ban cun	三班村	84
+san ban xiao xue	三板小学	84
+san bao shi chang	三保市场	84
+san bu jie dao ban shi chu	三埠街道办事处	84
+san cha he nan zhan	三岔河南站	84
+san dao chuan xiang	三道川乡	84
+san de da jiu dian	三德大酒店	84
+san er cun	三二村	84
+san gong hui zu xiang	三宫回族乡	84
+san gu quan cun	三股泉村	84
+san he jian xiang	三河尖乡	84
+san he ma chang	三河马场	84
+san he xiao qu	三合小区	84
+san he xiao qu	三和小区	84
+san he zhuang yuan	三合庄园	84
+san hu cun	三湖村	84
+san jian zhong xue	三建中学	84
+san jiang qiao tou	三江桥头	84
+san jiao hang kou	三角巷口	84
+san jiao qiao	三角桥	84
+san keng	散坑	84
+san li dian da yuan pan	三里店大圆盘	84
+san li he yi qu she qu	三里河一区社区	84
+san lie xiang	三烈乡	84
+san lu ju she qu	三路居社区	84
+san men tan	三门滩	84
+san mu xiao qu	三木小区	84
+san nong xiang	三弄乡	84
+san qu er she qu	三区二社区	84
+san qu san she qu	三区三社区	84
+san sen jian cai cheng	三森建材城	84
+san tang lan yuan	三塘兰园	84
+san tiao shi da jie	三条石大街	84
+san xia ren cai shi chang	三峡人才市场	84
+san ying men nan	三营门南	84
+san zao che zhan	三灶车站	84
+san zhong jin shan zhong xue	三中金山中学	84
+san zhu cun	三朱村	84
+san ba lu kou	三八路口	75
+san ba na xi zu xiang	三坝纳西族乡	75
+san bai shan cun	三白山村	75
+san bao gong yu	三堡公寓	75
+san di kou jie dao	三堤口街道	75
+san feng zhen	三凤镇	75
+san fu wan xi kou	三府湾西口	75
+san gao nong ye shi fan qu	三高农业示范区	75
+san guan dong lin qu	三官洞林区	75
+san guan miao cun wei hui	三官庙村委会	75
+san hao de cun	三号地村	75
+san hao qiao shi chang	三号桥市场	75
+san hua shi xiang	三花石乡	75
+san huan xin cheng ying he yi yuan	三环新城英和医院	75
+san huang zhuang cun	三黄庄村	75
+san jia dian hou jie	三家店后街	75
+san jian fang dong cun	三间房东村	75
+san jian fang xi cun	三间房西村	75
+san jian xue xiao	三建学校	75
+san jiang lou	三江楼	75
+san jing hang	三井巷	75
+san le lu kou	三乐路口	75
+san li he xiang	三里河乡	75
+san liang xiang	三两乡	75
+san liao she qu	三疗社区	75
+san ling cun	三凌村	75
+san mei cun	三梅村	75
+san meng xiang	三猛乡	75
+san miao xiang	三庙乡	75
+san ou cun	三欧村	75
+san ping zhen jie dao	三平镇街道	75
+san qiao jiao yi shi chang	三桥交易市场	75
+san shan yuan she qu	三山园社区	75
+san shi hao xiang	三十号乡	75
+san shi si tuan chang	三十四团场	75
+san shui wan xiao qu	三水湾小区	75
+san si xiang	三思乡	75
+san su mu xiang	三苏木乡	75
+san tai xin cun	三台新村	75
+san wu cun	三吴村	75
+san xing zhuang nan kou	三星庄南口	75
+san ye nong chang	三叶农场	75
+san yi li she qu	三义里社区	75
+san yi qiao	三义桥	75
+san yi quan zhen	三义泉镇	75
+san you hua gong chang	三友化工厂	75
+san you lu bei	三友路北	75
+san you lu nan	三友路南	75
+san yuan an hu tong	三元庵胡同	75
+san yuan cun	三源村	75
+san yuan dong qiao xi	三元东桥西	75
+san yuan hu tong	三源胡同	75
+san yuan qiao xi zhan	三元桥西站	75
+san zhi xiang	三芝乡	75
+san zhou shan cun	三洲山村	75

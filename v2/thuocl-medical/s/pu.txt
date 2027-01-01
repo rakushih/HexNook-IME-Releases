@@ -1,0 +1,54 @@
+pu tao qiu jun	葡萄球菌	332
+pu tao tang zhu she ye	葡萄糖注射液	218
+pu tao tang suan gai	葡萄糖酸钙	192
+pu lu mo	普卢默	181
+pu tao tai	葡萄胎	168
+pu huang	蒲黄	157
+pu tao tang suan xin	葡萄糖酸锌	145
+pu tao qiu jun gan ran	葡萄球菌感染	142
+pu tao tang quan suan	葡萄糖醛酸	125
+pu tao qiu jun chang du su	葡萄球菌肠毒素	121
+pu tao tang suan na	葡萄糖酸钠	121
+pu de lan xiao yan kou fu ye	蒲地蓝消炎口服液	108
+pu de lan xiao yan pian	蒲地蓝消炎片	108
+pu bian zhong	普遍种	101
+pu le ke fu	普乐可复	101
+pu quan suan na zhu she ye	葡醛酸钠注射液	101
+pu tu	普秃	94
+pu er wei ma pian	扑尔伪麻片	90
+pu tao tang lv hua na	葡萄糖氯化钠	90
+pu tong wai ke xue	普通外科学	90
+pu lu ka yin an	普鲁卡因胺	86
+pu tao tang gan	葡萄糖苷	86
+pu tao tang suan gai pian	葡萄糖酸钙片	86
+pu le an pian	普乐安片	81
+pu shi tai pian	普适泰片	81
+pu tao tang suan ya tie	葡萄糖酸亚铁	81
+pu bei sheng	普贝生	75
+pu lu ka yin qing mei su	普鲁卡因青霉素	75
+pu tao tang suan xin kou fu ye	葡萄糖酸锌口服液	75
+pu zhi	蹼趾	75
+pu fa ta ting na	普伐他汀钠	68
+pu le an jiao nang	普乐安胶囊	68
+pu li	葡立	68
+pu tao tang suan gai zhu she ye	葡萄糖酸钙注射液	68
+pu tao tang suan xin ke li	葡萄糖酸锌颗粒	68
+pu de lan xiao yan jiao nang	蒲地蓝消炎胶囊	60
+pu fa ta ting na pian	普伐他汀钠片	60
+pu hua	扑花	60
+pu le an	普乐安	60
+pu mi ke dou bao	普米克都保	60
+pu quan nei zhi pian	葡醛内酯片	60
+pu tao tang suan lv yi ding	葡萄糖酸氯已定	60
+pu tao zhuang rou liu	葡萄状肉瘤	60
+pu tong xing pian tou tong	普通型偏头痛	60
+pu gong ying jiao nang	蒲公英胶囊	48
+pu gong ying ke li	蒲公英颗粒	48
+pu luo bu kao pian	普罗布考片	48
+pu nuo de qin	普诺地嗪	48
+pu tao jiu se zhi	葡萄酒色痣	48
+pu tao mo da nao yan	葡萄膜大脑炎	48
+pu tao tang suan xin bi pen ji	葡萄糖酸锌鼻喷剂	48
+pu tao tang suan xin ju jue pian	葡萄糖酸锌咀嚼片	48
+pu tao tang suan xin pian	葡萄糖酸锌片	48
+pu tao tang suan ya tie pian	葡萄糖酸亚铁片	48

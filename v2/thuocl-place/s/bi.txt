@@ -1,0 +1,68 @@
+bi jie shi	毕节市	292
+bi shan xian	璧山县	250
+bi jie de qu	毕节地区	247
+bi shui wan	碧水湾	185
+bi hai yun tian	碧海云天	159
+bi gui hua cheng	碧桂花城	152
+bi shan cun	碧山村	143
+bi bo hua yuan	碧波花园	141
+bi hai hua yuan	碧海花园	141
+bi jia shan shui chang	笔架山水厂	141
+bi sheng lu	毕升路	137
+bi yao hua yuan	碧瑶花园	136
+bi shui zhuang yuan	碧水庄园	135
+bi jiang jin lou	碧江金楼	133
+bi dou	毕都	129
+bi sha hu	碧沙湖	129
+bi jia cun	毕家村	128
+bi ling cun	碧岭村	128
+bi yong zhen	碧涌镇	128
+bi xi cun	碧溪村	125
+bi ji hang	篦箕巷	123
+bi yun shan zhuang	碧云山庄	121
+bi jiao	弼教	120
+bi jiao cun	弼教村	117
+bi lang hu	碧浪湖	113
+bi tu	碧土	111
+bi hai gong yuan	碧海公园	108
+bi jie xian	毕节县	108
+bi jing yuan	碧景苑	108
+bi cheng zhen	璧城镇	106
+bi yang	逼样	106
+bi yi	碧一	106
+bi bo zhong xue	碧波中学	100
+bi gui yuan	碧桂圆	100
+bi men cun	碧门村	100
+bi shui hao yuan	碧水豪园	100
+bi yan cun	碧岩村	100
+bi yan zhen	碧岩镇	100
+bi er xiang	比尔乡	96
+bi jia lin chang	笔架林场	96
+bi keng cun	碧坑村	96
+bi ru xiang	比如乡	96
+bi feng si	碧峰寺	91
+bi jia xiang	毕家乡	91
+bi jiang xian	碧江县	91
+bi jiang zhong xue	碧江中学	91
+bi lang xiang	碧朗乡	91
+bi lian	必连	91
+bi tu xiang	碧土乡	91
+bi xia lu	碧霞路	91
+bi guan hu tong	笔管胡同	84
+bi gui lu kou	碧桂路口	84
+bi jia shan zhuang	笔架山庄	84
+bi lv hu	碧绿湖	84
+bi shui zhuang yuan she qu	碧水庄园社区	84
+bi you xiang	弼佑乡	84
+bi yu cun	碧玉村	84
+bi bo yuan	碧波苑	75
+bi feng hu tong	碧峰胡同	75
+bi jia gang jie dao	毕家岗街道	75
+bi lang hu xiao qu	碧浪湖小区	75
+bi long xiang	碧龙乡	75
+bi qi feng	比奇峰	75
+bi shan she qu	璧山社区	75
+bi wan jie	碧湾街	75
+bi xin lu	碧欣路	75
+bi zhu xiang	跸驻乡	75
+bi zi jie jie dao	篦子街街道	75

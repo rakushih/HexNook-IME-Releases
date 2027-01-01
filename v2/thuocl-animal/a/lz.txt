@@ -1,0 +1,9 @@
+lzldw	灵长类动物	170
+lzmdw	灵长目动物	136
+lz	蠪侄	122
+lzdj	露珠杜鹃	93
+lzhyz	鲢中华鱼蚤	69
+lzg	蓝战狗	66
+lzhc	鲢指环虫	66
+lzg	颅中沟	61
+lzhywy	梨中华圆尾蚜	61

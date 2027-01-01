@@ -1,0 +1,14 @@
+ns	脑疝	362
+nss	脑栓塞	263
+nsw	浓缩丸	176
+nshtw	宁嗽化痰丸	123
+nsxsb	尿酸性肾病	116
+nstw	脑塞通丸	105
+nsncx	脑室内出血	101
+nsdgw	浓缩当归丸	98
+nsm	尿酸酶	75
+nssj	奈瑟氏菌	75
+nstjn	脑栓通胶囊	68
+nsbsy	尿三杯试验	60
+nsxj	尿素细菌	60
+nstp	尿塞通片	48

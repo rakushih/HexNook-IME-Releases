@@ -1,0 +1,42 @@
+cang zhou shi	沧州市	286
+cang kou	沧口	215
+cang yuan xian	沧源县	205
+cang bo men	沧波门	165
+cang hang	仓巷	163
+cang shang	仓上	153
+cang ji xin cun	仓基新村	149
+cang zhou shi xin hua qu	沧州市新华区	147
+cang tou	仓头	145
+cang qian jie dao	仓前街道	137
+cang fang gou cun	仓房沟村	135
+cang xia xin cheng	苍霞新城	129
+cang ba wa xiang	藏巴哇乡	128
+cang tian cun	仓田村	124
+cang xia	仓下	123
+cang cheng	苍城	120
+cang tian xiang	仓田乡	120
+cang nan	沧南	118
+cang jie	仓街	117
+cang lang lu	沧浪路	117
+cang nan hu tong	仓南胡同	111
+cang jing guan she qu	藏经馆社区	103
+cang men cun	仓门村	103
+cang qiong dao	苍穹道	103
+cang zhou shi nan da gang	沧州市南大港	103
+cang gui xiang	藏桂乡	100
+cang chang cun	苍场村	96
+cang shan ying yuan	仓山影院	96
+cang fang xiao qu	仓房小区	91
+cang shan ke ji yuan	仓山科技园	91
+cang shang cun	苍上村	91
+cang shang xiao qu	仓上小区	91
+cang shu hui cun	苍术会村	91
+cang xi cun	苍溪村	91
+cang ba xiang	藏坝乡	84
+cang jia dao	仓夹道	84
+cang jiang dao	沧江道	84
+cang men jie jie dao	仓门街街道	84
+cang shan bu xing jie	仓山步行街	84
+cang shan zhen zheng fu	仓山镇政府	84
+cang wan	仓湾	84
+cang xia cun	苍霞村	75

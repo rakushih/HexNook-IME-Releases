@@ -1,0 +1,21 @@
+ti yu zhong xin	体育中心	401
+ti yu chang lu	体育场路	270
+ti yu xi lu	体育西路	264
+ti yu lu	体育路	253
+ti yu da jie	体育大街	249
+ti yu zhong xin nan	体育中心南	210
+ti lan qiao	提篮桥	194
+ti yu xun lian zhong xin	体育训练中心	188
+ti yu chang lu kou	体育场路口	179
+ti yu nan lu	体育南路	170
+ti yu nan da jie	体育南大街	167
+ti yu zhong xin xi men	体育中心西门	152
+ti yu guan xi lu	体育馆西路	147
+ti yu chang xi men	体育场西门	137
+ti yu zhong xin xi	体育中心西	134
+ti yu chang lu gao jia	体育场路高架	117
+ti yu chang xiao qu	体育场小区	117
+ti yu gong yuan bei men	体育公园北门	96
+ti yuan bei lu	体院北路	96
+ti hu xiang	醍醐乡	91
+ti xia zhuang	提辖庄	84

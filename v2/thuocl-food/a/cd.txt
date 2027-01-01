@@ -1,0 +1,16 @@
+cdf	菜豆腐	262
+cd	长豆	254
+cd	川断	213
+cdf	炒豆腐	182
+cdct	成都餐厅	104
+cdddm	成都担担面	95
+cdgt	蚕豆罐头	90
+cdzj	成都子鸡	82
+cdjy	拆冻鲫鱼	67
+cddt	成都蛋汤	65
+cdfxf	菜豆腐稀饭	63
+cdyt	彩带鱼头	63
+cdcxr	蚕豆炒虾仁	61
+cdfjj	菜豆腐节节	58
+cdlf	承德凉粉	44
+cdmfj	成都毛风鸡	44

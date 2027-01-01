@@ -1,0 +1,4 @@
+suan bai	酸败	358
+suan shu ping jun shu	算术平均数	160
+suan xing lin suan mei	酸性磷酸酶	60
+suan xing dan bai mei	酸性蛋白酶	48

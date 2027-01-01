@@ -1,0 +1,64 @@
+jian kang dang an	健康档案	769
+jian kang zheng	健康证	653
+jian kang cu jin	健康促进	628
+jian kang ping gu	健康评估	419
+jian zhen	鉴真	371
+jian kang xing wei	健康行为	350
+jian jie jie chu	间接接触	326
+jian shen pao	健身跑	326
+jian du huo yi miao	减毒活疫苗	324
+jian fei cha	减肥茶	297
+jian pi yi qi	健脾益气	291
+jian wei xiao shi pian	健胃消食片	270
+jian yi qi	检疫期	269
+jian zhi xing fei yan	间质性肺炎	246
+jian hua	碱化	241
+jian pi hua shi	健脾化湿	218
+jian pi yi shen	健脾益肾	200
+jian xie xing bo xing	间歇性跛行	200
+jian jing xue	肩井穴	178
+jian kang dai jun zhe	健康带菌者	171
+jian zhi xing shen yan	间质性肾炎	167
+jian jie mo	睑结膜	166
+jian pi liu	间皮瘤	161
+jian xing lin suan mei	碱性磷酸酶	161
+jian yuan yan	睑缘炎	157
+jian guan jie tuo wei	肩关节脱位	145
+jian qiao nang zhong	腱鞘囊肿	142
+jian kang xin li xue	健康心理学	137
+jian er xiao shi kou fu ye	健儿消食口服液	116
+jian long lei	剑龙类	101
+jian xie xing wai xie shi	间歇性外斜视	98
+jian er qing jie ye	健儿清解液	94
+jian nao jiao nang	健脑胶囊	94
+jian shen sheng fa wan	健肾生发丸	90
+jian shou zong he zheng	肩手综合征	86
+jian pi zhi yi pian	健脾止遗片	81
+jian suo guan jie tuo wei	肩锁关节脱位	81
+jian gen shu	箭根薯	75
+jian yan ling jiao nang	健延龄胶囊	75
+jian zhi xing bang guang yan	间质性膀胱炎	75
+jian er zhi xie ke li	健儿止泻颗粒	68
+jian xing yan yang jun	兼性厌氧菌	68
+jian yang jiao nang	健阳胶囊	68
+jian ban	肩板	60
+jian chuang	剪创	60
+jian min yan hou pian	健民咽喉片	60
+jian pi yi shen ke li	健脾益肾颗粒	60
+jian wei xiao shi kou fu ye	健胃消食口服液	60
+jian zhou yan tie	肩周炎贴	60
+jian dan fan ying shi	简单反应时	48
+jian er gan ji san	健儿疳积散	48
+jian kang jiao yu xue	健康教育学	48
+jian nao bu shen wan	健脑补肾丸	48
+jian nao yi qi pian	健脑益气片	48
+jian nei fan jiao zheng shu	睑内翻矫正术	48
+jian pi gao pian	健脾糕片	48
+jian pi wu wei wan	健脾五味丸	48
+jian pi xiao shi wan	健脾消食丸	48
+jian pi zhuang yao yao jiu	健脾壮腰药酒	48
+jian qiao nang zhong qie chu shu	腱鞘囊肿切除术	48
+jian shen yi fei ke li	健肾益肺颗粒	48
+jian shen yi fei kou fu ye	健肾益肺口服液	48
+jian shen zhang chun gao	健身长春膏	48
+jian wei xiao yan ke li	健胃消炎颗粒	48

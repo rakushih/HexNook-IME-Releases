@@ -1,0 +1,70 @@
+gan lu	甘露	442
+gan ju	柑桔	367
+gan ba jun	干巴菌	168
+gan bian si ji dou	干煸四季豆	166
+gan shao yu	干烧鱼	159
+gan bian niu rou si	干煸牛肉丝	146
+gan nan xiao chao yu	赣南小炒鱼	129
+gan ju huang	柑桔黄	126
+gan guo cha shu gu	干锅茶树菇	124
+gan shao yu chi	干烧鱼翅	120
+gan ju huang	柑橘黄	119
+gan zha wan zi	干炸丸子	114
+gan bian rou si	干煸肉丝	113
+gan lou su	甘露酥	110
+gan bian tu dou si	干煸土豆丝	109
+gan you zhi fang suan zhi	甘油脂肪酸酯	106
+gan guo gou rou	干锅狗肉	102
+gan shao dong sun	干烧冬笋	99
+gan guo dai pi niu rou	干锅带皮牛肉	93
+gan guo ji za	干锅鸡杂	93
+gan guo niu rou	干锅牛肉	92
+gan shan niu rou si	干煽牛肉丝	92
+gan guo shou si bao cai	干锅手撕包菜	91
+gan shao liao can	干烧辽参	91
+gan cao suan san jia	甘草酸三钾	79
+gan zha chi lin yu	干炸赤鳞鱼	79
+gan zhou ma tong	赣州麻通	79
+gan lou bing	甘露饼	77
+gan shao da xia	干烧大虾	77
+gan bian dong sun	干煸冬笋	75
+gan guo ni qiu	干锅泥鳅	73
+gan guo pi jiu ya	干锅啤酒鸭	73
+gan lan dun ji	橄榄炖鸡	72
+gan bian jiao bai	干煸茭白	70
+gan lan sha la	橄榄沙拉	70
+gan shao ji chi	干烧鸡翅	70
+gan guo huang gu yu	干锅黄骨鱼	69
+gan guo ji chi	干锅鸡翅	67
+gan jiang rou	干酱肉	67
+gan cai jiao	干菜饺	65
+gan chao niu rou si	干炒牛肉丝	65
+gan wo dai pi she	干窝带皮蛇	63
+gan mai hong zao tang	甘麦红枣汤	61
+gan bei luo bo tang	干贝萝卜汤	58
+gan bian shan yu si	干煸鳝鱼丝	58
+gan guo piao xiang shou si ji	干锅飘香手撕鸡	58
+gan lian fu hai can	干连福海参	58
+gan peng zai ji	干烹仔鸡	58
+gan sun zheng bing	甘笋蒸饼	58
+gan cao kang yang hua wu	甘草抗氧化物	55
+gan guo dai pi huang niu rou	干锅带皮黄牛肉	55
+gan guo la wei he beng	干锅腊味河蚌	55
+gan huo kao da xia	干火靠大虾	55
+gan shao luo bo	干烧萝卜	55
+gan tian hei qiao ke li	甘甜黑巧克力	55
+gan zhou san yu	赣州三鱼	55
+gan ba yue bing	干巴月饼	50
+gan bei shui jing ji	干贝水晶鸡	50
+gan bei yang yu si	干焙洋芋丝	50
+gan bian jiang dou	干煸豇豆	50
+gan cai ca su bing	干菜擦酥饼	50
+gan gao tang	肝糕汤	50
+gan guo piao xiang ji	干锅飘香鸡	50
+gan guo qing sun la rou	干锅青笋腊肉	50
+gan guo ye zhu rou	干锅野猪肉	50
+gan zha huang que	干炸黄雀	50
+gan bei yun si dou fu tang	干贝云丝豆腐汤	44
+gan bian lian ou	干煸莲藕	44
+gan ning zhi ma xia	甘柠芝麻虾	44
+gan zheng bai he	干蒸百合	44

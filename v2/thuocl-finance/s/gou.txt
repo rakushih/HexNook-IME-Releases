@@ -1,0 +1,5 @@
+gou jin	购进	1845
+gou zhu	构筑	1845
+gou hui	购回	1050
+gou piao yuan	购票员	176
+gou mai qu	购买区	160

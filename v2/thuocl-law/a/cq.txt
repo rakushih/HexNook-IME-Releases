@@ -1,0 +1,17 @@
+cqzd	产权制度	473
+cqdj	产权登记	403
+cqzdgg	产权制度改革	337
+cqfw	拆迁范围	278
+cqjd	产权界定	238
+cqbg	产权变更	202
+cqbcxy	拆迁补偿协议	169
+cqdjmj	产权登记面积	145
+cqdjz	产权登记证	135
+cqfg	产权分割	128
+cqazf	拆迁安置费	116
+cqpj	除权判决	84
+cqcq	产权残缺	66
+cqsd	产权设定	37
+cqztzg	拆迁主体资格	28
+cqs	抽签审	26
+cql	持枪令	18

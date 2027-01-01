@@ -1,0 +1,137 @@
+xian gong an ju	县公安局	382
+xian yang shi	咸阳市	358
+xian jiao yu ju	县教育局	331
+xian ning shi	咸宁市	321
+xian fu	县府	294
+xian tao shi	仙桃市	293
+xian zhong yi yuan	县中医院	263
+xian jiao jing da dui	县交警大队	254
+xian dai cheng	现代城	240
+xian cun	冼村	234
+xian hu zhi wu yuan	仙湖植物园	218
+xian feng cun	先锋村	217
+xian gong ye yuan qu	县工业园区	210
+xian nong tan	先农坛	210
+xian feng lu	先锋路	202
+xian xia lu	仙霞路	199
+xian jia xin cun	咸嘉新村	198
+xian xing zheng zhong xin	县行政中心	194
+xian yan	仙岩	186
+xian shi	先施	182
+xian he men	仙鹤门	176
+xian dang xiao	县党校	175
+xian dai gong ye gang	现代工业港	167
+xian cai chang	线材厂	166
+xian dai guang chang	现代广场	161
+xian heng jiu dian	咸亨酒店	160
+xian yue lu	仙岳路	159
+xian kai fa qu	县开发区	158
+xian fu jie	县府街	156
+xian yu kou jie	鲜鱼口街	156
+xian xia xi lu	仙霞西路	155
+xian lu ming	线路名	149
+xian ji	仙迹	146
+xian dai nong ye kai fa qu	现代农业开发区	141
+xian shui gu	咸水沽	141
+xian shui ni chang	县水泥厂	140
+xian yue shan	仙岳山	140
+xian tong bei lu	咸通北路	137
+xian xing jie dao	先行街道	137
+xian xiang zhen qi ye ju	县乡镇企业局	136
+xian lin xin cun	仙林新村	135
+xian yu hang	鲜鱼巷	135
+xian gong jiao gong si	县公交公司	132
+xian qiao cun	仙桥村	132
+xian ren wan yao zu xiang	仙人湾瑶族乡	132
+xian long	现龙	131
+xian yang	仙阳	131
+xian lu xin cun	线路新村	130
+xian ning hou cun	咸宁侯村	130
+xian tao cun	仙桃村	128
+xian shan cun	仙山村	127
+xian cha	咸茶	124
+xian xi	仙西	124
+xian yang zhong xue	咸阳中学	124
+xian gong	县功	123
+xian long	仙龙	123
+xian yong	仙涌	123
+xian tong lu	咸通路	121
+xian qian xiang	先遣乡	120
+xian tian cun	咸田村	120
+xian de	仙地	118
+xian keng	线坑	118
+xian lin bu	闲林埠	118
+xian ning xian	咸宁县	118
+xian xiang zhen qi ye	县乡镇企业	118
+xian you dian ju	县邮电局	118
+xian yu tang cun	鲜鱼塘村	117
+xian yuan zhong chang	县原种场	117
+xian bai ba zha zhen	先拜巴扎镇	115
+xian yang bei lu	咸阳北路	115
+xian rou bao zi	鲜肉包子	113
+xian jia	咸家	111
+xian jin ju wei hui	先进居委会	111
+xian lin chang	县林场	111
+xian tang	咸塘	111
+xian xiao hu tong	先晓胡同	111
+xian dong lu	县东路	108
+xian gang	蚬冈	108
+xian he shui ku	县河水库	106
+xian jian xing	县建行	106
+xian mi xiang	仙米乡	106
+xian shi da xia	先施大厦	106
+xian zhuang	仙庄	106
+xian feng	先丰	103
+xian jing ji ji shu kai fa qu	县经济技术开发区	103
+xian lin shan shui	闲林山水	103
+xian mei	仙美	103
+xian dong	仙东	100
+xian feng lu jie dao	咸丰路街道	100
+xian jing cun	仙境村	100
+xian ma	仙妈	100
+xian qiao jie	仙桥街	100
+xian tong nan lu	咸通南路	100
+xian jia	仙夹	96
+xian jia cun	贤家村	96
+xian jiang	仙江	96
+xian ning hou	咸宁侯	96
+xian shi cun	仙石村	96
+xian dou cun	仙都村	91
+xian feng	仙凤	91
+xian feng cun	仙凤村	91
+xian hui yao zu xiang	仙回瑶族乡	91
+xian jia cun	仙家村	91
+xian long xiang	显龙乡	91
+xian tang xiang	羡塘乡	91
+xian yang shi fan	咸阳师范	91
+xian dai jia ju guang chang	现代家具广场	84
+xian dai zhuang huang shi chang	现代装潢市场	84
+xian dian chang	县电厂	84
+xian feng xiang	先峰乡	84
+xian ling cun	仙岭村	84
+xian nv tan	仙女滩	84
+xian ren zhuang jie dao	仙人庄街道	84
+xian shan jie dao	弦山街道	84
+xian wu ju	线务局	84
+xian xia xin cun	仙霞新村	84
+xian yang cun	仙阳村	84
+xian yuan xiang	先源乡	84
+xian chun yuan da jie	先春园大街	75
+xian dao bei ce	县道北侧	75
+xian dao nan ce	县道南侧	75
+xian feng dao jie dao	先锋道街道	75
+xian jia zhuang	咸家庄	75
+xian jing cun	仙景村	75
+xian jing cun	显径村	75
+xian mei cun	仙美村	75
+xian shi hu guan wei hui	贤士湖管委会	75
+xian shui gu zhen jian guo da jie	咸水沽镇建国大街	75
+xian shui gu zhen ti yu chang lu	咸水沽镇体育场路	75
+xian tai ba xiang	仙台坝乡	75
+xian tang nong chang	仙塘农场	75
+xian tang she qu	仙塘社区	75
+xian wang zhuang cun	贤王庄村	75
+xian yang chang	县羊场	75
+xian yang fang zhi ji xie chang	咸阳纺织机械厂	75
+xian yuan cun	仙苑村	75
+xian zhuang xiang	仙庄乡	75

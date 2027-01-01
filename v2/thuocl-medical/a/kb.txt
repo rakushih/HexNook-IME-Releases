@@ -1,0 +1,9 @@
+kbdyw	抗病毒药物	580
+kbdkfy	抗病毒口服液	258
+kbdjn	抗病毒胶囊	204
+kbdkl	抗病毒颗粒	129
+kb	狂病	98
+kbxrl	卡波西肉瘤	75
+kbmlsj	糠秕马拉色菌	68
+kbdjjp	抗病毒咀嚼片	60
+kbgtjn	克痹骨泰胶囊	48

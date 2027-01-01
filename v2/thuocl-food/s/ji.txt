@@ -1,0 +1,83 @@
+ji mo	基摩	288
+ji er suan	己二酸	233
+ji song rong	姬松茸	207
+ji zai bing	鸡仔饼	197
+ji suan yi zhi	己酸乙酯	194
+ji zong	鸡纵	182
+ji lian tang	忌廉汤	174
+ji di zhou	及第粥	173
+ji hua	挤花	161
+ji rou bing	鸡肉饼	143
+ji yu dou fu tang	鲫鱼豆腐汤	142
+ji cai jiao	荠菜饺	129
+ji fen diao wei liao	鸡粉调味料	116
+ji shi bao yu	即食鲍鱼	111
+ji za chao gan ba jun	鸡杂炒干巴菌	111
+ji zhi tu dou ni	鸡汁土豆泥	109
+ji cai chun juan	荠菜春卷	107
+ji wei bei	鸡尾杯	107
+ji tang tun hai beng	鸡汤氽海蚌	106
+ji guang bing	继光饼	103
+ji gan suan er na	肌苷酸二钠	102
+ji si yan wo	鸡丝燕窝	101
+ji rong mo gu tang	鸡茸蘑菇汤	100
+ji xi leng mian	鸡西冷面	100
+ji liu han bao	鸡柳汉堡	96
+ji dan zi cai tang	鸡蛋紫菜汤	94
+ji wan dou liang fen	鸡豌豆凉粉	93
+ji zao guo	祭灶果	90
+ji rou sheng jian man tou	鸡肉生煎馒头	87
+ji si hu zhang jun	鸡丝虎掌菌	87
+ji li xia	吉利虾	86
+ji suan xi bing zhi	己酸烯丙酯	84
+ji xi quan	己烯醛	84
+ji shi dan bao	吉士蛋堡	83
+ji zong su	鸡棕酥	83
+ji nan yao ji	济南肴鸡	82
+ji dan chao bo cai	鸡蛋炒菠菜	79
+ji dan rou song juan	鸡蛋肉松卷	79
+ji tang zhu qian si	鸡汤煮千丝	78
+ji zong	机粽	78
+ji xi chun	己烯醇	77
+ji huo su	鸡火酥	75
+ji xiang ding gu gu	吉祥顶呱呱	75
+ji cai yu juan	荠菜鱼卷	72
+ji qing hai an	激情海岸	72
+ji ti hua	鸡蹄花	70
+ji zhi you dou fu	鸡汁油豆腐	70
+ji xin dou	鸡心豆	69
+ji xue mian	鸡血面	69
+ji an bao su bing	吉安薄酥饼	67
+ji dan mi jiang ba ba	鸡蛋米浆粑粑	67
+ji tang san xian hun tun	鸡汤三鲜馄饨	65
+ji cai rou hun tun	荠菜肉馄饨	63
+ji rong bi jia yu du	鸡茸笔架鱼肚	63
+ji dan chun bing	鸡蛋春饼	61
+ji dan yun dou gao	鸡蛋熨斗糕	61
+ji ji jian ben er fen	己基间苯二酚	61
+ji nan xiang chang	济南香肠	61
+ji si yi fu mian	鸡丝伊府面	61
+ji xi yi pin guo	绩溪一品锅	61
+ji chun liu lin suan na	肌醇六磷酸钠	58
+ji ben qi feng dan gao	基本戚风蛋糕	55
+ji chang bing	鸡肠饼	55
+ji dan bao ou	鸡蛋包藕	55
+ji ji rou gui quan	己基肉桂醛	55
+ji nan bian shi	济南扁食	55
+ji rong nai you geng	鸡蓉奶油羹	55
+ji si chao nian gao	鸡丝炒年糕	55
+ji ya he le	鸡鸭饸饹	55
+ji yu huang gua tang	鲫鱼黄瓜汤	55
+ji nan mi san dao	济南蜜三刀	50
+ji rou sha la kou dai bing	鸡肉沙拉口袋饼	50
+ji si le	基斯乐	50
+ji xiang gan bei	吉祥干贝	50
+ji chi yang du jun	鸡翅羊肚菌	44
+ji ding gan fen	鸡丁干粉	44
+ji li bao	鸡里爆	44
+ji men xie bao	鸡焖蟹煲	44
+ji si yue bing	鸡丝月饼	44
+ji tang jin shi shu	鸡汤浸时蔬	44
+ji yu cuan bai yu	鲫鱼汆白玉	44
+ji yu mo gu tang	鲫鱼蘑菇汤	44
+ji zhi yan wo	鸡汁燕窝	44

@@ -1,0 +1,9 @@
+dpltp	多潘立酮片	133
+dp	盾片	123
+dpljc	多普勒检查	110
+dplm	得普利麻	105
+dpf	丹皮酚	81
+dpxgmy	大疱性鼓膜炎	60
+dpla	碘普罗胺	48
+dprg	丁硼乳膏	48
+dpxfqz	大泡性肺气肿	48

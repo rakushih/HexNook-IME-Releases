@@ -1,0 +1,66 @@
+mi xie gen zhou	密歇根州	301
+mi yun shui ku	密云水库	275
+mi xi xi bi zhou	密西西比州	269
+mi le xian	弥勒县	216
+mi yi	米易	205
+mi ke luo ni xi ya lian bang	密克罗尼西亚联邦	204
+mi yun xian yi yuan	密云县医院	188
+mi yun xian zheng fu	密云县政府	177
+mi shi xiang	米市巷	164
+mi zhi an zhou	密执安州	164
+mi er si zhen	觅儿寺镇	153
+mi yun gu lou	密云鼓楼	149
+mi liang xiang	米良乡	147
+mi yun lu	密云路	146
+mi luo xian	汨罗县	143
+mi quan shi	米泉市	141
+mi shan xian	密山县	135
+mi jiang xiang	洣江乡	134
+mi yun shi li bao	密云十里堡	133
+mi du qiao lu kou	密渡桥路口	131
+mi keng	米坑	130
+mi hu xiang	汨湖乡	128
+mi shi da jie	米市大街	125
+mi guan	密灌	124
+mi yun qi che zhan	密云汽车站	124
+mi jia bao cun	米家堡村	123
+mi shui jie dao	密水街道	121
+mi long xiang	米龙乡	118
+mi jia bao	米家堡	115
+mi liang ku hu tong	米粮库胡同	113
+mi fen guan	米粉馆	111
+mi shui	密水	111
+mi jia cun	米家村	108
+mi quan xian	米泉县	108
+mi lu cun	麋鹿村	106
+mi yun ao lin pi ke gong yuan	密云奥林匹克公园	103
+mi liang quan hui zu min zu xiang	米粮泉回族民族乡	100
+mi xi lu	觅西路	100
+mi zi dian lu kou	觅子店路口	100
+mi ba xiang	迷坝乡	96
+mi yun xin nong cun	密云新农村	96
+mi zi xiang	觅子乡	96
+mi jia yuan xiang	米家垣乡	91
+mi liang ku she qu	米粮库社区	91
+mi luo jie	米罗街	91
+mi shi zhen	米市镇	91
+mi yun jian ce chang	密云检测场	91
+mi yun jiao tong ju	密云交通局	91
+mi yun xi da qiao	密云西大桥	91
+mi yun yi zhi lu	密云一支路	91
+mi er fu de gang	米尔福德港	84
+mi jia wu xiang	米家务乡	84
+mi qin lu xi kou	米秦路西口	84
+mi sha xiang	弥沙乡	84
+mi shi he	米市河	84
+mi yan	密岩	84
+mi yun guo yuan xiao qu	密云果园小区	84
+mi yun huo che zhan	密云火车站	84
+mi yun nan cai yuan	密云南菜园	84
+mi bei miao zu xiang	米贝苗族乡	75
+mi lin zhen	米林镇	75
+mi xi lin chang	密溪林场	75
+mi xi xiao qu	密西小区	75
+mi xing zhen	弥兴镇	75
+mi yun gong shang ju	密云工商局	75
+mi yun he nan zhai	密云河南寨	75

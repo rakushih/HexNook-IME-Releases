@@ -1,0 +1,73 @@
+huang qu mei du su	黄曲霉毒素	496
+huang he ban	黄褐斑	353
+huang jia	黄甲	246
+huang fu mi	皇甫谧	218
+huang gen	黄根	190
+huang shu	黄熟	181
+huang shi jie	黄世杰	178
+huang dan xing gan yan	黄疸型肝炎	167
+huang re bing du	黄热病毒	157
+huang lian shang qing wan	黄连上清丸	153
+huang lian shang qing pian	黄连上清片	135
+huang ti sheng cheng su	黄体生成素	135
+huang xiong shu	黄胸鼠	133
+huang zhi	黄枝	133
+huang an er jia mi ding	磺胺二甲嘧啶	121
+huang dou gan yuan pian	黄豆苷元片	121
+huang an mi ding na zhu she ye	磺胺嘧啶钠注射液	116
+huang qin tang	黄芩汤	110
+huang an jia e zuo	磺胺甲恶唑	101
+huang ti tong zhu she ye	黄体酮注射液	101
+huang yao zi	黄药子	101
+huang kuan	黄宽	98
+huang lian a jiao tang	黄连阿胶汤	98
+huang lian yang gan wan	黄连羊肝丸	98
+huang an duo xin	磺胺多辛	94
+huang bian xi lin na	磺苄西林钠	94
+huang an sai zuo	磺胺噻唑	90
+huang ban zhong xin ao	黄斑中心凹	90
+huang qi zhu she ye	黄芪注射液	90
+huang ti tong jiao nang	黄体酮胶囊	90
+huang jia si	黄家驷	86
+huang qi jing kou fu ye	黄芪精口服液	86
+huang an jian jia yang mi ding	磺胺间甲氧嘧啶	81
+huang qi gui zhi wu wu tang	黄芪桂枝五物汤	81
+huang qi jian zhong tang	黄芪建中汤	81
+huang qin gan	黄芩苷	81
+huang teng su pian	黄藤素片	81
+huang xuan yi gan san	黄萱益肝散	81
+huang kui jiao nang	黄葵胶囊	75
+huang lian jie du tang	黄连解毒汤	75
+huang long tang	黄龙汤	75
+huang shi xiang sheng wan	黄氏响声丸	75
+huang yuan hua	黄芫花	75
+huang an mi ding yin	磺胺嘧啶银	68
+huang lian shang qing jiao nang	黄连上清胶囊	68
+huang piao ling yang hua mei	黄嘌呤氧化酶	68
+huang qi jia gan	黄芪甲苷	68
+huang zhu zhai	黄竹斋	68
+huang an cu xian na	磺胺醋酰钠	60
+huang an er jia ji mi ding	磺胺二甲基嘧啶	60
+huang an mi	磺胺脒	60
+huang an mi ding pian	磺胺嘧啶片	60
+huang an mi ding xin	磺胺嘧啶锌	60
+huang an mi ding yin ru gao	磺胺嘧啶银乳膏	60
+huang dou gan yuan	黄豆苷元	60
+huang lian jie du wan	黄连解毒丸	60
+huang liu bing	黄瘤病	60
+huang qi sheng mai yin	黄芪生脉饮	60
+huang qin su lv jiao nang	黄芩素铝胶囊	60
+huang re jian du huo yi miao	黄热减毒活疫苗	60
+huang zhi hua kou fu ye	黄栀花口服液	60
+huang bai jiao nang	黄柏胶囊	48
+huang bian xi lin	磺苄西林	48
+huang lian jiao nang	黄连胶囊	48
+huang lian qing wei wan	黄连清胃丸	48
+huang qi jing	黄芪精	48
+huang qin su	黄芩素	48
+huang qin ti qu wu	黄芩提取物	48
+huang se su xi bao	黄色素细胞	48
+huang teng su jiao nang	黄藤素胶囊	48
+huang ti hua ji su	黄体化激素	48
+huang ti tong jiao wan	黄体酮胶丸	48
+huang yang ning pian	黄杨宁片	48

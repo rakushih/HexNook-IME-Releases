@@ -1,0 +1,246 @@
+gao xiong shi	高雄市	381
+gao er fu qiu chang	高尔夫球场	357
+gao xin qu guan wei hui	高新区管委会	326
+gao he	高和	320
+gao lu	高路	265
+gao pei	高培	264
+gao xiong xian	高雄县	264
+gao dong	高东	258
+gao xin yuan qu	高新园区	256
+gao cheng shi	藁城市	255
+gao mi shi	高密市	251
+gao chun xian	高淳县	248
+gao ke ji yuan qu	高科技园区	245
+gao qiao da shi chang	高桥大市场	231
+gao gang	高岗	228
+gao bei	高北	225
+gao xin yi zhong	高新一中	221
+gao nan	高南	219
+gao long	高龙	216
+gao xin yi yuan	高新医院	216
+gao gang	高港	211
+gao qiao cun	高桥村	209
+gao shan zu	高山族	204
+gao bei dian shi	高碑店市	202
+gao deng zhi ye ji shu xue yuan	高等职业技术学院	200
+gao xiong lu	高雄路	199
+gao xin er lu	高新二路	194
+gao miao cun	高庙村	193
+gao sun tang	高笋塘	193
+gao ya zou lang	高压走廊	193
+gao shan cun	高山村	192
+gao an lu	高安路	190
+gao bei dian xiang	高碑店乡	185
+gao feng cun	高峰村	183
+gao qi guo ji ji chang	高崎国际机场	182
+gao xin ke ji yuan	高新科技园	182
+gao li	高里	180
+gao mi dian	高米店	180
+gao ying	高英	177
+gao ping cun	高坪村	176
+gao mi xian	高密县	175
+gao jia cun	高家村	174
+gao sheng qiao dong lu	高升桥东路	173
+gao xin yi xiao	高新一小	171
+gao lou cun	高楼村	168
+gao zhang	高张	167
+gao jia zhuang	高家庄	166
+gao li ying	高丽营	166
+gao keng	高坑	165
+gao tu de	高土地	165
+gao lou men	高楼门	164
+gao ying	高营	164
+gao tang cun	高塘村	163
+gao jia bao	高家堡	162
+gao tian cun	高田村	162
+gao ming shi	高明市	159
+gao li zhuang	高立庄	158
+gao ke zhan	高客站	157
+gao ping xi	高屏溪	157
+gao xin fu hua yuan	高新孵化园	156
+gao chang gu cheng	高昌故城	155
+gao lian	高连	154
+gao he	高鹤	153
+gao dian	高店	152
+gao li	高黎	151
+gao jia yan	高家堰	149
+gao tan	高潭	149
+gao lan lu jie dao	皋兰路街道	148
+gao fang	高方	147
+gao qian	高前	145
+gao chao cun	高潮村	143
+gao ke hua yuan	高科花园	143
+gao tai zi	高台子	140
+gao zhou xian	高州县	139
+gao xi	高西	138
+gao gai	高盖	137
+gao ping cun	高平村	137
+gao yun ling	高云岭	137
+gao yun lu	高云路	137
+gao cheng cun	高城村	136
+gao jiao hui guan	高交会馆	136
+gao liu	高柳	136
+gao cheng xian	藁城县	135
+gao xing zhong xue	高行中学	135
+gao tang cun	皋塘村	134
+gao peng	高棚	133
+gao ping xian	高平县	133
+gao ju li wang cheng	高句丽王城	132
+gao qiao zhong xue	高桥中学	132
+gao yang cun	高阳村	132
+gao yao xian	高要县	132
+gao cun cun wei hui	高村村委会	131
+gao dian zi	高店子	130
+gao xing	高型	129
+gao hu cun	高湖村	128
+gao ming cun	高明村	128
+gao fu lu	高富路	127
+gao xin guo ji xue xiao	高新国际学校	127
+gao gu zhuang	高古庄	125
+gao long	高垅	125
+gao feng ling	高峰岭	124
+gao jian cun	高枧村	124
+gao xi cun	高西村	124
+gao xin yi zhong guo ji bu	高新一中国际部	124
+gao you xian	高邮县	124
+gao chuan zhen	高川镇	123
+gao jiao xin cun	高教新村	123
+gao lou jin cun	高楼金村	123
+gao ting ba	皋亭坝	123
+gao shan si	高山寺	121
+gao wang jie xiang	高望界乡	121
+gao xin yi zhong gao zhong bu	高新一中高中部	121
+gao zheng jie	高正街	121
+gao an xian	高安县	120
+gao gou cun	高沟村	120
+gao jia ping	高家坪	120
+gao keng cun	高坑村	120
+gao xi shi zhen	高溪市镇	120
+gao you zhen	高邮镇	120
+gao zha	高闸	120
+gao cun cun	高村村	118
+gao jia ba	高家坝	118
+gao li	高李	118
+gao sheng qiao nan jie	高升桥南街	118
+gao yu cun	高禹村	118
+gao de an	高德安	117
+gao du	高渡	117
+gao er cun	高二村	115
+gao ge zhuang	高各庄	115
+gao jia shan	高家山	115
+gao ming da	高明大	115
+gao nan xiang	高楠乡	115
+gao shan she qu	高山社区	115
+gao xin liu lu bei kou	高新六路北口	115
+gao de cun	高地村	113
+gao jia xiao qu	高家小区	113
+gao tun	高屯	113
+gao xian xiang	高贤乡	113
+gao yun	高运	113
+gao cuo cun	高厝村	111
+gao jin hai	高金海	111
+gao ling lu	高陵路	111
+gao peng	高蓬	111
+gao qiao xiang zheng fu	高桥乡政府	111
+gao xia	高厦	111
+gao xin qu jie dao	高新区街道	111
+gao bu	皋埠	108
+gao cuo	高厝	108
+gao jie cun zhen	高杰村镇	108
+gao yu zhen	高臾镇	108
+gao zhuang xiao xue	高庄小学	108
+gao hang	高巷	106
+gao sheng men	高升门	106
+gao xin hua yuan	高新花苑	106
+gao zhai xiang	高寨乡	106
+gao zhen	高圳	106
+gao ge zhuang	高戈庄	103
+gao he xian	高鹤县	103
+gao jia yuan zi	高家院子	103
+gao lun	高伦	103
+gao pai cun	高排村	103
+gao wan zhen	高湾镇	103
+gao feng qiao	高峰桥	100
+gao jia ku	高家库	100
+gao li cun	高丽村	100
+gao shui xiang	高水乡	100
+gao su peng bu kou	高速彭埠口	100
+gao wo hu tong	高卧胡同	100
+gao xin ke ji yuan bei qu	高新科技园北区	100
+gao xing hua yuan	高兴花园	100
+gao zan cun	高赞村	100
+gao zhuang cun	郜庄村	100
+gao zhuang cun wei hui	高庄村委会	100
+gao bao zi	高堡子	96
+gao bu	高埠	96
+gao dian san cun	高佃三村	96
+gao dun zi	高墩子	96
+gao he kan	高河坎	96
+gao he xiang	高和乡	96
+gao hong kou xiang	高洪口乡	96
+gao jia bao xiang	高家堡乡	96
+gao pu	高埔	96
+gao she	高舍	96
+gao sheng hang	高升巷	96
+gao tou cun	高头村	96
+gao xin zhuang	高辛庄	96
+gao zhai zi	高寨子	96
+gao zhuo ying xiang	高卓营乡	96
+gao chang lu jie dao	高昌路街道	91
+gao jing miao	高镜庙	91
+gao lie	高烈	91
+gao luo zhen	皋落镇	91
+gao peng ding	高棚顶	91
+gao po dian	高坡店	91
+gao qiu bu xing huo	搞求不醒豁	91
+gao shi zhuang xiang	高石庄乡	91
+gao tang xin cun	高塘新村	91
+gao wu xiang	高屋乡	91
+gao xia she qu	高霞社区	91
+gao ya zi mu chang	高崖子牧场	91
+gao bu zhen	高埠镇	84
+gao jing jie	高井街	84
+gao li ju wei hui	高黎居委会	84
+gao ling cun	高陵村	84
+gao long cun	高垅村	84
+gao miao tun cun	高庙屯村	84
+gao miao zi	高庙子	84
+gao sha qiao	高沙桥	84
+gao tang gong ye qu	高塘工业区	84
+gao ya kou xiang	高崖口乡	84
+gao yi bo hu tong	高义伯胡同	84
+gao zan cun wei hui	高赞村委会	84
+gao zhuang cun cun wei hui	高庄村村委会	84
+gao bei hu tong	高碑胡同	75
+gao bei shui ku	高陂水库	75
+gao bu zhen zheng fu	皋埠镇政府	75
+gao dian yi cun	高佃一村	75
+gao ding shan	高顶山	75
+gao hong cun	高洪村	75
+gao hong xiao qu	高红小区	75
+gao ji zhan	高基站	75
+gao jia hang	高家巷	75
+gao jia hu tong	高家胡同	75
+gao jia liang xiang	高家梁乡	75
+gao jia zhuang zi	高家庄子	75
+gao jian zhen	高枧镇	75
+gao jing hu tong	高井胡同	75
+gao lan cun	高栏村	75
+gao liang dian xiang	高粱店乡	75
+gao liu cun	高流村	75
+gao lou ping dong zu xiang	高楼坪侗族乡	75
+gao miao bei cun	高庙北村	75
+gao miao nan cun	高庙南村	75
+gao ming zhuang	高明庄	75
+gao po hang	高坡巷	75
+gao qiao ying jie dao	高桥营街道	75
+gao shan zi jian yu	高山子监狱	75
+gao shao xiang	高哨乡	75
+gao ta xiang	高塔乡	75
+gao tang si cun	高塘四村	75
+gao ting zhen zheng fu	高亭镇政府	75
+gao wu ling cun	高坞岭村	75
+gao yin jie dong kou	高银街东口	75
+gao ying cun	皋营村	75
+gao zhai cun wei hui	高寨村委会	75
+gao zi gang	高资港	75

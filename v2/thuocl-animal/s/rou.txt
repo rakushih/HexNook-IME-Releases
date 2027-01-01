@@ -1,0 +1,4 @@
+rou lv	肉驴	134
+rou chui he	肉垂鹤	88
+rou yong huang niu	肉用黄牛	84
+rou gui se xiong feng hu	肉桂色胸蜂虎	61

@@ -1,0 +1,14 @@
+ypbz	药品标准	360
+ypzlbz	药品质量标准	236
+ypfs	玉屏风散	218
+ypc	杨泮池	209
+yptym	药品通用名	200
+ypyxq	药品有效期	183
+ypym	阴平阳秘	157
+ypfkl	玉屏风颗粒	127
+ypg	柚皮苷	108
+ypzjs	盐皮质激素	108
+ypfkfy	玉屏风口服液	94
+ypqqms	氧哌嗪青霉素	68
+ypfdw	玉屏风滴丸	48
+ypxxmz	压迫性荨麻疹	48

@@ -1,0 +1,119 @@
+han dan shi	邯郸市	339
+han zhong shi	汉中市	315
+han kou huo che zhan	汉口火车站	295
+han cheng shi	韩城市	271
+han nan	汉南	261
+han zhong lu	汉中路	246
+han tai	汉台	233
+han gu	汉沽	227
+han guang men	含光门	219
+han sen zhai	韩森寨	208
+han yang ling	汉阳陵	205
+han yang men	汉阳门	201
+han jiang	涵江	199
+han guo cheng	韩国城	196
+han dan lu	邯郸路	188
+han cheng lu	汉城路	186
+han cun he	韩村河	181
+han de	汉德	170
+han yang ke yun zhong xin	汉阳客运中心	166
+han jia cun	韩家村	165
+han shan lu	含山路	164
+han jiang	蚶江	163
+han shan	邯山	158
+han feng	汉丰	149
+han jia wan cun	韩家湾村	149
+han kou da jie	汉口大街	148
+han xi	韩西	143
+han yang xian	汉阳县	143
+han guo ban fan	韩国拌饭	141
+han cheng shang ye jie	汉城商业街	137
+han jia chuan	韩家川	135
+han chang	汉昌	133
+han qiao cun	汉桥村	131
+han cheng xian	韩城县	129
+han teng ge li feng	汗腾格里峰	128
+han wei	韩卫	128
+han bao	憨包	127
+han jia ba	韩家坝	127
+han tai lun tai you xian gong si	韩泰轮胎有限公司	127
+han cha xiang	韩岔乡	125
+han jiang he di	汉江河堤	125
+han yuan dian yi zhi	含元殿遗址	125
+han jia zhuang	韩家庄	124
+han yang	韩洋	123
+han miao	韩庙	121
+han tang	旱塘	121
+han shi	寒石	120
+han ban xiang	憨班乡	118
+han lin hua yuan	翰林花园	117
+han tang	汉塘	117
+han jiang xian	邗江县	115
+han kou	涵口	115
+han cheng xiao qu	汉城小区	113
+han fei lu	韩非路	113
+han ji	韩吉	113
+han jia tan	韩家潭	113
+han lin lu zhong duan	翰林路中段	113
+han ma	韩马	111
+han yuan	韩园	111
+han lou	韩楼	108
+han niu xiang	汗牛乡	108
+han ying	韩营	108
+han zhong zhong xue	汉中中学	108
+han chuan xian	汉川县	106
+han bei	韩北	103
+han da gai su mu	罕达盖苏木	103
+han gou	汉沟	103
+han guang lu nan kou	含光路南口	103
+han hao xiang	汉豪乡	103
+han jia	阚家	103
+han jia hu tong	韩家胡同	103
+han jia shan	韩家山	103
+han yu yan xue yuan	汉语言学院	103
+han jia qiao	韩家桥	100
+han jie guan	焊接馆	100
+han keng li	旱坑里	100
+han lin xiang	汉林乡	100
+han wu lu	汉武路	100
+han xi huo che zhan	汉西火车站	100
+han zhong jie dao	汉中街道	100
+han zhuang zi bei	韩庄子北	100
+han jia tun	韩家屯	96
+han kou cun	涵口村	96
+han lin ya ju	翰林雅居	96
+han po ling	韩婆岭	96
+han yuan zi	韩园子	96
+han zu dui	汉族队	96
+han cong gou zhen	寒葱沟镇	91
+han hao zhuang	韩郝庄	91
+han jiang jie dao	汉江街道	91
+han qiao	寒桥	91
+han shui qiao jie dao	汉水桥街道	91
+han zhuang	阚庄	91
+han da qi zhen	罕达汽镇	84
+han dai cun	涵埭村	84
+han gu er he zhen	汉古尔河镇	84
+han jia chuan nan zhan	韩家川南站	84
+han jia cun cun	韩家村村	84
+han jia zhuang zi	韩家庄子	84
+han jiang cun	蚶江村	84
+han jiang jie	汉江街	84
+han shan cun	含山村	84
+han yuan dian cun	含元殿村	84
+han yuan xiang	韩院乡	84
+han zhuang cun cun wei hui	韩庄村村委会	84
+han ai ri ke xiang	罕艾日克乡	75
+han cun cun wei hui	韩村村委会	75
+han dong hui zu xiang	汉东回族乡	75
+han jia chuan xiang	韩家川乡	75
+han jia dian xiang	韩家店乡	75
+han jiang gong ye yuan guan wei hui	邗江工业园管委会	75
+han qiao jie	汉桥街	75
+han shui dao	涵水道	75
+han tan	旱滩	75
+han ting	晗亭	75
+han wang gong mu	汉王公墓	75
+han yang lu qiao	汉阳路桥	75
+han yin lu	汉阴路	75
+han zhuang cun wei hui	韩庄村委会	75

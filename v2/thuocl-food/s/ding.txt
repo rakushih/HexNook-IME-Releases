@@ -1,0 +1,16 @@
+ding tong	丁酮	239
+ding ben xiang jiao	丁苯橡胶	222
+ding ji xiang jiao	丁基橡胶	214
+ding sheng gao	定胜糕	148
+ding hu shang su	鼎湖上素	140
+ding hu shan cha bing	鼎湖山茶饼	99
+ding ji qiang ji hui xiang mi	丁基羟基茴香醚	99
+ding xiang lan	丁香榄	91
+ding tai feng xiao long bao	鼎泰丰小笼包	90
+ding suan ding zhi	丁酸丁酯	82
+ding xiang ya	丁香鸭	69
+ding suan yi wu zhi	丁酸异戊酯	65
+ding xiang jiang tang	丁香姜糖	65
+ding suan bian zhi	丁酸苄酯	61
+ding guo tang	丁果糖	50
+ding bian yang gao rou	定边羊羔肉	44

@@ -1,0 +1,170 @@
+sha tou jiao	沙头角	272
+sha qu fa yuan	沙区法院	208
+sha hu gong yuan	沙湖公园	203
+sha mo gong lu	沙漠公路	203
+sha mao jie	纱帽街	193
+sha tou jiao hai guan	沙头角海关	192
+sha nan	沙南	187
+sha gang	沙岗	181
+sha pu	沙浦	181
+sha wei	沙尾	180
+sha he xi	沙河西	174
+sha ling	沙岭	174
+sha tou cun	沙头村	172
+sha ping cun	沙坪村	171
+sha pu	沙埔	171
+sha xi cun	沙溪村	171
+sha tian qu	沙田区	170
+sha zi o	啥子哦	169
+sha he jie	沙河街	167
+sha duan	沙段	166
+sha gang	沙港	166
+sha wan cun	沙湾村	166
+sha tian cun	沙田村	162
+sha bei	沙北	161
+sha tou jiao bao shui qu	沙头角保税区	160
+sha he zi	沙河子	158
+sha mei	沙美	157
+sha da	沙大	155
+sha bian	沙边	152
+sha he de qu	沙河地区	152
+sha dun	沙墩	150
+sha he ji chang	沙河机场	149
+sha gang cun	沙岗村	147
+sha zhou ba zhen	沙洲坝镇	145
+sha de	沙德	141
+sha he shi chang	沙河市场	141
+sha chong	沙冲	140
+sha wei	沙围	139
+sha po cun	沙坡村	136
+sha wan da pan ji	沙湾大盘鸡	135
+sha zi ying	沙子营	135
+sha di cun	沙堤村	134
+sha ge	沙格	134
+sha zhou wei	沙洲尾	134
+sha li yuan	沙梨园	133
+sha keng cun	沙坑村	131
+sha tou jiao zhen	沙头角镇	131
+sha zhuang	沙庄	129
+sha pu cun	沙浦村	127
+sha yang jian yu guan li ju	沙洋监狱管理局	127
+sha ding xiang	沙丁乡	125
+sha xia cun	沙吓村	124
+sha yuan shi chang	沙园市场	123
+sha ya jian yu	沙雅监狱	120
+sha he bei da qiao	沙河北大桥	118
+sha wan hai guan	沙湾海关	117
+sha xi jie dao	沙溪街道	117
+sha bu cun	沙埠村	115
+sha che nong chang	莎车农场	115
+sha pu	沙铺	115
+sha tang	砂塘	115
+sha tang wan jie dao	沙塘湾街道	115
+sha jiao cun	沙滘村	113
+sha qiang xiang	沙腔乡	113
+sha ba tai	沙巴台	111
+sha jing hu tong	沙井胡同	111
+sha qiao cun	沙桥村	111
+sha qiu yi zhi	沙丘遗址	111
+sha qu cun	沙渠村	111
+sha yan jie	沙堰街	111
+sha chang	纱场	108
+sha li xiang	沙梨乡	108
+sha mao cun	纱帽村	108
+sha fu	沙富	106
+sha gang lu	沙岗路	106
+sha ge	杀割	106
+sha jing da dao	沙井大道	106
+sha mei cun	沙美村	106
+sha tang she qu	沙塘社区	106
+sha yu gou	沙峪沟	106
+sha zhou xian	沙洲县	106
+sha er xiang	沙耳乡	103
+sha gu dui	沙古堆	103
+sha lian	沙联	103
+sha mao bei jie	纱帽北街	103
+sha shi lu kou dong	沙石路口东	103
+sha wei gong ye qu	沙尾工业区	103
+sha he gong ye yuan	沙河工业园	100
+sha he tan	沙河滩	100
+sha he xian	沙河县	100
+sha jing da wang shan	沙井大王山	100
+sha wa	沙洼	100
+sha zhu yu xiang	沙珠玉乡	100
+sha cun cun	砂村村	96
+sha dian zhen	沙甸镇	96
+sha dong zhen	沙垌镇	96
+sha gong xiang	沙贡乡	96
+sha he kou huo che zhan	沙河口火车站	96
+sha hu shan guan li chu	沙湖山管理处	96
+sha jia cun	沙家村	96
+sha ju cun	沙咀村	96
+sha luo xiang	沙洛乡	96
+sha wan tou	沙湾头	96
+sha chong lu jie dao	沙冲路街道	91
+sha dong xiang	沙东乡	91
+sha dui xiang	沙堆乡	91
+sha er zong xiang	沙尔宗乡	91
+sha fu	沙浮	91
+sha gang	沙冈	91
+sha gang zi	沙岗子	91
+sha ge cun	沙格村	91
+sha ge tuo zhen	沙圪坨镇	91
+sha he xi zhan	沙河西站	91
+sha hu bin guan	沙湖宾馆	91
+sha jing zhen	沙迳镇	91
+sha li yao zu xiang	沙里瑶族乡	91
+sha lian bao xiang	沙连堡乡	91
+sha qu yi yuan	沙区医院	91
+sha ri hao lai zhen	沙日浩来镇	91
+sha tou du kou	沙头渡口	91
+sha tou ju wei hui	沙头居委会	91
+sha wan lian jian zhan	沙湾联检站	91
+sha yang lu kou	沙阳路口	91
+sha yang lu she qu	沙阳路社区	91
+sha yu kou	沙峪口	91
+sha zi yan	沙子堰	91
+sha de xiang	沙德乡	84
+sha he cun wei hui	沙河村委会	84
+sha he gou	沙河沟	84
+sha hu lu kou	沙湖路口	84
+sha jia hang	沙家巷	84
+sha jia si	沙家寺	84
+sha leng he xiang	沙塄河乡	84
+sha liu bei lu	沙柳北路	84
+sha long jie	沙龙街	84
+sha ma la da xiang	沙马拉达乡	84
+sha ma xiang	沙马乡	84
+sha ming xiang	沙明乡	84
+sha mo lin ye shi yan zhong xin	沙漠林业实验中心	84
+sha shi nong chang	沙市农场	84
+sha tan shi	沙坦市	84
+sha wo cun	沙沃村	84
+sha xin xiang	沙心乡	84
+sha yu gou cun	沙峪沟村	84
+sha zao yuan	沙枣园	84
+sha ba he xiang	沙坝河乡	75
+sha bao zhou ban shi chu	沙堡洲办事处	75
+sha bei jie dao	沙北街道	75
+sha dai xiang	沙岱乡	75
+sha er hu re zhen	沙尔呼热镇	75
+sha fa cheng shang jie	沙发城上街	75
+sha gang xiang	沙岗乡	75
+sha ge ta xiang	沙圪塔乡	75
+sha he pu lu kou	沙河铺路口	75
+sha hu xiang	沙湖乡	75
+sha ji hai kuang qu	砂吉海矿区	75
+sha jia bang cun	沙家浜村	75
+sha jia dian zhen	沙家店镇	75
+sha jiao lu kou	沙滘路口	75
+sha jiao yi yuan	沙滘医院	75
+sha liu nan lu	沙柳南路	75
+sha neng jie	沙能街	75
+sha shi dao ying chun li	沙市道迎春里	75
+sha tou jiao zhen zheng fu	沙头角镇政府	75
+sha wo cun wei hui	沙窝村委会	75
+sha wo qiao bei	沙窝桥北	75
+sha wo qiao dong	沙窝桥东	75
+sha wo qiao xi	沙窝桥西	75
+sha wo she qu	沙窝社区	75
+sha yue jie	沙跃街	75

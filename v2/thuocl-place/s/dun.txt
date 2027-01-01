@@ -1,0 +1,25 @@
+dun huang mo gao ku	敦煌莫高窟	255
+dun huang shi	敦煌市	253
+dun hua shi	敦化市	217
+dun hua lu	敦化路	208
+dun kou kai fa qu	沌口开发区	207
+dun tou	墩头	156
+dun cao xiang	敦操乡	139
+dun zhong	墩中	132
+dun ren jie dao	敦仁街道	117
+dun nan	墩南	115
+dun bei	墩北	111
+dun hua fang jie dao	敦化坊街道	111
+dun bei	墩背	108
+dun huang xian	敦煌县	103
+dun cun	墩村	100
+dun kou jie dao	沌口街道	100
+dun kuo tan zhen	墩阔坦镇	96
+dun yang jie dao	沌阳街道	96
+dun shang zhen	墩上镇	91
+dun ba ge xiang	墩巴格乡	84
+dun hua xian	敦化县	84
+dun mai li jie dao	墩买里街道	84
+dun suo zhen	顿梭镇	84
+dun zi tang jie dao	墩子塘街道	84
+dun ren hang	敦仁巷	75

@@ -1,0 +1,61 @@
+bin hai xin qu	滨海新区	355
+bin hu	滨湖	331
+bin jiang lu	滨江路	306
+bin he lu	滨河路	301
+bin xi fa ni ya zhou	宾夕法尼亚州	301
+bin zhou shi	滨州市	294
+bin jiang da dao	滨江大道	265
+bin jiang gong yuan	滨江公园	258
+bin he da dao	滨河大道	252
+bin yang	宾阳	223
+bin cheng	滨城	206
+bin jiang hua yuan	滨江花园	197
+bin hu lu	滨湖路	196
+bin hai qu	滨海区	193
+bin chuan	宾川	187
+bin he xiao qu	滨河小区	179
+bin hu gong yuan	滨湖公园	178
+bin he hua yuan	滨河花园	157
+bin nan	滨南	142
+bin wen zhong xin zhan	滨文中心站	141
+bin wei shi jie yi chan ming lu	濒危世界遗产名录	140
+bin dong	滨东	131
+bin he ban shi chu	滨河办事处	130
+bin jiang xin cun	滨江新村	130
+bin zhou de qu	滨州地区	129
+bin he yuan	滨河园	127
+bin kang xiao qu	滨康小区	125
+bin kang lu xi	滨康路西	118
+bin wen gao jiao gong yu	滨文高教公寓	117
+bin wen gao jiao yuan	滨文高教园	115
+bin jiang ao cheng	滨江奥城	113
+bin he xi li bei qu	滨河西里北区	111
+bin he xi li	滨河西里	108
+bin kang lu huo ju da dao kou	滨康路火炬大道口	108
+bin hai lou	滨海楼	106
+bin wen yuan	滨文苑	106
+bin bei jie dao	滨北街道	103
+bin hai hu tong	滨海胡同	103
+bin he cun	滨河村	103
+bin fen lu	缤纷路	100
+bin guan xi lu	宾馆西路	100
+bin hai dao	滨海道	100
+bin jiang gong ye qu	滨江工业区	100
+bin da xiang	宾达乡	96
+bin jiao yuan	滨角园	96
+bin sheng lu huo ju da dao kou	滨盛路火炬大道口	96
+bin jiang ming zhu cheng	滨江明珠城	91
+bin sheng lu xi	滨盛路西	91
+bin xi lu	滨溪路	91
+bin xing lu jiang hong lu kou	滨兴路江虹路口	91
+bin xing xiao qu	滨兴小区	91
+bin he lu jie dao	滨河路街道	84
+bin hu nan jie	滨湖南街	84
+bin kang lu ju gong lu kou	滨康路聚工路口	84
+bin hai jia yuan	滨海家园	75
+bin he gao ceng	滨河高层	75
+bin he nan kou	滨河南口	75
+bin he nan qu	滨河南区	75
+bin he xi li bei qu she qu	滨河西里北区社区	75
+bin jiang xin yuan	滨江新苑	75
+bin you dao	宾友道	75

@@ -1,0 +1,6 @@
+xkl	下孔类	85
+xkhl	小口黑鲈	82
+xkdwq	小壳动物群	79
+xkzm	下孔总目	72
+xkyg	下孔亚纲	66
+xkas	希科安实	61

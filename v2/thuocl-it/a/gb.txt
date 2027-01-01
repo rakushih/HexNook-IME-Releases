@@ -1,0 +1,15 @@
+gbck	关闭窗口	340
+gbdz	广播地址	319
+gbjsq	广播接收器	312
+gbjsz	广播接收者	265
+gbcx	关闭程序	260
+gbjz	广播机制	232
+gb	割边	215
+gbbq	关闭标签	210
+gbjb	关闭句柄	166
+gbjlj	关闭记录集	153
+gbqb	关闭全部	148
+gbbbc	关闭并保存	94
+gbqdq	改变驱动器	89
+gbjcjb	关闭进程句柄	68
+gbsybq	关闭所有标签	67

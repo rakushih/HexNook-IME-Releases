@@ -1,0 +1,65 @@
+fang de chan kai fa qi ye	房地产开发企业	647
+fang wu chai qian	房屋拆迁	567
+fang de chan kai fa gong si	房地产开发公司	496
+fang wu quan shu	房屋权属	388
+fang di chan fa	房地产法	369
+fang de chan di ya	房地产抵押	337
+fang de chan zhuan rang	房地产转让	256
+fang de chan deng ji	房地产登记	246
+fang de chan zhong jie ji gou	房地产中介机构	227
+fang de chan quan shu	房地产权属	226
+fang wu chan quan deng ji	房屋产权登记	185
+fang de chan quan li ren	房地产权利人	164
+fang wu deng ji ban fa	房屋登记办法	158
+fang de chan quan deng ji	房地产权登记	141
+fang wu chan quan dan wei	房屋产权单位	125
+fang wei zhuan yong pin	防伪专用品	119
+fang de chan quan shu dang an	房地产权属档案	113
+fang de chan zhuan rang he tong	房地产转让合同	108
+fang de chan zhi du	房地产制度	106
+fang de chan shui shou zhi du	房地产税收制度	100
+fang de chan dian dang	房地产典当	99
+fang de chan di ya quan	房地产抵押权	98
+fang wu chai qian zi ge zheng shu	房屋拆迁资格证书	98
+fang mao xing wei	仿冒行为	91
+fang chan bian geng deng ji	房产变更登记	90
+fang de chan chu shi deng ji	房地产初始登记	90
+fang de chan xiao shou ce hua	房地产销售策划	88
+fang she xing wu ran fang zhi fa	放射性污染防治法	86
+fang wu chai qian cai jue	房屋拆迁裁决	84
+fang wu zheng shou yu chai qian	房屋征收与拆迁	76
+fang wu ta xiang quan li deng ji	房屋他项权利登记	75
+fang zhi pin yu fu zhuang xie yi	纺织品与服装协议	75
+fang lei jian zai guan li ban fa	防雷减灾管理办法	74
+fang she zhen liao guan li gui ding	放射诊疗管理规定	68
+fang hai min shi su song xing wei	妨害民事诉讼行为	67
+fang wu chai qian an zhi xie yi	房屋拆迁安置协议	58
+fang wu chai qian dang shi ren	房屋拆迁当事人	58
+fang zhen jian zai fa lv fa gui	防震减灾法律法规	57
+fang de chan que quan	房地产确权	56
+fang zhi tan wu fa	防止贪污法	54
+fang zhi yi wu	防止义务	54
+fang wu pao mo	房屋泡沫	51
+fang de chan chan quan zheng shu	房地产产权证书	50
+fang de chan qian yan	房地产前沿	48
+fang wu chai qian an jian	房屋拆迁案件	47
+fang wu bu fen chan quan	房屋部分产权	44
+fang zhi yao pin shen pi ban fa	仿制药品审批办法	42
+fang wu gong you chan quan	房屋共有产权	41
+fang qi cheng bao quan	放弃承包权	40
+fang qi zhong fu qin hai xing wei	放弃重复侵害行为	34
+fang de chan quan chu shi deng ji	房地产权初始登记	33
+fang de chan fa lv xing wei	房地产法律行为	30
+fang wu chan quan ji cheng	房屋产权继承	30
+fang de chan chai qian bu chang	房地产拆迁补偿	29
+fang de chan zhu xiao deng ji	房地产注销登记	29
+fang gang cheng	方刚成	28
+fang de chan fa qian yan	房地产法前沿	23
+fang hai feng hua fan zui	妨害风化犯罪	21
+fang chan bao wei zhan	房产保卫战	18
+fang wu jiao ge xie yi shu	房屋交割协议书	15
+fang wu wei xiu guan li zhi du	房屋维修管理制度	15
+fang wu deng ji ban fa shi yi	房屋登记办法释义	12
+fang wu quan shu zong deng ji	房屋权属总登记	12
+fang wu you xian chan quan	房屋有限产权	12
+fang wu zheng shou jue ding	房屋征收决定	12

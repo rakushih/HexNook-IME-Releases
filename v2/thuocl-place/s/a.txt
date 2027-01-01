@@ -1,0 +1,95 @@
+a ba zhou	阿坝州	328
+a ke su shi	阿克苏市	285
+a la shan kou	阿拉山口	280
+a la si jia zhou	阿拉斯加州	279
+a ken se zhou	阿肯色州	278
+a er bei si shan	阿尔卑斯山	273
+a le tai shi	阿勒泰市	263
+a tu shen shi	阿图什市	253
+a la er shi	阿拉尔市	238
+a ke la	阿克拉	231
+a er shan shi	阿尔山市	220
+a er tai shan	阿尔泰山	220
+a er jin shan	阿尔金山	217
+a le tai lu	阿勒泰路	211
+a su wei	阿苏卫	189
+a ke tao	阿克陶	187
+a chang zu	阿昌族	179
+a bu dou ke li mu	阿不都克里木	162
+a zha	阿扎	158
+a bo ding jun	阿伯丁郡	156
+a si ta na	阿斯塔那	153
+a mi ling	阿弥岭	151
+a he mai ti jiang	阿合买提江	150
+a ba suo fu	阿巴索夫	146
+a le ma le xiang	阿勒玛勒乡	141
+a hong kou	阿洪口	140
+a ken dan chang hui	阿肯弹唱会	137
+a re wu si tang xiang	阿热吾斯塘乡	137
+a ke ti kan dun xiang	阿克提坎墩乡	136
+a ke tu bie ke xiang	阿克吐别克乡	134
+a duo xiang	阿多乡	132
+a la shan cun	阿拉善村	131
+a cheng xian	阿城县	130
+a wan cang xiang	阿万仓乡	130
+a fan ti de gu shi	阿凡提的故事	129
+a wa ti nong chang	阿瓦提农场	128
+a ba la qi ya shan	阿巴拉契亚山	127
+a jia ni ya	阿加尼亚	127
+a ke sa ke ma re le xiang	阿克萨克马热勒乡	127
+a la gou xiang	阿拉沟乡	127
+a fang si lu	阿房四路	125
+a er ka	阿尔卡	121
+a ke su pu xiang	阿克苏普乡	118
+a xu	阿须	118
+a zhuang zhen	阿庄镇	118
+a re le zhen	阿热勒镇	117
+a xi rong xiang	阿西茸乡	117
+a mu xiang	阿木乡	115
+a rou xiang	阿柔乡	115
+a wu li ya xiang	阿乌利亚乡	115
+a xi xiang	阿西乡	115
+a ke tao zhen	阿克陶镇	113
+a la er shi qu	阿拉尔市区	113
+a ri zha	阿日扎	111
+a er ben ge le zhen	阿尔本格勒镇	108
+a mu qu hu zhen	阿木去乎镇	108
+a ri zha xiang	阿日扎乡	108
+a shen he jie dao	阿什河街道	108
+a yue xiang	阿月乡	108
+a wu xiang	阿坞乡	106
+a hong lu ku mu xiang	阿洪鲁库木乡	103
+a ke li xiang	阿科里乡	103
+a lang xiang	阿朗乡	103
+a na ku le xiang	阿纳库勒乡	103
+a yi tu la	阿依吐拉	103
+a gu la zhen	阿古拉镇	96
+a he qi nong chang	阿合其农场	96
+a mu ta	阿木塔	96
+a ba kan shi	阿巴坎市	91
+a er pai dian zi	阿尔派电子	91
+a fang yi lu xi kou	阿房一路西口	91
+a la teng chao ke su mu	阿拉腾朝克苏木	91
+a qin an a na yu lin	阿钦安阿纳雨林	91
+a shen li ha sa ke zu xiang	阿什里哈萨克族乡	91
+a xu xiang	阿须乡	91
+a zi jue xiang	阿兹觉乡	91
+a zi xiang	阿孜乡	91
+a cha	阿察	84
+a cha xiang	阿察乡	84
+a de lei de gang	阿德雷德港	84
+a he bie li dou xiang	阿合别里斗乡	84
+a ke tuo hai yi xiang	阿克托海依乡	84
+a la ge er xiang	阿拉格尔乡	84
+a le tai xian	阿勒泰县	84
+a li de	阿里地	84
+a dang zhen	阿党镇	75
+a he ya xiang	阿合亚乡	75
+a he ya zi mu chang	阿合牙孜牧场	75
+a ke su xian	阿克苏县	75
+a ke tu mu si ke mu chang	阿克吐木斯克牧场	75
+a mu rui te jia ju zhong xin	阿姆瑞特家居中心	75
+a ri xi xiang	阿日希乡	75
+a suo xiang	阿索乡	75
+a xiu xiang	阿秀乡	75
+a zi tan xiang	阿子滩乡	75

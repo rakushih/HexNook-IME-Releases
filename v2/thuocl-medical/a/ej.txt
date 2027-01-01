@@ -1,0 +1,14 @@
+ejyy	二级医院	707
+ejz	阿胶枣	190
+ejbxz	二尖瓣狭窄	160
+ejjjxa	二甲基甲酰胺	150
+ejbzhs	二尖瓣置换术	121
+ejbtc	二尖瓣脱垂	110
+ejbcxs	二尖瓣成形术	90
+ejbfl	二尖瓣返流	86
+ejjba	二甲基苯胺	81
+ejjyxa	二甲基乙酰胺	68
+ejgyp	二甲硅油片	60
+ejgyrj	二甲硅油乳剂	60
+ejbzd	二甲苯中毒	48
+ejh	耳结核	48

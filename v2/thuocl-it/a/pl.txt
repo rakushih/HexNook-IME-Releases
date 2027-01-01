@@ -1,0 +1,14 @@
+plcz	批量操作	283
+plsc	批量删除	281
+plcr	批量插入	266
+plgx	批量更新	265
+plxg	批量修改	227
+plsc	批量上传	215
+pltj	批量添加	212
+plxz	批量下载	192
+plcrsj	批量插入数据	172
+plth	批量替换	172
+plmsf	普里姆算法	146
+pldr	旁路电容	120
+plkp	批量开票	63
+plkz	批量控制	63

@@ -1,0 +1,69 @@
+lin chuang si wang	临床死亡	390
+lin chuang jian yan	临床检验	389
+lin ba jie zhong da	淋巴结肿大	368
+lin chuang hu li	临床护理	359
+lin shun chao	林顺潮	290
+lin ba xi bao bai xue bing	淋巴细胞白血病	282
+lin suan er qing jia	磷酸二氢钾	232
+lin zhuang xi bao ai	鳞状细胞癌	231
+lin ba xian	淋巴腺	220
+lin qiao zhi	林巧稚	211
+lin suan ke dai yin	磷酸可待因	191
+lin ba shui zhong	淋巴水肿	189
+lin ba jie he	淋巴结核	188
+lin hua lv	磷化铝	181
+lin chuang liu xing bing xue	临床流行病学	179
+lin ba jie yan	淋巴结炎	175
+lin ge	林格	174
+lin ba mu xi bao	淋巴母细胞	173
+lin ke mei su	林可霉素	162
+lin chuang ying yang xue	临床营养学	161
+lin chuang mian yi xue	临床免疫学	157
+lin ke sheng	林可胜	153
+lin suan ao si ta wei jiao nang	磷酸奥司他韦胶囊	147
+lin ba guan liu	淋巴管瘤	145
+lin ba guan yan	淋巴管炎	145
+lin chuang ma zui	临床麻醉	142
+lin chuang yao li xue	临床药理学	140
+lin mei su	磷霉素	140
+lin yi	林亿	129
+lin suan er zhi mei	磷酸二酯酶	125
+lin ba qi guan	淋巴器官	118
+lin dai xie wen luan	磷代谢紊乱	113
+lin ba xi bao ji shu	淋巴细胞计数	108
+lin chuang bing li xue	临床病理学	108
+lin ba guan ji liu bing	淋巴管肌瘤病	105
+lin suan qing er jia	磷酸氢二钾	101
+lin jun xing niao dao yan	淋菌性尿道炎	98
+lin an ji ben jia suan	邻氨基苯甲酸	94
+lin chuang yi chuan xue	临床遗传学	94
+lin zhao xin	林兆鑫	90
+lin suan er qing na	磷酸二氢钠	86
+lin suan qing er na	磷酸氢二钠	86
+lin chuang fa yi xue	临床法医学	81
+lin suan gai jie shi	磷酸钙结石	81
+lin suan guo tang ji mei	磷酸果糖激酶	81
+lin suan lv kui pian	磷酸氯喹片	81
+lin suan pai kui	磷酸哌喹	81
+lin ba rou ya zhong	淋巴肉芽肿	75
+lin jun xing yin dao yan	淋菌性阴道炎	75
+lin ba xi bao jian shao zheng	淋巴细胞减少症	68
+lin chuang zhen duan xue	临床诊断学	68
+lin suan bo an kui pian	磷酸伯氨喹片	68
+lin suan pai qin	磷酸哌嗪	68
+lin ba shang pi ai	淋巴上皮癌	60
+lin bi suan	磷壁酸	60
+lin chuang jian yan ji chu	临床检验基础	60
+lin suan chuan xiong qin	磷酸川芎嗪	60
+lin suan lv ning jiao	磷酸铝凝胶	60
+lin suan zhi mei	磷酸酯酶	60
+lin zhi xian ji chun	磷脂酰肌醇	60
+lin chuang ma zui xue	临床麻醉学	48
+lin dan	林旦	48
+lin jun xing jie mo yan	淋菌性结膜炎	48
+lin suan bi duo quan	磷酸吡哆醛	48
+lin suan bo an kui	磷酸伯氨喹	48
+lin suan lo ding	磷酸咯啶	48
+lin suan pai kui pian	磷酸哌喹片	48
+lin suan pai qin bao ta tang	磷酸哌嗪宝塔糖	48
+lin xie xing jian yuan yan	鳞屑性睑缘炎	48

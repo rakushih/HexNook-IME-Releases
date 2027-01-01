@@ -1,0 +1,57 @@
+mi dou fu	米豆腐	236
+mi hou tao	弥猴桃	204
+mi fen rou	米粉肉	164
+mi ma hua	蜜麻花	164
+mi dong	米冻	145
+mi die xiang ti qu wu	迷迭香提取物	122
+mi fen zheng rou	米粉蒸肉	121
+mi mian pi zi	米面皮子	111
+mi ju pi	蜜桔皮	102
+mi tao pian	蜜桃片	99
+mi zhi cha shao bao	蜜汁叉烧包	99
+mi zhi hong yu	蜜汁红芋	96
+mi hua cha	米花茶	94
+mi jian hai tang	蜜饯海棠	92
+mi guo zhi	米果汁	88
+mi jian ying tao	蜜饯樱桃	86
+mi ju guan tou	蜜桔罐头	86
+mi jian qing mei	蜜饯青梅	83
+mi la zhou zi	蜜蜡肘子	82
+mi jian si pin	蜜饯四品	77
+mi meng huang	密蒙黄	73
+mi zao he tao	蜜枣核桃	73
+mi jian bo luo	蜜饯菠萝	70
+mi dong gao	米冻糕	67
+mi zao yang rou	蜜枣羊肉	67
+mi zi fen	糜子粉	67
+mi guo shi	米果食	65
+mi jiu cha xiang ya	米酒茶香鸭	65
+mi jian pu tao	蜜饯葡萄	63
+mi dong feng	米冻蜂	61
+mi jian gua tiao	蜜饯瓜条	61
+mi jian lai yang li	蜜饯莱阳梨	61
+mi jian ping guo	蜜饯苹果	61
+mi zhi jin zao	蜜汁金枣	61
+mi jian ma ti	蜜饯马蹄	58
+mi fu rong	蜜芙蓉	55
+mi rong yu si xia bao	米茸芋丝虾煲	55
+mi zhi fei tao	蜜汁肥桃	55
+mi zhi san wen yu	蜜汁三文鱼	55
+mi zhi yi pin rou	蜜汁一品肉	55
+mi gua cui shan	蜜瓜脆鳝	50
+mi gua luo tou ji tang	蜜瓜螺头鸡汤	50
+mi gui hua sheng tang	蜜桂花生糖	50
+mi la jiao	蜜辣椒	50
+mi zhi fan qie	蜜汁蕃茄	50
+mi zhi guo yao zhong hua bie	秘制国药中华鳖	50
+mi zhi la huang gua	蜜汁辣黄瓜	50
+mi fo shou	蜜佛手	44
+mi gui fang mi hua tang	蜜桂芳米花糖	44
+mi jian xiang jiao	蜜饯香蕉	44
+mi lao shu dan gao	米老鼠蛋糕	44
+mi qing mei	蜜青梅	44
+mi san guo	蜜三果	44
+mi shi guo	蜜食果	44
+mi zhi jiang mi ou	蜜汁江米藕	44
+mi zhi kou wei she	秘制口味蛇	44
+mi zhi zhou zi	秘制肘子	44

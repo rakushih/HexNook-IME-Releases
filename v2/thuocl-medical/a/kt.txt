@@ -1,0 +1,10 @@
+kty	口蹄疫	521
+kttl	课堂讨论	296
+ktpl	卡托普利	203
+ktb	克汀病	177
+ktxzey	卡他性中耳炎	101
+ktxjmy	卡他性结膜炎	98
+ktplp	卡托普利片	94
+ktdyx	抗体多样性	48
+ktjxq	抗炭疽血清	48
+ktyzx	抗体异质性	48

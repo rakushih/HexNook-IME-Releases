@@ -1,0 +1,7 @@
+zeng jia zi duan	增加字段	239
+zeng liang bei fen	增量备份	236
+zeng jia jie dian	增加节点	228
+zeng liang bian yi	增量编译	190
+zeng liang sheng ji	增量升级	150
+zeng liang xue xi	增量学习	119
+zeng liang ya suo	增量压缩	73

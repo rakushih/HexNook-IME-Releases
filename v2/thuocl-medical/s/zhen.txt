@@ -1,0 +1,42 @@
+zhen duan shi ji	诊断试剂	460
+zhen ye shu	针叶树	234
+zhen zhu mu	珍珠母	218
+zhen ke yao	镇咳药	217
+zhen jun bing	真菌病	171
+zhen jun xing nao mo yan	真菌性脑膜炎	169
+zhen kong gan zao	真空干燥	169
+zhen fa	诊法	157
+zhen ju jiang ya pian	珍菊降压片	154
+zhen jun xing jiao mo yan	真菌性角膜炎	153
+zhen ci liao fa	针刺疗法	144
+zhen jun bao zi	真菌孢子	142
+zhen jiu jia yi jing	针灸甲乙经	133
+zhen xing hong xi bao zeng duo zheng	真性红细胞增多症	108
+zhen duan xing gua gong	诊断性刮宫	105
+zhen tong gao	镇痛膏	105
+zhen bao wan	珍宝丸	101
+zhen fa xing xin dong guo su	阵发性心动过速	98
+zhen qi jiang tang jiao nang	珍芪降糖胶囊	98
+zhen zhu ming mu di yan ye	珍珠明目滴眼液	98
+zhen dong bing	振动病	90
+zhen shi ming di yan ye	珍视明滴眼液	81
+zhen xing niao shi jin	真性尿失禁	81
+zhen da shen jing tong	枕大神经痛	75
+zhen duan xing gua gong shu	诊断性刮宫术	75
+zhen gu da kong shan	枕骨大孔疝	75
+zhen hai tang jiang	镇咳糖浆	75
+zhen jiu zhi liao xue	针灸治疗学	75
+zhen kong xi yin qi	真空吸引器	75
+zhen wu tang	真武汤	75
+zhen xiang jiao nang	珍香胶囊	75
+zhen zhu fen jiao nang	珍珠粉胶囊	75
+zhen chan fa	震颤法	68
+zhen hong ke li	珍红颗粒	68
+zhen duan xue ji chu	诊断学基础	60
+zhen jun xing bi dou yan	真菌性鼻窦炎	60
+zhen qi fu zheng jiao nang	贞芪扶正胶囊	60
+zhen xing dong mai liu	真性动脉瘤	60
+zhen zhu lu hui	珍珠芦荟	60
+zhen he ling pian	珍合灵片	48
+zhen jun bai xue zheng	真菌败血症	48
+zhen nao ning jiao nang	镇脑宁胶囊	48

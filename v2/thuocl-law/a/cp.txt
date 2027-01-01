@@ -1,0 +1,15 @@
+cpzljd	产品质量监督	414
+cpzlbz	产品质量标准	260
+cps	产品税	205
+cpqx	产品缺陷	198
+cpzrbx	产品责任保险	135
+cpsjt	产品设计图	134
+cpzrf	产品责任法	122
+cpxsq	产品销售权	77
+cpqqzr	产品侵权责任	71
+cpydjq	成品油定价权	52
+cpqxzr	产品缺陷责任	46
+cpjbqz	产品局部欺诈	38
+cpqqxw	产品侵权行为	34
+cpxczr	产品瑕疵责任	31
+cpcxfz	产品创新法则	30

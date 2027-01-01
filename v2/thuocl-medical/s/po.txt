@@ -1,0 +1,5 @@
+po shang feng kang du su	破伤风抗毒素	200
+po shang feng lei du su	破伤风类毒素	110
+po shang feng du su	破伤风毒素	75
+po luo sha mu	泊洛沙姆	48
+po men	魄门	48

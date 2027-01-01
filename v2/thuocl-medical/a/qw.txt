@@ -1,0 +1,12 @@
+qwj	气雾剂	314
+qwbdy	清瘟败毒饮	105
+qwhlw	清胃黄连丸	94
+qwpxjw	七味螃蟹甲丸	90
+qwpts	七味葡萄散	86
+qwqcs	全胃切除术	81
+qwjdp	清瘟解毒片	68
+qwtxw	七味铁屑丸	60
+qwxkjn	七味消渴胶囊	60
+qwdqw	七味都气丸	48
+qwjdw	清瘟解毒丸	48
+qwt	清胃汤	48

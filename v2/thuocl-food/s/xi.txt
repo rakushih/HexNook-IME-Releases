@@ -1,0 +1,63 @@
+xi hu cu	西湖醋	239
+xi hu cu yu	西湖醋鱼	239
+xi yuan	熙园	210
+xi hong shi chao dan	西红柿炒蛋	188
+xi li	喜立	186
+xi shi she	西施舌	184
+xi pin	喜品	183
+xi an fan zhuang	西安饭庄	181
+xi hu chun cai	西湖莼菜	170
+xi yin du ying tao	西印度樱桃	161
+xi qin bai he	西芹百合	159
+xi hu ou fen	西湖藕粉	152
+xi hu niu rou geng	西湖牛肉羹	147
+xi ban ya hai xian fan	西班牙海鲜饭	142
+xi hong shi niu rou tang	西红柿牛肉汤	129
+xi hua ka la jiao	硒化卡拉胶	120
+xi qin xia ren	西芹虾仁	105
+xi wai wai	喜歪歪	98
+xi hua gao	细花糕	96
+xi tang ba zhen gao	西塘八珍糕	93
+xi zhou yu	喜洲鱼	91
+xi bu niu zai shao kao cheng	西部牛仔烧烤城	90
+xi xiang niu rou gan	西乡牛肉干	88
+xi gua zhi yin liao	西瓜汁饮料	86
+xi gua dong	西瓜冻	85
+xi hu tian zhu kuai	西湖天竺筷	85
+xi bei liang pi	西北凉皮	80
+xi gua jiang guan tou	西瓜酱罐头	79
+xi shi yue bing	西式月饼	79
+xi cang su you cha	西藏酥油茶	75
+xi hu gui hua ou fen	西湖桂花藕粉	75
+xi zhou po su ba ba	喜洲破酥粑粑	75
+xi ban ya hai xian hui fan	西班牙海鲜烩饭	74
+xi shi tuan yuan bing	西施团圆饼	74
+xi nian lai shi pin	喜年来食品	69
+xi hu mi huang cai hua	西湖蜜皇彩花	61
+xi san zi	细馓子	61
+xi an you su bing	西安油酥饼	58
+xi dou fen you tiao	稀豆粉油条	58
+xi gua nai lao	西瓜奶酪	58
+xi la xue hua zhou	希腊雪花粥	58
+xi le fu	希乐夫	58
+xi shi kao mian bao	西式烤面包	58
+xi shi su bing	西式酥饼	58
+xi yang hui ji	西洋烩鸡	58
+xi you san wen yu	西柚三文鱼	58
+xi zhen hei mi zhou	稀珍黑米粥	58
+xi bao yin xue yu	锡包银鳕鱼	55
+xi kou xiang jiao	溪口香蕉	55
+xi shi mi hua gao	西式米花糕	55
+xi yang cai mi zao ji yu tang	西洋菜蜜枣鲫鱼汤	55
+xi an bao zi	西安包子	50
+xi ban ya tu dou jian dan	西班牙土豆煎蛋	50
+xi fu niang pi	西府酿皮	50
+xi hong shi jian dan tang	西红柿煎蛋汤	50
+xi hong shi rou pian tang	西红柿肉片汤	50
+xi lan hua nong tang	西兰花浓汤	50
+xi mei niang yang pai	西梅酿羊排	50
+xi qin ji zhun	西芹鸡肫	50
+xi hong shi qi si sha la	西红柿起司沙拉	44
+xi mi yin er geng	西米银耳羹	44
+xi xi li mian bao	西西里面包	44
+xi yang tou nao	昔阳头脑	44

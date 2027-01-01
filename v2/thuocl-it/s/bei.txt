@@ -1,0 +1,24 @@
+bei bao wen ti	背包问题	315
+bei diao yong zhe	被调用者	304
+bei sai er qu xian	贝塞尔曲线	283
+bei wang lu mo shi	备忘录模式	282
+bei jing tou ming	背景透明	238
+bei ye si gong shi	贝叶斯公式	225
+bei ye si wang luo	贝叶斯网络	207
+bei ye si fang fa	贝叶斯方法	203
+bei fen hai yuan	备份还原	179
+bei ye si fen lei	贝叶斯分类	179
+bei ye si fen lei qi	贝叶斯分类器	174
+bei ye si gu ji	贝叶斯估计	169
+bei sai er qu xian	贝赛尔曲线	157
+bei ye si suan fa	贝叶斯算法	156
+bei zeng suan fa	倍增算法	156
+bei fen ruan jian	备份软件	150
+bei ye si tui li	贝叶斯推理	134
+bei qiao xin pian	北桥芯片	132
+bei ye si fen xi	贝叶斯分析	131
+bei jing xuan ze qi	背景选择器	124
+bei ye si jue ce	贝叶斯决策	122
+bei fen yu kong zhi qi	备份域控制器	97
+bei yong xi tong	备用系统	91
+bei ji ai qu xian	贝济埃曲线	78

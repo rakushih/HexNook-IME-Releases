@@ -1,0 +1,10 @@
+wqecs	完全二叉树	345
+wqf	位取反	302
+wqbb	完全背包	284
+wqfbs	完全分布式	211
+wqpfs	完全平方数	206
+wqwt	完全问题	166
+wqs	完全数	142
+wqhsyl	完全函数依赖	139
+wqbm	完全保密	95
+wqj	无穷集	63

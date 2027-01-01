@@ -1,0 +1,6 @@
+ypjdgl	药品监督管理	748
+ypglf	药品管理法	318
+ypgz	药品管制	92
+ypsydw	药品使用单位	91
+ypxzbh	药品行政保护	90
+ypjcl	药品加成率	59

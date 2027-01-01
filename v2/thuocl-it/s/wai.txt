@@ -1,0 +1,30 @@
+wai bu lei	外部类	405
+wai bu diao yong	外部调用	336
+wai lian jie	外连接	322
+wai bu cun chu	外部存储	316
+wai jian yue shu	外键约束	312
+wai bu cheng xu	外部程序	310
+wai guan mo shi	外观模式	294
+wai wei she bei	外围设备	279
+wai bu zhong duan	外部中断	265
+wai jian guan lian	外键关联	258
+wai bu biao	外部表	230
+wai pai xu	外排序	216
+wai wang fang wen	外网访问	212
+wai bu pai xu	外部排序	211
+wai bu yang shi biao	外部样式表	211
+wai bu gong ju	外部工具	201
+wai cun chu qi	外存储器	163
+wai bu zong xian	外部总线	155
+wai bu wang guan xie yi	外部网关协议	138
+wai wen fan yi	外文翻译	110
+wai lian jie	外联结	109
+wai cai jian	外裁剪	95
+wai ke jin cheng	外壳进程	85
+wai ke jiao ben	外壳脚本	81
+wai bu wei xie	外部威胁	72
+wai bu xie yi	外部协议	71
+wai ke yu yan	外壳语言	59
+wai wei chu li ji	外围处理机	58
+wai bu ye biao	外部页表	55
+wai guan wen jian	外观文件	53

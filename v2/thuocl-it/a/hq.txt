@@ -1,0 +1,15 @@
+hqtp	获取图片	409
+hqjd	获取焦点	346
+hqcs	获取参数	331
+hqdqsj	获取当前时间	300
+hqsj	获取时间	295
+hqlj	获取路径	252
+hqyhxx	获取用户信息	246
+hqz	获取值	245
+hqbq	获取标签	198
+hqlxr	获取联系人	198
+hqxtsj	获取系统时间	193
+hqbbh	获取版本号	174
+hqwltp	获取网络图片	173
+hqyj	华清远见	166
+hqgc	获取过程	165

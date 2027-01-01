@@ -1,0 +1,313 @@
+feng chan	丰产	325
+feng hua shi	奉化市	245
+feng ning	丰宁	242
+feng qi lu	凤起路	242
+feng huang ling	凤凰岭	239
+feng qi	凤起	234
+feng xi	丰溪	234
+feng lin lu	枫林路	231
+feng cheng yi lu	凤城一路	214
+feng he	丰和	214
+feng huang cun	凤凰村	214
+feng le lu	丰乐路	213
+feng cheng er lu	凤城二路	211
+feng huang tai	凤凰台	211
+feng huang xin cun	凤凰新村	207
+feng qiu	封丘	205
+feng tai huo che zhan	丰台火车站	204
+feng gang	凤冈	202
+feng nan	丰南	202
+feng huang jie	凤凰街	201
+feng huang xi jie	凤凰西街	201
+feng wei can ting	风味餐厅	197
+feng huang guang chang	凤凰广场	194
+feng lin lv zhou	枫林绿洲	192
+feng xi	沣西	188
+feng cheng san lu	凤城三路	185
+feng hui nan lu	沣惠南路	185
+feng xiang lu	丰翔路	183
+feng yang lu	凤阳路	183
+feng qing	凤庆	180
+feng jing zhen	枫泾镇	178
+feng tai yi yuan	丰台医院	178
+feng huang shan zhuang	凤凰山庄	173
+feng tai qu dong gao de	丰台区东高地	173
+feng lin cun	枫林村	172
+feng tai ti yu zhong xin	丰台体育中心	172
+feng le bei lu	丰乐北路	171
+feng gao	峰高	169
+feng huang da qiao	凤凰大桥	169
+feng jian	逢简	169
+feng bo	俸伯	168
+feng chi	凤池	168
+feng gan rou	风干肉	168
+feng jia wan	冯家湾	167
+feng guang li	风光里	165
+feng huang chi	凤凰池	163
+feng huang hua yuan	凤凰花园	163
+feng tong zhai xiang	蜂桶寨乡	159
+feng shan cun	凤山村	158
+feng jun	冯君	157
+feng ye xin dou shi	枫叶新都市	157
+feng guan lu	丰管路	156
+feng huang hua yuan cheng	凤凰花园城	156
+feng ji chang	风机厂	156
+feng tai bei lu	丰台北路	155
+feng zhuang	冯庄	155
+feng huang gong yuan	凤凰公园	154
+feng huang shan ling yuan	凤凰山陵园	154
+feng sheng hu tong	丰盛胡同	154
+feng xing	凤形	153
+feng hua lu	奉化路	152
+feng shan men	凤山门	152
+feng deng lu	丰登路	151
+feng run xian	丰润县	151
+feng shan	峰山	151
+feng shan cun	丰山村	151
+feng le nan lu	丰乐南路	148
+feng shu cun	枫树村	147
+feng le cun	丰乐村	145
+feng huang bei	凤凰北	144
+feng le zhong lu	丰乐中路	143
+feng mei	风美	143
+feng an	凤安	142
+feng you si	凤游寺	142
+feng mu qiao	枫木桥	141
+feng qi yuan	凤栖苑	141
+feng tai	丰太	141
+feng xiang cun	枫香村	141
+feng hui lu	沣惠路	140
+feng man da ba	丰满大坝	139
+feng ze she qu	丰泽社区	139
+feng zi cai	冯子材	139
+feng huang shan feng jing qu	凤凰山风景区	137
+feng long	凤龙	137
+feng qing yuan	风情苑	137
+feng tian cun	丰田村	137
+feng wan	枫湾	137
+feng yang cun	凤阳村	137
+feng yuan	丰苑	137
+feng chuan	冯川	136
+feng yi qiao nan	丰益桥南	136
+feng ze qu zheng fu	丰泽区政府	135
+feng qiao cun	丰桥村	134
+feng hao yi zhi	丰镐遗址	133
+feng huang bei jie jie dao	凤凰北街街道	133
+feng nan	凤南	133
+feng tai lu kou	丰台路口	133
+feng wei	峰尾	133
+feng hua yuan	风华苑	132
+feng xiang xiao xue	凤翔小学	132
+feng yi	丰仪	132
+feng tai xi zhan	丰台西站	131
+feng huang lu kou	凤凰路口	130
+feng he qiao	沣河桥	129
+feng cheng zhong xue	凤城中学	128
+feng nan	峰南	128
+feng wan	冯湾	128
+feng he ying	凤河营	127
+feng le qiao nan	丰乐桥南	127
+feng qi li jiao	凤起立交	127
+feng huang ju yuan	凤凰剧院	125
+feng tai qu xin zhuang	丰台区辛庄	125
+feng tan lu nan kou	丰潭路南口	125
+feng yuan jie dao	逢源街道	125
+feng qing lu dong kou	丰庆路东口	124
+feng li	丰里	123
+feng hua xian	奉化县	121
+feng huang er cun	凤凰二村	121
+feng shan	风山	121
+feng wei zhen	峰尾镇	121
+feng xiang zhan	凤翔站	121
+feng yuan zhen	冯原镇	121
+feng jiang	丰江	120
+feng le bei	丰乐北	120
+feng men	凤门	120
+feng qi dong lu kou	凤起东路口	120
+feng shang guo ji	锋尚国际	120
+feng xian xian	奉贤县	120
+feng xiang xiang	枫相乡	120
+feng cheng jiu dian	凤城酒店	118
+feng huang san cun	凤凰三村	118
+feng yi qiao xi	丰益桥西	118
+feng bei	凤北	117
+feng dan ya yuan	枫丹雅苑	117
+feng nian cun	丰年村	117
+feng deng lu bei kou	丰登路北口	115
+feng fu hu tong	丰富胡同	115
+feng xi cun	凤溪村	115
+feng ye yuan	枫叶苑	115
+feng yuan	凤苑	115
+feng zhen xin cun	丰镇新村	115
+feng cheng xian	丰城县	113
+feng huang bei yuan	凤凰北苑	113
+feng huang zhuang	凤凰庄	113
+feng shou he	丰收河	113
+feng tian	凤田	113
+feng ting lu	凤亭路	113
+feng heng	丰恒	111
+feng le gong yu	丰乐公寓	111
+feng sha cun	逢沙村	111
+feng shun jie	丰顺街	111
+feng yang	凤洋	111
+feng yu	凤屿	111
+feng fu cun	丰富村	108
+feng he shui zu xiang	奉合水族乡	108
+feng lin cun	凤林村	108
+feng qi yuan	凤起苑	108
+feng yi lu	凤仪路	108
+feng cheng xin cun	凤城新村	106
+feng cun xi li	冯村西里	106
+feng he ri li	丰和日丽	106
+feng huang cheng guang chang	凤凰城广场	106
+feng huang hang	凤凰巷	106
+feng huang nan yuan	凤凰南苑	106
+feng jia gou	冯家沟	106
+feng jia tun	冯家屯	106
+feng jia yuan zi	冯家院子	106
+feng lian cun	丰联村	106
+feng tai zhen dong an jie	丰台镇东安街	106
+feng xi cun	丰溪村	106
+feng xiang gang xiang	枫香岗乡	106
+feng xue lu jie dao	风穴路街道	106
+feng cheng wu lu zhong duan	凤城五路中段	103
+feng ge zhuang jie dao	冯格庄街道	103
+feng le qiao bei	丰乐桥北	103
+feng ming lu kou	凤鸣路口	103
+feng run men	丰润门	103
+feng shan ma zu	凤山妈祖	103
+feng shan she qu	凤山社区	103
+feng tai bei lu dong	丰台北路东	103
+feng tai men	凤台门	103
+feng te min	冯特民	103
+feng wu	冯屋	103
+feng yuan	凤院	103
+feng ze xiao qu	丰泽小区	103
+feng zhou zhen zheng fu	丰州镇政府	103
+feng he xiang	凤禾乡	100
+feng huang ju	凤凰咀	100
+feng li jie dao ban shi chu	凤里街道办事处	100
+feng qing lu xi duan	丰庆路西段	100
+feng tai cao jia gou	丰台曹家沟	100
+feng tai qu zhang xin dian xiang	丰台区长辛店乡	100
+feng xing shan cun	凤形山村	100
+feng bao	冯堡	96
+feng bei cun	凤北村	96
+feng de	凤地	96
+feng huang bie shu	凤凰别墅	96
+feng lin lv zhou xi men	枫林绿洲西门	96
+feng nan xian	丰南县	96
+feng ping cun	凤坪村	96
+feng pu	凤埔	96
+feng qi ping xiang	凤歧坪乡	96
+feng quan huan bao gong si	丰泉环保公司	96
+feng shan gong ye cheng	凤山工业城	96
+feng shan xian	风山县	96
+feng shou xin cun	丰收新村	96
+feng tai ti yu zhong xin nan men	丰台体育中心南门	96
+feng xiang cun	凤翔村	96
+feng yi cun	凤仪村	96
+feng zi cai gu ju	冯子材故居	96
+feng bo xiao xue	俸伯小学	91
+feng dian	峰店	91
+feng dui xiang	峰堆乡	91
+feng fu	丰福	91
+feng gan rou zhua fan	风干肉抓饭	91
+feng huang gong ye yuan qu	凤凰工业园区	91
+feng huang qu	凤凰区	91
+feng huang yu	凤凰峪	91
+feng jia yao	冯家窑	91
+feng jia ying	冯家营	91
+feng jia zhai xiang	冯家寨乡	91
+feng mao zhai cun	凤毛寨村	91
+feng min lu	丰民路	91
+feng mu tuan miao zu dong zu xiang	枫木团苗族侗族乡	91
+feng nan cun	凤南村	91
+feng ping cun	枫坪村	91
+feng pu cun	凤埔村	91
+feng qi dong lu	枫栖东路	91
+feng ren ji er chang	缝纫机二厂	91
+feng shan cun	丰善村	91
+feng tai qiao liang chang	丰台桥梁厂	91
+feng xi jie dao	枫溪街道	91
+feng yan xiang	峰岩乡	91
+feng zhao	丰兆	91
+feng cai guang chang	风采广场	84
+feng cheng shi gong ye yuan	丰城市工业园	84
+feng cun xiang	凤村乡	84
+feng deng cun	丰登村	84
+feng dong zhen	沣东镇	84
+feng fang yuan	风芳园	84
+feng gang lu	凤冈路	84
+feng hua da jiu dian	风华大酒店	84
+feng huang qiao tou	凤凰桥头	84
+feng huang shan nong chang	凤凰山农场	84
+feng huang yi cun	凤凰一村	84
+feng jia chuan xiang	冯家川乡	84
+feng nan cun	峰南村	84
+feng nan xiao qu	枫南小区	84
+feng po	凤坡	84
+feng qi yuan	凤栖园	84
+feng qiao ya zhu	枫桥雅筑	84
+feng rong yuan she qu	丰融园社区	84
+feng shan dao	凤山道	84
+feng shan xi	凤山西	84
+feng shan zu miao lv you qu	凤山祖庙旅游区	84
+feng tai xiang	凤台乡	84
+feng xi lin chang	丰溪林场	84
+feng xi xiang	凤溪乡	84
+feng xiang ke ji kai fa qu	凤翔科技开发区	84
+feng ya xiang	风垭乡	84
+feng yang cun	凤洋村	84
+feng yi qiao bei	丰益桥北	84
+feng ying zi cun	冯营子村	84
+feng zhou cun	丰州村	84
+feng an cun	凤安村	75
+feng bo cun	俸伯村	75
+feng chao cun	凤巢村	75
+feng cheng hua yuan	凤城花苑	75
+feng cheng san lu xi kou	凤城三路西口	75
+feng de keng xiang	冯地坑乡	75
+feng dou cun	丰都村	75
+feng dou xiang	封窦乡	75
+feng feng jie dao	冯封街道	75
+feng gang xiang	丰港乡	75
+feng gang xiang	枫港乡	75
+feng gang zhen	风岗镇	75
+feng guang da jiu dian	风光大酒店	75
+feng he xiang	冯河乡	75
+feng he xin qu	沣河新区	75
+feng hu ying	丰户营	75
+feng hu ying xi zhan	丰户营西站	75
+feng huang guan zhuang	凤凰官庄	75
+feng jia ci	冯家祠	75
+feng jia ping xiang	冯家坪乡	75
+feng jian shi chang	逢简市场	75
+feng ling xiang	峰灵乡	75
+feng lu zhen	凤麓镇	75
+feng ping	丰坪	75
+feng qi	峰崎	75
+feng qi cun	峰崎村	75
+feng qian cun	峰前村	75
+feng qian jie	峰前街	75
+feng qian xiao xue	峰前小学	75
+feng qiao	冯桥	75
+feng qing guo du shang yuan	枫情国度尚园	75
+feng qing jie	丰庆街	75
+feng shan hua yuan	凤山花苑	75
+feng shou hu tong	丰收胡同	75
+feng shou zhen	丰收镇	75
+feng shu wan cun	枫树湾村	75
+feng tun zhen	凤屯镇	75
+feng xi lu	凤溪路	75
+feng xian dong lu	丰贤东路	75
+feng xian nan zhu gang	奉贤南竹港	75
+feng xian zhong lu	丰贤中路	75
+feng xiang yuan	凤翔苑	75
+feng ya yuan yi qu	风雅园一区	75
+feng yi qiao dong	丰益桥东	75
+feng yi xiang	风仪乡	75
+feng ying jie dao	冯营街道	75
+feng yu jie	丰裕街	75
+feng ze ke yun zhan	丰泽客运站	75
+feng zhen xian	丰镇县	75

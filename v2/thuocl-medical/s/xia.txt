@@ -1,0 +1,29 @@
+xia zhi jing mai	下肢静脉	285
+xia zhi ji	下肢肌	211
+xia zhi dong mai ying hua	下肢动脉硬化	200
+xia he gu gu zhe	下颌骨骨折	195
+xia ji re	夏季热	169
+xia ke	夏科	158
+xia ji pi yan	夏季皮炎	153
+xia zhi kui yang	下肢溃疡	153
+xia mian	夏眠	137
+xia zhi jing mai zao ying	下肢静脉造影	137
+xia sang ju ke li	夏桑菊颗粒	129
+xia zhi jing mai xue shuan xing cheng	下肢静脉血栓形成	110
+xia zhi jing mai gong neng bu quan	下肢静脉功能不全	94
+xia he guan jie tuo wei	下颌关节脱位	81
+xia huo wang	下火王	81
+xia tian wu pian	夏天无片	75
+xia niao	夏鸟	68
+xia bi jia bu fen qie chu shu	下鼻甲部分切除术	60
+xia ku cao gao	夏枯草膏	60
+xia ku cao kou fu ye	夏枯草口服液	60
+xia qiu nao zong he zheng	下丘脑综合征	60
+xia zhi jing mai yan	下肢静脉炎	60
+xia zhi mai guan yan	下肢脉管炎	60
+xia he gu ke tu	下颌骨髁突	48
+xia ku cao jiao nang	夏枯草胶囊	48
+xia qiu nao xing bi jing	下丘脑性闭经	48
+xia ru yong quan san	下乳涌泉散	48
+xia tian wu di yan ye	夏天无滴眼液	48
+xia ye hong jing tian	狭叶红景天	48

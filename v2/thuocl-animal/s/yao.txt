@@ -1,0 +1,9 @@
+yao yong dong wu	药用动物	139
+yao wu nai shou xing	药物耐受性	115
+yao wen you chong	摇蚊幼虫	114
+yao yong shou	药用兽	96
+yao wen ke	摇蚊科	89
+yao cai jia	药材甲	84
+yao wen xi e	爻纹细蛾	83
+yao juan mu	咬鹃目	81
+yao xie	药蟹	81

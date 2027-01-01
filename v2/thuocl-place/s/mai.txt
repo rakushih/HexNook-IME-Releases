@@ -1,0 +1,30 @@
+mai xi lai fu	麦西来甫	228
+mai liao	麦寮	172
+mai yu qiao	卖鱼桥	165
+mai xi re fu	麦西热甫	148
+mai wa	麦洼	144
+mai kun xiang	麦昆乡	133
+mai lang	麦朗	115
+mai xi xiang	麦溪乡	113
+mai zhong qiao	麦钟桥	108
+mai de ping bai zu xiang	麦地坪白族乡	106
+mai zi dian xi jie	麦子店西街	106
+mai ba xiang	买巴乡	103
+mai beng xiang	麦崩乡	103
+mai xie zhen	麦斜镇	100
+mai beng	麦崩	96
+mai er ma xiang	麦尔玛乡	96
+mai lang cun	麦朗村	96
+mai miao gang qiao	麦苗港桥	96
+mai ri xiang	麦日乡	96
+mai wang cun	麦王村	96
+mai de long xiang	麦地龙乡	84
+mai ke long da xia	迈科龙大厦	84
+mai ma qiao	卖麻桥	84
+mai de gou xiang	麦地沟乡	75
+mai hu	麦湖	75
+mai hu tu zhen	麦胡图镇	75
+mai jia ji zhen	买家集镇	75
+mai ke hua yuan	麦克花园	75
+mai lang gong ye qu	麦朗工业区	75
+mai xian jie	麦苋街	75

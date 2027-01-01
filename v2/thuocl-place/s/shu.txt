@@ -1,0 +1,58 @@
+shu cai pi fa shi chang	蔬菜批发市场	324
+shu yuan lu	书院路	252
+shu guang lu	曙光路	250
+shu ma guang chang	数码广场	250
+shu mu ling	树木岭	221
+shu cai gong si	蔬菜公司	209
+shu yuan jie	书院街	208
+shu han lu	蜀汉路	207
+shu nan zhu hai	蜀南竹海	206
+shu xue ke xue xue yuan	数学科学学院	204
+shu gang gong lu	疏港公路	188
+shu lan xian	舒兰县	167
+shu dou	树兜	165
+shu guang nan lu	曙光南路	160
+shu guo shi chang	蔬果市场	160
+shu jia	舒家	154
+shu guang li	曙光里	151
+shu han lu dong	蜀汉路东	151
+shu zhuang hua yuan	菽庄花园	145
+shu xun	树勋	144
+shu ying lu	疏影路	140
+shu guang xin cun	曙光新村	137
+shu dou da dao hong xing lu kou	蜀都大道红星路口	130
+shu han xi lu	蜀汉西路	127
+shu bei	树北	123
+shu jia cun	舒家村	121
+shu xing	树行	121
+shu guang gong yu	曙光公寓	120
+shu ru hu tong	输入胡同	120
+shu guang hua yuan	曙光花园	118
+shu han lu xi	蜀汉路西	113
+shu rong xi xiang	舒溶溪乡	113
+shu han lu tong he lu kou	蜀汉路同和路口	111
+shu yuan lu	蜀源路	108
+shu qian jie	署前街	106
+shu tai xiang	树台乡	106
+shu xin yuan	舒心苑	106
+shu yuan nan jie	书院南街	106
+shu guan zhen	束馆镇	103
+shu de xue xiao	树德学校	100
+shu yuan qiao	书院桥	100
+shu guang	疏广	96
+shu guang jing ying suo	曙光经营所	96
+shu shi pin jiao yi zhong xin	熟食品交易中心	96
+shu lin zi xiang	树林子乡	91
+shu lu xian	束鹿县	91
+shu xiang da qing	书香大庆	91
+shu ying jie	蜀营街	91
+shu bu xiang	术布乡	84
+shu cun	淑村	84
+shu dou she qu	树兜社区	84
+shu jia ba xiang	舒家坝乡	84
+shu jia ying jie dao	舒家营街道	84
+shu jiao xiang	舒郊乡	84
+shu cun she qu	树村社区	75
+shu guang hua yuan she qu	曙光花园社区	75
+shu ping xiang	树坪乡	75
+shu pu hang	书铺巷	75

@@ -1,0 +1,12 @@
+tie ban niu rou	铁板牛肉	161
+tie bo bo ao xiao yu	贴饽饽熬小鱼	124
+tie ban qie zi	铁板茄子	103
+tie shi zi tou	铁狮子头	102
+tie bo bo ao yu	贴饽饽熬鱼	90
+tie ban hei jiao niu liu	铁板黑椒牛柳	87
+tie ban zhu za	铁板猪杂	72
+tie ban you yu xu	铁板鱿鱼须	65
+tie ban ji za	铁板鸡杂	61
+tie su si se qiu	铁素四色球	55
+tie ban ni qiu	铁板泥鳅	50
+tie ban ri ben dou fu	铁板日本豆腐	50

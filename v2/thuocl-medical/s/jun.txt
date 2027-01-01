@@ -1,0 +1,5 @@
+jun luo zong shu	菌落总数	682
+jun tuo	菌托	165
+jun luo xing cheng dan wei	菌落形成单位	156
+jun tuan jun bing	军团菌病	139
+jun tuan jun gan ran	军团菌感染	86

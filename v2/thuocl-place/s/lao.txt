@@ -1,0 +1,126 @@
+lao dong li shi chang	劳动力市场	363
+lao nian gong yu	老年公寓	341
+lao wu shi chang	劳务市场	296
+lao jiao suo	劳教所	294
+lao gan bu ju	老干部局	282
+lao dong lu	劳动路	279
+lao nian huo dong zhong xin	老年活动中心	270
+lao dao he	捞刀河	247
+lao he kou shi	老河口市	242
+lao huo che zhan	老火车站	232
+lao xi men	老西门	227
+lao miao	老庙	221
+lao dong nan lu	劳动南路	214
+lao nian yi yuan	老年医院	214
+lao dong xi lu	劳动西路	208
+lao dong dong lu	劳动东路	206
+lao shan cun	老山村	193
+lao dong lu kou	劳动路口	185
+lao ji	老几	182
+lao wu cun	老屋村	181
+lao hu keng	老虎坑	177
+lao qi che zhan	老汽车站	176
+lao wei	老围	175
+lao dong cun	劳动村	170
+lao dong zhong lu	劳动中路	170
+lao dong guang chang	劳动广场	166
+lao hu min lu	老沪闵路	166
+lao guan shan	老官山	165
+lao gu cheng	老古城	162
+lao jun tang	老君堂	157
+lao zhuang cun	老庄村	157
+lao shan lin chang	老山林场	156
+lao bian	老边	155
+lao niu wan	老牛湾	155
+lao ba	老坝	153
+lao hu ling	老虎岭	143
+lao wa	涝洼	143
+lao bei men	老北门	142
+lao liang zhan	老粮站	140
+lao cun	劳村	139
+lao long tan	老龙潭	139
+lao ren ting	老人亭	139
+lao ya chen jie dao	老鸦陈街道	136
+lao dong xin cun	劳动新村	131
+lao jing cun	老井村	131
+lao dong xi lu kou	劳动西路口	127
+lao dong yue	老东岳	125
+lao gai zhi dui	劳改支队	123
+lao geng	老庚	123
+lao po	涝坡	123
+lao cai jie	老菜街	120
+lao jian	老简	120
+lao ling cun	劳岭村	120
+lao ping wang jie dao	老平旺街道	120
+lao qin niang	老亲娘	118
+lao song lin	老松林	118
+lao shan xian	崂山县	115
+lao qin ye	老亲爷	113
+lao xing xiang	老兴乡	113
+lao ji zhai xiang	老集寨乡	111
+lao kan	老坎	111
+lao shan dong lu	崂山东路	111
+lao yao zhou	老药洲	111
+lao guang cun	劳光村	108
+lao mai xiang	老麦乡	106
+lao shan gou	老山沟	106
+lao zhai zi xiang	老寨子乡	106
+lao da wu	老大吴	103
+lao jun dian zhen	老君殿镇	103
+lao shan xi lu	崂山西路	103
+lao wu xia	老屋下	103
+lao bao zi	老堡子	100
+lao ren cheng	老人城	100
+lao fan zhai xiang	老范寨乡	96
+lao gu cheng qian jie she qu	老古城前街社区	96
+lao hu dong cun	老虎洞村	96
+lao hu tai jie dao	老虎台街道	96
+lao hu wo	老虎窝	96
+lao qi che nan zhan	老汽车南站	96
+lao qian ju hu tong	老钱局胡同	96
+lao wan hui zu xiang	老湾回族乡	96
+lao wu ping cun	老屋坪村	96
+lao ya zhuang	老鸦庄	96
+lao bao chang	劳保厂	91
+lao ying ju	老鹰咀	91
+lao zhao bi	老照壁	91
+lao dong dao	劳动道	84
+lao guan li cun	老观里村	84
+lao gui zhou	老贵州	84
+lao he ba xiang	老河坝乡	84
+lao he kou cun	老河口村	84
+lao jie cun wei hui	老街村委会	84
+lao jun tang nan zhan	老君堂南站	84
+lao lin zhen	老林镇	84
+lao miao cun	老庙村	84
+lao nan shi chang	劳南市场	84
+lao shan dong li bei she qu	老山东里北社区	84
+lao wo bai zu xiang	老窝白族乡	84
+lao wo pu xiang	老窝铺乡	84
+lao xi gou cun	老西沟村	84
+lao yang zhai	老羊寨	84
+lao zhan jie dao	老站街道	84
+lao cheng wen lu kou	老成温路口	75
+lao cun xiang	捞村乡	75
+lao cuo chang	老厝场	75
+lao fen zui xiang	老坟嘴乡	75
+lao feng xiang shou shi chang	老凤祥首饰厂	75
+lao gang	涝港	75
+lao gang cun	涝港村	75
+lao gu cheng hou jie she qu	老古城后街社区	75
+lao hu tun man zu zhen	老虎屯满族镇	75
+lao huo zang chang	老火葬场	75
+lao jie zhen	老街镇	75
+lao jun shan zhen	老君山镇	75
+lao mu chang	老木厂	75
+lao mu xiang	老木乡	75
+lao shan zhi dao	崂山支道	75
+lao shi hang	老实巷	75
+lao shi kan cun	老石坎村	75
+lao wa xiang	涝洼乡	75
+lao xi dian	老西店	75
+lao xia liu jie dao	老下陆街道	75
+lao ya qiao	老鸦桥	75
+lao ya tan	老鸭滩	75
+lao ye miao xiang	老爷庙乡	75
+lao zhuang cun wei hui	老庄村委会	75

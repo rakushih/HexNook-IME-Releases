@@ -1,0 +1,16 @@
+ywnsx	药物耐受性	115
+ywyc	摇蚊幼虫	114
+ywk	鹦鹉科	108
+ywk	摇蚊科	89
+ywbh	叶尾壁虎	87
+ywxe	爻纹细蛾	83
+ywk	瘿蚊科	82
+ywy	硬尾鸭	80
+yw	蠮螉	78
+ywm	缨尾目	77
+ywms	云纹猫鲨	72
+ywslq	伊维萨猎犬	66
+ywc	缨尾虫	61
+ywc	跃尾虫	61
+yww	粤瓦韦	61
+ywxh	疣尾蜥虎	61

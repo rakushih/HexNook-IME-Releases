@@ -1,0 +1,115 @@
+zhou qu	舟曲	363
+zhou kou shi	周口市	318
+zhou shan shi	舟山市	282
+zhou zhuang	周庄	270
+zhou pu	周浦	249
+zhou hua	周华	236
+zhou jian jun	周建军	232
+zhou jia zui lu	周家嘴路	216
+zhou tou	洲头	203
+zhou jia du	周家渡	191
+zhou cheng chang	轴承厂	179
+zhou ren min yi yuan	州人民医院	179
+zhou hong wei	周宏伟	176
+zhou jia zhuang	周家庄	175
+zhou jian ling	周建玲	174
+zhou fang	周方	173
+zhou kou de qu	周口地区	166
+zhou jia da yuan	周家大院	165
+zhou en lai gu ju	周恩来故居	164
+zhou jia ba	周家坝	162
+zhou jia qiao	周家桥	161
+zhou si fa ju	州司法局	154
+zhou mu wang	周穆王	152
+zhou shan lu	舟山路	149
+zhou jia wan	周家湾	148
+zhou dian	周店	147
+zhou gong shang ju	州工商局	147
+zhou qiao	周桥	147
+zhou wu	周吴	147
+zhou jia hang	周家巷	141
+zhou qi xiang ju	州气象局	140
+zhou jia da wan	周家大湾	136
+zhou cun zhen	周村镇	134
+zhou hong liang	周宏亮	134
+zhou jia dian	周家店	133
+zhou chun yan	周春燕	132
+zhou shan dong lu	舟山东路	131
+zhou cun	洲村	130
+zhou xiao ling	周小玲	130
+zhou xin jie dao	洲心街道	128
+zhou jia zhai	周家寨	127
+zhou ge zhuang	周戈庄	125
+zhou jia chong	周家冲	125
+zhou jia ci	周家祠	124
+zhou he wan	周河湾	121
+zhou peng	周棚	121
+zhou zai	洲仔	120
+zhou jian she ju	州建设局	118
+zhou zhai	周宅	118
+zhou ke yun zhan	州客运站	117
+zhou he	洲河	113
+zhou ji guan li qu	周矶管理区	113
+zhou yi zhong	州一中	113
+zhou ao di	周岙底	111
+zhou cun cun	周村村	111
+zhou guo shui ju	州国税局	111
+zhou tai	洲泰	111
+zhou cun cun wei hui	周村村委会	108
+zhou cun shui ku	周村水库	108
+zhou jia po	周家坡	108
+zhou zhuang xiang	周庄乡	108
+zhou en lai zu ju	周恩来祖居	106
+zhou jia jing	周家井	106
+zhou jia yu	周家峪	106
+zhou jia yuan zi	周家院子	106
+zhou kou dian lu kou	周口店路口	106
+zhou er zhong	州二中	103
+zhou jian qin	周建琴	103
+zhou xin zhuang	周新庄	103
+zhou cuo cun	周厝村	100
+zhou jia zui lu huang xing lu	周家嘴路黄兴路	100
+zhou xiao fang ju	州消防局	100
+zhou xu	周徐	100
+zhou jia bao	周家堡	96
+zhou keng	周坑	96
+zhou kou cun lu kou	周口村路口	96
+zhou shi xiang	洲市乡	96
+zhou tou jie dao	洲头街道	96
+zhou tun	周屯	96
+zhou wei	周圩	96
+zhou zhuang cun wei hui	周庄村委会	96
+zhou fu li yuan	州福利院	91
+zhou guang ying	周光英	91
+zhou jia tun	周家屯	91
+zhou jian shui	周建水	91
+zhou liang zhuang	周良庄	91
+zhou qing he	周庆和	91
+zhou su du	周宿渡	91
+zhou xian hang	周线巷	91
+zhou xue yan	周雪艳	91
+zhou bei xiang	洲陂乡	84
+zhou bin guan	州宾馆	84
+zhou cai xiao	州财校	84
+zhou jia cun cun wei hui	周家村村委会	84
+zhou jia jian zhen	周家硷镇	84
+zhou jia xiang zheng fu	周家乡政府	84
+zhou jia zhuang nan zhan	周家庄南站	84
+zhou mian fang chang	州棉纺厂	84
+zhou peng jie dao	周棚街道	84
+zhou qiao xin cun	周桥新村	84
+zhou gang xiang	周岗乡	75
+zhou gong hang	周公巷	75
+zhou jia cun cun	周家村村	75
+zhou jia dian zi	周家店子	75
+zhou jia lou zi	周家楼子	75
+zhou jia quan jie dao	周家泉街道	75
+zhou jia wan cha kou	周家湾叉口	75
+zhou jia zhuang lu xi kou	周家庄路西口	75
+zhou keng cun	周坑村	75
+zhou kou dian she qu	周口店社区	75
+zhou lu kou jie dao	周路口街道	75
+zhou mei cun	周梅村	75
+zhou po zhuang cun	周坡庄村	75
+zhou qun xiang	舟群乡	75
+zhou zu sen lin gong yuan	周祖森林公园	75

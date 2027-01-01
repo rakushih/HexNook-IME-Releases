@@ -1,0 +1,26 @@
+e jiao zao	阿胶枣	190
+e xing pin xue	恶性贫血	167
+e xing gao xue ya	恶性高血压	133
+e kou xian chong bing	颚口线虫病	125
+e bei sha tan pian	厄贝沙坦片	101
+e qu yang dan suan	鹅去氧胆酸	98
+e xing ji tai liu	恶性畸胎瘤	94
+e bei sha tan jiao nang	厄贝沙坦胶囊	90
+e xing zu zhi xi bao bing	恶性组织细胞病	90
+e er gu na you qi	额尔古纳右旗	81
+e wai shen	额外肾	81
+e lie xiu fu shu	腭裂修复术	75
+e xian	腭腺	75
+e xing pi fu zhong liu	恶性皮肤肿瘤	75
+e yan bi he bu quan	腭咽闭合不全	75
+e xing shen jing qiao liu	恶性神经鞘瘤	68
+e xing wei suo xing qiu zhen bing	恶性萎缩性丘疹病	68
+e ling wan	蛾苓丸	60
+e shu you	莪术油	60
+e xing qing guang yan	恶性青光眼	60
+e xing shi ge xi bao liu	恶性嗜铬细胞瘤	60
+e zuo wan tong	恶唑烷酮	60
+e he	恶核	48
+e shu chun	莪术醇	48
+e wai ya	额外牙	48
+e xing ying yang bu liang	恶性营养不良	48

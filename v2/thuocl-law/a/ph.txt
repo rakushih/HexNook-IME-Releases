@@ -1,0 +1,4 @@
+phdlsb	破坏电力设备	157
+phzdy	普惠制待遇	109
+phxckz	破坏性采矿罪	50
+phhl	平衡合拢	35

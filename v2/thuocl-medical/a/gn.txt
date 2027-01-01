@@ -1,0 +1,11 @@
+gnsxz	高尿酸血症	309
+gndgjs	肝内胆管结石	178
+gnxfx	功能性腹泻	139
+gnxwcb	功能性胃肠病	135
+gnqyyz	更年期抑郁症	98
+gnxcb	功能性肠病	90
+gnqjsb	更年期精神病	75
+gnqyyz	更年期忧郁症	75
+gnp	肝宁片	60
+gncxz	高粘稠血症	48
+gnjpx	功能解剖学	48

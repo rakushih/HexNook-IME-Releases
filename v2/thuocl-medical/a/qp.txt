@@ -1,0 +1,6 @@
+qpj	切片机	200
+qpz	丘疱疹	148
+qpxsjz	强迫性神经症	86
+qprl	曲普瑞林	81
+qptmy	全葡萄膜炎	60
+qpdep	曲匹地尔片	48

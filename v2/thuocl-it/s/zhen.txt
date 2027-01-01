@@ -1,0 +1,14 @@
+zhen ji diao shi	真机调试	307
+zhen dong hua	帧动画	293
+zhen ji ce shi	真机测试	270
+zhen bu ju	帧布局	246
+zhen jian yu ce	帧间预测	162
+zhen jian bian ma	帧间编码	139
+zhen jian yan xu lie	帧检验序列	110
+zhen shi gan tu xing	真实感图形	96
+zhen duan ce shi	诊断测试	80
+zhen duan mo xing	诊断模型	71
+zhen ding wei	帧定位	67
+zhen kong zhi zi duan	帧控制字段	67
+zhen lie chu li	阵列处理	60
+zhen lie xin hao chu li	阵列信号处理	54

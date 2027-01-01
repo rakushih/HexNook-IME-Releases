@@ -1,0 +1,47 @@
+tuan shi wei	团市委	402
+tuan jie lu	团结路	264
+tuan xiao	团校	238
+tuan feng	团风	223
+tuan dao	团岛	219
+tuan jie nan lu	团结南路	205
+tuan jie dong lu	团结东路	183
+tuan jie hu gong yuan	团结湖公园	176
+tuan jie lu pai chu suo	团结路派出所	171
+tuan jie lu kou	团结路口	164
+tuan yuan	团园	163
+tuan jie zhong lu	团结中路	162
+tuan long	团龙	159
+tuan jie xi lu	团结西路	157
+tuan he xing gong	团河行宫	130
+tuan dao wan	团岛湾	121
+tuan he bei cun	团河北村	121
+tuan an cun	团安村	118
+tuan he nong chang	团河农场	117
+tuan li san qu	疃里三区	115
+tuan jie shi chang	团结市场	108
+tuan he jie dao	湍河街道	106
+tuan zhuang cun	团庄村	106
+tuan bai xiang	团柏乡	100
+tuan jie hu bei kou	团结湖北口	100
+tuan cheng shan jie dao	团城山街道	96
+tuan li er qu	疃里二区	96
+tuan he cun	团河村	91
+tuan jie cun lu	团结村路	91
+tuan jie hu lu bei kou	团结湖路北口	91
+tuan li xin cun	疃里新村	91
+tuan li yi qu	疃里一区	91
+tuan jie lu tian qiao	团结路天桥	84
+tuan xiang cun	团乡村	84
+tuan ba xiang	团坝乡	75
+tuan ba zhen	团坝镇	75
+tuan bu cun	团埠村	75
+tuan gui lu kou	团桂路口	75
+tuan he lu bei kou	团河路北口	75
+tuan he lu kou	团河路口	75
+tuan he lu xi kou	团河路西口	75
+tuan he nan cun	团河南村	75
+tuan hua cun	团华村	75
+tuan huang gong lu	团黄公路	75
+tuan jie gong jiao zhan	团结公交站	75
+tuan le cun	团乐村	75
+tuan po zhen	团泊镇	75

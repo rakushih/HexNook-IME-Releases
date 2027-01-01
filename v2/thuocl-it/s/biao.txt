@@ -1,0 +1,46 @@
+biao zhun shu chu	标准输出	488
+biao zhun shu ru	标准输入	466
+biao dan ti jiao	表单提交	404
+biao qian ku	标签库	323
+biao qian ming	标签名	321
+biao dan yan zheng	表单验证	312
+biao zhun ku han shu	标准库函数	282
+biao guan lian	表关联	267
+biao da shi yu yan	表达式语言	262
+biao qian shu xing	标签属性	261
+biao zhun mo ban ku	标准模板库	259
+biao da shi ji suan	表达式计算	254
+biao zhun wen jian	标准文件	241
+biao zhun shu ru liu	标准输入流	235
+biao zhun shu chu liu	标准输出流	233
+biao fen qu	表分区	224
+biao shi tu	表示图	217
+biao zhun cheng xu ku	标准程序库	215
+biao ji bian liang	标记变量	190
+biao zhun cuo wu liu	标准错误流	179
+biao qian yang shi	标签样式	171
+biao ge bu ju	表格布局	170
+biao zhun dui xiang	标准对象	169
+biao qing shi bie	表情识别	164
+biao zhun shu chu wen jian	标准输出文件	153
+biao zhi fu hao	标志符号	149
+biao zhun shu ru wen jian	标准输入文件	148
+biao dan jiao yan	表单校验	144
+biao qian yun	标签云	142
+biao yue shu	表约束	140
+biao ji lei xing	标记类型	137
+biao zhun gong ju lan	标准工具栏	118
+biao qian kuan du	标签宽度	115
+biao ti an niu	标题按钮	109
+biao zhun dan yuan	标准单元	106
+biao shi jian bie	标识鉴别	101
+biao bu ju	表布局	87
+biao zhun zhong duan	标准中断	82
+biao dan mei hua	表单美化	77
+biao qian fen zu	标签分组	73
+biao zhi xu lie	标志序列	67
+biao chu li yu yan	表处理语言	66
+biao liang chu li qi	标量处理器	64
+biao ge cao zuo	表格操作	62
+biao zhun chu li fang shi	标准处理方式	58
+biao mian an zhuang ji shu	表面安装技术	53

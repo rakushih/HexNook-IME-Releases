@@ -1,0 +1,33 @@
+la ba zhou	腊八粥	318
+la tang	辣汤	284
+la jiao hong	辣椒红	229
+la jiao gan	辣椒干	194
+la zi ji ding	辣子鸡丁	189
+la sa pi jiu	拉萨啤酒	185
+la wei he zheng	腊味合蒸	155
+la zi mian	辣子面	153
+la yang rou	腊羊肉	152
+la jiao zai	辣椒仔	140
+la wei bao zai fan	腊味煲仔饭	130
+la zi chao xun rou	辣子炒薰肉	108
+la rou huo guo	腊肉火锅	97
+la jiao you shu zhi	辣椒油树脂	93
+la ma gao	喇嘛糕	89
+la zi suan yang xue	辣子蒜羊血	85
+la tu rou	腊兔肉	83
+la cai bing	辣菜饼	79
+la zi cui chang	辣子脆肠	79
+la dou ban yu	辣豆瓣鱼	69
+la wei hong jiu kao yang pai	辣味红酒烤羊排	69
+la rou chao cai tai	腊肉炒菜苔	67
+la chao you yu si	辣炒鱿鱼丝	65
+la zi niu rou	辣子牛肉	65
+la si lao bing	拉丝烙饼	63
+la jiao cheng	辣椒橙	61
+la wei rou pi dong	辣味肉皮冻	61
+la wei yu tou gao	腊味芋头糕	61
+la jiao chao du pian	辣椒炒肚片	44
+la jiao ye ji dan tang	辣椒叶鸡蛋汤	44
+la wei guo jiang ji	辣味过江鸡	44
+la wei zha ji chi	辣味炸鸡翅	44
+la zhi jiang xiang zhou	辣汁酱香肘	44

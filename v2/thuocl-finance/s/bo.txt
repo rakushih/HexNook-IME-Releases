@@ -1,0 +1,7 @@
+bo fu	拨付	1845
+bo fu	波幅	953
+bo duan xing	波段性	467
+bo xun	博讯	355
+bo xin	博信	330
+bo hua	渤化	277
+bo ruan	博软	117

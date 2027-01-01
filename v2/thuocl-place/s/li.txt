@@ -1,0 +1,364 @@
+li shui shi	丽水市	309
+li hua	李华	305
+li xin	立新	292
+li cheng	历城	280
+li zhuang	李庄	277
+li jia tuo	李家沱	264
+li chuan shi	利川市	262
+li shui	里水	262
+li jiang gu cheng	丽江古城	261
+li dong	李东	259
+li shui xian	溧水县	259
+li zhou qu	利州区	244
+li xi	李溪	243
+li xin	利辛	238
+li jia cun	李家村	231
+li shi cheng qu	历史城区	229
+li jing	丽景	228
+li shi	离石	223
+li cheng	鲤城	217
+li jiao	里教	214
+li dou fan dian	丽都饭店	213
+li cheng	黎城	212
+li zi ba	李子坝	210
+li chuan	黎川	206
+li cun he	李村河	206
+li xiang jia yuan	理想家园	203
+li zhi gong yuan	荔枝公园	202
+li wan lu	荔湾路	201
+li zi ping	栗子坪	198
+li hui li yi yuan	李惠利医院	193
+li jia zhuang	李家庄	192
+li qiao	李桥	190
+li yuan	李园	186
+li cun	黎村	185
+li shui de qu	丽水地区	185
+li jia lin	李家林	180
+li nan	李南	179
+li xian	礼贤	178
+li yao xin	李耀新	177
+li yang	澧阳	175
+li yu shan	鲤鱼山	175
+li hua	利华	174
+li yang lu	溧阳路	174
+li xing	黎星	171
+li jia ping	李家坪	170
+li yuan xiao xue	荔园小学	170
+li jing jiu dian	丽晶酒店	168
+li jia gou	李家沟	167
+li yuan	蠡园	167
+li shu xia	梨树下	166
+li shi zhong xin	历史中心	164
+li cheng gong an fen ju	鲤城公安分局	163
+li jia tuo zhang jiang da qiao	李家沱长江大桥	163
+li sui	李遂	163
+li fang fang	李方方	160
+li xiang gong yuan	荔香公园	160
+li tian	李田	158
+li cheng bing	李成兵	157
+li rong	李容	157
+li shui kai fa qu	溧水开发区	157
+li dao qu	离岛区	156
+li te er dun	利特尔顿	156
+li ge zhuang	李哥庄	155
+li lou	李楼	155
+li lou cun	李楼村	155
+li wu	李屋	155
+li xi qiao zhen	李熙桥镇	155
+li yu tan	鲤鱼潭	154
+li zhao ji zhong xue	李兆基中学	154
+li xiong	黎雄	153
+li an qi	李安琪	152
+li shan	丽山	152
+li ling xian	醴陵县	151
+li shu cun	梨树村	150
+li yun ting	李云婷	150
+li jing hua yuan	丽景花园	149
+li shui qiao nan zhan	立水桥南站	149
+li cha	里岔	147
+li hu hua yuan	丽湖花园	147
+li yu lu	李渔路	147
+li bao	李堡	146
+li gong ci	李公祠	146
+li jia qiao	李家桥	146
+li ming xin cun	黎明新村	146
+li xin jie	立信街	146
+li jia an	李家庵	145
+li min she qu	利民社区	145
+li yu cun	鲤鱼村	145
+li ze qiao zhang tu qi che zhan	丽泽桥长途汽车站	145
+li xi	李西	144
+li lian gui	李连贵	143
+li lian jie	荔联街	143
+li zhai	李宅	143
+li zhong	鲤中	143
+li jia hang	李家巷	142
+li jiang de qu	丽江地区	142
+li xi xiang	荔溪乡	142
+li jia wan cun	李家湾村	141
+li jia yu	李家峪	141
+li wen xun	李文勋	141
+li yang xian	溧阳县	141
+li jia lou	李家楼	138
+li jia ci tang	李家祠堂	137
+li shan cun	栗山村	137
+li xia hao cun	李下壕村	137
+li yuan yuan	李圆圆	137
+li jun xian	李俊贤	136
+li xiao wei	李晓玮	136
+li meng	利蒙	135
+li dun	立墩	134
+li gou cun	李沟村	134
+li jia he cun	李家河村	134
+li xue hu tong	力学胡同	134
+li bai si	礼拜寺	133
+li gang	礼岗	133
+li ge zhuang	李各庄	133
+li shan lu	骊山路	133
+li ping lu	黎平路	131
+li xi	沥溪	131
+li zi ping	李子坪	131
+li ze jie dao	里则街道	130
+li jing guo ji	丽晶国际	129
+li qi min	李启民	129
+li yu jie dao	栗雨街道	129
+li gang	李港	128
+li jia po	李家坡	128
+li jiao qiao wei zhi	立交桥位置	128
+li shi xian	离石县	128
+li shui yuan	丽水园	128
+li cheng qu zheng fu	鲤城区政府	127
+li hua jie	犁铧街	127
+li jiao	沥窖	127
+li ming da xue	黎明大学	127
+li qu	李渠	127
+li shan	荔山	127
+li shi hu tong	礼士胡同	127
+li ri hao ting	丽日豪庭	124
+li xing jian	李兴建	124
+li chuan xian	利川县	123
+li ge zhuang	黎各庄	123
+li jia po cun	李家坡村	123
+li jia ying	李家营	123
+li jing jie jie dao	丽景街街道	123
+li lang cun	李朗村	123
+li ming jie	黎明街	123
+li yu sha	鲤鱼沙	123
+li zhi hua yuan	荔枝花园	123
+li chun	里春	121
+li chun lu	丽春路	121
+li cun	荔村	121
+li he	蠡河	121
+li jia zhai	厉家寨	121
+li jing hua ting	丽景华庭	121
+li yuan bei jie	梨园北街	121
+li ze qiao bei	丽泽桥北	121
+li zhi hang	荔枝巷	121
+li an lu	黎安路	120
+li cheng xian	历城县	118
+li cheng zhong	李成中	118
+li min jie dao	利民街道	118
+li xin qiao	立新桥	118
+li dui hong	李对红	117
+li hang	李巷	117
+li jia si	李家寺	117
+li keng cun	梨坑村	117
+li si lu	李斯路	117
+li yuan dong li	梨园东里	117
+li jia ci	李家祠	115
+li jia ta	李家塔	115
+li jia yao	李家窑	115
+li lian jie dao	荔联街道	115
+li qi zhuang	李七庄	115
+li ri hua ting	丽日华庭	115
+li shi shi	离石市	115
+li shui qiao bei zhan	立水桥北站	115
+li xiang yuan	梨香园	115
+li zi ping xiang	李子坪乡	115
+li da yao xiang	李达窑乡	113
+li lin cun	栗林村	113
+li ming hu	黎明湖	113
+li ping	李坪	113
+li ping cun	梨坪村	113
+li xing tao	李兴涛	113
+li zheng cun	力争村	113
+li bei	李北	111
+li gong	李公	111
+li shu xiang	李树乡	111
+li tou yao zu xiang	犁头瑶族乡	111
+li wu	黎屋	111
+li xiang lu	荔香路	111
+li yang cun	梨羊村	111
+li you ming	李友明	111
+li yuan	利元	111
+li zao	李灶	111
+li guang de gu ju	李光地故居	108
+li hu da qiao	蠡湖大桥	108
+li hu zhong yang gong yuan	蠡湖中央公园	108
+li jia ba cun	李家坝村	108
+li jia fen	李家坟	108
+li jia wan xiang	李家湾乡	108
+li jia yuan	李家园	108
+li min ju xiang	黎民居乡	108
+li qiao	蠡桥	108
+li shu cun	栗树村	108
+li tou jie	犁头街	108
+li xi cun	李西村	108
+li hua cun	李华村	106
+li jiang da pu bu	漓江大瀑布	106
+li jie xiang	立节乡	106
+li jing yuan	荔景园	106
+li kun ming	李坤明	106
+li lao xin cun	李老新村	106
+li ren po	里仁坡	106
+li shan cun	荔山村	106
+li shui xian	丽水县	106
+li shui xian lin chang	溧水县林场	106
+li ze qiao xi	丽泽桥西	106
+li jian xia	李剑霞	103
+li keng	梨坑	103
+li ren lu	里仁路	103
+li shan cun	黎山村	103
+li shi zhen lu	李时珍路	103
+li ze qiao dong	丽泽桥东	103
+li zhai	立斋	103
+li zi cheng shi gong yu	利兹城市公寓	103
+li dang yao zu xiang	里当瑶族乡	100
+li gong da nan hu xiao qu	理工大南湖校区	100
+li guang xiu	李光秀	100
+li jia hang zi	李家巷子	100
+li jia ping xiang	李家坪乡	100
+li jun xiang	李俊乡	100
+li kou	沥口	100
+li min ju	黎民居	100
+li nan	荔南	100
+li qi zhuang	李旗庄	100
+li qian gui	李乾贵	100
+li ren hang	里仁巷	100
+li tian	丽田	100
+li xi cun	李溪村	100
+li yu shan hua yuan xiao qu	鲤鱼山花园小区	100
+li yuan dong li xiao qu	梨园东里小区	100
+li ze qiao nan	丽泽桥南	100
+li ba xiang	李坝乡	96
+li cao zhen	李曹镇	96
+li cuo	李厝	96
+li fu huang	李辅黄	96
+li guo yu	李国余	96
+li hong xiang	黎洪乡	96
+li hu	黎湖	96
+li hu yi hao	蠡湖一号	96
+li hua xin cun	丽华新村	96
+li jia po	黎家坡	96
+li jia shao fang	李家烧坊	96
+li jia wan	黎家湾	96
+li jing men	丽京门	96
+li le xiang	礼乐乡	96
+li min yuan	利民苑	96
+li ming jin	李明金	96
+li pao cun	里炮村	96
+li ping xiang	栗坪乡	96
+li shui da jie	丽水大街	96
+li wo	李沃	96
+li ying zi	李郢孜	96
+li zhai zhen	里砦镇	96
+li zui zi	李嘴孜	96
+li cheng zhen	鲤城镇	91
+li fa cun	立垡村	91
+li feng chuan chang	立丰船厂	91
+li feng xiang	梨丰乡	91
+li ge lao hu tong	李阁老胡同	91
+li ge zhuang she qu	李各庄社区	91
+li gong ci da jie	李公祠大街	91
+li heng jie	里横街	91
+li jia cun	栗家村	91
+li jia gou xiang	李家沟乡	91
+li jia shi shan	李家史山	91
+li keng	利坑	91
+li li feng	李力峰	91
+li ming zhuang	礼明庄	91
+li nan zhen	里南镇	91
+li shan cun	丽山村	91
+li shan he	里山河	91
+li tang cun	里塘村	91
+li wo cun	李沃村	91
+li xiao he xiang	李孝河乡	91
+li yang	礼阳	91
+li yang cun	黎阳村	91
+li yong shang cun	黎涌上村	91
+li yu shi	鲤鱼石	91
+li zheng fen	李正芬	91
+li bo ning	李博宁	84
+li feng jie dao	李封街道	84
+li fu dao	利福道	84
+li gang zhen	沥港镇	84
+li he cun	礼河村	84
+li hua xiao qu	梨花小区	84
+li jia cun cun	李家村村	84
+li jing jia yuan	丽景家园	84
+li jun jie dao	丽君街道	84
+li long xiang	里龙乡	84
+li miao xiang	李庙乡	84
+li ping	立坪	84
+li qiao zheng fu	李桥政府	84
+li shan po	栗山坡	84
+li shan xiang	藜山乡	84
+li shi cun	李市村	84
+li shi lu nan kou	礼士路南口	84
+li si guan zhuang	李四官庄	84
+li si guan zhuang cun	李四官庄村	84
+li xiang jie	荔香街	84
+li xiang pan jia	李乡潘家	84
+li xin ji chang	离心机厂	84
+li xing ying	李兴营	84
+li yang guo ji	丽阳国际	84
+li yuan cun	蠡园村	84
+li yuan tun zhen	梨元屯镇	84
+li ze zhong er lu	丽泽中二路	84
+li zhuang cun	栗庄村	84
+li zhuang cun wei hui	李庄村委会	84
+li zi ping yi zu xiang	栗子坪彝族乡	84
+li zong quan	李宗全	84
+li bai si cun	礼拜寺村	75
+li bi shan	犁壁山	75
+li chang gang	李昌港	75
+li cun cun wei hui	李村村委会	75
+li cun lu	里村路	75
+li dian zhen	利店镇	75
+li fa xiang	立发乡	75
+li feng lu	利丰路	75
+li gong lou li jiao qiao	李公楼立交桥	75
+li gou cun	里沟村	75
+li hu guang chang	蠡湖广场	75
+li hu ren jia	蠡湖人家	75
+li hua miao zu yi zu xiang	理化苗族彝族乡	75
+li jia cun cun wei hui	李家村村委会	75
+li jia lou cun wei hui	李家楼村委会	75
+li jiang cun	栗江村	75
+li jing tian xia da jiu dian	丽景天下大酒店	75
+li kou xiang	李口乡	75
+li liang he cun	李两河村	75
+li lin xiang	栗林乡	75
+li long yuan xi men	骊龙园西门	75
+li ming hua yuan	黎明花园	75
+li pin cheng er lou	礼品城二楼	75
+li pu zhen	里浦镇	75
+li qiao cun cun wei hui	李桥村村委会	75
+li ren bao	里仁堡	75
+li shan he xiang	栗山河乡	75
+li shan lin chang	黎山林场	75
+li shi xiang	里市乡	75
+li shu cun	李树村	75
+li shu jiao	梨树角	75
+li suo la hu zu xiang	力所拉祜族乡	75
+li tang lu kou	立汤路口	75
+li xian hang	礼贤巷	75
+li xian yi cun	礼贤一村	75
+li xin zhuang cun	立新庄村	75
+li ye da xia	立业大厦	75
+li yuan ju wei hui	梨园居委会	75
+li yuan zhuang	栗园庄	75
+li ze xi jie dong kou	利泽西街东口	75
+li ze zhong er lu	利泽中二路	75
+li zhou yao zu xiang	利周瑶族乡	75
+li zi ba xiang	栗子坝乡	75

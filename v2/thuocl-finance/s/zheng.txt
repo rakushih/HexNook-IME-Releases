@@ -1,0 +1,15 @@
+zheng fu cai gou	政府采购	1652
+zheng quan ri bao	证券日报	846
+zheng quan shi bao	证券时报	759
+zheng chang xing	正常性	659
+zheng xing	正兴	558
+zheng quan shi chang zhou kan	证券市场周刊	506
+zheng tai dian qi	正泰电器	355
+zheng yong quan	征用权	256
+zheng quan tou zi ji jin	证券投资基金	176
+zheng quan tou zi fen xi	证券投资分析	168
+zheng quan shi chang hong zhou kan	证券市场红周刊	160
+zheng guan chu	征管处	141
+zheng quan zhou kan	证券周刊	130
+zheng quan dao bao	证券导报	101
+zheng zhou ran qi	郑州燃气	78

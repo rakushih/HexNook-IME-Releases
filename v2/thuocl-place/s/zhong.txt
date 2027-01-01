@@ -1,0 +1,356 @@
+zhong shan shi	中山市	434
+zhong xin yi yuan	中心医院	415
+zhong xin xiao xue	中心小学	378
+zhong xin guang chang	中心广场	349
+zhong shan gong yuan	中山公园	340
+zhong shan yi yuan	中山医院	310
+zhong shan da dao	中山大道	309
+zhong yang min zu da xue	中央民族大学	302
+zhong shan bei lu	中山北路	293
+zhong shan dong lu	中山东路	291
+zhong sha	中沙	285
+zhong guo shi you da xue	中国石油大学	283
+zhong hua lu	中华路	279
+zhong guo nong ye ke xue yuan	中国农业科学院	276
+zhong nan lu	中南路	276
+zhong shan ji nian tang	中山纪念堂	274
+zhong shan nan lu	中山南路	269
+zhong huan xian	中环线	264
+zhong xin shi chang	中心市场	259
+zhong bei lu	中北路	258
+zhong wei shi	中卫市	258
+zhong nan yi yuan	中南医院	255
+zhong jia cun	钟家村	249
+zhong huan lu	中环路	248
+zhong qing nan lu	重庆南路	248
+zhong gang	中港	246
+zhong shan si lu	中山四路	246
+zhong shan men	中山门	245
+zhong shan xi lu	中山西路	245
+zhong xing lu	中兴路	244
+zhong guo ke ji guan	中国科技馆	238
+zhong guo xi qu xue yuan	中国戏曲学院	238
+zhong jian zhan	中间站	237
+zhong qiao	中桥	234
+zhong shan yi lu	中山一路	232
+zhong shan wu lu	中山五路	230
+zhong shan qiao	中山桥	227
+zhong shan gong yuan zhan	中山公园站	226
+zhong xin guang chang	中信广场	224
+zhong xin hua yuan	中心花园	224
+zhong xi qu	中西区	222
+zhong yang shang chang	中央商场	222
+zhong yang hua yuan	中央花园	221
+zhong ning	中宁	217
+zhong shan zhi wu yuan	中山植物园	212
+zhong shan guang chang	中山广场	211
+zhong lin	中林	209
+zhong shan er lu	中山二路	207
+zhong guo xian dai wen xue guan	中国现代文学馆	206
+zhong chun lu	中春路	203
+zhong hua jie	中华街	203
+zhong xin ti yu guan	中心体育馆	203
+zhong shan tang	中山堂	201
+zhong yang da dao	中央大道	201
+zhong zhai	中寨	197
+zhong shan jie	中山街	194
+zhong zi zhan	种子站	194
+zhong guo gong an da xue	中国公安大学	193
+zhong yin da xia	中银大厦	193
+zhong shan she qu	中山社区	192
+zhong zhou lu	中州路	191
+zhong ji wu	中吉乌	190
+zhong xin ke yun zhan	中心客运站	190
+zhong xian	中县	187
+zhong guo de ming	中国地名	182
+zhong shan zhong lu	中山中路	182
+zhong guo qing fang cheng	中国轻纺城	180
+zhong xiao he	中小河	180
+zhong yi fu yuan	中医附院	180
+zhong yang chang	种羊场	179
+zhong shan nan er lu	中山南二路	178
+zhong shan nan yi lu	中山南一路	178
+zhong xin duan	中心段	177
+zhong yang gong guan	中央公馆	176
+zhong xing jie	中兴街	175
+zhong qing bei lu	重庆北路	173
+zhong yan	中雁	173
+zhong shan bei yi lu	中山北一路	172
+zhong tan lu	中潭路	172
+zhong guo hua yi guang bo gong si	中国华艺广播公司	171
+zhong ri yi yuan	中日医院	171
+zhong xin da jie	中心大街	170
+zhong guo jing ji shi bao she	中国经济时报社	169
+zhong hua min zu yuan	中华民族园	168
+zhong ling	中岭	168
+zhong yi lu	中意路	168
+zhong ke yuan de li suo	中科院地理所	164
+zhong xing da dao	中兴大道	164
+zhong hua cun	中华村	163
+zhong shan bei lu kou	中山北路口	162
+zhong xing cun	中兴村	161
+zhong dian xian	中甸县	160
+zhong he lu kou	中河路口	160
+zhong ling jie	钟灵街	160
+zhong shan bei er lu	中山北二路	159
+zhong guan cun dong lu	中关村东路	157
+zhong jing wen	钟敬文	157
+zhong kang lu	中康路	157
+zhong shan xian	中山县	157
+zhong bei xue yuan	中北学院	156
+zhong bu	中埠	156
+zhong shan zhong xue	中山中学	156
+zhong bao	中堡	155
+zhong gou	中沟	155
+zhong nan da xue tie dao xue yuan	中南大学铁道学院	155
+zhong xue lu kou	中学路口	155
+zhong qun	中群	154
+zhong da wu yuan	中大五院	153
+zhong shan	种山	153
+zhong guo shui ni chang	中国水泥厂	152
+zhong hua xi lu	中华西路	152
+zhong nan shi chang	中南市场	152
+zhong pu	中埔	152
+zhong shi	中施	152
+zhong tan	中滩	151
+zhong zha	中闸	151
+zhong shan gong yuan de tie zhan	中山公园地铁站	149
+zhong xiao qi ye fa zhan ju	中小企业发展局	149
+zhong he jie	中和街	148
+zhong he zhong xue	中和中学	148
+zhong hua xin lu	中华新路	148
+zhong tang	中塘	148
+zhong ma chang	种马场	146
+zhong ping cun	中坪村	145
+zhong xin pai	中心排	145
+zhong feng chang	种蜂场	143
+zhong peng	钟鹏	143
+zhong huan dong lu	中环东路	142
+zhong shan guo ji gao er fu	钟山国际高尔夫	142
+zhong tai guo ji guang chang	中泰国际广场	142
+zhong xin cai shi chang	中心菜市场	142
+zhong cang	中仓	141
+zhong lin lu	中林路	141
+zhong xin si lu	中心四路	141
+zhong da guang chang	中大广场	140
+zhong da xiang	仲达乡	140
+zhong ya bei lu	中亚北路	138
+zhong ling cun	中岭村	137
+zhong xing da xia	中兴大厦	137
+zhong huan guo ji guang chang	中环国际广场	136
+zhong xiang xian	钟祥县	136
+zhong gang	中岗	135
+zhong lian cun	中联村	135
+zhong wu	中坞	135
+zhong xin er lu	中心二路	135
+zhong da nan men	中大南门	132
+zhong hai sai na li she	中海塞纳丽舍	132
+zhong shan cun	钟山村	132
+zhong nan shang chang	中南商场	131
+zhong xin guang	中心广	130
+zhong he	中禾	129
+zhong ji su she	重机宿舍	129
+zhong lie ci dong jie	忠烈祠东街	129
+zhong an qiao	众安桥	127
+zhong guo shi liu zhi xiang	中国石榴之乡	127
+zhong han	钟涵	127
+zhong xing si	重兴寺	127
+zhong fu men	钟阜门	125
+zhong miao jie dao	中庙街道	125
+zhong tun	中屯	125
+zhong wan cun	中湾村	125
+zhong xi cun	中溪村	124
+zhong zao	中灶	124
+zhong shan da qiao	中山大桥	123
+zhong yong	众涌	123
+zhong yuan xiao qu	中原小区	123
+zhong lou wan hu tong	钟楼湾胡同	121
+zhong xue jie	中学街	121
+zhong yi zong yuan	中医总院	121
+zhong hai hua ting	中海华庭	120
+zhong yao	中窑	120
+zhong guo zheng fa da xue chang ping	中国政法大学昌平	118
+zhong hai kang cheng hua yuan	中海康城花园	118
+zhong lie ci jie	忠烈祠街	118
+zhong shan hua yuan cheng	钟山花园城	118
+zhong tu chang	种兔场	118
+zhong gou cun	中沟村	117
+zhong pai lou	中牌楼	117
+zhong qing hu tong	重庆胡同	117
+zhong shan nan jie jie dao	中山南街街道	117
+zhong shan yuan lu	中山园路	117
+zhong tun xiang	中屯乡	117
+zhong yuan bin guan	中苑宾馆	117
+zhong bao zi cun	中堡子村	115
+zhong qin gong si	种禽公司	115
+zhong sha cun	中沙村	115
+zhong shan you er yuan	中山幼儿园	115
+zhong tao hu tong	中绦胡同	115
+zhong xin bei lu	中心北路	115
+zhong xin she qu	中新社区	115
+zhong xing da qiao	中兴大桥	115
+zhong yang cun	重阳村	115
+zhong dian da xia	中电大厦	113
+zhong lao hu tong	中老胡同	113
+zhong tie xian dai wu liu	中铁现代物流	113
+zhong wu	钟武	113
+zhong xing guang chang	中兴广场	113
+zhong yang hua cheng	中央花城	113
+zhong e bei jing tiao yue	中俄北京条约	111
+zhong fu si	种福寺	111
+zhong hua xin cun	中华新村	111
+zhong ling	中凌	111
+zhong lou wan she qu	钟楼湾社区	111
+zhong men si sheng tai yuan	中门寺生态园	111
+zhong xing xiao qu	中兴小区	111
+zhong yan suo	钟研所	111
+zhong yang hua yuan	中央花苑	111
+zhong bei lu kou	中北路口	108
+zhong dong cun	中东村	108
+zhong e yi li tiao yue	中俄伊犁条约	108
+zhong hao sen lin wan	中浩森林湾	108
+zhong he xi zhen	中和西镇	108
+zhong shan ji nian lin	中山纪念林	108
+zhong sheng hu tong	钟声胡同	108
+zhong shi li she qu	忠实里社区	108
+zhong hua chuan chang	中华船厂	106
+zhong huo xiang	种获乡	106
+zhong jia wan	钟家湾	106
+zhong nan bai cao yuan	中南百草园	106
+zhong shi cun	中石村	106
+zhong wang cun	冢王村	106
+zhong yang cun	中央村	106
+zhong yang zhu lou	中央主楼	106
+zhong yun cun	中云村	106
+zhong he gong si	众合公司	103
+zhong jia pu xiang	钟家铺乡	103
+zhong lian jia ju	中联家居	103
+zhong sha dao jiao	中沙岛礁	103
+zhong xin dong dao	中心东道	103
+zhong ya guang chang	中亚广场	103
+zhong yang dang xiao bei men	中央党校北门	103
+zhong yun ban shi chu	中云办事处	103
+zhong di cun	中砥村	100
+zhong gong wu an shi wei	中共武安市委	100
+zhong guo qi xiang ju she qu	中国气象局社区	100
+zhong guo qiang hu tong	中国强胡同	100
+zhong lian chuan xiang	中连川乡	100
+zhong liang xin cun	中凉新村	100
+zhong men hua yuan	中门花园	100
+zhong qing nan an qu nan ping zhen	重庆南岸区南坪镇	100
+zhong shan jing dian	钟山晶典	100
+zhong shi liu	中十六	100
+zhong wu jing xiang	中五井乡	100
+zhong xia cun	中下村	100
+zhong yuan chuan chang	中远船厂	100
+zhong yuan lu	中远路	100
+zhong duan	中塅	96
+zhong fang jie	中纺街	96
+zhong fang qian jie	中纺前街	96
+zhong guan yuan bei zhan	中关园北站	96
+zhong guo wu zhuang jing cha bu dui	中国武装警察部队	96
+zhong hua xiang jiao chang	中华橡胶厂	96
+zhong lou si	钟楼寺	96
+zhong lou wan	钟楼湾	96
+zhong mu cun	中木村	96
+zhong rang tang xiang	中壤塘乡	96
+zhong shan mei lu	钟山美庐	96
+zhong shi zhen	中石镇	96
+zhong xin hua yuan	中芯花园	96
+zhong xin san lu	中心三路	96
+zhong xing cun	众兴村	96
+zhong yang lou jie dao	中阳楼街道	96
+zhong yin jiu dian	中银酒店	96
+zhong yue cun	中岳村	96
+zhong zan	中咱	96
+zhong biao cun	中标村	91
+zhong cuo	钟厝	91
+zhong dai zhen	钟埭镇	91
+zhong dao cun	中道村	91
+zhong fu cun	种福村	91
+zhong guo ke ji guan dong men	中国科技馆东门	91
+zhong jia yuan	钟家院	91
+zhong jia yuan zi	钟家院子	91
+zhong shan li	钟山里	91
+zhong shan men li jiao qiao	中山门立交桥	91
+zhong suo zhen	中所镇	91
+zhong wang zhuang	中王庄	91
+zhong xin xin cun	中心新村	91
+zhong yang dang xiao she qu	中央党校社区	91
+zhong zan xiang	中咱乡	91
+zhong zhao fu cun	中赵甫村	91
+zhong zhuang cun	仲庄村	91
+zhong cheng da xia	中成大厦	84
+zhong da yi he wan	中大颐和湾	84
+zhong guan cun yi jie	中关村一街	84
+zhong he lao che zhan	中和老车站	84
+zhong jiao xiang	中角乡	84
+zhong liu quan	中流泉	84
+zhong mei ling	钟美玲	84
+zhong nan jiu dian	中南酒店	84
+zhong nan xiang	中南乡	84
+zhong ping xiang	中坪乡	84
+zhong shan fan dian	中山饭店	84
+zhong shan gong yuan lu	中山公园路	84
+zhong shan men san hao lu	中山门三号路	84
+zhong shan men si hao lu	中山门四号路	84
+zhong shi liu lian he zhan	中十六联合站	84
+zhong tie xiang	中铁乡	84
+zhong ting xiang	中亭乡	84
+zhong tu xiang	中土乡	84
+zhong xi shun cheng jie	中西顺城街	84
+zhong xin keng	中心坑	84
+zhong xing da xia	中行大厦	84
+zhong xing gong yuan	中兴公园	84
+zhong xue hang	中学巷	84
+zhong yang dang xiao dong zhan	中央党校东站	84
+zhong yang fang	中羊坊	84
+zhong yang zhen	中杨镇	84
+zhong yi fen yuan	中医分院	84
+zhong zhang cun	中张村	84
+zhong bao miao zu xiang	中堡苗族乡	75
+zhong bei hua yuan	中北花园	75
+zhong bei xin cun	中北新村	75
+zhong cao si jie dao	中曹司街道	75
+zhong cheng kang qiao hua yuan	中城康桥花园	75
+zhong chun lu hua zhong lu	中春路华中路	75
+zhong da tun cun	中大屯村	75
+zhong gong qi jiang xian wei	中共綦江县委	75
+zhong guan cun	钟管村	75
+zhong guang lu	重光路	75
+zhong guo nong ke yuan she qu	中国农科院社区	75
+zhong jia dun cun	钟家墩村	75
+zhong jia lu	中嘉路	75
+zhong jia qiao zhen	钟佳桥镇	75
+zhong jia shan	钟家山	75
+zhong jing jie dao	仲景街道	75
+zhong ju ling xiang	中咀岭乡	75
+zhong ju yuan she qu	重聚园社区	75
+zhong ke yuan de qiu suo	中科院地球所	75
+zhong ku hu tong	钟库胡同	75
+zhong lin ka xiang	中林卡乡	75
+zhong lou bei qiao bei	钟楼北桥北	75
+zhong lou she qu	中楼社区	75
+zhong mao ping	中茅坪	75
+zhong mu la xiang	中木拉乡	75
+zhong nan dao	中南道	75
+zhong qiao er cun	中桥二村	75
+zhong shan kuang	钟山矿	75
+zhong shan men er hao lu	中山门二号路	75
+zhong shan men yi hao lu	中山门一号路	75
+zhong tan bei zhan	中滩北站	75
+zhong tan cun	中潭村	75
+zhong tian ming yuan	中天名园	75
+zhong tie jiang hu tong	中铁匠胡同	75
+zhong xin gang lou	中心岗楼	75
+zhong xin xi dao	中心西道	75
+zhong xin xiao qu	中新小区	75
+zhong xin zhan jie dao	中心站街道	75
+zhong yang cun	中洋村	75
+zhong yang xin ying she qu	中央新影社区	75
+zhong yang zhen	中央镇	75
+zhong yi hu tong	众益胡同	75
+zhong you chang	重油厂	75
+zhong yu xiang	忠玉乡	75
+zhong zhu qiao	中珠桥	75
+zhong zi xiang	重孜乡	75

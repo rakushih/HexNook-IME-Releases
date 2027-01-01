@@ -1,0 +1,10 @@
+wen dai chou chong	温带臭虫	100
+wen chun yu	纹唇鱼	92
+wen shi fen shi	温室粉虱	90
+wen xia hu	吻鰕虎	79
+wen chang zhu	文昌猪	74
+wen deng hei ya	文登黑鸭	69
+wen tu dai shu	纹兔袋鼠	69
+wen chang yu mu	文昌鱼目	61
+wen chi xiao feng ke	纹翅小蜂科	61
+wen dao diao	纹倒吊	61

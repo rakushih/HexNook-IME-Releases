@@ -1,0 +1,15 @@
+spxl	食品香料	145
+spdy	双皮刀鱼	136
+spyr	水盆羊肉	131
+spyb	酥皮月饼	127
+spbg	水泡饼干	94
+splrb	酥皮莲蓉包	90
+spdr	水盆大肉	88
+spsdf	石屏烧豆腐	86
+splx	酥皮龙虾	85
+spjj	酥皮鸡饺	78
+spmb	酥皮麻饼	65
+splzs	石屏荔枝酥	58
+spl	桑普莉	50
+spyrz	酥皮芋蓉盅	44
+spyy	水泡鱼元	44

@@ -1,0 +1,9 @@
+ct	长头	290
+ctd	肠套叠	204
+ctkx	传统科学	156
+ctj	肠炭疽	125
+ctxzr	垂体性侏儒	105
+ctwxl	垂体微腺瘤	90
+ctlz	炒葶苈子	81
+cthys	垂体后叶素	68
+ctsb	次碳酸铋	68

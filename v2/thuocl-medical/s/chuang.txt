@@ -1,0 +1,13 @@
+chuang shang hou ying ji zhang ai	创伤后应激障碍	394
+chuang shang xing xiu ke	创伤性休克	345
+chuang yang	疮疡	219
+chuang shang xing shi fei	创伤性湿肺	211
+chuang shang yu he	创伤愈合	173
+chuang shang xue	创伤学	154
+chuang shang xing zhi xi	创伤性窒息	144
+chuang shang xing kui yang	创伤性溃疡	127
+chuang shang xing pi po lie	创伤性脾破裂	105
+chuang shang xing qi xiong	创伤性气胸	101
+chuang shang dan dao xue	创伤弹道学	90
+chuang shang xing er long	创伤性耳聋	60
+chuang shang xing xue xiong	创伤性血胸	48

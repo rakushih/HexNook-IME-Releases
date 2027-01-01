@@ -1,0 +1,10 @@
+gen gu gu zhe	跟骨骨折	201
+gen jian zhou bing	根尖周病	154
+gen xian wei	根纤维	148
+gen liu jun	根瘤菌	147
+gen guan zhi liao shu	根管治疗术	137
+gen zhu	根株	113
+gen tou	根头	98
+gen tuo	根托	75
+gen tong ping jiao nang	根痛平胶囊	60
+gen tong ping ke li	根痛平颗粒	60

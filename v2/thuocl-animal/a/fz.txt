@@ -1,0 +1,8 @@
+fzym	非洲野猫	117
+fzyq	非洲野犬	91
+fzyl	非洲野驴	90
+fzhxn	非洲黑犀牛	88
+fzm	非洲獴	79
+fzze	非洲侏鳄	69
+fzyk	反嘴鹬科	66
+fzhk	反嘴鸻科	61

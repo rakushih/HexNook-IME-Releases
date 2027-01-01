@@ -1,0 +1,48 @@
+sun jia	孙家	251
+sun he	孙河	219
+sun gang lu	笋岗路	200
+sun qiao	孙桥	181
+sun zhuang	孙庄	173
+sun wei	孙卫	168
+sun li na	孙丽娜	166
+sun jia wan	孙家湾	163
+sun wei	孙玮	163
+sun jia cun	孙家村	162
+sun hang	孙航	152
+sun jia zhuang	孙家庄	147
+sun he xiang zheng fu	孙河乡政府	141
+sun he cun	孙河村	137
+sun ying	孙营	133
+sun gang cang ku	笋岗仓库	132
+sun wu	孙屋	129
+sun jia po	孙家坡	124
+sun jia wan jie dao	孙家湾街道	120
+sun jia gou	孙家沟	118
+sun jia qiao	孙家桥	118
+sun jia gou xiang	孙家沟乡	117
+sun jia ji	孙家集	108
+sun jia qiao cun	孙家桥村	108
+sun jia ping	孙家坪	106
+sun jia ping xiang	孙家坪乡	106
+sun shi shan cun	孙史山村	103
+sun wang	孙旺	103
+sun jia gang	孙家岗	100
+sun jia yuan zi	孙家院子	96
+sun qiao nong ye yuan qu	孙桥农业园区	96
+sun he dong zhan	孙河东站	91
+sun zhuang cun wei hui	孙庄村委会	91
+sun zhuang zi	孙庄子	91
+sun du jie dao	孙渡街道	84
+sun gan dian xiang	孙甘店乡	84
+sun jia tan kai fa qu	孙家滩开发区	84
+sun jia zhai	孙家宅	84
+sun kou xiang	孙口乡	84
+sun wa cun	孙洼村	84
+sun wang chang cun	孙王场村	84
+sun ci tang cun	孙祠堂村	75
+sun cun kai fa qu	孙村开发区	75
+sun dou cun	孙都村	75
+sun jia xiao zhuang	孙家小庄	75
+sun wu she qu	笋浯社区	75
+sun yao	孙窑	75
+sun zhuang cun cun wei hui	孙庄村村委会	75

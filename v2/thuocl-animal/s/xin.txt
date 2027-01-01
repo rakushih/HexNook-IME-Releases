@@ -1,0 +1,38 @@
+xin cheng yi bing du	新城疫病毒	126
+xin hui	新灰	120
+xin jia po dong wu yuan	新加坡动物园	119
+xin huai zhu	新淮猪	110
+xin die	信蝶	108
+xin jiang he niu	新疆褐牛	104
+xin jiang lv	新疆驴	102
+xin jiang da tou yu	新疆大头鱼	101
+xin he lan shu	新荷兰鼠	98
+xin da liu hou	新大陆猴	93
+xin dai shu	新袋鼠	92
+xin jiang xi yang mao	新疆细羊毛	91
+xin jia	薪甲	86
+xin jiang ma lu	新疆马鹿	85
+xin lu mu	新芦木	85
+xin ji xi mao yang	新吉细毛羊	83
+xin ji nei ya lu yu	新几内亚鲈鱼	82
+xin fu zu mu	新腹足目	81
+xin dui xia shu	新对虾属	77
+xin jiang luo zhong chun yu	新疆裸重唇鱼	75
+xin yue jin yu	新月锦鱼	75
+xin yue xing ban wen	新月形斑纹	72
+xin an jiang hong zun yu	新安江虹鳟鱼	69
+xin ban ci wei yu	心斑刺尾鱼	69
+xin han xia ji	新汉夏鸡	69
+xin mo xi ge lang	新墨西哥狼	69
+xin xi lan hong zui ou	新西兰红嘴鸥	69
+xin bao hua	鑫宝华	66
+xin da liu yan que ke	新大陆燕雀科	66
+xin ji nei ya ji le niao	新几内亚极乐鸟	66
+xin liu yuan fu ying	新陆原伏蝇	66
+xin de hong niu	辛地红牛	61
+xin jiang mei li nu yang	新疆美利奴羊	61
+xin jiang mo hu	新疆漠虎	61
+xin jiang si zhua liu gui	新疆四爪陆龟	61
+xin lu tiao shu ya ke	心颅跳鼠亚科	61
+xin xing hai dan mu	心形海胆目	61
+xin yue bei mu	新月贝目	61

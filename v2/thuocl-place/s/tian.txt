@@ -1,0 +1,318 @@
+tian an men guang chang	天安门广场	383
+tian shui shi	天水市	315
+tian ran qi zi yuan	天然气资源	291
+tian quan	天全	290
+tian he lu	天河路	277
+tian tan gong yuan	天坛公园	274
+tian he ke yun zhan	天河客运站	272
+tian men shi	天门市	265
+tian zhu jiao tang	天主教堂	251
+tian lin	田林	241
+tian hong shang chang	天虹商场	238
+tian lian	天连	236
+tian he bei lu	天河北路	231
+tian an shu ma cheng	天安数码城	229
+tian gong yuan	天宫院	229
+tian shan lu	天山路	228
+tian ning	天宁	226
+tian xin ge	天心阁	226
+tian shan bei po	天山北坡	223
+tian xin cun	田心村	221
+tian jin kai fa qu	天津开发区	220
+tian jia bing zhong xue	田家炳中学	219
+tian feng	田丰	218
+tian zhu	天祝	217
+tian ning si	天宁寺	216
+tian yao qiao lu	天钥桥路	214
+tian run cheng	天润城	207
+tian tong yuan bei	天通苑北	206
+tian an men dong	天安门东	205
+tian bei	田北	198
+tian tan dong men	天坛东门	191
+tian an men xi	天安门西	190
+tian jin gang bao shui qu	天津港保税区	188
+tian shan xi lu	天山西路	177
+tian yang	天阳	176
+tian an men guang chang dong	天安门广场东	172
+tian jin jie	天津街	172
+tian zhu zhen	天竺镇	172
+tian bao lu	天宝路	169
+tian zhu lu	天竺路	169
+tian bai	天百	167
+tian du cheng	天都城	164
+tian e tang	天鹅塘	163
+tian shui jing	甜水井	163
+tian du zhen	田独镇	162
+tian fu hua yuan	天府花园	161
+tian wai cun	天外村	161
+tian qiao zhan	天桥站	160
+tian yan	田岩	158
+tian ci wen quan	天赐温泉	157
+tian jia wan	田家湾	157
+tian mu zhong lu	天目中路	157
+tian ping lu	天平路	157
+tian tong yuan nan	天通苑南	157
+tian bu	天补	156
+tian tan bei men	天坛北门	155
+tian de xin cheng	天地新城	153
+tian qiao wei zhi	天桥位置	153
+tian tou cun	田头村	153
+tian shui huo che zhan	天水火车站	152
+tian xian yu cun	田仙峪村	152
+tian xing cun	天星村	151
+tian jia cun	田家村	149
+tian jia he xiang	田家河乡	149
+tian tan nan men	天坛南门	149
+tian jin xin cun	天津新村	147
+tian he lu	天和路	146
+tian xia di yi cheng	天下第一城	145
+tian you cheng	天佑城	145
+tian bei si lu	田贝四路	144
+tian cun bei lu	田村北路	144
+tian yi	天乙	141
+tian fu zhang cheng	天府长城	139
+tian ping cun	田坪村	139
+tian jia zhuang	田家庄	137
+tian lin dong lu	田林东路	137
+tian ma lu	田马路	137
+tian ci liang yuan	天赐良园	136
+tian tong yuan bei yi qu	天通苑北一区	136
+tian jian lu	天剑路	135
+tian tong yuan bei er qu	天通苑北二区	135
+tian tong yuan xi san qu	天通苑西三区	135
+tian ma da qiao	天马大桥	134
+tian mu dong lu	天目东路	134
+tian mu shan lu gu dun lu kou	天目山路古墩路口	133
+tian ping jia zong zhan	天平架总站	133
+tian xin jia yuan	天鑫家园	133
+tian tan xi men	天坛西门	132
+tian quan lu	天泉路	131
+tian shan nan lu	天山南路	131
+tian sheng qiao zhen	天生桥镇	131
+tian tong yuan xi er qu	天通苑西二区	131
+tian yuan hua yuan	天苑花园	131
+tian bian cun	田边村	130
+tian he yuan	天和苑	130
+tian bei san lu	田贝三路	129
+tian shui qiao	天水桥	129
+tian tong yuan bei san qu	天通苑北三区	129
+tian zhong cun	田中村	129
+tian jin lu kou	天津路口	128
+tian pan	田畔	128
+tian yao xin cun	天钥新村	128
+tian bao xi lu	天宝西路	127
+tian bei yi lu	田贝一路	125
+tian tong yuan dong er qu	天通苑东二区	125
+tian zai	田仔	125
+tian zhu si	天柱寺	125
+tian bao tang	天宝堂	124
+tian cheng lu kou	天城路口	124
+tian feng	天锋	124
+tian jin jing ji kai fa qu	天津经济开发区	124
+tian shan cun	天山村	124
+tian jia fu	田家府	123
+tian bao	天堡	121
+tian bei	田背	121
+tian cun shan nan lu	田村山南路	121
+tian fu guang chang xi	天府广场西	121
+tian he xiao qu	天河小区	121
+tian jie	田界	121
+tian jin da xue dian zi xin xi	天津大学电子信息	121
+tian mo	田陌	121
+tian tong yuan dong san qu	天通苑东三区	121
+tian tong yuan dong yi qu	天通苑东一区	121
+tian xi cun	田溪村	121
+tian lin xin cun	田林新村	120
+tian long da xia	天龙大厦	120
+tian mu shan lu xue yuan lu kou	天目山路学院路口	120
+tian nan	田南	120
+tian shan dong lu	天山东路	120
+tian xiu hua yuan	天秀花园	120
+tian zhang xian	天长县	120
+tian hong shan zhuang	天泓山庄	118
+tian nan cun	田南村	118
+tian shui yuan bei li	甜水园北里	118
+tian shun zhuang	田顺庄	118
+tian yi jia yuan	天一家园	118
+tian shan zhi lu	天山支路	117
+tian zi gang	天子岗	117
+tian fu guang chang dong	天府广场东	115
+tian lun jin cheng	天伦锦城	115
+tian ma hua qiao nong chang	天马华侨农场	115
+tian qiao shang chang	天桥商场	115
+tian sen chao shi	田森超市	115
+tian shui bin jiang	天水滨江	115
+tian xin dong lu	田心东路	115
+tian deng lu	天等路	113
+tian ge zhuang	田各庄	113
+tian guo	甜粿	113
+tian mao	天毛	113
+tian yuan da jiu dian	天元大酒店	113
+tian hu cun	天湖村	111
+tian jia bing xiao xue	田家炳小学	111
+tian li cun	田里村	111
+tian lu tong	天路通	111
+tian qiao qi che zhan	天桥汽车站	111
+tian shan shang chang	天山商场	111
+tian xin lu	天心路	111
+tian xin you lu	天心游路	111
+tian xing hu	天星湖	111
+tian zhu hua yuan	天竺花园	111
+tian an hua yuan	天安花园	108
+tian chi bin guan	天池宾馆	108
+tian di	田底	108
+tian he xiang	天和乡	108
+tian jia ling	田家岭	108
+tian jia yuan	田家园	108
+tian lao zhuang xiang	田老庄乡	108
+tian lin shi yi cun	田林十一村	108
+tian liu	田柳	108
+tian ma jie dao	天马街道	108
+tian tong yuan dong qu xiao xue	天通苑东区小学	108
+tian tuo zhen	田妥镇	108
+tian wei shan	田尾山	108
+tian you liu lu	天佑六路	108
+tian yuan xiang	天元乡	108
+tian an men guang chang xi	天安门广场西	106
+tian cuo	田厝	106
+tian fu cun	田府村	106
+tian he yao ye	天和药业	106
+tian he zhuang	田何庄	106
+tian shui yuan she qu	甜水园社区	106
+tian tian shang chang	天天商场	106
+tian tong yuan huan dao	天通苑环岛	106
+tian tong yuan tai ping zhuang	天通苑太平庄	106
+tian yuan mei ju	田园美居	106
+tian bao jia yuan	天宝家园	103
+tian dong shi chang	田东市场	103
+tian jin kong gang wu liu	天津空港物流	103
+tian shan miao	天山庙	103
+tian tan ti yu chang	天坛体育场	103
+tian tong xi yuan nan	天通西苑南	103
+tian tong yuan xi men	天通苑西门	103
+tian tu	田图	103
+tian xian hu tong	天仙胡同	103
+tian xiang si	天祥寺	103
+tian xin ba	田心坝	103
+tian xin wei	田心围	103
+tian yin hua yuan	天印花园	103
+tian zhu zhong xue	天竺中学	103
+tian ao	田岙	100
+tian bei cun	田北村	100
+tian de shi er fang	天地十二坊	100
+tian dong cun	田东村	100
+tian dui	田堆	100
+tian fu	田府	100
+tian fu	田阜	100
+tian hua lu kou	天华路口	100
+tian jin jun liang cheng	天津军粮城	100
+tian lin lu he chuan lu	田林路合川路	100
+tian lin xin yuan	田林新苑	100
+tian ning si qiao bei	天宁寺桥北	100
+tian ning si qiao xi	天宁寺桥西	100
+tian ping qiao	天平桥	100
+tian qian cun	田乾村	100
+tian tong bei yuan yi qu	天通北苑一区	100
+tian tong xi yuan bei	天通西苑北	100
+tian xin jie	天心街	100
+tian yang cun	田洋村	100
+tian yu feng	田玉凤	100
+tian yuan feng guang ya yuan	田园风光雅园	100
+tian zi zhuang yuan	天子庄园	100
+tian bang	天棒	96
+tian cun ban bi dian	田村半壁店	96
+tian feng xiang	天凤乡	96
+tian fu ruan jian yuan dong ce	天府软件园东侧	96
+tian he qiao	天河桥	96
+tian heng lu	田横路	96
+tian jia qiao	田家桥	96
+tian long	田陇	96
+tian lun bei li she qu	天伦北里社区	96
+tian shui jing jie dao	甜水井街道	96
+tian song ying cun	田宋营村	96
+tian tong bei yuan er qu	天通北苑二区	96
+tian tong bei yuan san qu nan men	天通北苑三区南门	96
+tian tong bei yuan yi qu nan	天通北苑一区南	96
+tian tong yuan xi san qu bei men	天通苑西三区北门	96
+tian xi lou	天锡楼	96
+tian xing cun	田兴村	96
+tian cun zhong jie	田村中街	91
+tian feng bin guan	天峰宾馆	91
+tian feng ping zhen	天峰坪镇	91
+tian fu chao shi	天福超市	91
+tian he cun	天合村	91
+tian he jie dao	田和街道	91
+tian jia hui jie dao	田家会街道	91
+tian jie fang	天街坊	91
+tian lun jiu dian	天伦酒店	91
+tian ma	田马	91
+tian qiao ming cheng	天桥名称	91
+tian shui cun	天水村	91
+tian tang he xiao qu	天堂河小区	91
+tian tong bei yuan san qu	天通北苑三区	91
+tian xing shan lin chang	天星山林场	91
+tian yi wang ba	天一网吧	91
+tian yun jia yuan	天韵家园	91
+tian zheng hu bin hua yuan	天正湖滨花园	91
+tian bao nan jie	天宝南街	84
+tian cheng jia yuan	天成嘉苑	84
+tian cheng yuan	天成苑	84
+tian ci liang yuan er qi	天赐良园二期	84
+tian cun xi kou	田村西口	84
+tian fu xiang	田阜乡	84
+tian hou gong jie	天后宫街	84
+tian jia shui jing cheng	天嘉水晶城	84
+tian jin ning he xian lu tai zhen	天津宁河县芦台镇	84
+tian jin xi qing qu zhong bei zhen	天津西青区中北镇	84
+tian liao shui ku	田寮水库	84
+tian long fan dian	天龙饭店	84
+tian long shi chang	天龙市场	84
+tian men xian	天门县	84
+tian qiao zhang tu qi che zhan	天桥长途汽车站	84
+tian shan zhuan chang	天山砖厂	84
+tian shi cun	天石村	84
+tian shui xian	天水县	84
+tian tong dong yuan di si she qu	天通东苑第四社区	84
+tian tong xi yuan di si she qu	天通西苑第四社区	84
+tian tong yuan dong da men	天通苑东大门	84
+tian tong yuan ta lou	天通苑塔楼	84
+tian xi xing yuan	天禧星园	84
+tian zhu wei sheng yuan	天竺卫生院	84
+tian zhuang cun wei hui	田庄村委会	84
+tian zhuang wan cun	田庄湾村	84
+tian an he bin hua yuan	天安河滨花园	75
+tian ci wan xiang	天赐湾乡	75
+tian he hua gong chang	天河化工厂	75
+tian he jia xiao	天河驾校	75
+tian hua bei jie xi kou	天华北街西口	75
+tian hua bei lu xi kou	天华北路西口	75
+tian jia ying	田家营	75
+tian jia zhuang xiang	田家庄乡	75
+tian lian cun	天连村	75
+tian lin xiang	天林乡	75
+tian mu bei lu	天目北路	75
+tian mu guo ji cun	天目国际村	75
+tian mu xing cheng	天目星城	75
+tian ning si xi li	天宁寺西里	75
+tian qian cun	田墘村	75
+tian qian jie dao	田墘街道	75
+tian qiao ju wei hui	天桥居委会	75
+tian shui yuan xi li	甜水园西里	75
+tian shun ge liang	天顺圪梁	75
+tian tai lu fu jia yuan	天泰路福嘉园	75
+tian tai yong cun	天太永村	75
+tian tang cun	天塘村	75
+tian tang zhai lin chang	天堂寨林场	75
+tian tong bei yuan di er she qu	天通北苑第二社区	75
+tian tong bei yuan er qu nan	天通北苑二区南	75
+tian tong bei yuan san qu nan	天通北苑三区南	75
+tian tong dong yuan xi men	天通东苑西门	75
+tian tong yuan di er she qu	天通苑第二社区	75
+tian tong yuan dong san qu bei zhan	天通苑东三区北站	75
+tian tong yuan huan dao bei zhan	天通苑环岛北站	75
+tian tuo bei dao	天拖北道	75
+tian wan yi zu xiang	田湾彝族乡	75
+tian yao qiao lu xu jia hui	天钥桥路徐家汇	75
+tian yun xiang	天云乡	75
+tian zhu da jie	天竺大街	75
+tian zhu dong lu	天柱东路	75

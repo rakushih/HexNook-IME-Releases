@@ -1,0 +1,179 @@
+an quan ju	安全局	419
+an jian ju	安监局	401
+an qing shi	安庆市	335
+an kang shi	安康市	328
+an yang shi	安阳市	323
+an shan shi	鞍山市	287
+an zhen yi yuan	安贞医院	274
+an xiang	安乡	264
+an zhuang gong si	安装公司	259
+an ding men	安定门	248
+an xia	安下	248
+an liu shi	安陆市	239
+an lu	安路	234
+an qiu shi	安丘市	221
+an shan lu	鞍山路	217
+an ju xiao qu	安居小区	212
+an tu	安图	208
+an sha	安沙	207
+an kang yi yuan	安康医院	205
+an yi	安义	204
+an hua qiao	安华桥	195
+an hui sheng li xin xian	安徽省利辛县	195
+an hui sheng huai ning xian	安徽省怀宁县	188
+an zhen qiao	安贞桥	185
+an di si shan	安第斯山	182
+an yang shi bei guan qu	安阳市北关区	181
+an kang de qu	安康地区	180
+an ci	安次	179
+an hui sheng wu wei xian	安徽省无为县	179
+an huai cun	安怀村	177
+an dong jie	安东街	171
+an hui sheng qian shan xian	安徽省潜山县	163
+an quan cun	安全村	163
+an ti gua	安提瓜	162
+an de	安地	161
+an hui sheng cong yang xian	安徽省枞阳县	161
+an tang	安塘	161
+an hui qiao	安慧桥	160
+an shan dao	鞍山道	159
+an cheng	安成	158
+an zhen xi li	安贞西里	158
+an jia zhuang	安家庄	156
+an na bu er na feng	安纳布尔纳峰	154
+an dong	庵东	152
+an zhen li	安贞里	152
+an ren fang	安仁坊	151
+an xi	岸西	151
+an ping qiao	安平桥	150
+an le lu	安乐路	148
+an nei	庵内	148
+an rong	安荣	148
+an fu	安富	145
+an ning cun	安宁村	144
+an xi dou hu fu	安西都护府	144
+an da lu	安达路	143
+an shan xi dao	鞍山西道	143
+an shan xin cun	鞍山新村	142
+an le lin	安乐林	141
+an shun de qu	安顺地区	141
+an chong xiang	安冲乡	138
+an hua xi li	安华西里	138
+an ding guang chang	安定广场	135
+an xi cun	安溪村	135
+an zhen qiao dong	安贞桥东	135
+an shan cun	鞍山村	133
+an da xian	安达县	132
+an guo si	安国寺	132
+an qiu xian	安丘县	131
+an hou	安后	130
+an kang xian	安康县	130
+an zhi nong chang	安置农场	129
+an qu xiang	安曲乡	128
+an tong jia xiao	安通驾校	128
+an tou	岸头	128
+an ling yuan	安灵苑	127
+an ning zhuang dong lu	安宁庄东路	125
+an qian	庵前	125
+an dou	安兜	124
+an hui qiao dong	安慧桥东	124
+an jia gou	安家沟	124
+an shun xian	安顺县	124
+an ning zhuang dong lu nan kou	安宁庄东路南口	123
+an hui da xia	安徽大厦	121
+an tai zhong xin	安泰中心	121
+an guo xian	安国县	120
+an shang lan shan	岸上蓝山	120
+an dan	安淡	118
+an huai xin cun	安怀新村	118
+an kang ban	安康办	118
+an le xin cun	安乐新村	118
+an shang xiang	岸上乡	118
+an yuan lu	安苑路	118
+an zhuang si chu	安装四处	118
+an ge zhuang	安各庄	117
+an jing jie dao	安静街道	117
+an ning xian	安宁县	117
+an zhen qiao xi	安贞桥西	117
+an li long	安利隆	115
+an shang cun	岸上村	115
+an hui qiao bei	安慧桥北	113
+an ping cun	安平村	113
+an cai lou zhen	安蔡楼镇	111
+an chang	安场	111
+an cheng cun	安城村	111
+an de lu xi kou	安德路西口	111
+an ping da xia	安平大厦	111
+an zhen qiao bei	安贞桥北	111
+an zi gou	安子沟	111
+an ding xiao xue	安定小学	108
+an ning xi lu jie dao	安宁西路街道	108
+an ye xiang	安业乡	108
+an yuan dong li	安苑东里	108
+an ding she qu	安定社区	106
+an fu hu tong	安福胡同	106
+an hui dong li she qu	安慧东里社区	106
+an le lin she qu	安乐林社区	106
+an mei ju	安美居	103
+an qian	安前	103
+an shan jie	鞍山街	103
+an he jie dao	安和街道	100
+an kou xiang	垵口乡	100
+an ma xiang	安马乡	100
+an min jie	安民街	100
+an ning qiao	安宁桥	100
+an ning zhuang bei lu	安宁庄北路	100
+an qiang xiang	安羌乡	100
+an qiao cun	安桥村	100
+an ran	安燃	100
+an ran cun	安然村	100
+an wai gan shui qiao	安外甘水桥	100
+an xi da dou hu fu	安西大都护府	100
+an hua qiao nan	安华桥南	96
+an hui wu wei xian gao gou zhen	安徽无为县高沟镇	96
+an liu xian	安陆县	96
+an shan	庵山	96
+an shang cun	庵上村	96
+an zhen li she qu	安贞里社区	96
+an zhou ba cun	安洲坝村	96
+an zhou da dao	安州大道	96
+an dong cun	安东村	91
+an dong jie bei kou	安东街北口	91
+an dou xiang	安斗乡	91
+an le zhuang	安乐庄	91
+an ning li nan zhan	安宁里南站	91
+an rao zhen	安绕镇	91
+an shang	庵上	91
+an yuan hu tong	按院胡同	91
+an zhen da xia	安贞大厦	91
+an zhen yi yuan bei zhan	安贞医院北站	91
+an ge zhuang xiang	安格庄乡	84
+an hui bei li xiu ya she qu	安慧北里秀雅社区	84
+an hui qiao xi	安慧桥西	84
+an ju fang	安居坊	84
+an ping xiao qu	安平小区	84
+an qian cun	庵前村	84
+an yi jie dao	安邑街道	84
+an zhong cun	安中村	84
+an bei jie dao	安北街道	75
+an bu jie dao	安埠街道	75
+an de lu nan she qu	安德路南社区	75
+an ding yuan	安定苑	75
+an dou cun	岸兜村	75
+an fu shi chang	安富市场	75
+an hou cun	安后村	75
+an hua lou she qu	安化楼社区	75
+an hui he xian li yang zhen	安徽和县历阳镇	75
+an kang jie dao	安康街道	75
+an le he xiang	安乐河乡	75
+an le tang hu tong	安乐堂胡同	75
+an mei cun	安美村	75
+an ning zhuang xiao qu	安宁庄小区	75
+an rong xiang	安荣乡	75
+an xia shi ji cheng	安厦世纪城	75
+an xiang si	安祥寺	75
+an xin zhuang	安辛庄	75
+an yang hua yuan	安阳花苑	75
+an yang jie	安阳街	75
+an ye xin yuan	安业馨园	75
+an zhuang cun wei hui	安庄村委会	75

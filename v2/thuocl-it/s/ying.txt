@@ -1,0 +1,57 @@
+ying yong fu wu qi	应用服务器	465
+ying she wen jian	映射文件	425
+ying yong cheng xu kai fa	应用程序开发	375
+ying yong jin cheng	应用进程	340
+ying pan fen qu	硬盘分区	300
+ying yong ming cheng	应用名称	297
+ying yong kuang jia	应用框架	292
+ying yong cheng xu jie kou	应用程序接口	278
+ying yong luo ji	应用逻辑	273
+ying yong xing neng	应用性能	272
+ying jian de zhi	硬件地址	267
+ying yong bu shu	应用部署	262
+ying yong bian cheng	应用编程	260
+ying jian xin xi	硬件信息	256
+ying she han shu	映射函数	254
+ying she fang shi	映射方式	240
+ying yong cheng xu she ji	应用程序设计	232
+ying jian dian lu	硬件电路	213
+ying pan qu dong qi	硬盘驱动器	212
+ying she de zhi	映射地址	201
+ying yong qian ming	应用签名	200
+ying yong cheng xu yu	应用程序域	199
+ying yong an quan	应用安全	190
+ying yong cheng xu zhuang tai	应用程序状态	184
+ying jian ce shi	硬件测试	171
+ying yong gong ju	应用工具	171
+ying yong kai fa kuang jia	应用开发框架	165
+ying pan jie kou	硬盘接口	159
+ying yong cheng xu fu wu	应用程序服务	159
+ying yong jie gou	应用结构	156
+ying yong nei zhi fu	应用内支付	153
+ying yong cheng xu bian cheng	应用程序编程	149
+ying yong xing neng guan li	应用性能管理	144
+ying jian miao shu yu yan	硬件描述语言	131
+ying yong cheng xu qing dan	应用程序清单	131
+ying yong kai fa gong ju	应用开发工具	130
+ying yong nei fu fei	应用内付费	124
+ying yong jian tong xin	应用间通信	119
+ying jian wei hu	硬件维护	115
+ying jian bian jie ma	硬件编解码	110
+ying jian dian lu she ji	硬件电路设计	107
+ying yong tiao zhuan	应用跳转	101
+ying she cheng xu	映射程序	95
+ying jian an quan	硬件安全	93
+ying yong zhuang kuang	应用状况	90
+ying te er jia gou	英特尔架构	89
+ying ji ji hua	应急计划	84
+ying yong ceng bian cheng	应用层编程	83
+ying jian duo xian cheng	硬件多线程	76
+ying yong jian tiao zhuan	应用间跳转	76
+ying she gui fan yu yan	映射规范语言	75
+ying pan dui kao	硬盘对拷	74
+ying jian yan zheng	硬件验证	67
+ying yong sheng cheng qi	应用生成器	66
+ying wen zi liao fan yi	英文资料翻译	65
+ying jian jie gou she ji	硬件结构设计	64
+ying pan xu hao	硬盘序号	55

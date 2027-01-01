@@ -1,0 +1,92 @@
+yin qiao pian	银翘片	411
+yin mo	印模	286
+yin shi liao fa	饮食疗法	261
+yin xing gan ran	隐性感染	252
+yin le liao fa	音乐疗法	250
+yin qiao san	银翘散	230
+yin yang huo	淫羊藿	227
+yin dao jing jian cha	阴道镜检查	222
+yin jing hai mian ti	阴茎海绵体	206
+yin xing ye ti qu wu	银杏叶提取物	205
+yin xing ye pian	银杏叶片	203
+yin tang xue	印堂穴	186
+yin gao zheng	隐睾症	161
+yin xu yang kang	阴虚阳亢	158
+yin ping yang mi	阴平阳秘	157
+yin qiao jie du pian	银翘解毒片	157
+yin dao fen mi wu jian cha	阴道分泌物检查	153
+yin dao song chi	阴道松弛	153
+yin ling quan	阴陵泉	153
+yin qiao jie du wan	银翘解毒丸	148
+yin dao cheng xing shu	阴道成形术	147
+yin dao chong xi	阴道冲洗	145
+yin huang	银黄	145
+yin chai hu	银柴胡	135
+yin chi chong pi yan	隐翅虫皮炎	133
+yin du da ma	印度大麻	131
+yin du shen you	印度神油	127
+yin xing ye jiao nang	银杏叶胶囊	127
+yin dao jin suo shu	阴道紧缩术	123
+yin xie jiao nang	银屑胶囊	121
+yin jing yi chang bo qi	阴茎异常勃起	116
+yin zhi huang zhu she ye	茵栀黄注射液	116
+yin xing suan	银杏酸	113
+yin ji mei	蚓激酶	110
+yin chen wu ling wan	茵陈五苓丸	108
+yin er duo tang	银耳多糖	108
+yin jing yan zhang shu	阴茎延长术	105
+yin nang sao yang	阴囊瘙痒	101
+yin xing nei zhi	银杏内酯	101
+yin xing ye fen san pian	银杏叶分散片	101
+yin huang kou fu ye	银黄口服液	98
+yin qiao jie du ke li	银翘解毒颗粒	98
+yin jie xi bao ai	印戒细胞癌	94
+yin zhi huang kou fu ye	茵栀黄口服液	94
+yin qiao jie du jiao nang	银翘解毒胶囊	90
+yin xie bing guan jie yan	银屑病关节炎	90
+yin yang huo gan	淫羊藿苷	86
+yin jing jia ti zhi ru shu	阴茎假体植入术	81
+yin jing zai zao shu	阴茎再造术	81
+yin dan xin nao tong ruan jiao nang	银丹心脑通软胶囊	75
+yin dao mao di chong bing	阴道毛滴虫病	75
+yin huang qing fei jiao nang	银黄清肺胶囊	75
+yin xing da mo zhu she ye	银杏达莫注射液	75
+yin xing ruan jiao nang	银杏软胶囊	75
+yin xing ye ruan jiao nang	银杏叶软胶囊	75
+yin chai ke li	银柴颗粒	68
+yin da pa an pian	吲达帕胺片	68
+yin de jue	阴地蕨	68
+yin duo mei xin pian	吲哚美辛片	68
+yin er	隐耳	68
+yin qiao jie du he ji	银翘解毒合剂	68
+yin qiu jun bing	隐球菌病	68
+yin xing tong zhi di wan	银杏酮酯滴丸	68
+yin dan xin tai di wan	银丹心泰滴丸	60
+yin dao zai zao shu	阴道再造术	60
+yin ge tong mai cha	银葛通脉茶	60
+yin hua gan mao ke li	银花感冒颗粒	60
+yin huang fen san pian	银黄分散片	60
+yin jing bu fen qie chu shu	阴茎部分切除术	60
+yin xie ke li	银屑颗粒	60
+yin xing yang can jiao nang	银杏洋参胶囊	60
+yin xing ye ti qu wu pian	银杏叶提取物片	60
+yin yang liang xu zheng	阴阳两虚证	60
+yin bao zi chong bing	隐孢子虫病	48
+yin bei zhi hai ke li	银贝止咳颗粒	48
+yin chen hao tang	茵陈蒿汤	48
+yin chen wu dan wan	茵陈五疸丸	48
+yin chen wu ling san	茵陈五苓散	48
+yin dan can tong	隐丹参酮	48
+yin duo mei xin chang rong pian	吲哚美辛肠溶片	48
+yin hong bu shen yao jiu	银红补肾药酒	48
+yin hua mi yan ling pian	银花泌炎灵片	48
+yin huang han hua pian	银黄含化片	48
+yin huang zhu she ye	银黄注射液	48
+yin ju qing yan ke li	银菊清咽颗粒	48
+yin xie ling	银屑灵	48
+yin xing tong zhi fen san pian	银杏酮酯分散片	48
+yin xu huo wang zheng	阴虚火旺证	48
+yin xu nei re zheng	阴虚内热证	48
+yin xu xue yu zheng	阴虚血瘀证	48
+yin xu yang kang zheng	阴虚阳亢证	48
+yin zhi huang ke li	茵栀黄颗粒	48

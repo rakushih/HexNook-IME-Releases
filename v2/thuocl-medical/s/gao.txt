@@ -1,0 +1,58 @@
+gao xue ya huan zhe	高血压患者	637
+gao wei jie tan	高位截瘫	596
+gao zhi bing xing qin liu gan	高致病性禽流感	534
+gao yong wen	高永文	519
+gao qi ya	高气压	485
+gao ya yang zhi liao	高压氧治疗	324
+gao wei ren shen	高危妊娠	312
+gao yuan bing	高原病	311
+gao niao suan xue zheng	高尿酸血症	309
+gao li shen	高丽参	271
+gao xue ya fang zhi	高血压防治	258
+gao mi du zhi dan bai	高密度脂蛋白	249
+gao wan yan	睾丸炎	240
+gao fu shui	高氟水	235
+gao wan su	睾丸素	218
+gao yang	高氧	204
+gao yi dao su xue zheng	高胰岛素血症	203
+gao gai xue zheng	高钙血症	195
+gao xue ya xing xin zang bing	高血压性心脏病	188
+gao wan wei suo	睾丸萎缩	187
+gao wan niu zhuan	睾丸扭转	179
+gao wan teng tong	睾丸疼痛	174
+gao mi du ying	高密度影	165
+gao wan zhong liu	睾丸肿瘤	157
+gao gan you san zhi xue zheng	高甘油三酯血症	156
+gao tie xue hong dan bai xue zheng	高铁血红蛋白血症	151
+gao yuan xing xin zang bing	高原性心脏病	150
+gao xue ya wei xiang	高血压危象	145
+gao ban guang an suan	高半胱氨酸	137
+gao wan qiao mo ji ye	睾丸鞘膜积液	133
+gao tan suan xue zheng	高碳酸血症	131
+gao tong	膏桐	131
+gao mi ru su xue zheng	高泌乳素血症	121
+gao dian xing jia zhuang xian zhong	高碘性甲状腺肿	118
+gao zhi dan bai xue zheng	高脂蛋白血症	113
+gao ya mie jun qi	高压灭菌器	110
+gao ya zheng qi mie jun	高压蒸汽灭菌	110
+gao gan dui	高干队	108
+gao hu luo bo su xue zheng	高胡萝卜素血症	108
+gao ya yang liao fa	高压氧疗法	108
+gao shi de da ma lu	高士德大马路	94
+gao wan jian zhi xi bao	睾丸间质细胞	90
+gao wan xia jiang bu quan	睾丸下降不全	90
+gao yuan xing gao xue ya	高原性高血压	86
+gao ben bing an suan xue zheng	高苯丙氨酸血症	81
+gao wan qie chu shu	睾丸切除术	81
+gao yuan shi ying bu quan zheng	高原适应不全症	68
+gao wan gu ding shu	睾丸固定术	60
+gao wan huo jian shu	睾丸活检术	60
+gao xiao ye xiang ceng xi	高效液相层析	60
+gao chu ye	高出叶	48
+gao cui ru su xue zheng	高催乳素血症	48
+gao meng suan jia wai yong pian	高锰酸钾外用片	48
+gao nian chou xue zheng	高粘稠血症	48
+gao wan fu jian niu zhuan	睾丸附件扭转	48
+gao wu jia su	高乌甲素	48
+gao xue ya su jiang wan	高血压速降丸	48
+gao xue ya xing nao bing	高血压性脑病	48

@@ -1,0 +1,10 @@
+gdp	果丹皮	190
+gdbd	果冻布丁	186
+gdzz	广东粽子	133
+gdyb	广东月饼	118
+gdsmz	果冻三明治	109
+gdlyb	郭杜林月饼	97
+gdlssc	功德林蔬食处	82
+gdwcj	广东文昌鸡	73
+gdshns	广东省海南省	61
+gdyc	疙瘩油茶	50

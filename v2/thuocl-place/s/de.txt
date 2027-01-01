@@ -1,0 +1,100 @@
+de ke sa si zhou	得克萨斯州	370
+de zhou shi	德州市	332
+de yang shi	德阳市	308
+de hong zhou	德宏州	289
+de xing shi	德兴市	232
+de an	德安	227
+de yi	德意	223
+de yi zhi lian bang gong he guo	德意志联邦共和国	220
+de zhi da dui	地质大队	215
+de ji guang chang	德基广场	212
+de wang da xia	地王大厦	207
+de sheng men nei	德胜门内	187
+de ling ha shi	德令哈市	184
+de sheng men wai	德胜门外	178
+de sheng men xi	德胜门西	167
+de tie shen zhuang zhan	地铁莘庄站	158
+de tie ba bao shan zhan	地铁八宝山站	157
+de yuan	德元	155
+de mao zhuang	德茂庄	152
+de sheng dong cun	德胜东村	152
+de tan xi men	地坛西门	152
+de zhou lu	德州路	150
+de da	德达	149
+de dou	德都	148
+de sheng xin cun	德胜新村	147
+de zi	德字	147
+de diao chu	地调处	146
+de tie ping guo yuan zhan	地铁苹果园站	143
+de tuo	得妥	141
+de sheng cun	德胜村	139
+de tian	德田	139
+de an	地安	137
+de feng	德风	137
+de sheng cun	得胜村	132
+de sheng lu kou	德胜路口	132
+de xing man zu xiang	德兴满族乡	129
+de sheng xi lu	德胜西路	127
+de cheng zhen	德城镇	121
+de tan dong men	地坛东门	121
+de xing hua yuan	德兴花园	120
+de sheng xi	德胜西	117
+de qu shi yan lin chang	地区实验林场	115
+de zhi she qu	地质社区	115
+de da xiang	德达乡	113
+de hua tao ci bo wu guan	德化陶瓷博物馆	111
+de wai she qu	德外社区	111
+de zheng zhong	德政中	111
+de tuo xiang	得妥乡	106
+de wai da jie xi she qu	德外大街西社区	106
+de hua jie jie dao	德化街街道	103
+de er bu er zhen	得耳布尔镇	100
+de feng shang xia	德丰商厦	100
+de hou li	德厚里	100
+de min hua yuan	德民花苑	100
+de sheng zhan	德胜站	100
+de wei xiang	德威乡	100
+de xing da xia	德兴大厦	100
+de xing xian	德兴县	100
+de deng xiang	德登乡	96
+de dou xian	德都县	96
+de luo xiang	地洛乡	96
+de sheng da	德胜大	96
+de zhu ye	地主爷	96
+de hui xian	德惠县	91
+de mo xiang	地莫乡	91
+de ping lu pu dong da dao	德平路浦东大道	91
+de ren wu cun	德仁务村	91
+de run hua yuan	德润花园	91
+de shun meng gu zu xiang	德顺蒙古族乡	91
+de zhou xin cun	德州新村	91
+de cha	德差	84
+de hu	地湖	84
+de nei gan shui qiao	德内甘水桥	84
+de qing lu	德清路	84
+de qu yi nong chang	地区一农场	84
+de qu zhong niu chang	地区种牛场	84
+de quan hu tong	德泉胡同	84
+de ren wu hou jie cun	德仁务后街村	84
+de xing ju	地兴居	84
+de ya hua yuan	德雅花园	84
+de yang xian	德阳县	84
+de yue zhen	德跃镇	84
+de zhou xiang	地州乡	84
+de ang xiang	德昂乡	75
+de bao tu xiang	德包图乡	75
+de cha xiang	德差乡	75
+de guang lou	德光楼	75
+de hua lu	德华路	75
+de lou yuan	德露苑	75
+de quan cun	德泉村	75
+de ren wu zhong jie cun	德仁务中街村	75
+de tian cun	德田村	75
+de wai da jie dong she qu	德外大街东社区	75
+de wei lu	地纬路	75
+de wu jie dao	德坞街道	75
+de wu xiang	地巫乡	75
+de wu xiang	德巫乡	75
+de xi xiang	德溪乡	75
+de xian lou	德先楼	75
+de xin jie	德新街	75

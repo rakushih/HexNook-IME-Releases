@@ -1,0 +1,70 @@
+wu chang yu	武昌鱼	280
+wu fang zhai	五芳斋	229
+wu feng lou	五凤楼	209
+wu mi zhou	毋米粥	199
+wu xiang niu rou	五香牛肉	190
+wu jiang yu	乌江鱼	178
+wu xiang hua sheng	五香花生	174
+wu zhan mao	乌毡帽	174
+wu yu dan	乌鱼蛋	169
+wu fang zhai zong zi	五芳斋粽子	163
+wu jia pi jiu	五加皮酒	158
+wu xiang dou fu gan	五香豆腐干	158
+wu hua cha	五花茶	157
+wu han re gan mian	武汉热干面	152
+wu lv	婺绿	149
+wu xiang cha ye dan	五香茶叶蛋	144
+wu liu yu	五柳鱼	143
+wu yu tai cha zhuang	吴裕泰茶庄	143
+wu yi shan yan cha	武夷山岩茶	139
+wu xi shui mi tao	无锡水蜜桃	136
+wu ping zhu dan gan	武平猪胆干	123
+wu cai xue hua shan bei	五彩雪花扇贝	112
+wu shan su you bing	吴山酥油饼	111
+wu he ju	无核桔	97
+wu he xiao pu tao	无核小葡萄	94
+wu ji rou gui quan	戊基肉桂醛	94
+wu cai chao she si	五彩炒蛇丝	91
+wu zhou mi zao	梧州蜜枣	90
+wu yuan ming mei cha	婺源茗眉茶	87
+wu zhi shan cha	五指山茶	87
+wu fa tang	乌发汤	86
+wu jia xun rou	吴家熏肉	86
+wu ren su	伍仁酥	84
+wu gai shan mi cha	五盖山米茶	81
+wu he tang zao	无核糖枣	80
+wu hu gua zi	芜湖瓜子	79
+wu gong zhen qi hua mian	武功镇起花面	78
+wu shi ba	午时粑	75
+wu zhao zhi	吴招治	73
+wu xiang jiang lv rou	五香酱驴肉	72
+wu can san ming zhi	午餐三明治	70
+wu xi rou pai	无锡肉排	70
+wu bao li ji	芜爆里脊	69
+wu you tang ma hua	伍佑糖麻花	69
+wu zhou dou jiang	梧州豆浆	69
+wu lang xiang kao rou	乌狼鲞烤肉	67
+wu hua guo dun shou rou	无花果炖瘦肉	61
+wu hua zun	五华尊	61
+wu mei gao	乌梅糕	61
+wu cai chao tuo feng	五彩炒驼峰	58
+wu chang chang niu ba	吴常昌牛巴	58
+wu xiang la wei niu rou gan	五香辣味牛肉干	58
+wu zhai zhu hei rou dun fen	五寨猪黑肉炖粉	58
+wu cai xie he	五彩蟹盒	55
+wu hua rou chao dou fu pao cai	五花肉炒豆腐泡菜	55
+wu xiang song hua dan	五香松花蛋	55
+wu zi yan shui niu rou	无字盐水牛肉	55
+wu cai niu rou si	五彩牛肉丝	50
+wu dong cha	雾洞茶	50
+wu tong qiao ye er ba	五通桥叶儿耙	50
+wu wei ming xia pian	五味明虾片	50
+wu xiang cui pi ji	五香脆皮鸡	50
+wu xiang niu jin dou	五香牛筋斗	50
+wu zhou yue bing	梧州月饼	50
+wu cai chao shou	五彩抄手	44
+wu gu ji gui huang tang	乌骨鸡归黄汤	44
+wu han zhu rou gan	武汉猪肉干	44
+wu shen yin	五神饮	44
+wu xi jiang shao gan	无锡酱烧肝	44
+wu xiang niu rou song	五香牛肉松	44

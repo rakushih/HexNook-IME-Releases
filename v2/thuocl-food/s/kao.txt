@@ -1,0 +1,19 @@
+kao yu pian	烤鱼片	215
+kao wei	考维	190
+kao nang	烤馕	178
+kao da xia	烤大虾	159
+kao ji rou chuan	烤鸡肉串	146
+kao xiao ji	烤小鸡	93
+kao lu pu	烤鹿脯	91
+kao ya tiao	烤鸭条	79
+kao yang fang	烤羊方	72
+kao hua lan gui yu	烤花揽桂鱼	67
+kao man yu ji dan juan	烤鳗鱼鸡蛋卷	50
+kao niu gu	烤牛骨	50
+kao pai zi	烤牌子	50
+kao yu shan	烤鱼扇	50
+kao bao cui	烤薄脆	44
+kao fu ji niu rou	烤腹脊牛肉	44
+kao hua lan gui yu	烤花揽鳜鱼	44
+kao mang guo xia	烤芒果虾	44
+kao wang you qian	烤网油签	44

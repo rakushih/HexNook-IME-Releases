@@ -1,0 +1,6 @@
+dklkt	单克隆抗体	287
+dklkt	多克隆抗体	86
+dkbq	达卡巴嗪	60
+dklzw	丁蔻理中丸	60
+dksc	碘克沙醇	60
+dkjn	胆康胶囊	48

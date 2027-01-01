@@ -1,0 +1,269 @@
+yan tai shi	烟台市	336
+yan cheng shi	盐城市	333
+yan ling	炎陵	301
+yan an lu	延安路	299
+yan jiang da dao	沿江大道	272
+yan jiang lu	沿江路	266
+yan bian zhou	延边州	259
+yan ji shi	延吉市	248
+yan an xi lu	延安西路	232
+yan qi xian	焉耆县	231
+yan jin	盐津	225
+yan an dong lu	延安东路	223
+yan xi	沿溪	214
+yan shan lu	沿山路	213
+yan an zhong lu	延安中路	212
+yan shan lu	燕山路	211
+yan ling	鄢陵	210
+yan ping	延平	208
+yan dai xie jie	烟袋斜街	198
+yan ting	盐亭	198
+yan cao shi chang	烟草市场	195
+yan dun	烟墩	194
+yan qi zhen	雁栖镇	194
+yan hai gong lu	沿海公路	193
+yan ta xi lu	雁塔西路	192
+yan jiao kai fa qu	燕郊开发区	188
+yan cheng	郾城	187
+yan he xian	沿河县	187
+yan zi wo	燕子窝	182
+yan chuan	燕川	181
+yan chang lu	延长路	180
+yan qing xian zheng fu	延庆县政府	180
+yan an nan lu	延安南路	177
+yan er dao	燕儿岛	176
+yan an lu kou	延安路口	175
+yan huang yi shu guan	炎黄艺术馆	175
+yan nan lu	燕南路	175
+yan men	岩门	174
+yan nan lu	雁南路	174
+yan an xin cun	延安新村	169
+yan jing pi jiu ji tuan	燕京啤酒集团	169
+yan zhuang	燕庄	168
+yan he nan lu	沿河南路	165
+yan qing xian yan qing zhen	延庆县延庆镇	165
+yan dao jie	盐道街	162
+yan jiang lu	燕江路	162
+yan zhang zhong lu	延长中路	162
+yan feng	岩峰	161
+yan ping lu	延平路	161
+yan qing xian yi yuan	延庆县医院	161
+yan kou	沿口	160
+yan yang li	艳阳里	159
+yan jing cun	盐井村	158
+yan gang lu	沿港路	157
+yan ping jun wang ci	延平郡王祠	157
+yan wei	严伟	157
+yan qing nan cai yuan	延庆南菜园	155
+yan wan	岩湾	155
+yan zi yan	燕子岩	151
+yan jia cun	严家村	150
+yan chang lu jie dao	盐场路街道	149
+yan jia gou	闫家沟	148
+yan jing li	延静里	148
+yan qian cun	岩前村	145
+yan shan shui ni chang	燕山水泥厂	145
+yan zhuang	闫庄	145
+yan cheng xian	郾城县	144
+yan he cheng	沿河城	141
+yan he dong lu	沿河东路	141
+yan an lu qing chun lu kou	延安路庆春路口	140
+yan dian jie	盐店街	140
+yan tou cun	堰头村	139
+yan jia nong	严家弄	138
+yan jia shan	严家山	137
+yan qing huo che zhan	延庆火车站	137
+yan shi xian	偃师县	137
+yan yu xiao qu	烟雨小区	137
+yan an dong lu wai tan	延安东路外滩	136
+yan dan	燕丹	136
+yan le hu tong	演乐胡同	135
+yan wa chi	砚瓦池	135
+yan long xiang	岩垅乡	134
+yan men cun	岩门村	134
+yan tian cun	盐田村	133
+yan zi cun	燕子村	132
+yan gang	燕港	131
+yan tou	堰头	131
+yan dai xiang	烟袋乡	130
+yan jiao huo che zhan	燕郊火车站	130
+yan sha qiao nan	燕莎桥南	129
+yan jia cun	颜家村	128
+yan gang yi yuan	盐港医院	127
+yan jiang yuan	燕江园	127
+yan shan ying ju yuan	燕山影剧院	127
+yan da jie	盐大街	125
+yan jia tang	晏家塘	124
+yan shou cun	延寿村	124
+yan an bin guan	延安宾馆	123
+yan chi	雁池	123
+yan dao ping	盐道坪	121
+yan feng cun	岩峰村	121
+yan jia bao	晏家堡	121
+yan qi	眼气	121
+yan qing qi che zhan	延庆汽车站	121
+yan qing yi zhong	延庆一中	121
+yan quan jie dao	燕泉街道	121
+yan cao da lou	烟草大楼	120
+yan jia ping jie dao	晏家坪街道	118
+yan qing dong guan	延庆东关	118
+yan xiang dong	严向东	118
+yan an lu jie fang lu kou	延安路解放路口	115
+yan dan cun	燕丹村	115
+yan dong xiang	岩东乡	115
+yan jia ci	严家祠	115
+yan jiang gong ye yuan qu	沿江工业园区	115
+yan ling xian da yuan nong chang	炎陵县大院农场	115
+yan sha qiao dong	燕莎桥东	115
+yan tian ma tou	盐田码头	115
+yan yang lu	艳阳路	115
+yan zhang cun	盐张村	115
+yan an gong yuan	延安公园	113
+yan jia nong kou	严家弄口	113
+yan hu she qu	沿湖社区	111
+yan qing jiao tong ju	延庆交通局	111
+yan yu she qu	烟雨社区	111
+yan cheng xian	盐城县	108
+yan di xiang	淹底乡	108
+yan er	岩二	108
+yan ji xi lu	延吉西路	108
+yan jia xiang	晏家乡	108
+yan ling dong lu	延陵东路	108
+yan men kou	岩门口	108
+yan yuan	雁园	108
+yan zhi hu tong	胭脂胡同	108
+yan zhuang cun	阎庄村	108
+yan gang	颜港	106
+yan he lu kou	沿河路口	106
+yan hua	岩花	106
+yan jia qu	闫家渠	106
+yan jia zhuang	燕家庄	106
+yan jiang	颜江	106
+yan men guan xiang	雁门关乡	106
+yan qiao	颜桥	106
+yan qing er zhong	延庆二中	106
+yan shan bin guan	燕山宾馆	106
+yan an xi lu kai xuan lu	延安西路凯旋路	103
+yan dou xian	盐都县	103
+yan er wo	燕尔窝	103
+yan hu xiang	盐湖乡	103
+yan hu xiao qu	沿湖小区	103
+yan jia cun	晏家村	103
+yan jia qu	严家渠	103
+yan qiao	闫桥	103
+yan qing jiu xian	延庆旧县	103
+yan qing nan cai yuan zong zhan	延庆南菜园总站	103
+yan ta xi lu dong kou	雁塔西路东口	103
+yan ting	颜廷	103
+yan wu	颜屋	103
+yan wu cun	岩屋村	103
+yan yuan xiang	盐源乡	103
+yan chen	颜琛	100
+yan guo ba	烟锅巴	100
+yan he kou cun	沿河口村	100
+yan he lu	延河路	100
+yan jia qu cun	闫家渠村	100
+yan jiao zhong mei yi yuan	燕郊中美医院	100
+yan kun	严昆	100
+yan lu gong suo jie	燕鲁公所街	100
+yan ping jia yuan	燕平家园	100
+yan shan shi chang	沿山市场	100
+yan tou	沿头	100
+yan wang xiang	燕王乡	100
+yan xi xiang	烟溪乡	100
+yan zhuang	阎庄	100
+yan dian lou zhen	阎店楼镇	96
+yan feng jie dao	沿丰街道	96
+yan jiao xiang	岩脚乡	96
+yan lou zhen	阎楼镇	96
+yan mei dong xiang	烟煤洞乡	96
+yan qing gong an ju	延庆公安局	96
+yan qing wu zhong	延庆五中	96
+yan shi ping zhen	雁石坪镇	96
+yan si jie dao	闫寺街道	96
+yan ta	岩塔	96
+yan wu kou xiang	岩屋口乡	96
+yan xian fa	阎仙垡	96
+yan zhi hu tong	言志胡同	96
+yan zhuang cun	颜庄村	96
+yan bo qiao	烟波桥	91
+yan chang zhu zhai xiao qu	烟厂住宅小区	91
+yan chi he xiang	砚池河乡	91
+yan ge zhuang zhen	闫各庄镇	91
+yan huo	眼火	91
+yan jia tai cun	燕家台村	91
+yan jia yuan zi	严家院子	91
+yan jiao ye jin yi ju	燕郊冶金一局	91
+yan ping xiang	燕平乡	91
+yan qing de shui ju	延庆地税局	91
+yan qing fu you bao jian yuan	延庆妇幼保健院	91
+yan qing zhong yi yuan	延庆中医院	91
+yan sha qiao bei	燕莎桥北	91
+yan sha qiao xi	燕莎桥西	91
+yan tao cun	雁陶村	91
+yan tian cun	烟田村	91
+yan wan cun	闫湾村	91
+yan yang lu	严杨路	91
+yan zhang cun	彦张村	91
+yan zhuang cun wei hui	闫庄村委会	91
+yan an lu de dao	延安路地道	84
+yan an lu wai tan	延安路外滩	84
+yan an nan lu jie dao	延安南路街道	84
+yan di cun	岩底村	84
+yan er po	燕儿坡	84
+yan ji zhen	阎集镇	84
+yan jia bao cun	晏家堡村	84
+yan jia rong	阎家溶	84
+yan jia tan	严家潭	84
+yan jia zhai	严家宅	84
+yan jiao ying bin lu kou	燕郊迎宾路口	84
+yan jin xian xin xing nong chang	延津县新兴农场	84
+yan po cun	岩坡村	84
+yan tai dao	烟台道	84
+yan tang cun	雁塘村	84
+yan tang xiang	盐塘乡	84
+yan tang zhen	晏塘镇	84
+yan xian fa cun	阎仙垡村	84
+yan zhong lu	严中路	84
+yan zhou xian	兖州县	84
+yan zhu xiang	烟竹乡	84
+yan zhuang cun	严庄村	84
+yan an bei lu jie dao	延安北路街道	75
+yan bi xiang	岩比乡	75
+yan bo lu	烟波路	75
+yan cang cun	盐仓村	75
+yan cang jie	盐仓街	75
+yan cun cun wei hui	闫村村委会	75
+yan dan lu kou xi	燕丹路口西	75
+yan fu si	衍福寺	75
+yan jia ba	闫家坝	75
+yan jia he	鄢家河	75
+yan jia hu tong	燕家胡同	75
+yan jia tan	阎家滩	75
+yan jia tang hang	晏家塘巷	75
+yan jia tun	阎家屯	75
+yan jia wei cun	严家圩村	75
+yan jia xiang	严家乡	75
+yan jiang jie dao	延江街道	75
+yan jiao xue yuan jie	燕郊学院街	75
+yan jiao yan chao ming jiu chang	燕郊燕潮酩酒厂	75
+yan jiao zhong yan xiao qu	燕郊中燕小区	75
+yan la miao zu bu yi zu xiang	岩腊苗族布依族乡	75
+yan ling she qu	延陵社区	75
+yan ling xiang	沿岭乡	75
+yan ling xiang	雁岭乡	75
+yan ma xiang	沿码乡	75
+yan ming xiao qu dong men	雁鸣小区东门	75
+yan shan hong jie dao	艳山红街道	75
+yan shan ying cun	燕山营村	75
+yan sheng zhen	演圣镇	75
+yan tuan zhen	阎疃镇	75
+yan xi cun	盐西村	75
+yan xia xiang	燕夏乡	75
+yan xing xiao qu	燕兴小区	75
+yan yan cun	沿岩村	75
+yan yuan	演园	75
+yan zhang zhen	延长镇	75
+yan zhou	燕洲	75
+yan zhuang cun cun wei hui	闫庄村村委会	75
+yan zhuang cun wei hui	烟庄村委会	75

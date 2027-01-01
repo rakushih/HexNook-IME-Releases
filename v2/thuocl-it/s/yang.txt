@@ -1,0 +1,8 @@
+yang shi shu xing	样式属性	268
+yang hui san jiao	杨辉三角	237
+yang tiao	样条	220
+yang hui san jiao xing	杨辉三角形	171
+yang tiao qu xian	样条曲线	158
+yang ben xie fang cha	样本协方差	126
+yang tiao qu mian	样条曲面	76
+yang ben qu jian	样本区间	67

@@ -1,0 +1,27 @@
+hui e	灰鹅	139
+hui bo lao	灰伯劳	96
+hui cha	灰插	96
+hui die ke	灰蝶科	95
+hui bai xiong	灰白熊	91
+hui ci can	灰刺参	90
+hui ba wo niu	灰巴蜗牛	88
+hui bei ou	灰背鸥	88
+hui fu xiu yan niao	灰腹绣眼鸟	88
+hui ou	灰鸥	88
+hui han ta	灰旱獭	82
+hui jing ke	灰鲸科	75
+hui bei bo lao	灰背伯劳	74
+hui chi ye e	灰翅夜蛾	72
+hui de zhong ying	灰地种蝇	72
+hui hou zhen wei yu yan	灰喉针尾雨燕	66
+hui jiao liu ying	灰脚柳莺	66
+hui yu liao	鮰鱼料	66
+hui bei da wu shu	灰背大鼯鼠	61
+hui chi ou	灰翅鸥	61
+hui chi zao mei	灰翅噪鹛	61
+hui feng niao	辉风鸟	61
+hui juan ju	灰鹃鵙	61
+hui she mao can	灰蛇锚参	61
+hui tui bai tun ye hou	灰腿白臀叶猴	61
+hui zhang bi yuan	灰长臂猿	61
+hui zhang jiao tian niu	灰长角天牛	61

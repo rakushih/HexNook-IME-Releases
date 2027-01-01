@@ -1,0 +1,20 @@
+lun jiao	伦教	240
+lun chuan ma tou	轮船码头	158
+lun gui lu	伦桂路	141
+lun tou cun	仑头村	141
+lun jiao jie dao ban	伦教街道办	140
+lun jiao yi yuan	伦教医院	140
+lun long	伦龙	134
+lun cang zhen	仑苍镇	130
+lun du lu	轮渡路	130
+lun gong	轮工	111
+lun cang	仑苍	103
+lun jiao mu gong ji xie cheng	伦教木工机械城	100
+lun shang cun	仑上村	100
+lun jiao shi chang	伦教市场	96
+lun shan	仑山	91
+lun jiao gong ye qu	伦教工业区	84
+lun hou cun	仑后村	75
+lun jiao li cun	伦教荔村	75
+lun qian cun	仑前村	75
+lun shan cun	仑山村	75

@@ -1,0 +1,24 @@
+bing tuan yi yuan	兵团医院	174
+bing zhou fan dian	并州饭店	156
+bing bu wa hu tong	兵部洼胡同	141
+bing tuan si ling bu	兵团司令部	137
+bing ma si hu tong	兵马司胡同	131
+bing tuan yi mu chang	兵团一牧场	117
+bing gang	兵港	113
+bing tang	冰塘	113
+bing suo	丙所	106
+bing jiao kou hu tong xi kou	冰窖口胡同西口	103
+bing tuan ba shi san tuan	兵团八十三团	103
+bing tuan nong yi shi shi san tuan	兵团农一师十三团	96
+bing tuan san jian	兵团三建	96
+bing tuan yi tuan	兵团一团	96
+bing cuo	丙厝	91
+bing di xiang	丙底乡	84
+bing ma ying	兵马营	84
+bing tuan nong yi shi jiu tuan	兵团农一师九团	84
+bing tuan qi shi jiu tuan	兵团七十九团	84
+bing tuan huang tian nong chang	兵团黄田农场	75
+bing tuan huo jian nong chang	兵团火箭农场	75
+bing tuan qi tai nong chang	兵团奇台农场	75
+bing xi shang chang	并西商场	75
+bing zhou	丙州	75

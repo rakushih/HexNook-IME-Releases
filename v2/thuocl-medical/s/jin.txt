@@ -1,0 +1,88 @@
+jin ji jiu yuan	紧急救援	996
+jin huang se pu tao qiu jun	金黄色葡萄球菌	528
+jin lian hua	金莲花	310
+jin shu zhi jia	金属支架	301
+jin zhong	近中	287
+jin gang wan an	金刚烷胺	273
+jin mei su	金霉素	222
+jin xian lian	金线莲	221
+jin mo yan	筋膜炎	218
+jin gang yi an	金刚乙胺	210
+jin yu	浸浴	209
+jin ruan	浸软	208
+jin ying zi	金樱子	196
+jin qian cao	金钱草	192
+jin sang zi hou bao	金嗓子喉宝	186
+jin yin hua lou	金银花露	185
+jin zhang xing tou tong	紧张性头痛	180
+jin jin	金津	175
+jin kui shen qi wan	金匮肾气丸	162
+jin mei su yan gao	金霉素眼膏	162
+jin gu teng tong	筋骨疼痛	150
+jin shu tao ci	金属陶瓷	145
+jin zhang zheng	紧张症	140
+jin sang zi hou pian	金嗓子喉片	121
+jin shui bao jiao nang	金水宝胶囊	113
+jin ying shou wu zhi	金樱首乌汁	110
+jin suo gu jing wan	金锁固精丸	108
+jin lian qing re pao teng pian	金莲清热泡腾片	105
+jin pao zu	浸泡足	105
+jin guo lan	金果榄	98
+jin bei tan hai qing ke li	金贝痰咳清颗粒	94
+jin hua yi chuan xue	进化遗传学	94
+jin xing xing gu hua xing ji yan	进行性骨化性肌炎	94
+jin ji jiao nang	金鸡胶囊	90
+jin qiao mai pian	金荞麦片	90
+jin xian diao hu lu	金线吊葫芦	90
+jin gu lian jiao nang	金骨莲胶囊	86
+jin fo zhi tong wan	金佛止痛丸	81
+jin shui bao pian	金水宝片	81
+jin wu gu tong jiao nang	金乌骨通胶囊	81
+jin gang teng jiao nang	金刚藤胶囊	75
+jin lian hua jiao nang	金莲花胶囊	75
+jin ling gan mao pian	金羚感冒片	75
+jin mei su ruan gao	金霉素软膏	75
+jin xing xing he shang xing ma bi	进行性核上性麻痹	75
+jin yin hua han pian	金银花含片	75
+jin zhan yin pan	金盏银盘	75
+jin ci can jiu zheng he ji	金刺参九正合剂	68
+jin ji pian	金鸡片	68
+jin lian hua ruan jiao nang	金莲花软胶囊	68
+jin ze guan xin jiao nang	金泽冠心胶囊	68
+jin fang gan mao ke li	金防感冒颗粒	60
+jin gang jiao nang	金刚胶囊	60
+jin hou jian pen wu ji	金喉健喷雾剂	60
+jin lian qing re ke li	金莲清热颗粒	60
+jin ling zi san	金铃子散	60
+jin mei qing shu ke li	金梅清暑颗粒	60
+jin pu su zhu she ye	金葡素注射液	60
+jin qi jiang tang jiao nang	金芪降糖胶囊	60
+jin si tao gan	金丝桃苷	60
+jin yin hua ke li	金银花颗粒	60
+jin ying	金樱	60
+jin zhen kou fu ye	金振口服液	60
+jin fu kang kou fu ye	金复康口服液	48
+jin gang teng ruan jiao nang	金刚藤软胶囊	48
+jin guan yuan	金观源	48
+jin hua ming mu wan	金花明目丸	48
+jin ju ye	金橘叶	48
+jin jun ling jiao nang	金菌灵胶囊	48
+jin li da ke li	津力达颗粒	48
+jin long jiao nang	金龙胶囊	48
+jin ming yuan	金明渊	48
+jin niu yan yao	金牛眼药	48
+jin nuo fen	金诺芬	48
+jin qi jiang tang ke li	金芪降糖颗粒	48
+jin que hua jian	金雀花碱	48
+jin ri pai xi yang can han pian	金日牌西洋参含片	48
+jin run xing tu yan	浸润性突眼	48
+jin sang san jie wan	金嗓散结丸	48
+jin shi li de	金世力德	48
+jin shu luo he ji	金属络合剂	48
+jin tie suo	金铁锁	48
+jin wei tai jiao nang	金胃泰胶囊	48
+jin xing xing zhi zhang jiao pi zheng	进行性指掌角皮症	48
+jin yin hua kou fu ye	金银花口服液	48
+jin zhang xing jing shen fen lie zheng	紧张型精神分裂症	48
+jin zhang xing shou suo	紧张性收缩	48
+jin zhi jie ken han shu ye	金栀洁龈含漱液	48

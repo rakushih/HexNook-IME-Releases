@@ -1,0 +1,23 @@
+ting lin	亭林	188
+ting ping xiang	汀坪乡	156
+ting ding	亭顶	152
+ting xiang	汀湘	146
+ting che chang lu kou	停车场路口	134
+ting nan	亭南	134
+ting tao ya yuan	听涛雅苑	121
+ting bei	亭北	106
+ting qian	町前	106
+ting shan	亭山	106
+ting jiao	汀角	103
+ting zi qiao cun	亭子桥村	91
+ting chuan	亭川	84
+ting dian she qu	亭店社区	84
+ting jiao	亭脚	84
+ting cun	汀村	75
+ting ding cun	亭顶村	75
+ting du	亭读	75
+ting he pu xiang	停河铺乡	75
+ting jiang dong lu	汀江东路	75
+ting ka xiang	庭卡乡	75
+ting xi yuan	听溪园	75
+ting zi zhuang	亭自庄	75

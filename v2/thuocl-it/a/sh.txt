@@ -1,0 +1,15 @@
+shjc	守护进程	452
+shxc	守护线程	303
+shc	双缓冲	254
+shcx	守护程序	239
+shlj	沙盒路径	189
+shjz	沙盒机制	186
+shhfx	社会化分享	182
+shc	双缓存	178
+shhmt	社会化媒体	153
+shgcx	社会工程学	144
+shhzj	社会化组件	142
+shzn	审核指南	141
+shxlx	社会心理学	129
+shgd	闪回归档	85
+shrsb	说话人识别	84

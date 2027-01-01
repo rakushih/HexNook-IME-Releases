@@ -1,0 +1,13 @@
+myd	密钥对	300
+mys	模运算	249
+myzd	密钥长度	233
+myjh	密钥交换	217
+mygl	密钥管理	216
+myzs	密钥证书	119
+mygm	蚂蚁感冒	108
+myfwq	密钥服务器	83
+myjl	密钥建立	79
+myfpzx	密钥分配中心	76
+mytg	密钥托管	69
+myjmmy	密钥加密密钥	55
+mydy	密钥短语	53

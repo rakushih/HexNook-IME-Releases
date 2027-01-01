@@ -1,0 +1,28 @@
+shao bai	烧白	214
+shao yang rou	烧羊肉	205
+shao zhou zi	烧肘子	161
+shao mei	稍美	141
+shao yu tou	烧鱼头	141
+shao xing fu ru	绍兴腐乳	140
+shao xing ma ya	绍兴麻鸭	126
+shao xing xiang gao	绍兴香糕	121
+shao fei	烧肺	115
+shao chu ji	烧雏鸡	110
+shao da cong	烧大葱	99
+shao yi zi	烧臆子	85
+shao zi gai er	烧紫盖儿	81
+shao lian tie	烧连帖	74
+shao lin ba bao su	少林八宝酥	74
+shao bin zi	烧槟子	72
+shao zi hong dan	绍子烘蛋	72
+shao kao er pin	烧烤二品	70
+shao tian ya	烧填鸭	63
+shao ji su	烧鸡酥	58
+shao mai su	烧卖酥	58
+shao san wei	烧三味	58
+shao jiao ban pi dan	烧椒拌皮蛋	55
+shao luo han mian jin	烧罗汉面筋	55
+shao su tang	苕酥糖	55
+shao gong hao zi yu	艄公号子鱼	50
+shao ji ding la zi	烧鸡丁辣子	50
+shao wu si	烧五丝	44

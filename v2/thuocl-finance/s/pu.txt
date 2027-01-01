@@ -1,0 +1,13 @@
+pu zhang	普涨	1297
+pu die	普跌	728
+pu tian	普天	609
+pu yin an sheng	浦银安盛	508
+pu yin	浦银	470
+pu li te	普利特	283
+pu min	普民	283
+pu dong jin qiao	浦东金桥	256
+pu yin an sheng ji jin	浦银安盛基金	141
+pu luo gu fen	普洛股份	130
+pu luo kang yu	普洛康裕	130
+pu dong jian she	浦东建设	78
+pu tian zhai	普天债	78

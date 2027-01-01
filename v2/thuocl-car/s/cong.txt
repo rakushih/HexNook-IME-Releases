@@ -1,0 +1,3 @@
+cong dong pan zong cheng	从动盘总成	99
+cong dong yuan zhu chi	从动圆柱齿	36
+cong dong yuan zhu chi lun	从动圆柱齿轮	36

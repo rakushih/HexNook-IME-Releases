@@ -1,0 +1,89 @@
+lan zhou shi	兰州市	457
+lan se gang wan	蓝色港湾	235
+lan xin xian	兰新线	223
+lan gao	岚皋	213
+lan tian lu	蓝天路	213
+lan cang xian	澜沧县	200
+lan dian chang	蓝靛厂	183
+lan qi	蓝旗	181
+lan gao lu	岚皋路	171
+lan pu	兰圃	168
+lan ping xian	兰坪县	167
+lan ting	蓝庭	167
+lan ni tang	烂泥塘	164
+lan tian	兰田	163
+lan a	兰阿	160
+lan tian bin guan	蓝天宾馆	160
+lan ni gou	烂泥沟	157
+lan shi da qiao	澜石大桥	157
+lan tian jie dao	蓝田街道	157
+lan cun	兰村	154
+lan cun lu	蓝村路	148
+lan hua shi chang	兰花市场	146
+lan qi ying	蓝旗营	146
+lan qi ying xiao qu	蓝旗营小区	145
+lan tian cun	蓝田村	145
+lan tian yuan	蓝天园	144
+lan xi yao zu xiang	兰溪瑶族乡	144
+lan yan tie lu	蓝烟铁路	143
+lan gan lu	兰干路	142
+lan qi xin cun	蓝旗新村	141
+lan tian xiang	岚天乡	137
+lan zhang	烂帐	137
+lan yuan she qu	兰园社区	136
+lan rong xiang	兰蓉乡	133
+lan tian hua yuan	蓝天花园	130
+lan qiao ming yuan	蓝桥名苑	129
+lan zhou dong lu	兰州东路	128
+lan biao	览表	125
+lan pu	兰埔	125
+lan tian cun	兰田村	125
+lan cheng zhen	岚城镇	124
+lan xi cun	兰溪村	124
+lan mu xiang	兰木乡	123
+lan hua cun	兰花村	121
+lan shi er lu	澜石二路	121
+lan zhou xi lu	兰州西路	120
+lan cheng lu	兰城路	118
+lan ni qing xiang	烂泥箐乡	118
+lan qiao zhen	兰桥镇	118
+lan xi men	兰溪门	118
+lan gui hua yuan	兰桂花园	115
+lan gao lu qiao	岚皋路桥	113
+lan shan guo ji gong yu	蓝山国际公寓	113
+lan tian xiang	蓝田乡	113
+lan er	蓝二	111
+lan xi xian	兰溪县	111
+lan wa fang	烂瓦房	108
+lan ying xiang	兰英乡	108
+lan shui xiang	岚水乡	106
+lan xi kou cun	兰溪口村	106
+lan an shang cheng	蓝岸尚城	103
+lan gan shi	榄杆市	103
+lan man hu tong	烂缦胡同	103
+lan guan xiang	岚关乡	100
+lan qiao she qu	蓝桥社区	100
+lan tian an cun	蓝田安村	100
+lan cha	兰茶	96
+lan ni hu cun	烂泥湖村	96
+lan ting ya yuan	兰亭雅苑	96
+lan xiang xin cun	兰翔新村	96
+lan dian chang zhong lu	蓝靛厂中路	91
+lan gan jie dao	栏杆街道	91
+lan hua xin cun	兰花新村	91
+lan tian jia ri	蓝天假日	91
+lan tian yi shu you er yuan	蓝天艺术幼儿园	91
+lan zhou dao	兰州道	91
+lan cai xiang	兰采乡	84
+lan cheng lu	蓝城路	84
+lan diao qing cheng	蓝调倾城	84
+lan tian yao zu xiang	兰田瑶族乡	84
+lan an xiang	岚安乡	75
+lan de hu	兰德湖	75
+lan jia yuan zi	兰家院子	75
+lan qi ka lun xiang	兰旗卡伦乡	75
+lan qiao zhen	岚桥镇	75
+lan tian cheng shi hua yuan	蓝天城市花园	75
+lan yi zhen	岚漪镇	75
+lan yu xiang	兰峪乡	75
+lan yuan lu	兰苑路	75

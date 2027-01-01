@@ -1,0 +1,5 @@
+sxsj	实习司机	93
+sxcyq	四行程引擎	53
+sxchq	三效催化器	33
+sxfsh	水箱副水壶	33
+sxjd	水箱胶垫	33

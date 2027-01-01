@@ -1,0 +1,47 @@
+duo qi guan gong neng shuai jie	多器官功能衰竭	431
+duo zhi	多指	401
+duo fa xing gu zhe	多发性骨折	301
+duo nang luan chao zong he zheng	多囊卵巢综合征	300
+duo bu bao he zhi fang suan	多不饱和脂肪酸	287
+duo fa xing gu sui liu	多发性骨髓瘤	274
+duo fa shang	多发伤	253
+duo tai ren shen	多胎妊娠	245
+duo fa xing ying hua	多发性硬化	223
+duo neng xing	多能性	213
+duo mei pian	多酶片	185
+duo mao zheng	多毛症	175
+duo xi huan su	多西环素	167
+duo han zheng	多汗症	166
+duo tang yi miao	多糖疫苗	145
+duo ba an shou ti	多巴胺受体	142
+duo fa xing ji yan	多发性肌炎	140
+duo fa xing nao geng sai	多发性脑梗塞	140
+duo fa xing shen jing xian wei liu	多发性神经纤维瘤	139
+duo pan li tong pian	多潘立酮片	133
+duo wei yuan su pian	多维元素片	121
+duo fa xing da dong mai yan	多发性大动脉炎	118
+duo xing xing hong ban	多形性红斑	118
+duo xing xing ri guang zhen	多形性日光疹	116
+duo zhi	多趾	113
+duo pu le jian cha	多普勒检查	110
+duo fa xing shen jie shi	多发性肾结石	101
+duo xi tong wei suo	多系统萎缩	98
+duo ke long kang ti	多克隆抗体	86
+duo mei	多寐	86
+duo xi ta sai zhu she ye	多西他赛注射液	86
+duo pan li tong fen san pian	多潘立酮分散片	81
+duo ba si jing	多巴丝肼	75
+duo ba si jing pian	多巴丝肼片	68
+duo liu bing du	多瘤病毒	68
+duo sheng chi	多生齿	68
+duo tang tie fu he wu jiao nang	多糖铁复合物胶囊	68
+duo wei yuan su jiao nang	多维元素胶囊	60
+duo dong ning jiao nang	多动宁胶囊	48
+duo fa xing zhi fang liu	多发性脂肪瘤	48
+duo suo cha jian zhu she ye	多索茶碱注射液	48
+duo tang tie jiao nang	多糖铁胶囊	48
+duo wei tie kou fu rong ye	多维铁口服溶液	48
+duo xi lin zhi xian dan jian	多烯磷脂酰胆碱	48
+duo xi suan yi zhi	多烯酸乙酯	48
+duo xi zi shan chun	多烯紫杉醇	48
+duo xi zi shan chun	多西紫杉醇	48

@@ -1,0 +1,38 @@
+fang fa diao yong	方法调用	625
+fang fa can shu	方法参数	446
+fang wen wang luo	访问网络	398
+fang fa qu	方法区	382
+fang fa lei	方法类	367
+fang wen xiu shi fu	访问修饰符	329
+fang wen gong xiang	访问共享	328
+fang wen zhe mo shi	访问者模式	285
+fang wen quan	访问权	277
+fang wen xian zhi	访问限制	263
+fang wen ji bie	访问级别	253
+fang han shu	仿函数	245
+fang wen lei xing	访问类型	238
+fang huo qiang pei zhi	防火墙配置	236
+fang wen kong zhi lie biao	访问控制列表	232
+fang wen chong tu	访问冲突	228
+fang wen biao	访问表	227
+fang xiang xiang liang	方向向量	204
+fang wen xu ke	访问许可	201
+fang xiang chuan gan qi	方向传感器	179
+fang wen shou quan	访问授权	172
+fang zhen cheng xu	仿真程序	161
+fang fa nei bu lei	方法内部类	157
+fang zhu ru	防注入	142
+fang wen ju zhen	访问矩阵	129
+fang yu shi bian cheng	防御式编程	129
+fang fa zong he	方法综合	125
+fang wen zhou qi	访问周期	123
+fang wen ju bu xing	访问局部性	109
+fang wen te quan	访问特权	105
+fang xin lang wei bo	仿新浪微博	105
+fang xiang xing guang yuan	方向性光源	85
+fang hu ti xi	防护体系	83
+fang qi xu lie	放弃序列	81
+fang bing du cheng xu	防病毒程序	75
+fang an ding zhi	方案定制	67
+fang xing xiang su	方形像素	62
+fang she xing he su	放射性核素	58

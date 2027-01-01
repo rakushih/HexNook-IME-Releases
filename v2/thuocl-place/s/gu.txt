@@ -1,0 +1,186 @@
+gu si chou zhi lu	古丝绸之路	308
+gu yuan shi	固原市	280
+gu cun	顾村	264
+gu an	固安	256
+gu shi	固始	241
+gu jiao shi	古交市	240
+gu yi yuan	古猗园	235
+gu lou fa yuan	鼓楼法院	222
+gu tian er lu	古田二路	221
+gu gang	古港	217
+gu du	古渡	214
+gu tian si lu	古田四路	207
+gu lou qu wei	鼓楼区委	206
+gu cuo	古厝	202
+gu tian lu	古田路	202
+gu jian	古鉴	188
+gu dai lu	顾戴路	187
+gu lou dong da jie	鼓楼东大街	186
+gu tian san lu	古田三路	185
+gu tian yi lu	古田一路	183
+gu keng	古坑	180
+gu nan	古南	174
+gu ya ju	古崖居	174
+gu bei lu	古北路	173
+gu dun	古墩	173
+gu jiang	古将	170
+gu shui	谷水	163
+gu shan cun	孤山村	161
+gu yuan de qu	固原地区	158
+gu han lu	古汉路	156
+gu lou nan jie	鼓楼南街	156
+gu cheng gong yuan	古城公园	155
+gu qiao	顾桥	155
+gu feng	古枫	149
+gu xiong	古雄	149
+gu tang cun	古塘村	146
+gu an gong ye yuan qu	固安工业园区	145
+gu lu cun	古路村	145
+gu cheng nan jie	古城南街	143
+gu lian hua chi	古莲花池	143
+gu yang lu	古羊路	143
+gu dang xin cun	古荡新村	141
+gu dao tian	古稻田	138
+gu er ban tong gu te	古尔班通古特	138
+gu dian	古店	135
+gu lou cun	古楼村	133
+gu dang xiao qu	古荡小区	132
+gu jia zhuang	顾家庄	132
+gu ao	古坳	131
+gu la xiang	古拉乡	131
+gu lou bei jie	鼓楼北街	131
+gu yang	古洋	130
+gu lou dong jie	鼓楼东街	129
+gu zhuang	顾庄	129
+gu yang zhen	堌阳镇	128
+gu yi lu	古宜路	127
+gu zan	姑咱	127
+gu ce	顾册	125
+gu long cun	古龙村	125
+gu an	古庵	124
+gu tan jie	古潭街	124
+gu xin lu	古新路	124
+gu yuan xian	固原县	124
+gu cheng bei lu	古城北路	123
+gu lang	古朗	123
+gu shan cun	古山村	123
+gu ba	古坝	121
+gu li mu tu jie dao	顾力木图街道	121
+gu shan lu	谷山路	121
+gu fu	古福	120
+gu gou	古沟	120
+gu jiang	古江	120
+gu ling	古岭	120
+gu san zuo	古三座	120
+gu yu xiang	古玉乡	120
+gu xi	谷溪	118
+gu yi	固义	118
+gu zhu cun	顾渚村	118
+gu ji ling	古迹岭	117
+gu lao bei jie dao	古老背街道	117
+gu mo	姑墨	117
+gu shan zhong xue	鼓山中学	117
+gu shan kou	孤山口	115
+gu dong	谷东	113
+gu jia zhai	顾家宅	113
+gu jian cun	古鉴村	113
+gu cheng da yuan	古城大院	111
+gu feng dong	古风洞	111
+gu mei san cun	古美三村	111
+gu yi jing	古遗井	111
+gu yue lu	谷岳路	111
+gu cui lu tian mu shan lu kou	古翠路天目山路口	108
+gu du gong yuan	古渡公园	108
+gu dang wan xin cun	古荡湾新村	106
+gu dui xiang	孤堆乡	106
+gu dun lu nan kou	古墩路南口	106
+gu feng	古丰	106
+gu lou yuan	鼓楼苑	106
+gu shi	姑师	106
+gu wang ji xiang	古王集乡	106
+gu cheng lu she qu	古城路社区	103
+gu chun	古春	103
+gu dang xin cun xi	古荡新村西	103
+gu feng xiang	古丰乡	103
+gu fu	古浮	103
+gu li mei	顾丽梅	103
+gu lou wai da jie nan zhan	鼓楼外大街南站	103
+gu tang cun	谷塘村	103
+gu xue xiang	古学乡	103
+gu dui shan	古堆山	100
+gu hai dao	古海道	100
+gu shan yuan	鼓山苑	100
+gu bei dao	古北道	96
+gu bei xin cheng	古北新城	96
+gu cheng tai jie dao	古城台街道	96
+gu chuan chen lie guan	古船陈列馆	96
+gu dao ling	古道岭	96
+gu mei ba cun	古美八村	96
+gu qia	古恰	96
+gu qiao jie dao	古桥街道	96
+gu si cun	鼓四村	96
+gu xian xiang	古县乡	96
+gu yuan zhi lu	沽源支路	96
+gu zhai mu lao zu xiang	古砦仫佬族乡	96
+gu an qi che zhan	固安汽车站	91
+gu ben	古贲	91
+gu cheng cun	菰城村	91
+gu cuo cun	古厝村	91
+gu dian she qu	古店社区	91
+gu fo xiang	古佛乡	91
+gu jiao gong kuang qu	古交工矿区	91
+gu luo shan xiang	谷罗山乡	91
+gu nan xiang	古南乡	91
+gu shao	古邵	91
+gu xian xiang	故仙乡	91
+gu zhai yao zu xiang	古寨瑶族乡	91
+gu zhu shan	顾渚山	91
+gu cheng di	古城堤	84
+gu cun zhong xue	顾村中学	84
+gu diao qiao	古吊桥	84
+gu dui cun	谷堆村	84
+gu er xiang	古二乡	84
+gu hu cun	古湖村	84
+gu jia ying zhen	顾家营镇	84
+gu jing hang	古井巷	84
+gu lou hua yuan xiao qu	鼓楼花园小区	84
+gu lou ping cun	古楼坪村	84
+gu lou qu wu shan lu	鼓楼区乌山路	84
+gu lou zhen	古露镇	84
+gu mei wu cun	古美五村	84
+gu peng da xia	古彭大厦	84
+gu qu xiang	谷曲乡	84
+gu shi yu cun	古石峪村	84
+gu wa yao	古瓦窑	84
+gu xian cun	古县村	84
+gu xian jie dao	古现街道	84
+gu xian xiang	固县乡	84
+gu zhu	古住	84
+gu cheng hui zu xiang	古城回族乡	75
+gu cheng ju chang	古城剧场	75
+gu cheng nan li she qu	古城南里社区	75
+gu cheng xi lu bei she qu	古城西路北社区	75
+gu cheng xi lu nan she qu	古城西路南社区	75
+gu chun cun	古春村	75
+gu dian xiang	孤店乡	75
+gu fu cun	古浮村	75
+gu fu cun	古福村	75
+gu hang	顾巷	75
+gu jia cun	谷家村	75
+gu jia hang	古家巷	75
+gu jia yuan	顾家园	75
+gu jiang ba ge jie dao	古江巴格街道	75
+gu lang yu qu	鼓浪屿区	75
+gu lin jie	古林街	75
+gu lou wai da jie bei zhan	鼓楼外大街北站	75
+gu lou xi da jie she qu	鼓楼西大街社区	75
+gu lu xiang	古路乡	75
+gu mei xin cun	古美新村	75
+gu men cun	谷门村	75
+gu ta xiang	古塔乡	75
+gu xian cun wei hui	故县村委会	75
+gu xian xiang	固贤乡	75
+gu ying pan cun	古营盘村	75
+gu yuan cun	固院村	75
+gu yuan lu	沽源路	75
+gu zhang xiang	古樟乡	75

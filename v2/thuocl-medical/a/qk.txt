@@ -1,0 +1,11 @@
+qkyx	全科医学	390
+qkl	清开灵	237
+qklzsy	清开灵注射液	178
+qklkfy	清开灵口服液	160
+qklkl	清开灵颗粒	113
+qklrjn	清开灵软胶囊	105
+qkldp	曲克芦丁片	101
+qkljn	清开灵胶囊	86
+qkld	曲克芦丁	75
+qkldjn	曲克芦丁胶囊	60
+qkyxgl	全科医学概论	60

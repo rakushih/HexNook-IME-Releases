@@ -1,0 +1,81 @@
+zheng yi lu	正义路	223
+zheng da guang chang	正大广场	210
+zheng jue si	正觉寺	193
+zheng cun	郑村	177
+zheng dian jie	郑店街	173
+zheng jia zhuang	郑家庄	173
+zheng zhuang	郑庄	169
+zheng gu yi yuan	正骨医院	166
+zheng jia yuan zi	郑家院子	163
+zheng duan	郑段	161
+zheng jia cun	郑家村	158
+zheng mu	郑母	156
+zheng zi xi	正字戏	156
+zheng he mu	郑和墓	155
+zheng li lu	政立路	152
+zheng fa gan xiao	政法干校	145
+zheng yu tong zhong xue	郑裕彤中学	143
+zheng wang fen	郑王坟	142
+zheng tong shun jie	正通顺街	141
+zheng cheng gong ji nian guan	郑成功纪念馆	138
+zheng hang	正巷	138
+zheng xian	郑县	138
+zheng chang zhuang	郑常庄	136
+zheng fu jie	正府街	131
+zheng jia he	郑家河	130
+zheng fu hou yuan	政府后院	129
+zheng ma	整嘛	128
+zheng chang	正场	127
+zheng xin hua yuan	政新花园	127
+zheng qiao	郑桥	124
+zheng yang cun	正阳村	124
+zheng keng cun	郑坑村	123
+zheng yi lu nan kou	正义路南口	121
+zheng zhou dong lu	郑州东路	121
+zheng jia mo cun	郑家磨村	120
+zheng xue lu	正学路	120
+zheng dong zhen	整董镇	117
+zheng ben lu	政本路	113
+zheng cheng gong shi ji	郑成功史迹	113
+zheng dou xiang	正斗乡	113
+zheng liu	郑陆	113
+zheng xi xiang	正西乡	111
+zheng ao	正岙	108
+zheng fu dao	政府道	108
+zheng keng	郑坑	108
+zheng yu	正余	108
+zheng cuo cun	郑厝村	106
+zheng zhuang zi	郑庄子	106
+zheng fu si	正福寺	103
+zheng ke xiang	正科乡	103
+zheng qi xiang	郑旗乡	103
+zheng zhou xi lu	郑州西路	103
+zheng dian jie dao	郑店街道	100
+zheng xing xiang	正兴乡	100
+zheng yang lu bu xing jie	正阳路步行街	100
+zheng yang qiao bei	正阳桥北	100
+zheng biao	正表	96
+zheng dong shang jie	正东上街	96
+zheng ge zhuang	郑戈庄	96
+zheng li lu shi guang lu	政立路市光路	96
+zheng shan xiang	郑山乡	96
+zheng da hua yuan	正大花园	91
+zheng da qi pei	正大汽配	91
+zheng jia ji xiang	郑家集乡	91
+zheng yu jiao	郑玉娇	91
+zheng zong si	正宗寺	91
+zheng guo lu	郑国路	84
+zheng su hang	正素巷	84
+zheng yang he jie dao	正阳河街道	84
+zheng yuan lu	正原路	84
+zheng zhuang zi da jie	郑庄子大街	84
+zheng chang zhuang cun	郑常庄村	75
+zheng da lu xi kou	正大路西口	75
+zheng de xiang	郑地乡	75
+zheng fa xue yuan nan xiao qu	政法学院南校区	75
+zheng fu zhuang	郑福庄	75
+zheng jue hu tong	正觉胡同	75
+zheng keng wei	正坑尾	75
+zheng shang gang	正上岗	75
+zheng sheng xiang	争胜乡	75
+zheng zha zi cun	郑栅子村	75

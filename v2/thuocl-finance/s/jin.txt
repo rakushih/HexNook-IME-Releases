@@ -1,0 +1,45 @@
+jin jiang	锦江	1845
+jin niu	金牛	1845
+jin rong jie	金融界	1756
+jin rong ban	金融办	1708
+jin qiao	金桥	1696
+jin ying	金鹰	1523
+jin cheng	金城	1506
+jin rong cheng	金融城	1296
+jin rong gu	金融股	1183
+jin ding	金鼎	932
+jin ling fan dian	金陵饭店	762
+jin rong bu	金融部	683
+jin rui	金瑞	679
+jin guo	金果	640
+jin di	金帝	624
+jin ling	金岭	579
+jin zhi ling	禁止令	521
+jin zhou gang	锦州港	488
+jin di ji tuan	金地集团	486
+jin jian mi ye	金健米业	461
+jin pu	金普	452
+jin yuan bao	金元宝	389
+jin kui hua	金葵花	333
+jin lu ji tuan	金路集团	304
+jin rong xu ke zheng	金融许可证	304
+jin tong ling	金通灵	270
+jin fei da	金飞达	248
+jin li lai ji tuan	金利来集团	222
+jin rong tou zi bao	金融投资报	207
+jin jiang jiu dian	锦江酒店	195
+jin rong shi	金融市	195
+jin rong shi jie	金融世界	189
+jin bang ji tuan	金榜集团	183
+jin gang	锦港	183
+jin hui ji tuan	金辉集团	183
+jin feng jiu ye	金枫酒业	168
+jin pu ka	金普卡	160
+jin hua	锦化	151
+jin ye gong si	金业公司	130
+jin chao yang ji tuan	金朝阳集团	101
+jin ma tou piao	金马投票	101
+jin rong da jie	金融大街	101
+jin cha ji bian qu yin xing	晋察冀边区银行	78
+jin shan gong ye	金山工业	78
+jin zhou shi hua	锦州石化	78

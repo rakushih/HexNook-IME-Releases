@@ -1,0 +1,187 @@
+sheng ren da	省人大	520
+sheng wei dang xiao	省委党校	372
+sheng xia shi	省辖市	369
+sheng jun qu	省军区	368
+sheng wu jia ju	省物价局	367
+sheng ren min yi yuan	省人民医院	354
+sheng shi qu	省市区	348
+sheng xin	省新	317
+sheng zhong yi yuan	省中医院	300
+sheng bo wu guan	省博物馆	290
+sheng li yi yuan	省立医院	289
+sheng nong ke yuan	省农科院	286
+sheng li lu	胜利路	284
+sheng tu shu guan	省图书馆	279
+sheng xiao fang zong dui	省消防总队	276
+sheng xin wen chu ban ju	省新闻出版局	272
+sheng zhong liu yi yuan	省肿瘤医院	261
+sheng li jie	胜利街	249
+sheng li da jie	胜利大街	236
+sheng er yuan	省二院	223
+sheng zhou shi	嵊州市	222
+sheng ti yu chang	省体育场	213
+sheng ti yu zhong xin	省体育中心	208
+sheng li gong yuan	胜利公园	204
+sheng ming ke xue yuan	生命科学园	203
+sheng ping lu	升平路	198
+sheng hua ju yuan	省话剧院	197
+sheng shi hua yuan	盛世花园	185
+sheng hui shi jia zhuang shi	省会石家庄市	184
+sheng li qiao dong	胜利桥东	184
+sheng hui zheng zhou shi	省会郑州市	182
+sheng deng	圣灯	176
+sheng shi cai	盛世才	176
+sheng ji ji guan yi yuan	省级机关医院	174
+sheng fu lu	省府路	169
+sheng li xiao qu	胜利小区	167
+sheng rong jun yi yuan	省荣军医院	167
+sheng hui xi ning shi	省会西宁市	166
+sheng li da qiao	胜利大桥	166
+sheng yi shu guan	省艺术馆	165
+sheng hui hai kou shi	省会海口市	164
+sheng hui zhang sha shi	省会长沙市	163
+sheng yuan	盛元	163
+sheng ji ci he ni wei si	圣基茨和尼维斯	160
+sheng wu zhi yao chang	生物制药厂	160
+sheng dong	省东	159
+sheng da	生达	157
+sheng li ju yuan	胜利剧院	157
+sheng li xin cun	胜利新村	157
+sheng hui gui yang shi	省会贵阳市	156
+sheng hui tai yuan shi	省会太原市	156
+sheng ti yu chang xi men	省体育场西门	156
+sheng li nan lu	胜利南路	154
+sheng hui kun ming shi	省会昆明市	153
+sheng hui zhang chun shi	省会长春市	152
+sheng jian wei	省建委	152
+sheng he le na	圣赫勒拿	151
+sheng hui he fei shi	省会合肥市	151
+sheng jian san gong si	省建三公司	151
+sheng li bei lu	胜利北路	151
+sheng li lu kou	胜利路口	151
+sheng li dong lu	胜利东路	150
+sheng zheng wu da ting	省政务大厅	148
+sheng lao lun si	圣劳伦斯	147
+sheng luo lun suo	圣洛伦索	147
+sheng shi jia yuan	盛世嘉园	147
+sheng dian ying gong si	省电影公司	146
+sheng hui shen yang shi	省会沈阳市	146
+sheng er ren min yi yuan	省二人民医院	145
+sheng ping jie	升平街	145
+sheng hui nan chang shi	省会南昌市	144
+sheng hui nan jing shi	省会南京市	144
+sheng hui lan zhou shi	省会兰州市	143
+sheng li xi lu	胜利西路	143
+sheng shi ming men	盛世名门	142
+sheng jian liu gong si	省建六公司	141
+sheng nv zi lao jiao suo	省女子劳教所	141
+sheng jing yuan	盛景园	140
+sheng hui cheng dou shi	省会成都市	138
+sheng hui ha er bin shi	省会哈尔滨市	137
+sheng hui wu han shi	省会武汉市	137
+sheng li men	胜利门	137
+sheng tou	剩头	137
+sheng wei zhao dai suo	省委招待所	137
+sheng hui guang zhou shi	省会广州市	136
+sheng hui ji nan shi	省会济南市	136
+sheng ming ke xue guan	生命科学馆	135
+sheng shi hua cheng	盛世华城	135
+sheng shou si	圣寿寺	135
+sheng chan dao	生产道	134
+sheng jiao yu xue yuan	省教育学院	133
+sheng li si lu	胜利四路	131
+sheng long jie	盛隆街	131
+sheng guan du xiao qu	升官渡小区	130
+sheng hui xi an shi	省会西安市	130
+sheng li lu jie dao ban shi chu	胜利路街道办事处	129
+sheng ji	省机	127
+sheng di liu jian yu	省第六监狱	125
+sheng li san lu	胜利三路	125
+sheng cun	生村	124
+sheng li qiao xi	胜利桥西	124
+sheng yi qiu	生意秋	124
+sheng an zhuang gong si	省安装公司	123
+sheng ba ba la	圣芭芭拉	123
+sheng fu	盛富	123
+sheng hui fu zhou shi	省会福州市	121
+sheng shao guan suo	省少管所	121
+sheng ping she qu	升平社区	120
+sheng gong ye xue xiao	省工业学校	118
+sheng li qiao bei	胜利桥北	118
+sheng zhuang cun	省庄村	118
+sheng jun qu you er yuan	省军区幼儿园	117
+sheng jing mao xue xiao	省经贸学校	115
+sheng you yong zhong xin	省游泳中心	115
+sheng jiao tong xue yuan	省交通学院	113
+sheng feng zhen	胜丰镇	111
+sheng hui hang zhou shi	省会杭州市	111
+sheng li er lu	胜利二路	111
+sheng wu jian	省五建	111
+sheng xue zhan	省血站	111
+sheng she ji chang	省射击场	108
+sheng bo ai yi yuan	省博爱医院	106
+sheng fu da lou dong	省府大楼东	106
+sheng jiao tong xue xiao	省交通学校	106
+sheng long lu	盛龙路	106
+sheng pi fu bing yuan	省皮肤病院	106
+sheng qing chun yi yuan	省青春医院	106
+sheng fu da lou xi	省府大楼西	103
+sheng kang	生康	103
+sheng li	盛里	103
+sheng li jie xi kou	胜利街西口	103
+sheng li tun	胜利屯	103
+sheng fu cun	盛富村	100
+sheng mu	省母	100
+sheng pi ai er he mi ke long	圣皮埃尔和密克隆	100
+sheng shi zheng wu zhong xin	省市政务中心	100
+sheng wen	升文	100
+sheng ye da xia	盛业大厦	100
+sheng da hua yuan	盛达花园	96
+sheng hu she qu	圣湖社区	96
+sheng jian cun	生建村	96
+sheng jiao tong ji xiao	省交通技校	96
+sheng yao cai gong si	省药材公司	96
+sheng yao chang	生药厂	96
+sheng zhi fen xiao	省直分校	96
+sheng zhi hu qian xiao qu	省直湖前小区	96
+sheng ge xiang	生格乡	91
+sheng hui nan ning shi	省会南宁市	91
+sheng ji zhen	生机镇	91
+sheng jia wan	盛家湾	91
+sheng jing mao xue yuan	省经贸学院	91
+sheng li yi lu	胜利一路	91
+sheng shui yu xiang	圣水峪乡	91
+sheng tie zhong xiang	生铁冢乡	91
+sheng wan cun	盛湾村	91
+sheng chi xiang	盛池乡	84
+sheng dao zhang yun xian	省道漳云线	84
+sheng gong an xue xiao	省公安学校	84
+sheng ji er da dao	圣基尔达岛	84
+sheng kang xiang	生康乡	84
+sheng li gong xue xiao	省理工学校	84
+sheng li jie rong hua li	胜利街荣华里	84
+sheng ping cun	盛平村	84
+sheng shui dian xin cun yi qu	省水电新村一区	84
+sheng zhai cun	盛宅村	84
+sheng zhuang cun	盛庄村	84
+sheng feng xin cun	胜丰新村	75
+sheng guo ji shang wu xue yuan	省国际商务学院	75
+sheng hai lu	盛海路	75
+sheng hui yin chuan shi	省会银川市	75
+sheng jiang hu tong	绳匠胡同	75
+sheng jie he bing yuan	省结核病院	75
+sheng jin ta jie dao	绳金塔街道	75
+sheng li jie ju wei hui	胜利街居委会	75
+sheng li ju wei hui	胜利居委会	75
+sheng li pi jiu chang	生力啤酒厂	75
+sheng long xiang	升隆乡	75
+sheng mu cao liang zhong fan zhi chang	省牧草良种繁殖场	75
+sheng mu xiang	省母乡	75
+sheng nan hu lao jiao suo	省南湖劳教所	75
+sheng shi ying	盛世营	75
+sheng shui nan da jie	圣水南大街	75
+sheng tao sha hua cheng	圣淘沙花城	75
+sheng tu kang zhen	盛土康镇	75
+sheng tuo la ji chang	省拖拉机厂	75
+sheng xing yuan	盛星苑	75
+sheng yin si	圣音寺	75

@@ -1,0 +1,55 @@
+shun an	顺安	225
+shun qing	顺庆	202
+shun ping	顺平	198
+shun yi gong an fen ju	顺义公安分局	198
+shun feng shan gong yuan	顺峰山公园	193
+shun yi qu yi yuan	顺义区医院	180
+shun de yi zhong	顺德一中	178
+shun chang lu	顺昌路	172
+shun feng shan zhuang	顺峰山庄	162
+shun yi xian	顺义县	157
+shun de xian	顺德县	152
+shun de zhi yuan	顺德职院	151
+shun yi jian cha yuan	顺义检察院	143
+shun de tang chang	顺德糖厂	141
+shun de yi zhong shi yan xue xiao	顺德一中实验学校	137
+shun fan	顺番	134
+shun yi gong shang fen ju	顺义工商分局	128
+shun yi nan cai	顺义南彩	127
+shun yi nan cai qi che zhan	顺义南彩汽车站	127
+shun si tiao	顺四条	124
+shun de yi yuan	顺德医院	121
+shun yi gong yuan	顺义公园	121
+shun yi yi zhong	顺义一中	121
+shun de jia	顺德家	120
+shun yi jiao tong ju	顺义交通局	120
+shun ning dao	顺宁道	113
+shun yi gong lu fen ju	顺义公路分局	111
+shun yi wu zhong	顺义五中	111
+shun feng dao	顺风岛	108
+shun tong dao	顺通道	108
+shun de li jiao qiao	顺德立交桥	103
+shun yi ban bi dian	顺义半壁店	103
+shun xing qiao	顺星桥	100
+shun yi dian shi tai	顺义电视台	96
+shun yi er zhong	顺义二中	96
+shun yi zhong yi yuan	顺义中医院	96
+shun he hui zu	顺河回族	91
+shun yi ying ju yuan	顺义影剧院	91
+shun feng xiang	顺峰乡	84
+shun he cun	顺和村	84
+shun yi dong da qiao	顺义东大桥	84
+shun yi dong da qiao huan dao	顺义东大桥环岛	84
+shun yi tie jiang ying	顺义铁匠营	84
+shun yi xi dan shang chang	顺义西单商场	84
+shun chang lou	顺昌楼	75
+shun de ji gong xue xiao	顺德技工学校	75
+shun he ji zhen	顺河集镇	75
+shun jia lu bian	顺家路边	75
+shun jiang chang	顺江场	75
+shun yi bin he xiao qu	顺义滨河小区	75
+shun yi cai hong qiao	顺义彩虹桥	75
+shun yi he bei cun	顺义河北村	75
+shun yi huo che zhan	顺义火车站	75
+shun yi ma lian dian	顺义马连店	75
+shun yi xin hua shu dian	顺义新华书店	75

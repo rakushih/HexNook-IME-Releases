@@ -1,0 +1,217 @@
+cheng kou	城口	319
+cheng mai	澄迈	316
+cheng shi guang chang	城市广场	316
+cheng de shi	承德市	294
+cheng xin	城新	275
+cheng shi hua yuan	城市花园	273
+cheng jian ji tuan	城建集团	262
+cheng dou da xue	成都大学	261
+cheng zhan huo che zhan	城站火车站	234
+cheng xi ke yun zhan	城西客运站	233
+cheng nan ke yun zhan	城南客运站	231
+cheng hua da dao	成华大道	224
+cheng nan xin qu	城南新区	222
+cheng gong xian	呈贡县	217
+cheng cheng	澄城	215
+cheng jiao cun	城郊村	214
+cheng bei ke yun zhan	城北客运站	213
+cheng shi zhi xin	城市之心	210
+cheng dou wai guo yu xue xiao	成都外国语学校	208
+cheng shi yun dong gong yuan	城市运动公园	202
+cheng jian xue yuan	城建学院	198
+cheng shan tou	成山头	197
+cheng qiao	程桥	196
+cheng fu lu	成府路	193
+cheng shan lu	成山路	190
+cheng shi jia yuan	城市家园	189
+cheng xian jie	成贤街	187
+cheng dou bei lu	成都北路	185
+cheng nan cun	城南村	179
+cheng shan	城山	178
+cheng du lu	成都路	176
+cheng guan zhen zheng fu	城关镇政府	176
+cheng nan qu	城南区	175
+cheng men pai chu suo	城门派出所	173
+cheng guan xiao xue	城关小学	170
+cheng biao	城标	166
+cheng nan da dao	城南大道	166
+cheng ren gong jiao zhan	成仁公交站	166
+cheng nan shi chang	城南市场	164
+cheng nan gong yuan	城南公园	162
+cheng ren jiao yu xue yuan	成人教育学院	161
+cheng dong cun	城东村	160
+cheng bei cun	城北村	157
+cheng dong ke yun zhong xin	城东客运中心	155
+cheng ren lu kou	成仁路口	155
+cheng jia cun	程家村	154
+cheng xi xiao xue	城西小学	153
+cheng chong	枨冲	152
+cheng xi cun	城西村	151
+cheng he cun	城河村	147
+cheng zhong hua yuan	城中花园	145
+cheng tang	成塘	144
+cheng dong da dao	城东大道	143
+cheng en si	承恩寺	143
+cheng jiao yuan	成教院	141
+cheng kang	城康	138
+cheng jie cun	程介村	137
+cheng nei jie dao	城内街道	137
+cheng qu ban shi chu	城区办事处	137
+cheng mai hua qiao nong chang	澄迈华侨农场	135
+cheng nan jie dao ban shi chu	城南街道办事处	135
+cheng tie liu fang zhan	城铁柳芳站	135
+cheng nan kai fa qu	城南开发区	134
+cheng zheng jie jie dao	城正街街道	134
+cheng shi bu luo	城市部落	133
+cheng shi yang guang	城市阳光	133
+cheng tie bei yuan zhan	城铁北苑站	133
+cheng jian zong gong si	城建总公司	131
+cheng ze	承泽	131
+cheng luo lu gong jiao zhan	成洛路公交站	130
+cheng bei you er yuan	城北幼儿园	129
+cheng dou ke che chang	成都客车厂	129
+cheng tou cun	城头村	129
+cheng xiao ling	程晓玲	129
+cheng bei kai fa qu	城北开发区	128
+cheng shi xian feng	城市先锋	128
+cheng tan	澄潭	128
+cheng tian si	承天寺	128
+cheng tie wang jing xi zhan	城铁望京西站	128
+cheng he yuan xiao qu	成和园小区	127
+cheng dou chu kou jia gong qu	成都出口加工区	124
+cheng nan jia yuan	城南嘉园	124
+cheng tie huo ying zhan	城铁霍营站	124
+cheng nan ban shi chu	城南办事处	123
+cheng tie xi er qi zhan	城铁西二旗站	123
+cheng zhuang zhen	城庄镇	123
+cheng hai xian	澄海县	121
+cheng jia zhuang	程家庄	121
+cheng xi gong ye yuan qu	城西工业园区	121
+cheng nei lu	城内路	120
+cheng sheng hua yuan	诚盛花园	120
+cheng zhou	成洲	120
+cheng tie hui long guan zhan	城铁回龙观站	118
+cheng you zi xiang	程油子乡	118
+cheng ba zong zhan	城巴总站	117
+cheng tie long ze zhan	城铁龙泽站	117
+cheng bei yi lu	城北一路	115
+cheng guan gao su shou fei zhan	成灌高速收费站	115
+cheng nan jia yuan bei	城南嘉园北	115
+cheng shou si she qu	成寿寺社区	115
+cheng yi lu	成仪路	115
+cheng bei da qiao	城北大桥	113
+cheng bei qiao	城北桥	113
+cheng nan yi yuan	城南医院	113
+cheng ping man zu xiang	成平满族乡	113
+cheng shou jie	城守街	113
+cheng tie shang de zhan	城铁上地站	113
+cheng bei xin cun	城北新村	111
+cheng dong qi che zhan	城东汽车站	111
+cheng jian da lou	城建大楼	111
+cheng po	城坡	111
+cheng tie li shui qiao zhan	城铁立水桥站	111
+cheng yi	成益	111
+cheng kai jia yuan	城开家园	108
+cheng shan cun	城山村	108
+cheng shang cun	城上村	108
+cheng dong lu kou	城东路口	106
+cheng jia yao cun	程家窑村	106
+cheng luo lu jian cai lu kou	成洛路建材路口	106
+cheng qian cun	城前村	106
+cheng fu lu dong kou	成府路东口	103
+cheng jia shan xiang	程家山乡	103
+cheng nei shi chang	城内市场	103
+cheng shi hu tong	诚实胡同	103
+cheng zi he xiang	承紫河乡	103
+cheng bei cun wei hui	城北村委会	100
+cheng ge zhuang	程戈庄	100
+cheng gou wan	称钩湾	100
+cheng nan cun wei hui	城南村委会	100
+cheng nan hua yuan	城南花园	100
+cheng qu guan li wei yuan hui	城区管理委员会	100
+cheng shou si lu bei kou	成寿寺路北口	100
+cheng tie li yuan zhan	城铁梨园站	100
+cheng wai cun	城外村	100
+cheng xi cun wei hui	城西村委会	100
+cheng bian	埕边	96
+cheng bian cun	埕边村	96
+cheng dong qi che cheng	城东汽车城	96
+cheng dong xiang zheng fu	城东乡政府	96
+cheng jia ying cun	程家营村	96
+cheng jing	成径	96
+cheng mei	呈美	96
+cheng pu tou	程埔头	96
+cheng qiao cun	程桥村	96
+cheng shi hua yuan	城市花苑	96
+cheng shou si lu zhong jie	成寿寺路中街	96
+cheng wen zhen	称文镇	96
+cheng ye lu	成业路	96
+cheng yi lu she qu	成仪路社区	96
+cheng zhuang lu bei kou	程庄路北口	96
+cheng zhuang lu kou dong	程庄路口东	96
+cheng zhuang lu nan kou	程庄路南口	96
+cheng fang jie kou	城坊街口	91
+cheng feng	诚峰	91
+cheng gong	成宫	91
+cheng jian si she qu	城建四社区	91
+cheng jian xin cun	城建新村	91
+cheng jiang qiao	澄江桥	91
+cheng kou she qu	城口社区	91
+cheng lin li	程林里	91
+cheng ming dao	程明道	91
+cheng ping	城坪	91
+cheng qiang yan	城墙岩	91
+cheng shi xin jing	城市心境	91
+cheng shi yuan luo	城市院落	91
+cheng tie tong zhou bei yuan zhan	城铁通州北苑站	91
+cheng tou	埕头	91
+cheng xiang zhong lu	城厢中路	91
+cheng ze cun	承泽村	91
+cheng ze yuan she qu	承泽园社区	91
+cheng zhai xiang	城寨乡	91
+cheng zhou gong ye qu	成洲工业区	91
+cheng zhu cun	成竹村	91
+cheng bei er lu	城北二路	84
+cheng dong ban shi chu	城东办事处	84
+cheng fu lu kou xi	成府路口西	84
+cheng hu lu	澄湖路	84
+cheng jia chuan jie dao	成家川街道	84
+cheng kai guo ji	城开国际	84
+cheng lin zhuang	程林庄	84
+cheng men xi	城门西	84
+cheng nan er cun	城南二村	84
+cheng tie da zhong si zhan	城铁大钟寺站	84
+cheng tie xi zhi men zhan	城铁西直门站	84
+cheng xiang dong lu	城厢东路	84
+cheng yuan shan zhuang	成园山庄	84
+cheng zhong nan	城中南	84
+cheng bei lu jie dao	城北路街道	75
+cheng bi qiao	澄碧桥	75
+cheng bu	城埠	75
+cheng cun cun wei hui	程村村委会	75
+cheng dong ti yu zhong xin	城东体育中心	75
+cheng en hu tong	承恩胡同	75
+cheng fang xiang	程坊乡	75
+cheng feng cun	诚峰村	75
+cheng feng zhuang	乘风庄	75
+cheng fu lu kou nan	成府路口南	75
+cheng ge zhuang	程各庄	75
+cheng huang hang	城隍巷	75
+cheng jiang cun	澄江村	75
+cheng lin dao jia hua xin yuan	成林道嘉华新苑	75
+cheng nan fen she	城南分社	75
+cheng nan jia yuan bei	城南家园北	75
+cheng ping cun	澄坪村	75
+cheng ping cun	诚平村	75
+cheng ping yuan she qu	承平园社区	75
+cheng ren lu sha he da qiao	成仁路沙河大桥	75
+cheng sha qiao	澄沙桥	75
+cheng shi jia ri guang chang	城市假日广场	75
+cheng shi liu huan lu	城市六环路	75
+cheng tai xiang	城台乡	75
+cheng tie shuang qiao zhan	城铁双桥站	75
+cheng tie wu dao kou zhan	城铁五道口站	75
+cheng xi da qiao	城西大桥	75
+cheng xiang xi lu	城厢西路	75
+cheng zai	城仔	75
+cheng ze yuan	承泽苑	75

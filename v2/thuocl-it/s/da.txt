@@ -1,0 +1,60 @@
+da xiao xie min gan	大小写敏感	377
+da yin ri zhi	打印日志	306
+da xiao xie bu min gan	大小写不敏感	303
+da shu ju fen xi	大数据分析	287
+da jian huan jing	搭建环境	279
+da shu ju shi dai	大数据时代	278
+da shu ju chu li	大数据处理	276
+da bao gong ju	打包工具	275
+da xiao xie zhuan huan	大小写转换	275
+da kai cai dan	打开菜单	273
+da zheng shu	大整数	268
+da kai cheng xu	打开程序	267
+da shu ju ji shu	大数据技术	246
+da bao fa bu	打包发布	237
+da xiao duan	大小端	233
+da gen dui	大根堆	228
+da jian kai fa huan jing	搭建开发环境	225
+da kai dui hua kuang	打开对话框	221
+da duan mo shi	大端模式	217
+da wen jian shang chuan	大文件上传	213
+da shu ju ping tai	大数据平台	211
+da kai bian ji qi	打开编辑器	201
+da duan zi jie xu	大端字节序	197
+da jian fu wu qi	搭建服务器	193
+da yin lu jing	打印路径	191
+da xing wang zhan jia gou	大型网站架构	188
+da shu ju cun chu	大数据存储	180
+da shu xiang jia	大数相加	172
+da yin fu wu qi	打印服务器	172
+da xing ji suan ji	大型计算机	169
+da xiao duan mo shi	大小端模式	165
+da jian wang zhan	搭建网站	163
+da shu cheng fa	大数乘法	162
+da shu yun suan	大数运算	148
+da yin xuan xiang	打印选项	147
+da zheng shu cheng fa	大整数乘法	145
+da shu ju jia gou	大数据架构	141
+da shu ju kai fa	大数据开发	139
+da jian bo ke	搭建博客	136
+da yin tu xing	打印图形	135
+da shu ju gong ju	大数据工具	132
+da kai zhu ye	打开主页	129
+da shu ju guan li	大数据管理	126
+da shu ju kuang jia	大数据框架	117
+da shu ju ke shi hua	大数据可视化	110
+da shu ju an quan	大数据安全	105
+da fei bo shu	大菲波数	104
+da zheng shu jia fa	大整数加法	104
+da rong liang cun chu qi	大容量存储器	101
+da shu ju suan fa	大数据算法	100
+da shu ju yun ji suan	大数据云计算	95
+da shu ti	大数题	92
+da yin zhi liang	打印质量	92
+da shu ju fang an	大数据方案	91
+da kai you jian cai dan	打开右键菜单	89
+da ping mu xian shi qi	大屏幕显示器	77
+da shu gao jing du	大数高精度	69
+da yu sou suo	大于搜索	65
+da xing wen li	大型纹理	62
+da shu ju pei xun	大数据培训	57

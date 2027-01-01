@@ -1,0 +1,6 @@
+gas	瓜氨酸	163
+gas	胱氨酸	162
+gaxztm	谷氨酰转肽酶	110
+gaxzym	谷氨酰转移酶	75
+gaszjz	胱氨酸贮积症	68
+gasnz	胱氨酸尿症	48

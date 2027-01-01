@@ -1,0 +1,37 @@
+hu die mian	蝴蝶面	170
+hu guo si xiao chi	护国寺小吃	166
+hu jiao bing	胡椒饼	149
+hu pi jian jiao	虎皮尖椒	141
+hu nan la rou	湖南腊肉	133
+hu die hai can	蝴蝶海参	117
+hu luo bo dan gao	胡萝卜蛋糕	110
+hu pi dan gao	虎皮蛋糕	106
+hu pi mao dou fu	虎皮毛豆腐	99
+hu pi hua sheng	虎皮花生	92
+hu rou	烀肉	92
+hu lu ba jiao	葫芦巴胶	80
+hu pao su huo tui	虎跑素火腿	79
+hu tu ji	糊涂鸡	78
+hu lan jia yu	烀烂甲鱼	77
+hu lu da ji chi zi	葫芦大吉翅子	77
+hu po suan er na	琥珀酸二钠	75
+hu shan cha	虎山茶	75
+hu die gua	蝴蝶瓜	73
+hu zhou rou zong	湖州肉粽	70
+hu jiao bo shi	胡椒博士	69
+hu cai dan	湖彩蛋	67
+hu luo bo can bao	胡萝卜餐包	67
+hu luo bo pai gu tang	胡萝卜排骨汤	67
+hu zhang jin si mian	虎掌金丝面	67
+hu hu you cha	壶壶油茶	65
+hu nan la yu	湖南腊鱼	58
+hu pi shu zi rou	虎皮梳子肉	58
+hu tao dou fu geng	胡桃豆腐羹	55
+hu zhou da hun tun	湖州大馄饨	55
+hu pi xiang rou	虎皮香肉	50
+hu jiao hai can tang	胡椒海参汤	44
+hu jiao sheng jiang gun zhu shou rou	胡椒生姜滚猪瘦肉	44
+hu jiao xi hong shi	胡椒西红柿	44
+hu nan you lin ji	湖南油淋鸡	44
+hu pi he tao ren	虎皮核桃仁	44
+hu pi hui ji ding	虎皮烩鸡丁	44

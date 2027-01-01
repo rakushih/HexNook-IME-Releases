@@ -1,0 +1,99 @@
+yao cai shi chang	药材市场	222
+yao jiang	姚江	221
+yao hua lu	耀华路	217
+yao li	窑里	203
+yao cai gong si	药材公司	196
+yao hua	尧化	175
+yao lu di	腰路堤	173
+yao jia cun	姚家村	171
+yao shang	窑上	170
+yao wang dong	药王洞	165
+yao zhuang	姚庄	162
+yao qian	要前	157
+yao jia ling	姚家岭	152
+yao qian	窑前	151
+yao wan jie dao	窑湾街道	149
+yao jia zhuang	姚家庄	148
+yao tou cun	窑头村	148
+yao tai cun	瑶台村	141
+yao zhuang cun	姚庄村	136
+yao jia hang	姚家巷	135
+yao po	窑坡	132
+yao po shan	窑坡山	132
+yao shi zhen	腰市镇	132
+yao jing	姚敬	131
+yao hua xin cun	尧化新村	130
+yao xin	尧新	130
+yao jia wan	姚家湾	128
+yao tang	尧塘	128
+yao fang men	姚坊门	127
+yao jiang gong yuan	姚江公园	127
+yao zu feng qing yuan	瑶族风情园	127
+yao jia ling cun	姚家岭村	125
+yao jia yu	姚家峪	124
+yao jiang fu cun	耀江福村	124
+yao wu yuan	药物园	124
+yao zi tou xiang	窑子头乡	124
+yao gang	姚港	117
+yao jia xiao qu	姚家小区	117
+yao shang	尧上	115
+yao jiang guang xia	耀江广厦	113
+yao ping xiang	姚坪乡	113
+yao zhuang	腰庄	113
+yao jia ying	姚家营	111
+yao jia yuan xi li	姚家园西里	111
+yao wa hu qiao dong	窑洼湖桥东	111
+yao zhuang cun	腰庄村	108
+yao chen	尧辰	106
+yao sheng	尧胜	106
+yao cun cun	姚村村	103
+yao jia yuan bei yi lu	姚家园北一路	103
+yao jia yuan xi kou	姚家园西口	103
+yao hai qu gong ye yuan	瑶海区工业园	100
+yao lin mao dou zhen	腰林毛都镇	100
+yao qian cun	窑前村	100
+yao tang xiang	幺塘乡	100
+yao wu hu tong	耀武胡同	100
+yao chang cun	窑场村	96
+yao chang cun	药场村	96
+yao jia yuan dong	姚家园东	96
+yao jia zhuang xiang	要家庄乡	96
+yao li cun	窑里村	96
+yao lu yao zu xiang	瑶麓瑶族乡	96
+yao meng jie dao	姚孟街道	96
+yao shan cun	尧山村	96
+yao shi er cun	尧石二村	96
+yao suo xiang	尧梭乡	96
+yao tian	瑶田	96
+yao yang	尧阳	96
+yao jia ba cun	姚家坝村	91
+yao jia yuan xi	姚家园西	91
+yao jian xin cun	尧建新村	91
+yao shui xiang	尧水乡	91
+yao zhou	姚州	91
+yao zhuang xiang	腰庄乡	91
+yao an xin cun	尧安新村	84
+yao an zhen xiang	摇鞍镇乡	84
+yao ge zhuang	姚哥庄	84
+yao gu shan	腰鼓山	84
+yao hua chuang jian da xia	耀华创建大厦	84
+yao jiang da jiu dian	耀江大酒店	84
+yao lin lu	瑶琳路	84
+yao long ji tuan	耀隆集团	84
+yao nv zi	幺女子	84
+yao ping	瑶坪	84
+yao shan yao zu xiang	瑶山瑶族乡	84
+yao bao jie dao	腰堡街道	75
+yao huan lu	瑶环路	75
+yao jia qiao	姚家桥	75
+yao jia qiao cun	姚家桥村	75
+yao jiang cun	姚江村	75
+yao jiang hu tong	姚江胡同	75
+yao liu qiao hui zu xiang	幺六桥回族乡	75
+yao ping xiang	窑坪乡	75
+yao qiong cun	瑶琼村	75
+yao shan hua yuan	窑山花园	75
+yao shi tou cun	钥匙头村	75
+yao tou xiang	窑头乡	75
+yao wu cun	瑶坞村	75
+yao yuan cun	窑院村	75

@@ -1,0 +1,13 @@
+sd	收当	255
+sd	售定	240
+sdxt	设定信托	77
+sdgxq	属地管辖权	68
+sdcw	手段错误	46
+sdyf	事断于法	40
+sdf	四定法	31
+sdjbf	三段警备法	29
+sdxsfj	邵东县司法局	25
+sdbnf	手段不能犯	23
+sdxwgf	师德行为规范	21
+sdygg	试点与改革	21
+sdfg	宋代法规	20

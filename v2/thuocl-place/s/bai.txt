@@ -1,0 +1,373 @@
+bai huo da lou	百货大楼	285
+bai shan shi	白山市	259
+bai hua yuan	百花园	253
+bai cheng shi	白城市	251
+bai yun lu	白云路	243
+bai lu zhou	白鹭洲	241
+bai ma si	白马寺	229
+bai sha xian	白沙县	227
+bai zi wan	百子湾	222
+bai sha lu	白沙路	217
+bai shui zhai	白水寨	217
+bai yang	白洋	212
+bai shu lin	柏树林	211
+bai ta si	白塔寺	211
+bai shi zhou	白石洲	208
+bai zhi fang	白纸坊	208
+bai jia zhuang	白家庄	203
+bai ma cun	白马村	201
+bai shi cun	白石村	200
+bai shi qiao	白石桥	200
+bai hua cun	百花村	199
+bai ma he	白马河	196
+bai shi lu	白石路	196
+bai yun da dao bei	白云大道北	194
+bai yun bin guan	白云宾馆	192
+bai sha cun	白沙村	191
+bai yun ting	白云亭	191
+bai sha jing	白沙井	189
+bai yun cun	白云村	188
+bai long gang	白龙港	187
+bai hua guang chang	百花广场	184
+bai yun dong	白云洞	184
+bai sheng gou wu zhong xin	百盛购物中心	183
+bai xiang jie	白象街	183
+bai yun zai	白云仔	181
+bai he hua yuan	百合花园	179
+bai wan zhuang	百万庄	179
+bai yun shen chu	白云深处	179
+bai yun si	白云寺	176
+bai ma qiao	白马桥	174
+bai shi qiao nan	白石桥南	174
+bai guo cun	白果村	173
+bai guo shu	白果树	172
+bai shu cun	柏树村	172
+bai hua zhong xin zhan	百花中心站	170
+bai yun hua yuan	白云花园	170
+bai hu zhi cheng	百湖之城	169
+bai lou	白楼	167
+bai shi tou	白石头	166
+bai wang shan sen lin gong yuan	百望山森林公园	166
+bai yang tang	白羊塘	166
+bai jing fang hang	百井坊巷	165
+bai jia	柏加	164
+bai xin	百新	163
+bai zhuang	白庄	163
+bai cun	白村	162
+bai he qi yuan	白鹤憩园	162
+bai shui cun	白水村	162
+bai he cun	白鹤村	161
+bai xi	柏溪	161
+bai yu	白雨	161
+bai ye	白叶	160
+bai nao hui dian nao cheng	百脑汇电脑城	159
+bai yun qu yi yuan	白云区医院	159
+bai zi wan jia yuan	百子湾家园	158
+bai lian cun	白莲村	157
+bai ma miao	白马庙	157
+bai yun suo dao	白云索道	157
+bai yun shan jiao	白云山脚	156
+bai yun song tao	白云松涛	156
+bai yun kuang qu	白云矿区	155
+bai long cun	白龙村	154
+bai mao ping xiang	白毛坪乡	154
+bai pen yao	白盆窑	154
+bai he lin	白鹤林	153
+bai ma nan lu	白马南路	153
+bai du	白渡	152
+bai yun shan zhi yao chang	白云山制药厂	151
+bai zi xi	白字戏	151
+bai qiao da jie	白桥大街	149
+bai se qi yi ji nian guan	百色起义纪念馆	149
+bai shan cun	白山村	148
+bai ta ling	白塔岭	148
+bai sha hu	白沙湖	147
+bai yang cun	白杨村	147
+bai sha zhong xue	白沙中学	146
+bai long miao	白龙庙	145
+bai ping	白坪	145
+bai se xue yuan	百色学院	145
+bai sha quan	白沙泉	145
+bai yang lu	白杨路	145
+bai yun she qu	白云社区	145
+bai cheng	柏城	144
+bai du qiao	白渡桥	144
+bai he gong yu	百合公寓	144
+bai yun xiao qu	白云小区	143
+bai yun yuan	白云园	143
+bai ma gong yu	白马公寓	142
+bai ni cun	白泥村	142
+bai yun an	白云庵	142
+bai yuan	白园	141
+bai yun lou	白云楼	141
+bai se shui li shu niu	百色水利枢纽	140
+bai di lu	白堤路	139
+bai ge zhuang	白各庄	138
+bai se qi yi ji nian bei	百色起义纪念碑	138
+bai yun xin yu	白云新寓	138
+bai hua cun	白花村	137
+bai po	柏坡	137
+bai yu cun	白玉村	137
+bai zhang dong lu	百丈东路	137
+bai jie xiang	白界乡	136
+bai lai	白濑	135
+bai ni keng	白坭坑	135
+bai xi cun	白溪村	135
+bai jia hu hua yuan	百家湖花园	132
+bai sha yi	白沙一	132
+bai min	白敏	131
+bai ma xin cun	白马新村	129
+bai yin bao li ge ga cha	白音宝力格嘎查	129
+bai yuan	百源	129
+bai fu	白浮	128
+bai gao	白搞	128
+bai pu	白蒲	128
+bai yang cun	白洋村	128
+bai yang shan	白羊山	128
+bai chun yuan jie dao	百春园街道	127
+bai gang	白岗	127
+bai wan zhuang xi she qu	百万庄西社区	125
+bai lu bin guan	白鹭宾馆	124
+bai ma yan	白马堰	124
+bai shi gang	白石岗	124
+bai si jie	白丝街	124
+bai wang xiang	白王乡	124
+bai zi ke li ke	柏孜克里克	124
+bai cheng lu	白城路	123
+bai dao yu	白道峪	123
+bai du lu	白渡路	123
+bai he guo yuan	百合果园	123
+bai jia xiang	白家乡	123
+bai li lu	白丽路	123
+bai shan tai	百善台	123
+bai shi er dao	白石二道	123
+bai shun hu tong	百顺胡同	123
+bai yun	白芸	123
+bai yun shan lu	白云山路	123
+bai zhi xi	柏枝溪	123
+bai guo hang	白果巷	121
+bai he xin cun	白鹤新村	121
+bai sha tang	白沙塘	121
+bai shan cun	柏山村	121
+bai shu hu tong	柏树胡同	121
+bai zhu shan	白竹山	121
+bai cheng jing ji kai fa qu	白城经济开发区	120
+bai guo shu	柏果树	120
+bai jia lu kou	白家路口	120
+bai shi da hua yuan	百仕达花园	120
+bai shi tang	白石塘	120
+bai yang zhai	白杨寨	120
+bai yun shan zhuang	白云山庄	120
+bai fang	白坊	118
+bai ma yan	白马岩	118
+bai teng tou	白藤头	118
+bai tu yao xiang	白土窑乡	118
+bai jia bao	白家堡	117
+bai ma dong	白马洞	117
+bai qi	百崎	117
+bai yun da xia	白云大厦	117
+bai lu si	白鹿寺	115
+bai shi qiao dong	白石桥东	115
+bai tou li xiang	白头里乡	115
+bai yang shan cun	白羊山村	115
+bai ye cun	柏叶村	115
+bai yun miao pu	白云苗圃	115
+bai guo shu xia	白果树下	113
+bai sha ba	白沙坝	113
+bai sha keng	白沙坑	113
+bai shui si	白水寺	113
+bai xiao bo	白小波	113
+bai yun nong pi shi chang	白云农批市场	113
+bai yun xin cun	白云新村	113
+bai dang hai ren jia	白荡海人家	111
+bai guang lu bei kou	白广路北口	111
+bai kuang	百矿	111
+bai li fang	百里坊	111
+bai miao xin cun	白庙新村	111
+bai ruo	白若	111
+bai shi tou xiang	白石头乡	111
+bai shi zai	白石仔	111
+bai si	白寺	111
+bai song xiang	白松乡	111
+bai yang	白扬	111
+bai zha xiang	白扎乡	111
+bai ba zhen	百巴镇	108
+bai fu	白府	108
+bai jia lou cun	白家楼村	108
+bai jing yuan	百景园	108
+bai lian dong gong yuan	白莲洞公园	108
+bai lou xia	白楼下	108
+bai mu cun	柏木村	108
+bai tai	柏台	108
+bai xin xing fu yuan	百信幸福苑	108
+bai yang he xiang	白杨河乡	108
+bai zhi fang qiao bei	白纸坊桥北	108
+bai he hua fu	百合华府	106
+bai hua gong yu	百花公寓	106
+bai jiu fang	白酒坊	106
+bai lu si	白鹿司	106
+bai shi si dao	白石四道	106
+bai shui hu guan li chu	白水湖管理处	106
+bai yin wu la ga cha	白音乌拉嘎查	106
+bai zhi fang qiao nan	白纸坊桥南	106
+bai zi wan huo che zhan	百子湾火车站	106
+bai zi wan jia yuan dong zhan	百子湾家园东站	106
+bai dang hai xiao qu	白荡海小区	103
+bai fu cun	百福村	103
+bai gang	白港	103
+bai he bei cun	白河北村	103
+bai he shan zhuang	百合山庄	103
+bai hua si lu	百花四路	103
+bai li	白李	103
+bai lin hu tong	柏林胡同	103
+bai ling	百岭	103
+bai mang lian jian zhan	白芒联检站	103
+bai mao hu mian hua yuan zhong chang	白茅湖棉花原种场	103
+bai qi	白奇	103
+bai sang guan zhen	白桑关镇	103
+bai shan zhen zheng fu	百善镇政府	103
+bai shu zhuang	柏树庄	103
+bai xi cun	柏溪村	103
+bai ya	白垭	103
+bai yun xue xiao	白云学校	103
+bai zhu yuan cun	白竹园村	103
+bai bu bin jiang	百步滨江	100
+bai cao zhen	白草镇	100
+bai cheng jie dao	百城街道	100
+bai he ji xiang	柏鹤集乡	100
+bai ma tan zhen	白马滩镇	100
+bai pu zhong xue	白蒲中学	100
+bai sha dui	白沙堆	100
+bai shi keng	白石坑	100
+bai shui wa	白水洼	100
+bai shun she qu	百顺社区	100
+bai tang xiang	摆塘乡	100
+bai wan	白丸	100
+bai ye cun	白叶村	100
+bai yi	白依	100
+bai zi wan qiao xi	百子湾桥西	100
+bai cao lu tian chen lu kou	百草路天辰路口	96
+bai cao yuan	百草苑	96
+bai dian	白甸	96
+bai feng cun	白凤村	96
+bai he yan	白鹤堰	96
+bai jin bao	白金宝	96
+bai lang yi zu bu lang zu xiang	摆榔彝族布朗族乡	96
+bai lian xin cun	白莲新村	96
+bai long gang	白龙岗	96
+bai ma hu yu cun	白马湖渔村	96
+bai mi cang hu tong	白米仓胡同	96
+bai sha er	白沙二	96
+bai sha zhou xiang	白沙洲乡	96
+bai shen kan te zhen	白什坎特镇	96
+bai shi wo	白石窝	96
+bai shui he cun	白水河村	96
+bai tan she qu	白檀社区	96
+bai wang jia yuan she qu	百旺家苑社区	96
+bai xi she qu	白西社区	96
+bai yi xiang	白依乡	96
+bai yi xiang	百宜乡	96
+bai yin meng gu zu xiang	白银蒙古族乡	96
+bai yun lu zong zhan	白云路总站	96
+bai zi wan qiao dong	百子湾桥东	96
+bai cao lu kou	百草路口	91
+bai cao lu tian he lu kou	百草路天河路口	91
+bai chi he	百尺河	91
+bai di	白荻	91
+bai dian xiang	拜殿乡	91
+bai ga xiang	白嘎乡	91
+bai hua xin cun	百花新村	91
+bai hua yuan	白桦苑	91
+bai jiao gong ye qu	白蕉工业区	91
+bai ling jie	百灵街	91
+bai ni keng cun	白泥坑村	91
+bai ping zhou	白蘋洲	91
+bai qiang cun	白墙村	91
+bai que cun	白雀村	91
+bai shan hu tong	白山胡同	91
+bai shi nan	白石南	91
+bai shu tou	柏树头	91
+bai sui yuan	百岁苑	91
+bai ta an	白塔庵	91
+bai wang xiang	百旺乡	91
+bai xiong xiang	白雄乡	91
+bai ya xiang	白垭乡	91
+bai yi xiang	百益乡	91
+bai yu shan jie dao	白玉山街道	91
+bai yun pei jian gong si	白云配件公司	91
+bai zhi fang hu tong	白纸坊胡同	91
+bai an cun	白垵村	84
+bai cai gou	白菜沟	84
+bai cao lu rao cheng lu kou	百草路绕城路口	84
+bai cao lu xi	百草路西	84
+bai dui xiang	白堆乡	84
+bai fu yuan	百福园	84
+bai hai tun jiu dian	白海豚酒店	84
+bai hai zi zhen	白海子镇	84
+bai hua shan lu kou	百花山路口	84
+bai ji xiang	白鸡乡	84
+bai jia lou qiao dong	白家楼桥东	84
+bai ka ka	白卡卡	84
+bai lou xiang	柏露乡	84
+bai lu yuan	白鹿苑	84
+bai ma guan cun	白马关村	84
+bai mang pu xiang	白芒铺乡	84
+bai mang shan	白芒山	84
+bai qi cun	白奇村	84
+bai sha xi cun	白沙溪村	84
+bai sha yi cun	白沙一村	84
+bai shan si xiang	柏山寺乡	84
+bai shi bei	白石碑	84
+bai shi qiao bei	白石桥北	84
+bai shi tang xiang	白石塘乡	84
+bai shi yan xiang	白石岩乡	84
+bai shui wan cun	白水湾村	84
+bai sui jie	百岁街	84
+bai wan xiang	白湾乡	84
+bai wan zhuang dong kou	百万庄东口	84
+bai xi xiang	白溪乡	84
+bai yang he ha sa ke zu xiang	柏杨河哈萨克族乡	84
+bai yu jie	白玉街	84
+bai yu tan yuan yi chang	白渔潭园艺场	84
+bai yuan jie dao	白源街道	84
+bai yun qiao xi	白云桥西	84
+bai zhu yuan	白竹园	84
+bai biao cun	白彪村	75
+bai fu qiao	白浮桥	75
+bai hai tun guo ji jiu dian	白海豚国际酒店	75
+bai huan jian cai shi chang	百寰建材市场	75
+bai ji ji xie chang	百吉机械厂	75
+bai jia cun cun wei hui	白家村村委会	75
+bai jia dian cun	白家店村	75
+bai jiao zhang tu zhan	白蕉长途站	75
+bai jin hai an hua yuan	白金海岸花园	75
+bai long cun	百龙村	75
+bai ma xiang	百马乡	75
+bai sha zong zhan	白沙总站	75
+bai sheng jie	百胜街	75
+bai sheng yuan	百盛园	75
+bai shi wan yu chang	白石湾浴场	75
+bai si ying xiang	柏寺营乡	75
+bai ta gou cun	白塔沟村	75
+bai tao cun	白桃村	75
+bai tie ba xiang	白铁坝乡	75
+bai tong cun	白潼村	75
+bai tu dian xiang	白土店乡	75
+bai tuo zhen	白驼镇	75
+bai wan quan	白万泉	75
+bai wang jia yuan	百望家苑	75
+bai wang xin cheng	百望新城	75
+bai wang zhuang	白王庄	75
+bai wu zhen	白乌镇	75
+bai xin zhuang	白辛庄	75
+bai yan xiang	柏岩乡	75
+bai yang ping cun	柏杨坪村	75
+bai ye lu kou	百叶路口	75
+bai yin hu shuo zhen	白音胡硕镇	75
+bai yin ta la zhen	白音他拉镇	75
+bai yin te la xiang	白音特拉乡	75
+bai yu si xiang	柏峪寺乡	75
+bai yuan she qu	百源社区	75
+bai zhang keng	百丈坑	75
+bai zhong she qu	白中社区	75
+bai zhu shui cun	白竹水村	75

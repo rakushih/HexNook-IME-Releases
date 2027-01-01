@@ -1,0 +1,23 @@
+ru gao shi	如皋市	269
+ru zhou shi	汝州市	256
+ru zhong	如中	240
+ru yang	汝阳	215
+ru pin chang	乳品厂	181
+ru yi li	如意里	159
+ru shan lu	乳山路	149
+ru gao zhong xue	如皋中学	147
+ru hua	如华	145
+ru gao xian	如皋县	134
+ru shan xian	乳山县	124
+ru jiang	儒江	123
+ru lin ya ju	儒林雅居	117
+ru hai he	如海河	113
+ru yi gong si	如意公司	103
+ru gao shi jing ji kai fa qu	如皋市经济开发区	100
+ru yi kai fa qu guan wei hui	如意开发区管委会	100
+ru mei zhen	如美镇	96
+ru nan jie	汝南街	91
+ru shan xin cun	乳山新村	91
+ru shan	儒山	84
+ru lin she qu	儒林社区	75
+ru yi hu tong	如意胡同	75

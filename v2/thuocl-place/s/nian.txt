@@ -1,0 +1,18 @@
+nian long	年龙	201
+nian gu	年古	200
+nian zi gou	碾子沟	198
+nian zi wan	碾子湾	123
+nian zi zhen	碾子镇	111
+nian ba xiang	碾坝乡	108
+nian li bao	廿里堡	106
+nian long xiang	年龙乡	91
+nian tan cun	埝坛村	91
+nian zi hu tong	碾子胡同	91
+nian dui xiang	年堆乡	84
+nian feng lu	年丰路	84
+nian tan cun	念坛村	84
+nian yu cun	鲇鱼村	84
+nian zhang xiang	碾张乡	84
+nian de xiang	廿地乡	75
+nian er hu tong	碾儿胡同	75
+nian ping cun	碾坪村	75

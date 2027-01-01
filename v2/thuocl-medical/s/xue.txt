@@ -1,0 +1,87 @@
+xue xi chong bing	血吸虫病	462
+xue xiao ban jian shao	血小板减少	416
+xue xiao wei sheng	学校卫生	394
+xue qi xiong	血气胸	389
+xue se su	血色素	365
+xue yu	血瘀	324
+xue hai	血海	311
+xue ye xun huan xi tong	血液循环系统	300
+xue qing xing	血清型	287
+xue ning su	血凝素	267
+xue wei zhu she	穴位注射	262
+xue xiong	血胸	232
+xue xiao ban jian shao xing zi dian	血小板减少性紫癜	230
+xue guan xing tou tong	血管性头痛	220
+xue guan jin zhang su	血管紧张素	218
+xue shuan shuan se	血栓栓塞	208
+xue xiao ban jian shao zheng	血小板减少症	200
+xue guan xing chi dai	血管性痴呆	196
+xue xi bao fen xi	血细胞分析	189
+xue shuan bi sai xing mai guan yan	血栓闭塞性脉管炎	182
+xue xiao ban ji shu	血小板计数	168
+xue qing bai dan bai	血清白蛋白	160
+xue xue	薛雪	160
+xue qing dan bai	血清蛋白	158
+xue sai tong	血塞通	153
+xue zhi ling jiao nang	血脂灵胶囊	147
+xue guan jin zhang su zhuan hua mei	血管紧张素转化酶	145
+xue guan xing shui zhong	血管性水肿	142
+xue hong dan bai bing	血红蛋白病	131
+xue bi jing zhu she ye	血必净注射液	129
+xue guan nei zhi jia	血管内支架	129
+xue fu zhu yu jiao nang	血府逐瘀胶囊	127
+xue hong dan bai dian yong	血红蛋白电泳	127
+xue ye tou xi lv guo	血液透析滤过	127
+xue shuan tong zhu she ye	血栓通注射液	121
+xue shang yi zhi hao	雪上一枝蒿	113
+xue guan cheng xing shu	血管成形术	110
+xue qing dan hong su	血清胆红素	110
+xue fu zhu yu tang	血府逐瘀汤	105
+xue shuan xing mai guan yan	血栓性脉管炎	101
+xue xi chong xing gan ying hua	血吸虫性肝硬化	90
+xue xiao ban wu li zheng	血小板无力症	90
+xue guan wang zhuang xi bao liu	血管网状细胞瘤	86
+xue guan xing xue you bing	血管性血友病	86
+xue guan zhi fang liu	血管脂肪瘤	86
+xue sai tong fen san pian	血塞通分散片	86
+xue sai tong zhu she ye	血塞通注射液	86
+xue dan wei chang wan	雪胆胃肠丸	81
+xue guan yun dong xing bi yan	血管运动性鼻炎	81
+xue jiang zhi huan shu	血浆置换术	81
+xue ning yi zhi shi yan	血凝抑制试验	81
+xue qing xue zhen duan	血清学诊断	81
+xue tuo	血脱	81
+xue zhi tong jiao nang	血滞通胶囊	81
+xue jiang tong xing ban guang an suan	血浆同型半胱氨酸	75
+xue she pu	薛社普	75
+xue zhi kang jiao nang	血脂康胶囊	75
+xue fu zhu yu wan	血府逐瘀丸	68
+xue guan huo xing chang tai	血管活性肠肽	68
+xue guan yi zhi shu	血管移植术	68
+xue qing qiu dan bai	血清球蛋白	68
+xue sai tong jiao nang	血塞通胶囊	68
+xue sai tong ruan jiao nang	血塞通软胶囊	68
+xue ye guan liu qi	血液灌流器	68
+xue you bing xing guan jie yan	血友病性关节炎	68
+xue guan ping hua ji liu	血管平滑肌瘤	60
+xue guan qiu	血管球	60
+xue han zheng	血汗症	60
+xue niao an jiao nang	血尿安胶囊	60
+xue ning mei	血凝酶	60
+xue sai tong di wan	血塞通滴丸	60
+xue shuan xing wei xue guan bing	血栓性微血管病	60
+xue xing bo san xing fei jie he	血行播散型肺结核	60
+xue xu han ning zheng	血虚寒凝证	60
+xue ye bao cun ye	血液保存液	60
+xue ye xue jian yan	血液学检验	60
+xue fu zhu yu kou fu ye	血府逐瘀口服液	48
+xue guan lin ba guan liu	血管淋巴管瘤	48
+xue guan xing zi dian	血管性紫癜	48
+xue jiang dan bai jie he lv	血浆蛋白结合率	48
+xue kang kou fu ye	血康口服液	48
+xue lian zhu she ye	雪莲注射液	48
+xue luo tong jiao nang	血络通胶囊	48
+xue qing bing xing xun ma zhen	血清病性荨麻疹	48
+xue shan wei bao wan	雪山胃宝丸	48
+xue shuan tong jiao nang	血栓通胶囊	48
+xue yuan xing fei nong zhong	血源性肺脓肿	48

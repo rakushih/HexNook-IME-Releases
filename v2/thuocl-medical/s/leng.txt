@@ -1,0 +1,12 @@
+leng cang che	冷藏车	391
+leng lian xi tong	冷链系统	285
+leng cang yun shu	冷藏运输	258
+leng dong ji	冷冻剂	153
+leng que su du	冷却速度	150
+leng dong bao hu ji	冷冻保护剂	101
+leng shang	冷伤	86
+leng qiu dan bai xue zheng	冷球蛋白血症	75
+leng jue	冷厥	60
+leng liao fa	冷疗法	60
+leng dong gan zao fa	冷冻干燥法	48
+leng xian wei dan bai yuan xue zheng	冷纤维蛋白原血症	48

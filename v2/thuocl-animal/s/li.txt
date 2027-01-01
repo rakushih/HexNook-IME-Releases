@@ -1,0 +1,22 @@
+li mu zan niu	利木赞牛	180
+li mu zan rou niu	利木赞肉牛	136
+li xiao shi xin chong	梨小食心虫	112
+li jiang pi jiu yu	漓江啤酒鱼	110
+li jing feng	梨茎蜂	97
+li shui zhe jiang long	丽水浙江龙	88
+li ying ke	丽蝇科	87
+li hai ou	里海鸥	86
+li yuan jie	梨圆蚧	85
+li bei	笠贝	78
+li xing si mo chong	梨形四膜虫	78
+li di li zhi luo	蛎敌荔枝螺	74
+li xiao	栗鸮	72
+li wen ha	丽文蛤	69
+li jian wen ye e	梨剑纹夜蛾	66
+li bi ya jin xie	利比亚金蝎	61
+li cun ji	黎村鸡	61
+li dou shu	黎豆属	61
+li hai lang	里海狼	61
+li hu xiang	梨虎象	61
+li hua ji	梨花鸡	61
+li zhong hua yuan wei ya	梨中华圆尾蚜	61

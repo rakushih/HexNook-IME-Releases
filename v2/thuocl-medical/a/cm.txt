@@ -1,0 +1,16 @@
+cmcrb	虫媒传染病	299
+cm	虫媒	280
+cmy	催眠药	249
+cm	冲门	213
+cmzsy	参麦注射液	189
+cmy	炒麦芽	160
+cm	刺毛	153
+cmzxgl	草莓状血管瘤	98
+cm	唇面	94
+cmczcy	常模参照测验	90
+cm	触毛	86
+cmd	藏毛窦	75
+cmt	川木通	75
+cml	陈梦雷	68
+cmx	川木香	60
+cmywkl	参梅养胃颗粒	48

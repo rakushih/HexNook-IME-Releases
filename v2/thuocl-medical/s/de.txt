@@ -1,0 +1,33 @@
+de fang xing fu zhong du	地方性氟中毒	204
+de fang xing jia zhuang xian zhong	地方性甲状腺肿	188
+de ao xin xue kang jiao nang	地奥心血康胶囊	158
+de ao xin xue kang	地奥心血康	157
+de fang xing ke ting bing	地方性克汀病	156
+de fang xing shen zhong du	地方性砷中毒	144
+de xi pan pian	地西泮片	142
+de pu li ma	得普利麻	105
+de sai mi song lin suan na	地塞米松磷酸钠	101
+de ding san wei tang san	地丁三味汤散	98
+de xi pan zhu she ye	地西泮注射液	98
+de ao si ming pian	地奥司明片	86
+de ci qi	地磁气	81
+de lv lei ta ding	地氯雷他定	81
+de nuo qian lie su	地诺前列素	81
+de sai mi song pian	地塞米松片	81
+de fang xing ban zhen shang han	地方性斑疹伤寒	75
+de sai mi song zhu she ye	地塞米松注射液	75
+de yu huai jiao wan	地榆槐角丸	75
+de ao xin xue kang ruan jiao nang	地奥心血康软胶囊	68
+de hong mei su chang rong pian	地红霉素肠溶片	60
+de long zhu she ye	地龙注射液	60
+de nuo qian lie tong	地诺前列酮	60
+de qu yun tong pian	地屈孕酮片	60
+de sheng jiao nang	得生胶囊	60
+de en fen	地蒽酚	48
+de fang xing fu bing	地方性氟病	48
+de gao xin yi ji	地高辛酏剂	48
+de huang yin zi	地黄饮子	48
+de li sheng zhu she ye	得力生注射液	48
+de lv lei ta ding pian	地氯雷他定片	48
+de shao xiao ke ke li	地芍消渴颗粒	48
+de sheng hua yuan	得胜花园	48

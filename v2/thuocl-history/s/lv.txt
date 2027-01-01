@@ -1,0 +1,62 @@
+lv jing	吕静	435
+lv ben fu	吕本富	358
+lv yan	吕燕	323
+lv jian	吕建	316
+lv shu hua	吕淑华	313
+lv qin	吕钦	303
+lv shu xiang	吕叔湘	303
+lv kun	吕坤	283
+lv xiao ming	吕晓明	282
+lv xue	吕学	271
+lv kai	吕凯	263
+lv zhi	吕雉	261
+lv zu qian	吕祖谦	261
+lv shan	吕山	244
+lv ning si	吕宁思	242
+lv xiang	吕翔	232
+lv bin	吕宾	228
+lv rong	吕荣	228
+lv zhu	绿珠	226
+lv hao	吕浩	222
+lv duan	吕端	212
+lv guang	吕光	207
+lv bo wang	吕伯望	205
+lv dai	吕岱	202
+lv shang	吕尚	196
+lv wang	吕王	193
+lv bo she	吕伯奢	182
+lv ji	吕纪	182
+lv zhan meng	吕旃蒙	182
+lv jian	吕坚	178
+lv yuan	吕元	178
+lv hou shan	吕厚山	174
+lv fan	吕范	159
+lv xiong	吕熊	159
+lv hui sheng	吕惠生	153
+lv chi	吕赤	146
+lv hai huan	吕海寰	146
+lv yuan	吕渊	146
+lv ju	吕据	138
+lv shi jie	吕世杰	138
+lv chuan ying zi	绿川英子	128
+lv huang	吕璜	128
+lv shang chun	吕尚春	128
+lv tao	吕陶	128
+lv ben	吕本	116
+lv chang	吕常	116
+lv fo ting	吕佛庭	116
+lv huai	吕怀	116
+lv jin wen	吕锦文	116
+lv qian	吕虔	116
+lv xian	吕献	116
+lv xian ji	吕贤基	116
+lv zhen	吕震	116
+lv chuan guang	绿川光	97
+lv de	吕得	97
+lv gong	吕宫	97
+lv ji	吕及	97
+lv ji zhou	吕继周	97
+lv long	吕隆	97
+lv tian cheng	吕天成	97
+lv xiao bai	吕小白	97
+lv xing lin	吕兴林	97

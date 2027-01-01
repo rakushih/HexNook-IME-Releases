@@ -1,0 +1,228 @@
+jing ji dai	经济带	472
+jing zhou shi	荆州市	322
+jing ji guan li xue yuan	经济管理学院	321
+jing men shi	荆门市	314
+jing guang tie lu	京广铁路	295
+jing ji kai fa	经济开发	279
+jing wei	经委	274
+jing de zhen shi	景德镇市	269
+jing kai qu guan wei hui	经开区管委会	267
+jing an si	静安寺	266
+jing hong shi	景洪市	265
+jing qi lu	经七路	258
+jing jiang shi	靖江市	250
+jing jiu tie lu	京九铁路	239
+jing yi lu	经一路	236
+jing er lu	经二路	235
+jing gang shan shi	井冈山市	228
+jing gu xian	景谷县	227
+jing shui chang	净水厂	222
+jing mao xue yuan	经贸学院	218
+jing cha xue xiao	警察学校	216
+jing fu gao su	京福高速	208
+jing po hu	镜泊湖	207
+jing guan xue xiao	警官学校	202
+jing chuan	泾川	201
+jing zhi	景芝	201
+jing cheng gao su gong lu	京承高速公路	200
+jing mei ji tuan	京煤集团	199
+jing ning xian	景宁县	190
+jing bao tie lu	京包铁路	189
+jing shan hou jie	景山后街	183
+jing hai si	静海寺	180
+jing shang	镜上	179
+jing dong xian	景东县	176
+jing zhang gao su	京张高速	174
+jing yuan xiao qu	景园小区	171
+jing xi hua gong chang	精细化工厂	168
+jing mao xue xiao	经贸学校	167
+jing zi	井子	166
+jing ji kai fa shi yan qu	经济开发试验区	165
+jing jin gong lu	京津公路	165
+jing men gao xin qu	荆门高新区	163
+jing wan zi jie dao	井湾子街道	162
+jing xi jie dao	京溪街道	158
+jing xing jie	景星街	157
+jing fang wu qu	景芳五区	153
+jing fang xiao qu	景芳小区	153
+jing jiang wang ling	靖江王陵	153
+jing gang shan lu	井冈山路	152
+jing xin hua yuan	景新花园	151
+jing cheng tie lu	京承铁路	150
+jing an zhuang	静安庄	147
+jing gang shan	井岗山	147
+jing shan cun	景山村	147
+jing an xin cheng	静安新城	145
+jing tou	迳头	145
+jing shan tie lu	京山铁路	144
+jing xiu zhong xue	景秀中学	144
+jing yu dong lu	靖宇东路	140
+jing gu zhen	景古镇	139
+jing fang liu qu	景芳六区	137
+jing ha gong lu	京哈公路	137
+jing hu hua yuan	景湖花园	137
+jing gou cun	井沟村	135
+jing men xian	荆门县	135
+jing zhang gao su gong lu	京张高速公路	134
+jing bin jie	敬宾街	131
+jing fu yuan	景福苑	131
+jing fang er qu	景芳二区	130
+jing long qiao xiang	景龙桥乡	130
+jing shun che guan suo	京顺车管所	129
+jing dong yun qiao jian cai cheng	京东运乔建材城	128
+jing wan	井完	128
+jing jian xiang	经建乡	127
+jing nan	景南	127
+jing jia cun	景家村	124
+jing bei	径背	121
+jing feng lu	景凤路	121
+jing guan cheng	景观城	121
+jing he xiang	静河乡	120
+jing zhang lu kou	京张路口	120
+jing zhuang	井庄	120
+jing fang san qu	景芳三区	118
+jing fang si qu	景芳四区	118
+jing long jie dao	井龙街道	118
+jing wan	井湾	117
+jing fang dong qu	景芳东区	115
+jing fu gong lu	京福公路	113
+jing nan lu	京南路	113
+jing rui da xia	京瑞大厦	113
+jing shan cun	京山村	113
+jing tian xiao xue	景田小学	113
+jing yan fan dian	京燕饭店	113
+jing wu men	经武门	111
+jing xin da xia	京信大厦	111
+jing zhou lu	荆州路	111
+jing dong jia xiao	京东驾校	108
+jing jiang xian	靖江县	108
+jing yu lu	景御路	108
+jing yu zhong lu	靖宇中路	108
+jing dong jie dao	旌东街道	106
+jing hai lu kou	靖海路口	106
+jing hua yuan	景华苑	106
+jing jiu lu nan duan	经九路南段	106
+jing min lu	警民路	106
+jing shan dong men	景山东门	106
+jing shan she qu	荆山社区	106
+jing zhu cun	荆竹村	106
+jing cheng hua yuan	景城花园	103
+jing fang dong wu qu	景芳东五区	103
+jing fang ting	景芳亭	103
+jing fang yi qu	景芳一区	103
+jing ji kai fa xin qu	经济开发新区	103
+jing ling jie dao	竟陵街道	103
+jing nan cun	荆南村	103
+jing shang xiang	景尚乡	103
+jing shu yuan she qu	静淑苑社区	103
+jing xi xiao qu	京溪小区	103
+jing an pai chu suo	井岸派出所	100
+jing bei cun	径贝村	100
+jing cheng gong lu	京承公路	100
+jing dou da jiu dian	京都大酒店	100
+jing feng	净峰	100
+jing hui hua yuan	京惠花园	100
+jing ji kai fa qu ban shi chu	经济开发区办事处	100
+jing jiang qiao	靖江桥	100
+jing xi	景西	100
+jing xing nong mu chang	京星农牧场	100
+jing yang hu tong	景阳胡同	100
+jing an gong mu	静安公墓	96
+jing an hua yuan	静安花苑	96
+jing an mu yuan	静安墓园	96
+jing chuan lu	荆川路	96
+jing he zhen	井河镇	96
+jing ma	京马	96
+jing qi ji tuan	井企集团	96
+jing shan jie dao	京山街道	96
+jing tu hu tong	净土胡同	96
+jing xin	径新	96
+jing xiu hua yuan	景秀花园	96
+jing yi hua yuan	静怡花苑	96
+jing ying da xia	精英大厦	96
+jing yue	景月	96
+jing zhan	警战	96
+jing zhuang cun cun wei hui	景庄村村委会	96
+jing bian cun	井边村	91
+jing de zhen	敬德镇	91
+jing du	径肚	91
+jing he guan wei hui	泾河管委会	91
+jing jiang xiang	井江乡	91
+jing jiang yuan	景江苑	91
+jing kai qu cheng nan jie dao	经开区城南街道	91
+jing kou jie dao	井口街道	91
+jing li dong yuan	景丽东苑	91
+jing mi gong lu	京密公路	91
+jing ping xiang	荆坪乡	91
+jing shun lu li dou fan dian	京顺路丽都饭店	91
+jing tan hua yuan	景潭花园	91
+jing tang shui ku	京塘水库	91
+jing tang yao zu xiang	井塘瑶族乡	91
+jing ting cun	井亭村	91
+jing tu si hu tong	净土寺胡同	91
+jing yuan dong zhan	京原东站	91
+jing zi	径子	91
+jing zi shan	荆紫山	91
+jing an hua yuan	静安花园	84
+jing er hu tong	警尔胡同	84
+jing feng si	净峰寺	84
+jing hai xian cai gong zhuang	静海县蔡公庄	84
+jing hai xian jing hai zhen	静海县静海镇	84
+jing he jie dao	径河街道	84
+jing he yuan zhen	泾河源镇	84
+jing hua lu	经华路	84
+jing jiang cun	靖江村	84
+jing ling cun	经岭村	84
+jing ming hua yuan	景明花园	84
+jing nan cun	净南村	84
+jing shan wa	荆山洼	84
+jing sheng lu	景盛路	84
+jing shui lu	泾水路	84
+jing wan cun	荆湾村	84
+jing wu cun	景坞村	84
+jing xi cun	景溪村	84
+jing yuan xiao qu	敬园小区	84
+jing ze da xia	经泽大厦	84
+jing bao lu	京保路	75
+jing bei cun	净北村	75
+jing bian ting	井边亭	75
+jing chang lu hui long guan	京昌路回龙观	75
+jing dou cun	经兜村	75
+jing er gou xiang	井儿沟乡	75
+jing feng cun	竞丰村	75
+jing feng xiang	景风乡	75
+jing gang shan lu rui guang li	井冈山路瑞光里	75
+jing gang shan lu rui jin li	井冈山路瑞金里	75
+jing ha ha ni zu xiang	景哈哈尼族乡	75
+jing hai xian zi ya zhen	静海县子牙镇	75
+jing he jie dao	靖和街道	75
+jing hong xian	景洪县	75
+jing hu yuan	景湖苑	75
+jing jiang bei lu	靖江北路	75
+jing jiang dao	靖江道	75
+jing jin gong lu li jiao qiao	京津公路立交桥	75
+jing jin hua yuan	京津花园	75
+jing jiu jie dao	京九街道	75
+jing ju si nan lu	静居寺南路	75
+jing kai kang zhuang lu kou	京开康庄路口	75
+jing lan jie dao	静兰街道	75
+jing lin cun	井林村	75
+jing lou hu tong	井楼胡同	75
+jing nan xiao qu	荆南小区	75
+jing ping shan da qiao	净瓶山大桥	75
+jing qu ju wei hui	景区居委会	75
+jing shan xiao qu	景山小区	75
+jing sheng hu tong	敬胜胡同	75
+jing shi yuan bei men	京师园北门	75
+jing shui dao	泾水道	75
+jing tu cun	净土村	75
+jing wan lu zhong	井湾路中	75
+jing wei chang	经纬厂	75
+jing xin zhen	景新镇	75
+jing ye te xi xiang	井叶特西乡	75
+jing yuan	荆园	75
+jing yuan lu	京源路	75
+jing yuan xia jie	靖源下街	75
+jing zhu pu zhen	荆竹铺镇	75
+jing zhuang xiang	井庄乡	75
+jing zi gou	井子沟	75

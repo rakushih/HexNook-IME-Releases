@@ -1,0 +1,44 @@
+he ye zhou	荷叶粥	203
+he tao su	核桃酥	194
+he ye bing	荷叶饼	192
+he mei	合梅	188
+he ye fen zheng rou	荷叶粉蒸肉	167
+he ye fan	荷叶饭	162
+he tao nai	核桃奶	150
+he luo	喝螺	127
+he ye ci ba	荷叶糍粑	124
+he wei niu za luo bo	和味牛杂萝卜	116
+he lan fen	荷兰粉	113
+he bao fan	荷包饭	109
+he ye rou	荷叶肉	104
+he tao nian	核桃粘	97
+he bao dou fu	荷包豆腐	96
+he ye pai gu	荷叶排骨	93
+he tao dong	核桃冻	89
+he ye nuo mi ji	荷叶糯米鸡	88
+he shui xi gua	合水西瓜	87
+he ye fen zheng ji	荷叶粉蒸鸡	84
+he he yao zi	和合腰子	82
+he wei chao tian luo	和味炒田螺	78
+he tao hong mi fan	核桃红米饭	75
+he zi su	盒子酥	75
+he bao xie rou	荷包蟹肉	73
+he tao song gao	核桃松糕	73
+he ye zheng yu	荷叶蒸鱼	73
+he yang ye mian	合阳页面	70
+he hua yu chi	荷花鱼翅	67
+he hua dou fu da xia	荷花豆腐大虾	63
+he lan sha si	荷兰沙司	63
+he nan lu mian	河南卤面	61
+he qing mi gao	鹤庆米糕	61
+he tao ji tang	核桃鸡汤	58
+he ye xin feng ji	荷叶新凤鸡	58
+he shou wu shan ji	何首乌山鸡	55
+he bao gui hua nuo	荷包桂花糯	50
+he hua dan gao	荷花蛋糕	50
+he tao pu tao gan mian bao	核桃葡萄干面包	50
+he tao xiang cui	核桃香脆	50
+he ye mi fen ji	荷叶米粉鸡	50
+he cha kou xian ya dan	河岔口咸鸭蛋	44
+he tang lian xiang	荷塘莲香	44
+he xiang nuo mi pai gu	荷香糯米排骨	44

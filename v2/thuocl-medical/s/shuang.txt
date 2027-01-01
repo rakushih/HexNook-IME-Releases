@@ -1,0 +1,44 @@
+shuang qi gan jun	双歧杆菌	274
+shuang huang lian	双黄连	256
+shuang yi	双一	249
+shuang huang lian kou fu ye	双黄连口服液	235
+shuang qing qing hao su	双氢青蒿素	217
+shuang huang lian zhu she ye	双黄连注射液	198
+shuang qiu jun	双球菌	176
+shuang tai ren shen	双胎妊娠	175
+shuang zi gong	双子宫	168
+shuang tai shu xue zong he zheng	双胎输血综合征	166
+shuang lv fen suan na	双氯芬酸钠	142
+shuang mi da mo pian	双嘧达莫片	123
+shuang huang lian fen zhen ji	双黄连粉针剂	113
+shuang hong huo xue jiao nang	双红活血胶囊	105
+shuang liao hou feng san	双料喉风散	105
+shuang qi jiao nang	双奇胶囊	105
+shuang gua tang an jiao nang	双瓜糖安胶囊	101
+shuang huang lian jiao nang	双黄连胶囊	101
+shuang huang lian ke li	双黄连颗粒	94
+shuang lv fen suan na chang rong pian	双氯芬酸钠肠溶片	94
+shuang huang lian ruan jiao nang	双黄连软胶囊	90
+shuang lv fen suan na huan shi pian	双氯芬酸钠缓释片	81
+shuang sheng zi yan jiu	双生子研究	81
+shuang pu wei ma pian	双扑伪麻片	75
+shuang fen wei ma pian	双分伪麻片	68
+shuang liao hou feng han pian	双料喉风含片	68
+shuang pu kou fu ye	双扑口服液	68
+shuang pu wei ma fen san pian	双扑伪麻分散片	68
+shuang qing qing hao su pian	双氢青蒿素片	68
+shuang xiang ning jiao dian yong	双向凝胶电泳	68
+shuang jin wei chang jiao nang	双金胃肠胶囊	60
+shuang jin wei yang jiao nang	双金胃疡胶囊	60
+shuang ling zhi xie kou fu ye	双苓止泻口服液	60
+shuang lv fen suan jia	双氯芬酸钾	60
+shuang lv fen suan jia pian	双氯芬酸钾片	60
+shuang qing qing hao su pai kui pian	双氢青蒿素哌喹片	60
+shuang can long jiao nang	双参龙胶囊	48
+shuang huang ping chuan ke li	双黄平喘颗粒	48
+shuang huang xiao yan pian	双黄消炎片	48
+shuang ji dou	双箕斗	48
+shuang ling gu ben san	双灵固本散	48
+shuang lv fen suan na tie pian	双氯芬酸钠贴片	48
+shuang lv xi lin na	双氯西林钠	48
+shuang qi san lian huo jun jiao nang	双歧三联活菌胶囊	48

@@ -1,0 +1,14 @@
+ld	林雕	144
+lde	朗德鹅	134
+lde	郎德鹅	109
+ldxzz	漏斗形蜘蛛	93
+ldzz	漏斗蜘蛛	87
+ldjm	六点蓟马	80
+ldhsy	陇东黑山羊	78
+ldlzl	蛎敌荔枝螺	74
+ldj	林甸鸡	72
+lddslz	鲁德岛石龙子	61
+ldhx	陆地红蟹	61
+ldl	鲁钝龙	61
+lds	黎豆属	61
+ldx	林雕鸮	61

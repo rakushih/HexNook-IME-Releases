@@ -1,0 +1,15 @@
+yrc	印染厂	226
+yrx	羊肉馅	151
+yrht	羊肉胡同	131
+yrh	一人巷	124
+yrsc	羽绒市场	117
+yr	迎瑞	115
+yrlsq	育仁里社区	115
+yrx	原任乡	113
+yrx	亚热乡	106
+yrx	伊日乡	96
+yrh	益仁巷	91
+yrgx	亚日贡乡	75
+yrjysq	怡然家园社区	75
+yrq	益人桥	75
+yrx	鸭绒乡	75

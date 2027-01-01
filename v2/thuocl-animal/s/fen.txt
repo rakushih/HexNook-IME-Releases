@@ -1,0 +1,8 @@
+fen hu xie	汾湖蟹	94
+fen ge ma	分隔马	79
+fen lan xun lu	芬兰驯鹿	79
+fen xian jing ying	分线经营	78
+fen ban ye e	粉斑夜蛾	74
+fen bai long mao	粉白龙猫	69
+fen lan si mao quan	芬兰丝毛犬	69
+fen chun	鳻鶞	61

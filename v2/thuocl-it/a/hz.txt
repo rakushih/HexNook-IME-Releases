@@ -1,0 +1,16 @@
+hztx	绘制图形	306
+hzsz	后缀数组	284
+hzmx	盒子模型	254
+hzbds	后缀表达式	245
+hzs	后缀树	224
+hzzdj	后缀自动机	188
+hzl	宏指令	184
+hznm	汉字内码	133
+hzsc	汉字输出	95
+hzsb	汉字识别	90
+hzqwm	汉字区位码	84
+hzdm	汉字代码	78
+hzsz	后缀树组	70
+hzsrm	汉字输入码	64
+hzjhm	汉字交换码	54
+hzxxcl	汉字信息处理	54

@@ -1,0 +1,13 @@
+tfl	土茯苓	275
+tfxgjy	痛风性关节炎	272
+tfxel	突发性耳聋	270
+tflf	贴敷疗法	178
+tfxsb	痛风性肾病	153
+tfxzc	特发性震颤	147
+tfyz	头发移植	147
+tfsx	托氟沙星	105
+tfsjn	痛风舒胶囊	86
+tfxfmy	胎粪性腹膜炎	86
+tfndp	特非那丁片	48
+tfndp	特非那定片	48
+tfxmny	秃发性毛囊炎	48

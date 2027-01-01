@@ -1,0 +1,9 @@
+jiao yi qu	交易区	1254
+jiao zu	缴足	750
+jiao yi shui	交易税	679
+jiao yi ting	交易厅	550
+jiao huo jia	交货价	298
+jiao yi chang	交易场	298
+jiao zuo wan fang	焦作万方	176
+jiao yi zhi nan	交易指南	78
+jiao yin shi luo de	交银施罗德	78

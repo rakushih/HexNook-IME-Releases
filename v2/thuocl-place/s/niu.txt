@@ -1,0 +1,48 @@
+niu shan	牛山	231
+niu jiao tuo	牛角沱	226
+niu nai gong si	牛奶公司	196
+niu hu	牛湖	190
+niu tou shan	牛头山	190
+niu bo te	纽波特	177
+niu yang rou shi chang	牛羊肉市场	170
+niu jia	牛家	168
+niu tang	牛塘	151
+niu lan shan yi zhong	牛栏山一中	146
+niu jie li bai si	牛街礼拜寺	142
+niu po tang	牛婆塘	140
+niu rou wan zi	牛肉丸子	136
+niu jiao tang cun	牛角塘村	135
+niu fang	牛房	132
+niu jie nan kou	牛街南口	130
+niu jia gou	牛家沟	128
+niu jiao ba zhen	牛角坝镇	124
+niu chuan xiang	牛川乡	115
+niu gu ling	牛牯岭	115
+niu hu cun	牛湖村	106
+niu fang quan	牛房圈	103
+niu pi tang	牛皮塘	103
+niu bei ling	牛背岭	100
+niu niu ba xiang	牛牛坝乡	100
+niu pi de	牛皮地	100
+niu xiao nan	牛晓楠	100
+niu zhan	牛战	100
+niu dun lu	牛顿路	96
+niu jin zhuang xiang	牛进庄乡	96
+niu lan shan de qu	牛栏山地区	96
+niu lan shan huan dao	牛栏山环岛	96
+niu mu	牛沐	96
+niu qiao di	牛桥底	96
+niu ai shi	牛埃石	91
+niu jia hang	纽家巷	91
+niu jing	牛径	91
+niu wei	牛围	91
+niu bao tun zhen	牛堡屯镇	84
+niu lou cun wei hui	牛楼村委会	84
+niu ba bao hu tong	牛八宝胡同	75
+niu du gong mao qu	牛杜工贸区	75
+niu huang shan	牛黄山	75
+niu ji jiao hu tong	牛犄角胡同	75
+niu jiao zhai xiang	牛角寨乡	75
+niu mu tun cun	牛牧屯村	75
+niu xin tai jie dao	牛心台街道	75
+niu zhuang cun wei hui	牛庄村委会	75

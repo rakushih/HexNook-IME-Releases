@@ -1,0 +1,6 @@
+hong ding yi	宏定义	533
+hong han shu	宏函数	220
+hong zhi ling	宏指令	184
+hong se dai ma	红色代码	176
+hong se gan tan hao	红色感叹号	166
+hong wai yao kong	红外遥控	124

@@ -1,0 +1,82 @@
+tie lu gong an chu	铁路公安处	354
+tie ling shi	铁岭市	260
+tie lu fen ju	铁路分局	223
+tie dao kou	铁道口	222
+tie lu yi yuan	铁路医院	217
+tie dong	铁东	201
+tie si ju	铁四局	201
+tie dao da xia	铁道大厦	198
+tie lu xiao qu	铁路小区	193
+tie jiang ying	铁匠营	180
+tie xi guang chang	铁西广场	179
+tie lu si ji xue xiao	铁路司机学校	174
+tie dao da xue	铁道大学	170
+tie feng	铁锋	167
+tie fo si	铁佛寺	165
+tie lu cun	铁炉村	165
+tie fa	铁法	162
+tie ling shi yin zhou qu	铁岭市银州区	160
+tie ta si lu	铁塔寺路	154
+tie er zhong	铁二中	149
+tie fa shi	铁法市	143
+tie ling lu	铁岭路	140
+tie bu ken wu san xiang	铁布肯乌散乡	135
+tie cao	铁槽	134
+tie shan zhong lu	铁山中路	131
+tie shan cun	铁山村	127
+tie er she qu	铁二社区	121
+tie lou cang zu xiang	铁楼藏族乡	120
+tie re ke ti xiang	铁热克提乡	120
+tie san zhong	铁三中	120
+tie shi zi fen	铁狮子坟	120
+tie xiang si	铁像寺	118
+tie li	铁篱	117
+tie lu guang chang	铁路广场	117
+tie lu keng	铁炉坑	117
+tie lu liao yang yuan	铁路疗养院	115
+tie she yuan	铁设院	115
+tie lu cai liao chang	铁路材料厂	113
+tie lu ju le bu	铁路俱乐部	113
+tie wu xiao	铁五小	113
+tie dao yi yuan	铁道医院	111
+tie fo dong jie	铁佛东街	111
+tie liu zhong	铁六中	108
+tie mai ke xiang	铁买克乡	108
+tie mu li ke xiang	铁木里克乡	108
+tie re mu xiang	铁热木乡	108
+tie men cun	铁门村	103
+tie ren zhong xue	铁人中学	103
+tie yi ju yi yuan	铁一局医院	103
+tie yun xiao	铁运校	103
+tie dong bei lu	铁东北路	100
+tie gai xiang	铁盖乡	100
+tie li cun	铁李村	100
+tie ling he	铁岭河	100
+tie lu tang	铁炉塘	100
+tie lu xin cun	铁炉新村	96
+tie lu xin hao gong si	铁路信号公司	96
+tie xi san cun	铁西三村	96
+tie yi she qu	铁一社区	96
+tie jing lan	铁井栏	91
+tie lu cun wei hui	铁炉村委会	91
+tie lu di er xiao xue	铁路第二小学	91
+tie pi chang	铁皮厂	91
+tie ying she qu	铁营社区	91
+tie bei qu	铁北区	84
+tie chang hu tong	铁厂胡同	84
+tie sha gai zhen	铁沙盖镇	84
+tie shi liu ju dong zhan	铁十六局东站	84
+tie yi zhong dong xiao qu	铁一中东校区	84
+tie ba xiang	铁坝乡	75
+tie ding xiang	铁顶乡	75
+tie kuang she qu	铁矿社区	75
+tie li xian	铁力县	75
+tie lu shui dian duan	铁路水电段	75
+tie mao xiang	铁帽乡	75
+tie pu hang	铁铺巷	75
+tie ren jie dao	铁人街道	75
+tie san cun	铁三村	75
+tie shan long	铁山垄	75
+tie shi hang	铁市巷	75
+tie xi xiang	铁西乡	75
+tie ying hu tong	铁营胡同	75

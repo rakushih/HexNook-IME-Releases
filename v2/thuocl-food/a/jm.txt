@@ -1,0 +1,17 @@
+jm	基摩	288
+jmzc	决明子茶	204
+jmf	芥末粉	160
+jmt	江米条	159
+jmt	浆面条	153
+jmc	健美茶	143
+jmtjcj	胶姆糖基础剂	134
+jmde	芥末墩儿	130
+jmnyz	江米酿鸭子	103
+jml	尖蜜拉	96
+jmyz	芥茉鸭掌	81
+jmz	江米枣	73
+jmj	决明胶	63
+jmyb	芥末鸭膀	58
+jmzkyp	酱蜜汁烤鸭脯	58
+jmcbz	苣荬菜包子	55
+jmxb	鸡焖蟹煲	44

@@ -1,0 +1,5 @@
+glky	公路客运	300
+glpzds	格兰披治大赛	132
+glkysp	公路客运售票	45
+glnd	格雷那达	35
+glml	格雷姆林	33

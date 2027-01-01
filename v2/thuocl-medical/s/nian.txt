@@ -1,0 +1,13 @@
+nian mo	粘膜	577
+nian ya shang	碾压伤	151
+nian zhu jun gan ran	念珠菌感染	142
+nian zhu jun bing	念珠菌病	137
+nian ye xian ai	粘液腺癌	110
+nian mo ceng	粘膜层	108
+nian mo xia ceng	粘膜下层	101
+nian ling xiang guan xing bai nei zhang	年龄相关性白内障	90
+nian mo yan	粘膜炎	75
+nian ye xing shui zhong	粘液性水肿	75
+nian ye biao pi yang ai	粘液表皮样癌	60
+nian lian xing zhong er yan	粘连性中耳炎	48
+nian ye ai	粘液癌	48

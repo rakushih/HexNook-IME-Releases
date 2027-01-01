@@ -1,0 +1,85 @@
+fen bu shi xi tong	分布式系统	424
+fen bu shi ji suan	分布式计算	367
+fen bu shi ying yong	分布式应用	344
+fen bu shi cun chu	分布式存储	325
+fen bu shi huan cun	分布式缓存	323
+fen ye cha xun	分页查询	311
+fen bu shi shu ju ku	分布式数据库	305
+fen zhi he bing	分支合并	304
+fen bu shi shi wu	分布式事务	299
+fen lei suan fa	分类算法	299
+fen ye xian shi	分页显示	279
+fen ge zi fu chuan	分割字符串	276
+fen bu shi chu li	分布式处理	265
+fen bu shi ji qun	分布式集群	260
+fen zhi jie gou	分支结构	237
+fen bu shi jia gou	分布式架构	236
+fen pei quan xian	分配权限	234
+fen bu shi fu wu	分布式服务	231
+fen xi han shu	分析函数	230
+fen zhi suan fa	分治算法	226
+fen zu cha xun	分组查询	225
+fen jie zhi yin shu	分解质因数	223
+fen ye ji zhi	分页机制	223
+fen bu shi xiao xi	分布式消息	214
+fen bie bian yi	分别编译	211
+fen zu jiao huan	分组交换	209
+fen bu ji suan	分布计算	205
+fen fa ji zhi	分发机制	198
+fen zhi si xiang	分治思想	197
+fen xi jie duan	分析阶段	195
+fen bu shi suan fa	分布式算法	191
+fen duan kong jian	分段控件	184
+fen zhi yu ce	分支预测	180
+fen bu shi kai fa	分布式开发	175
+fen zhi zhi ling	分支指令	174
+fen bu shi kuang jia	分布式框架	173
+fen shu gui hua	分数规划	173
+fen bu shi suo fu wu	分布式锁服务	168
+fen zu bei bao	分组背包	167
+fen bu shi ji shu	分布式技术	166
+fen bian lv shi pei	分辨率适配	164
+fen zu chang du	分组长度	160
+fen zu mi ma	分组密码	159
+fen bu shi pei zhi	分布式配置	158
+fen bu mo shi	分布模式	157
+fen shi cao zuo xi tong	分时操作系统	157
+fen ye ji shu	分页技术	155
+fen ye lei	分页类	155
+fen zhi xian jie fa	分支限界法	151
+fen lei shi bie	分类识别	150
+fen ceng tu	分层图	149
+fen fa ying yong	分发应用	148
+fen shi diao du	分时调度	147
+fen ceng bian li	分层遍历	144
+fen shui ling suan fa	分水岭算法	144
+fen zhi fu gai	分支覆盖	144
+fen fa ban	分发版	141
+fen kuai cha zhao	分块查找	141
+fen bu shi wang zhan	分布式网站	138
+fen pei dan wei	分配单位	135
+fen pei mo shi	分配模式	135
+fen bu shi pa chong	分布式爬虫	125
+fen ye cheng xu	分页程序	121
+fen zu jiao huan wang	分组交换网	121
+fen jie zhi yin zi	分解质因子	120
+fen bu shi ji suan ji	分布式计算机	119
+fen bu shi kong zhi	分布式控制	118
+fen zhi xian jie sou suo	分支限界搜索	118
+fen xi shu xing	分析属性	107
+fen zu chuan song	分组传送	102
+fen xiang peng you quan	分享朋友圈	95
+fen pian mo shi	分片模式	92
+fen bu shi rong cuo	分布式容错	91
+fen pai cheng xu	分派程序	88
+fen kuai suan fa	分块算法	87
+fen bu shi pai xu	分布式排序	82
+fen shi chu li	分时处理	80
+fen duan biao zhi	分段标志	78
+fen bu shi duo mei ti	分布式多媒体	76
+fen xi gong ji	分析攻击	76
+fen ji kong zhi	分级控制	75
+fen bu shi cun chu qi	分布式存储器	70
+fen bu tou ming xing	分布透明性	65
+fen jie xie diao	分解协调	59
+fen zhi tiao jian fu gai	分支条件覆盖	54

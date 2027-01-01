@@ -1,0 +1,38 @@
+ka shen shi	喀什市	290
+ka la kun lun shan	喀喇昆仑山	190
+ka la tuo bie xiang	喀拉托别乡	139
+ka wa si	卡瓦斯	139
+ka la bu le gen xiang	喀拉布勒根乡	137
+ka long	卡龙	137
+ka er ba qian shan	喀尔巴阡山	135
+ka zan qi jie dao	喀赞其街道	128
+ka ba xiang	卡坝乡	127
+ka la da la xiang	喀拉达拉乡	125
+ka la qin	喀喇沁	125
+ka fei xiao zhen	咖啡小镇	124
+ka la tuo hai xiang	喀拉托海乡	124
+ka er jiao xiang	喀尔交乡	121
+ka la ye mu le xiang	喀拉也木勒乡	115
+ka shen dong lu jie dao	喀什东路街道	115
+ka zi wan shui ni chang	卡子湾水泥厂	111
+ka er ke xiang	喀尔克乡	108
+ka la xi li ke xiang	喀拉希力克乡	108
+ka la xiang	卡拉乡	106
+ka re ke qi ke xiang	喀热克其克乡	106
+ka la ka shen zhen	喀拉喀什镇	100
+ka zi wan jie dao	卡子湾街道	100
+ka da xiang	卡达乡	91
+ka jia dao xiang	卡加道乡	91
+ka la jiao xiang	卡拉脚乡	91
+ka mai xiang	卡麦乡	91
+ka niang	卡娘	91
+ka niang xiang	卡娘乡	91
+ka wa ke xiang	喀瓦克乡	91
+ka zi wan guan li chu	卡子湾管理处	91
+ka dui xiang	卡堆乡	75
+ka ha luo xiang	卡哈洛乡	75
+ka long xiang	卡龙乡	75
+ka luo xiang	卡罗乡	75
+ka ma duo xiang	卡玛多乡	75
+ka ruo zhen	卡若镇	75
+ka xiang	卡乡	75

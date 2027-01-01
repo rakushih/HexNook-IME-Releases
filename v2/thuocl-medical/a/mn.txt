@@ -1,0 +1,14 @@
+mnk	泌尿科	449
+mnx	泌尿系	307
+mnxjs	泌尿系结石	249
+mnwkx	泌尿外科学	194
+mnab	梅尼埃病	139
+mnezhz	美尼尔综合征	125
+mnded	米诺地尔酊	60
+mnp	马尿泡	60
+mns	马尿酸	60
+mncb	毛囊虫病	48
+mnjhb	毛囊角化病	48
+mnnjn	泌尿宁胶囊	48
+mnxjh	泌尿系结核	48
+mnxty	泌尿系统药	48

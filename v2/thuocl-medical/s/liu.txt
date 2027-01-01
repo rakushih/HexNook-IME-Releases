@@ -1,0 +1,105 @@
+liu xing bing xue diao cha	流行病学调查	819
+liu xing xing gan mao	流行性感冒	509
+liu xing xing sai xian yan	流行性腮腺炎	447
+liu yuan	刘沅	370
+liu wei de huang wan	六味地黄丸	340
+liu niao	留鸟	335
+liu xing xing chu xue re	流行性出血热	295
+liu xing xing yi xing nao yan	流行性乙型脑炎	279
+liu nao yi miao	流脑疫苗	253
+liu suan jia	硫酸钾	241
+liu hua qing zhong du	硫化氢中毒	237
+liu dao pei	陆道培	230
+liu suan xin	硫酸锌	227
+liu shen wan	六神丸	218
+liu gan bing du lie jie yi miao	流感病毒裂解疫苗	204
+liu suan qing da mei su	硫酸庆大霉素	202
+liu xing xing fu xie	流行性腹泻	192
+liu suan ruan gu su	硫酸软骨素	185
+liu shi xi bao yi	流式细胞仪	158
+liu gan lie jie yi miao	流感裂解疫苗	147
+liu xing xing nao yan	流行性脑炎	145
+liu suan te bu ta lin	硫酸特布他林	139
+liu wei	瘤胃	139
+liu suan qing lv bi ge lei pian	硫酸氢氯吡格雷片	137
+liu yi san	六一散	137
+liu pen tuo na	硫喷妥钠	135
+liu suan ka na mei su	硫酸卡那霉素	135
+liu dai liu suan na	硫代硫酸钠	133
+liu xing guo cheng	流行过程	133
+liu suan sha ding an chun	硫酸沙丁胺醇	129
+liu wei de huang jiao nang	六味地黄胶囊	127
+liu xing xing nao ji sui mo yan	流行性脑脊髓膜炎	121
+liu ji nu	刘寄奴	118
+liu suan er jia zhi	硫酸二甲酯	118
+liu liu gong	硫柳汞	116
+liu lv ben	六氯苯	113
+liu suan a tuo pin	硫酸阿托品	113
+liu suan xin mei su	硫酸新霉素	108
+liu xin suan	硫辛酸	105
+liu jun zi tang	六君子汤	101
+liu suan a tuo pin zhu she ye	硫酸阿托品注射液	101
+liu suan yu jing dan bai	硫酸鱼精蛋白	101
+liu xing xing chu xue re yi miao	流行性出血热疫苗	101
+liu xing xing gan mao yi miao	流行性感冒疫苗	101
+liu pu luo ning zhu she ye	硫普罗宁注射液	98
+liu suan ya tie pian	硫酸亚铁片	98
+liu shen san	六神散	90
+liu suan an ji pu tao tang	硫酸氨基葡萄糖	90
+liu han	刘翰	86
+liu jun zi wan	六君子丸	86
+liu suan mei rong ye	硫酸镁溶液	86
+liu suan mei zhu she ye	硫酸镁注射液	86
+liu wei an xiao jiao nang	六味安消胶囊	86
+liu suan lian mei su	硫酸链霉素	81
+liu suan sha ding an chun pian	硫酸沙丁胺醇片	81
+liu xi jun	硫细菌	81
+liu dan huang bi ding	柳氮磺吡啶	75
+liu suan tie an	硫酸铁铵	75
+liu xing xing ban zhen shang han	流行性斑疹伤寒	75
+liu suan nian jun su	硫酸黏菌素	68
+liu suan xin kou fu ye	硫酸锌口服液	68
+liu suan yi ti mi xing	硫酸依替米星	68
+liu suan zhi mei	硫酸酯酶	68
+liu wei de huang ruan jiao nang	六味地黄软胶囊	68
+liu wei wei sheng wu	瘤胃微生物	68
+liu du zhou	刘渡舟	60
+liu gan wan	流感丸	60
+liu he ding zhong wan	六合定中丸	60
+liu hua xi	硫化硒	60
+liu li da qin	硫利达嗪	60
+liu suan lv bi ge lei	硫酸氯吡格雷	60
+liu suan nian jun su	硫酸粘菌素	60
+liu suan tuo bu mei su	硫酸妥布霉素	60
+liu suan wei ma huang jian	硫酸伪麻黄碱	60
+liu suan xin tang jiang	硫酸锌糖浆	60
+liu suan zhang chun xin jian	硫酸长春新碱	60
+liu wei fang tuo sheng fa ding	六味防脱生发酊	60
+liu yi tian	陆以湉	60
+liu an su mei	硫胺素酶	48
+liu hong en	刘鸿恩	48
+liu jia xiu an	六甲溴铵	48
+liu pu luo ning	硫普罗宁	48
+liu suan an ji pu tao tang pian	硫酸氨基葡萄糖片	48
+liu suan ma fei huan shi pian	硫酸吗啡缓释片	48
+liu suan nian jun su pian	硫酸粘菌素片	48
+liu suan nian jun su pian	硫酸黏菌素片	48
+liu suan qiang lv kui pian	硫酸羟氯喹片	48
+liu suan ruan gu su zhu she ye	硫酸软骨素注射液	48
+liu suan shuang jing qu qin	硫酸双肼屈嗪	48
+liu suan te bu ta lin pian	硫酸特布他林片	48
+liu suan xiao nuo mei su	硫酸小诺霉素	48
+liu suan xin di yan ye	硫酸锌滴眼液	48
+liu suan xin kou fu rong ye	硫酸锌口服溶液	48
+liu suan ya tie an	硫酸亚铁铵	48
+liu suan yan hai yuan xi jun	硫酸盐还原细菌	48
+liu suan yi pa mi xing	硫酸异帕米星	48
+liu tang lv ju jue pian	硫糖铝咀嚼片	48
+liu wan su	刘完素	48
+liu wei de huang di wan	六味地黄滴丸	48
+liu wei de huang gao	六味地黄膏	48
+liu wei de huang kou fu ye	六味地黄口服液	48
+liu wei de huang pian	六味地黄片	48
+liu wei xiang lian jiao nang	六味香连胶囊	48
+liu xing xing ji tong	流行性肌痛	48
+liu yang hai dan bai hai yuan mei	硫氧还蛋白还原酶	48

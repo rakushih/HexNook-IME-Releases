@@ -1,0 +1,15 @@
+tu lu fan pu tao	吐鲁番葡萄	190
+tu dou dun niu rou	土豆炖牛肉	161
+tu er qi ka fei	土耳其咖啡	152
+tu dou shao pai gu	土豆烧排骨	148
+tu dou shao rou	土豆烧肉	132
+tu dou pai gu tang	土豆排骨汤	86
+tu rou dun ji jiao	兔肉炖鸡脚	65
+tu dou ba ba	土豆粑粑	61
+tu dou song gao	土豆松糕	61
+tu dou shao rou ding	土豆烧肉丁	58
+tu dou huo tui sha la	土豆火腿沙拉	55
+tu er cao quan	兔耳草醛	55
+tu dou dan gao	土豆蛋糕	44
+tu dou guan men ji	土豆罐焖鸡	44
+tu gan ji dan tang	兔肝鸡蛋汤	44

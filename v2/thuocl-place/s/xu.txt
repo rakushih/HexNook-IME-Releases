@@ -1,0 +1,117 @@
+xu zhou shi	徐州市	360
+xu mu ju	畜牧局	314
+xu lin	徐林	300
+xu chang shi	许昌市	295
+xu qiang	徐强	262
+xu yong	叙永	250
+xu zhou shi wei	徐州市委	233
+xu zheng	徐征	231
+xu zhuang	徐庄	223
+xu zhou shi quan shan qu	徐州市泉山区	221
+xu jia peng	徐家棚	212
+xu shui	徐水	208
+xu jia wan	徐家湾	207
+xu chang shi wei dou qu	许昌市魏都区	204
+xu pu da qiao	徐浦大桥	196
+xu dian chi chang	蓄电池厂	191
+xu cun	徐村	190
+xu jia hui tian yao qiao lu	徐家汇天钥桥路	188
+xu qian	许前	188
+xu jia hui lu	徐家汇路	185
+xu rong san cun	徐戎三村	182
+xu jia cun	徐家村	177
+xu pan	徐盼	177
+xu guang guo	徐广国	175
+xu zhen	墟镇	175
+xu dong	许东	173
+xu jia zhuang	徐家庄	171
+xu dong cun	徐东村	163
+xu jia cun	许家村	162
+xu xi	许西	160
+xu yuan	徐园	154
+xu zhuang	许庄	149
+xu jia gou	徐家沟	148
+xu jia qiao	徐家桥	148
+xu shang jie dao	许商街道	148
+xu jia hui guang chang	徐家汇广场	147
+xu jia bao	徐家堡	143
+xu shi guo	徐世国	143
+xu tan	许坦	140
+xu xin zhuang	徐辛庄	140
+xu zhuang cun	许庄村	138
+xu cheng zhen	徐城镇	134
+xu jia mai dao	徐家麦岛	134
+xu ji	徐集	132
+xu jia zhai	徐家寨	132
+xu jia lin	徐家林	130
+xu jia po	徐家坡	129
+xu lou	许楼	129
+xu hua wei	徐华伟	128
+xu guang li	旭光里	127
+xu zhou dao	徐州道	127
+xu guang cun	旭光村	125
+xu jia lou	徐家楼	125
+xu wan	徐湾	125
+xu jia peng jie dao	徐家棚街道	124
+xu jia shan	许家山	124
+xu ri hua ting	旭日华庭	124
+xu tai	徐台	121
+xu hang	许巷	120
+xu jia wan	许家湾	118
+xu shan	旭山	118
+xu lou	徐楼	115
+xu zhou shi qing nian lu xiao xue	徐州市青年路小学	115
+xu ge zhuang	徐各庄	113
+xu tang	徐塘	113
+xu ying	许营	113
+xu cuo cun	许厝村	111
+xu guan tun	徐官屯	111
+xu jia fang tu jia zu xiang	许家坊土家族乡	111
+xu cuo	徐厝	108
+xu jia zhuang	许家庄	108
+xu cuo	许厝	106
+xu rong xin cun	徐戎新村	106
+xu ci hang	徐祠巷	103
+xu jia cao	徐家漕	103
+xu jia duo xiang	徐家垛乡	103
+xu zhou shi gu lou xiao xue	徐州市鼓楼小学	103
+xu huang	徐黄	100
+xu jia yuan zi	徐家院子	100
+xu ri xiang	旭日乡	100
+xu tao xiang	徐套乡	100
+xu heng jie dao	许衡街道	96
+xu hu jia xiang	徐扈家乡	96
+xu jia fang jie dao	徐家坊街道	96
+xu jia wan	胥家湾	96
+xu jia zhuang bei kou	徐家庄北口	96
+xu keng she qu	许坑社区	96
+xu zhou jie	徐州街	96
+xu jia he xiang	徐家河乡	91
+xu keng	许坑	91
+xu zhou cun	徐州村	91
+xu ji xiang	蓄集乡	84
+xu jia chong cun	徐家冲村	84
+xu long xiang	徐龙乡	84
+xu shan cun	旭山村	84
+xu shui zhen	湑水镇	84
+xu tan bei	许坦北	84
+xu wang cun	徐旺村	84
+xu zhou dian chang	徐州电厂	84
+xu zhou shi gong yuan hang xiao xue	徐州市公园巷小学	84
+xu cang cun	胥仓村	75
+xu chang cun	许场村	75
+xu cuo she qu	许厝社区	75
+xu gang	许港	75
+xu jia bang cun	徐家浜村	75
+xu jia cun cun	徐家村村	75
+xu jia jing jie dao	徐家井街道	75
+xu jia wan qiao	徐家湾桥	75
+xu jia zhuang zhen	徐家庄镇	75
+xu shi qiao	徐石桥	75
+xu shui zhen	胥水镇	75
+xu tai cun	徐台村	75
+xu wa cun	许洼村	75
+xu yuan zi xiang	徐园子乡	75
+xu zhong xiang	徐中乡	75
+xu zhou shi min zhu lu xiao xue	徐州市民主路小学	75
+xu zhuang cun wei hui	许庄村委会	75

@@ -1,0 +1,9 @@
+twgd	体温过低	324
+tw	糖丸	319
+twxdxy	体位性低血压	214
+twp	滕卫平	193
+twjsc	体外寄生虫	150
+twpynh	体外培育牛黄	137
+twbxd	天王补心丹	110
+twbxw	天王补心丸	90
+twfbzl	体外反搏治疗	60

@@ -1,0 +1,14 @@
+wcy	武昌鱼	280
+wcj	文昌鸡	250
+wc	威臣	150
+wcxhsb	五彩雪花扇贝	112
+wccss	五彩炒蛇丝	91
+wcab	文昌按粑	78
+wcsmz	午餐三明治	70
+wccnb	吴常昌牛巴	58
+wcctf	五彩炒驼峰	58
+wckxjd	文昌空心煎堆	55
+wclm	文成拉面	55
+wcxh	五彩蟹盒	55
+wcnrs	五彩牛肉丝	50
+wccs	五彩抄手	44

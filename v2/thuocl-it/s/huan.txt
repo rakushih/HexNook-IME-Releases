@@ -1,0 +1,26 @@
+huan cun ji zhi	缓存机制	407
+huan jing da jian	环境搭建	401
+huan jing pei zhi	环境配置	396
+huan cun wen jian	缓存文件	371
+huan cun ce lve	缓存策略	332
+huan chong chi	缓冲池	317
+huan jing bian liang pei zhi	环境变量配置	315
+huan cun xi tong	缓存系统	306
+huan jing bian liang she zhi	环境变量设置	299
+huan cun fu wu qi	缓存服务器	297
+huan chong qu yi chu	缓冲区溢出	292
+huan jing she zhi	环境设置	270
+huan ying jie mian	欢迎界面	268
+huan xing deng dai	唤醒等待	256
+huan chong liu	缓冲流	245
+huan cun kuang jia	缓存框架	239
+huan jing an zhuang	环境安装	236
+huan chong ji shu	缓冲技术	194
+huan xing dui lie	环形队列	191
+huan chong qu fen pei	缓冲区分配	180
+huan chong qu guan li	缓冲区管理	163
+huan xing jin du tiao	环形进度条	160
+huan chong ji cun qi	缓冲寄存器	143
+huan chong cun chu qi	缓冲存储器	129
+huan jing ying she	环境映射	107
+huan chong zhuang zhi	缓冲装置	62

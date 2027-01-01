@@ -1,0 +1,8 @@
+tie dan bai	铁蛋白	266
+tie que fa	铁缺乏	200
+tie fu liao fa	贴敷疗法	178
+tie sao zhou	铁扫帚	160
+tie pi feng dou ke li	铁皮枫斗颗粒	113
+tie bang chui zhi tong gao	铁棒锤止痛膏	68
+tie pi feng dou jiao nang	铁皮枫斗胶囊	60
+tie ran se	铁染色	48

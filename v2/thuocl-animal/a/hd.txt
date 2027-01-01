@@ -1,0 +1,12 @@
+hd	海膽	112
+hdy	河刀鱼	106
+hdcpc	红点唇瓢虫	95
+hdk	灰蝶科	95
+hdzwc	黄岛长吻虫	81
+hdltn	黄带蓝天牛	72
+hdzy	灰地种蝇	72
+hdheg	黄肚红耳龟	69
+hdjye	褐带卷叶蛾	66
+hdzjye	褐带长卷叶蛾	66
+hddn	黄肚豆娘	61
+hdwzyy	黑顶蛙嘴夜鹰	61

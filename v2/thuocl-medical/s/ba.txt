@@ -1,0 +1,37 @@
+ba bo	巴伯	318
+ba de	巴德	284
+ba shi xiao du	巴氏消毒	220
+ba hen zeng sheng	疤痕增生	216
+ba ji tian	巴戟天	211
+ba bi tuo	巴比妥	208
+ba jiao hui xiang	八角茴香	207
+ba guan liao fa	拔罐疗法	180
+ba de nian	巴德年	166
+ba guan qi	拔罐器	151
+ba zhen tang	八珍汤	151
+ba hua	八华	148
+ba mao pi	拔毛癖	142
+ba du gao	拔毒膏	110
+ba jiao hui xiang you	八角茴香油	101
+ba wei shi hui hua wan	八味石灰华丸	98
+ba zhen yi mu wan	八珍益母丸	98
+ba jiao gen	芭蕉根	90
+ba ji bu jiu	巴戟补酒	75
+ba long mei su	巴龙霉素	75
+ba zhen ke li	八珍颗粒	75
+ba ji kou fu ye	巴戟口服液	68
+ba xie	八邪	68
+ba zhen wan	八珍丸	68
+ba dou zhong du	巴豆中毒	60
+ba ji jiao nang	巴戟胶囊	60
+ba jiao hui xiang shui	八角茴香水	60
+ba wei de huang wan	八味地黄丸	60
+ba xian zhang shou wan	八仙长寿丸	60
+ba zhen pian	八珍片	60
+ba bao yan yao	八宝眼药	48
+ba dou shuang	巴豆霜	48
+ba er tong ti bing	巴尔通体病	48
+ba fu huan ding wan	八氟环丁烷	48
+ba wei chen xiang san	八味沉香散	48
+ba wei chen xiang wan	八味沉香丸	48
+ba wei he wei kou fu ye	八味和胃口服液	48

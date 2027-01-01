@@ -1,0 +1,16 @@
+pjy	啤酒鱼	235
+pjtm	葡聚糖酶	141
+pjmyz	泡椒墨鱼仔	130
+pjyhg	啤酒鸭火锅	104
+pjmht	蒲江米花糖	96
+pjt	啤酒汤	83
+pjss	偏酒石酸	81
+pjf	片鸡粉	79
+pjzg	泡椒猪肝	65
+pjhld	泡椒黄辣丁	63
+pjhm	泡椒河鳗	61
+pjxg	浦江蟹羹	58
+pjrg	泡椒乳鸽	55
+pjhszz	彭集红烧肘子	44
+pjxlp	泡椒响螺片	44
+pjzsy	泡椒蒸水鱼	44

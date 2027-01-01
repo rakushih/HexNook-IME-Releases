@@ -1,0 +1,133 @@
+wen jian miao shu fu	文件描述符	492
+wen jian kao bei	文件拷贝	478
+wen jian fu zhi	文件复制	469
+wen jian bao han	文件包含	445
+wen jian lie biao	文件列表	433
+wen jian du qu	文件读取	413
+wen jian chuang jian	文件创建	387
+wen jian jie gou	文件结构	380
+wen jian liu	文件流	380
+wen jian quan xian	文件权限	377
+wen jian shu xing	文件属性	373
+wen jian ju bing	文件句柄	369
+wen jian xie ru	文件写入	354
+wen jian shan chu	文件删除	351
+wen jian ding yi	文件定义	330
+wen jian fang wen	文件访问	328
+wen jian de zhi	文件地址	316
+wen jian chu li	文件处理	315
+wen jian bian ma	文件编码	313
+wen jian ya suo	文件压缩	305
+wen jian he bing	文件合并	289
+wen jian fu wu qi	文件服务器	285
+wen jian chuan shu xie yi	文件传输协议	284
+wen ben shu ru kuang	文本输入框	281
+wen ben yu	文本域	275
+wen dang zhu shi	文档注释	271
+wen jian sou suo	文件搜索	269
+wen ben fen lei	文本分类	262
+wen jian jie xi	文件解析	261
+wen ding pai xu	稳定排序	257
+wen jian cha zhao	文件查找	252
+wen jian bei fen	文件备份	250
+wen jian chi cun	文件尺寸	244
+wen jian hui fu	文件恢复	244
+wen jian liu lan qi	文件浏览器	241
+wen ben ti huan	文本替换	237
+wen ben fen xi	文本分析	236
+wen jian chuan song	文件传送	234
+wen ben biao qian	文本标签	228
+wen jian tong bu	文件同步	227
+wen ben shu chu	文本输出	226
+wen jian zu zhi	文件组织	218
+wen li ying she	纹理映射	217
+wen ti ding wei	问题定位	217
+wen ti jie jue fang an	问题解决方案	216
+wen jian cun qu	文件存取	214
+wen li tie tu	纹理贴图	214
+wen jian cao zuo han shu	文件操作函数	210
+wen jian dui hua kuang	文件对话框	209
+wen jian jia da xiao	文件夹大小	205
+wen dang jie xi	文档解析	204
+wen jian fen ge	文件分割	203
+wen du chuan gan qi	温度传感器	202
+wen ben wa jue	文本挖掘	200
+wen jian kong zhi	文件控制	200
+wen ti jie jue fang fa	问题解决方法	200
+wen zi ju zhong	文字居中	195
+wen dang chu li	文档处理	193
+wen ti pai cha	问题排查	193
+wen dang guan li	文档管理	190
+wen jian fen pei	文件分配	190
+wen ti xiu fu	问题修复	190
+wen dang shu ju ku	文档数据库	186
+wen jian bao hu	文件保护	182
+wen dang mo ban	文档模板	179
+wen jian kong jian	文件空间	177
+wen jian shu ru shu chu	文件输入输出	177
+wen jian shang chuan xia zai	文件上传下载	175
+wen jian tuo zhuai	文件拖拽	174
+wen ben jie xi	文本解析	172
+wen li tu xiang	纹理图像	172
+wen dang fan yi	文档翻译	171
+wen jian zhong ding xiang	文件重定向	170
+wen dang jian suo	文档检索	169
+wen jian guan li xi tong	文件管理系统	166
+wen dang bian ji	文档编辑	165
+wen jian zi xi tong	文件子系统	163
+wen li ya suo	纹理压缩	163
+wen ben jian suo	文本检索	160
+wen jian fen pei biao	文件分配表	156
+wen ti bao gao	问题报告	154
+wen jian ming kuo zhan	文件名扩展	153
+wen da xi tong	问答系统	151
+wen jian cao zuo ming ling	文件操作命令	151
+wen jian fen xiang	文件分享	151
+wen ti zhuang tai	问题状态	151
+wen ben bi jiao	文本比较	149
+wen jian jia cao zuo	文件夹操作	149
+wen jian an quan	文件安全	146
+wen ben ju lei	文本聚类	145
+wen jian chuan song xie yi	文件传送协议	141
+wen jian ming luan ma	文件名乱码	138
+wen jian yu lan	文件预览	138
+wen ti zhen duan	问题诊断	138
+wen jian wei hu	文件维护	135
+wen ben guo lv	文本过滤	133
+wen jian liu cao zuo	文件流操作	127
+wen jian jian kong	文件监控	126
+wen zi gun dong	文字滚动	126
+wen ben fen ci	文本分词	120
+wen zi zhuan yu yin	文字转语音	119
+wen jian cun chu qi	文件存储器	118
+wen jian fen duan	文件分段	116
+wen ben bian ji cheng xu	文本编辑程序	115
+wen xian guan li	文献管理	115
+wen ben shu ju ku	文本数据库	114
+wen ben cha xun	文本查询	113
+wen dang ji bie	文档级别	112
+wen jian xi tong zhi zuo	文件系统制作	110
+wen ding hun yin wen ti	稳定婚姻问题	109
+wen jian kong zhi kuai	文件控制块	109
+wen jian qian yi	文件迁移	108
+wen jian bi jiao gong ju	文件比较工具	104
+wen ding shi jian	稳定时间	103
+wen jian xi tong jie duan	文件系统阶段	103
+wen ti ji he	问题集合	103
+wen xian shu ju ku	文献数据库	102
+wen tai wu cha	稳态误差	99
+wen jian dui bi gong ju	文件对比工具	98
+wen zhang li jie	文章理解	97
+wen zi da yin	文字打印	97
+wen jian lu jing wen ti	文件路径问题	96
+wen ti gui na	问题归纳	95
+wen jian pi liang shang chuan	文件批量上传	90
+wen jian jia bian li	文件夹遍历	86
+wen li fen ge	纹理分割	85
+wen ben xiang si du	文本相似度	73
+wen ti bei wang	问题备忘	72
+wen du kong zhi qi	温度控制器	67
+wen xian li jie	文献理解	66
+wen tai xin hao	稳态信号	64
+wen li bian ma	纹理编码	59
+wen ben bian xie qi	文本编写器	54

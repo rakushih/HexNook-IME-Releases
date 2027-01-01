@@ -1,0 +1,347 @@
+ma li lan zhou	马里兰州	325
+ma an shan shi	马鞍山市	318
+ma jun	马军	281
+ma an shan lu	马鞍山路	255
+ma ju qiao	马驹桥	238
+ma shao er qun dao	马绍尔群岛	228
+ma qiao	马桥	215
+ma dian qiao	马甸桥	214
+ma zhan	马站	211
+ma jia gou	马家沟	209
+ma bian	马边	208
+ma po ling	马坡岭	207
+ma dian	马甸	204
+ma zhuang	马庄	202
+ma jia lou	马家楼	201
+ma ta	马塔	201
+ma fang	马坊	198
+ma dao jie	马道街	196
+ma jia he	马家河	196
+ma po	马坡	195
+ma xi	马西	192
+ma li po	麻栗坡	191
+ma bian xian	马边县	189
+ma guan	马关	187
+ma ying	马营	187
+ma jia zhuang	马家庄	186
+ma lan shan	马栏山	185
+ma fang shan	马房山	184
+ma jia wan	马家湾	181
+ma feng	马峰	180
+ma keng	马坑	180
+ma lian wa	马连洼	180
+ma chang jiao	马场角	179
+ma nan	马南	179
+ma tai jie	马台街	177
+ma si cong	马思聪	176
+ma tang	麻塘	176
+ma jia he	马颊河	175
+ma ke	马珂	173
+ma sai zhu sai zhou	马塞诸塞州	173
+ma quan	马泉	168
+ma qiao cun	马桥村	167
+ma du	马渡	166
+ma jia cun	马家村	166
+ma xi	马希	166
+ma yu	麻峪	165
+ma quan ying	马泉营	164
+ma ma liang	麻麻亮	162
+ma na si he	玛纳斯河	162
+ma tou shan	马头山	162
+ma chi kou	马池口	161
+ma lu xia	马路下	161
+ma song	马宋	161
+ma si	马嘶	159
+ma an bei lu	马鞍北路	157
+ma ping	马坪	157
+ma di yi xiang	马底驿乡	156
+ma huang liang	蚂蝗梁	154
+ma jia dian	马家店	154
+ma jie jie dao	马街街道	154
+ma de la si	马德拉斯	153
+ma fu jie	马府街	153
+ma qin	玛沁	153
+ma teng kong	马腾空	153
+ma wang jie	马王街	153
+ma jia po	马家坡	152
+ma wei qu wei	马尾区委	152
+ma wei zao chuan chang	马尾造船厂	152
+ma lu jie	马路街	151
+ma shi qiao	麻石桥	151
+ma wei	马巍	151
+ma yu	马于	151
+ma an chi xi lu	马鞍池西路	149
+ma chang dao	马场道	149
+ma ge zhuang	马各庄	149
+ma tang cun	马塘村	149
+ma ti ni ke	马提尼克	148
+ma yan cun	马岩村	148
+ma zhai cun	马寨村	148
+ma an shan cun	马鞍山村	147
+ma biao	马标	147
+ma gang	马冈	147
+ma la ji	麻辣鸡	147
+ma tang	马塘	147
+ma yuan wan	麻园湾	147
+ma chang zi	马厂子	145
+ma shan cun	马山村	145
+ma lian dian	马连店	144
+ma chang ying	马昌营	143
+ma chang zi	马肠子	143
+ma lu cun	马路村	143
+ma qi	麻起	143
+ma jia hang	马家巷	141
+ma jia qiao	马家桥	141
+ma long	马垅	141
+ma nai zi	马奶子	141
+ma wen jun	马文军	141
+ma cheng xian	麻城县	140
+ma jing cun	马井村	140
+ma tou cun	码头村	140
+ma wang chang	马王场	140
+ma er yang xiang	马尔洋乡	138
+ma jia long gong ye qu	马家龙工业区	138
+ma shan tou	马山头	138
+ma jia zhuang cun	马家庄村	137
+ma ping cun	马坪村	137
+ma yan he xiang	麻沿河乡	137
+ma yuan	马园	137
+ma tou she qu	码头社区	135
+ma gou cun	马沟村	134
+ma wan	麻湾	134
+ma lan bei jie	马栏北街	133
+ma dong cun	马东村	132
+ma guan ying	马官营	132
+ma wei hai guan	马尾海关	132
+ma dian qiao bei	马甸桥北	131
+ma dian qiao dong	马甸桥东	131
+ma guang hui	马光辉	131
+ma jian hui	马建辉	131
+ma ju qiao xin qiao	马驹桥新桥	131
+ma ling	麻岭	131
+ma tou zhuang	马头庄	131
+ma jia da yuan	马家大院	130
+ma quan ying cun	马泉营村	130
+ma lan guang chang	马栏广场	129
+ma pao quan	马跑泉	129
+ma jia ying	马家营	128
+ma she	马舍	128
+ma zha cun	马栅村	128
+ma bao	马堡	127
+ma dang xiang	麻当乡	127
+ma hou	麻后	127
+ma jiang long	马降龙	127
+ma lian dao zhong li	马连道中里	127
+ma qi	马齐	127
+ma si cun	马嘶村	127
+ma he kou bai zu xiang	马合口白族乡	125
+ma jia zao xiang	马家皂乡	125
+ma tun	麻屯	125
+ma ju qiao yi hao qiao	马驹桥一号桥	124
+ma jun	马峻	124
+ma tou ling	马头岭	124
+ma an qiao	马鞍桥	123
+ma lin yao zu xiang	麻林瑶族乡	123
+ma tian cun	马田村	123
+ma hang	马杭	121
+ma zha xiang	麻扎乡	121
+ma che	麻车	120
+ma ju qiao shang ye jie	马驹桥商业街	120
+ma lu qiao	马路桥	120
+ma dian qiao xi	马甸桥西	118
+ma po hua yuan	马坡花园	118
+ma wei luo xing ta	马尾罗星塔	118
+ma ying zhuang xiang	马营庄乡	118
+ma zi	麻孜	118
+ma si lan de	玛斯兰德	117
+ma xi cun	麻溪村	117
+ma jia chang	马家场	115
+ma jia nong cun	马家弄村	115
+ma lian dao bei lu	马连道北路	115
+ma yuan tang	麻园塘	115
+ma zong shan su mu	马鬃山苏木	115
+ma gong	马宫	113
+ma jia fen	马家坟	113
+ma nan li	马南里	113
+ma ni gan ge xiang	马尼干戈乡	113
+ma pao quan cun	马跑泉村	113
+ma si	码四	113
+ma xin zhuang	马辛庄	113
+ma xin zhuang xiang	马辛庄乡	113
+ma an gang	马鞍岗	111
+ma de hui xiang	麻地会乡	111
+ma hua ban	麻花板	111
+ma jia lin	马家林	111
+ma nai xiang	马奈乡	111
+ma shi jie she qu	马市街社区	111
+ma yi zu xiang	马依足乡	111
+ma yuan	马圆	111
+ma an xi lu	马鞍西路	108
+ma cai	马采	108
+ma hu tuo	马泘沱	108
+ma jia dian cun	马家店村	108
+ma tou zhai	马头寨	108
+ma wo xiang	麻窝乡	108
+ma zhen jie	马镇街	108
+ma dong chuan xiang	麻洞川乡	106
+ma feng cun	马峰村	106
+ma jia wa	马家洼	106
+ma jing cun	马颈村	106
+ma quan xiang	马泉乡	106
+ma shan qu	马山区	106
+ma tou ying zhen	马头营镇	106
+ma wu	马屋	106
+ma zhuang	麻庄	106
+ma an di xiang	马鞍底乡	103
+ma chi he xiang	麻池河乡	103
+ma ge zhuang kun jiang shi chang	马各庄坤江市场	103
+ma hui xiang	马回乡	103
+ma jia zui	马家嘴	103
+ma lang	马廊	103
+ma lian dao xi li	马连道西里	103
+ma yu fang	麻峪房	103
+ma zhuang jie dao	马庄街道	103
+ma dian qiao nan	马甸桥南	100
+ma dian she qu	马甸社区	100
+ma fang cun cun wei hui	马坊村村委会	100
+ma gou cun	麻沟村	100
+ma huang bao nong chang	蚂蝗堡农场	100
+ma ju qiao bei lu	马驹桥北路	100
+ma ju qiao you ju	马驹桥邮局	100
+ma ke tang zhen	马克唐镇	100
+ma lie xiang	马烈乡	100
+ma mi xiang	麻米乡	100
+ma shan xia	马山下	100
+ma wang	马旺	100
+ma wei bao shui qu	马尾保税区	100
+ma wei gou	马尾沟	100
+ma xian hu tong	麻线胡同	100
+ma xiang hu tong	马相胡同	100
+ma xing shan	马形山	100
+ma yuan cun	马园村	100
+ma bu jia xiang	麻布加乡	96
+ma chang hang	马厂巷	96
+ma chang he xiang	马场河乡	96
+ma cun cun	马村村	96
+ma cun zhen	马存真	96
+ma du xiang	马渡乡	96
+ma gang gong ye qu	马岗工业区	96
+ma ji cun	马吉村	96
+ma jia bao xiao qu	马家堡小区	96
+ma jia chong cun	马家冲村	96
+ma jie cun wei hui	马街村委会	96
+ma ni si gou xiang	麻尼寺沟乡	96
+ma pai cun	马排村	96
+ma peng zhen	马棚镇	96
+ma shi	马狮	96
+ma tuo xiang	马拖乡	96
+ma wu xiang	马坞乡	96
+ma xi xiang	马西乡	96
+ma chang ping jie dao	马场坪街道	91
+ma er bang xiang	马尔邦乡	91
+ma gang xiang	马岗乡	91
+ma gong jie dao	马宫街道	91
+ma guan ying xi	马官营西	91
+ma jia lou qiao bei	马家楼桥北	91
+ma jia miao	马家庙	91
+ma jia tan zhen	马家滩镇	91
+ma jing qiao	马泾桥	91
+ma ju qiao shang ye jie xi kou	马驹桥商业街西口	91
+ma li zhen	马利镇	91
+ma lin gong ye jing ji qu	马临工业经济区	91
+ma long	马珑	91
+ma mu xiang	马牧乡	91
+ma ri	麻日	91
+ma shan bu	马山埠	91
+ma shan zhen zhong	马山镇中	91
+ma si miao zu xiang	马嘶苗族乡	91
+ma wan	孖湾	91
+ma wan hai xia	马湾海峡	91
+ma wei jiu jie	马尾旧街	91
+ma wu xiang	马武乡	91
+ma yi hang	蚂蚁巷	91
+ma ying zhuang	马营庄	91
+ma zhai cun cun wei hui	马寨村村委会	91
+ma zhi	麻直	91
+ma zhong cun	马冢村	91
+ma dao liang	马道梁	84
+ma gao zhuang xiang	马高庄乡	84
+ma ge zhuang xi	马各庄西	84
+ma ha ba	马哈巴	84
+ma hang	麻巷	84
+ma huang cun	蚂蝗村	84
+ma ji cun	马迹村	84
+ma jia bao lu bei kou	马家堡路北口	84
+ma jia cun wei hui	马家村委会	84
+ma jia lou qiao xi	马家楼桥西	84
+ma jia xin cun	马家新村	84
+ma jiao jie dao	马滘街道	84
+ma ju cun	马驹村	84
+ma lian dao nan kou	马连道南口	84
+ma lian qu cun	马莲渠村	84
+ma lian wa bei lu dong kou	马连洼北路东口	84
+ma lian wa xi zhan	马连洼西站	84
+ma lu xi cun	马路溪村	84
+ma ma zhen	妈妈镇	84
+ma na si yuan yi chang	玛纳斯园艺场	84
+ma pi ying cun	马匹营村	84
+ma qu xiang	玛曲乡	84
+ma rong	麻绒	84
+ma shou xiang	马首乡	84
+ma tou cun wei hui	马头村委会	84
+ma tou tan lin ye ju	马头滩林业局	84
+ma tuan	麻疃	84
+ma xing gou cun	马行沟村	84
+ma zhai cun wei hui	马寨村委会	84
+ma zhuang cun cun wei hui	马庄村村委会	84
+ma zhuang cun wei hui	马庄村委会	84
+ma zhuang yuan hu tong	麻状元胡同	84
+ma zi xiang	麻孜乡	84
+ma zong miao zu xiang	马鬃苗族乡	84
+ma zu chang	马祖常	84
+ma ai xiang	马隘乡	75
+ma an chi xin cun	马鞍池新村	75
+ma bi xiang	马必乡	75
+ma chang cun wei hui	马厂村委会	75
+ma chi kou cun	马池口村	75
+ma cun cun wei hui	马村村委会	75
+ma dao hu tong	麻刀胡同	75
+ma deng xiang	马灯乡	75
+ma dian xi cun lu she qu	马甸西村路社区	75
+ma du qiao xiang	马杜桥乡	75
+ma fang chang lu	麻纺厂路	75
+ma fang she qu	马坊社区	75
+ma gang du kou	马岗渡口	75
+ma hang zhen tong zi cun	马巷镇桐梓村	75
+ma huang zhou	蚂蝗洲	75
+ma jia ba xiang	马家坝乡	75
+ma jia bao dong kou	马家堡东口	75
+ma jia ji zhen	麻家集镇	75
+ma jia ju wei hui	马家居委会	75
+ma jia tai xiang	马家台乡	75
+ma jing ao cun	马颈坳村	75
+ma jun hang she qu	马军巷社区	75
+ma kan cun	麻勘村	75
+ma ke tang zhen	马克堂镇	75
+ma kou xiang	码口乡	75
+ma lan dao	麻蓝岛	75
+ma lang cuo xiang	麻郎错乡	75
+ma li ya na qun dao	马利亚纳群岛	75
+ma lian dao zhong li she qu	马连道中里社区	75
+ma liang hu tong	马良胡同	75
+ma long yi zu xiang	麻陇彝族乡	75
+ma mi tu cun	麻迷图村	75
+ma na si ping yuan lin chang	玛纳斯平原林场	75
+ma nan miao zu yi zu xiang	马楠苗族彝族乡	75
+ma po hua yuan she qu	马坡花园社区	75
+ma qian xiang	马前乡	75
+ma qiong xiang	麻邛乡	75
+ma rong xin cun	马榕新村	75
+ma xie jie dao	麻斜街道	75
+ma ya zhen	马衙镇	75
+ma yao cun	马腰村	75
+ma yuan hang	马园巷	75
+ma yue xiang	马跃乡	75
+ma zha er zhong yang chang	麻扎尔种羊场	75
+ma zhou cun	马洲村	75
+ma zi yu cun	麻子峪村	75

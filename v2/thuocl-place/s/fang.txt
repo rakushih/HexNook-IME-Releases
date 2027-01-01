@@ -1,0 +1,143 @@
+fang di chan shi chang	房地产市场	507
+fang de chan gong si	房地产公司	388
+fang chan ju	房产局	321
+fang cheng gang shi	防城港市	280
+fang de chan jiao yi zhong xin	房地产交易中心	279
+fang yi zhan	防疫站	273
+fang cun ke yun zhan	芳村客运站	230
+fang shan qu zheng fu	房山区政府	210
+fang de chan jiao yi shi chang	房地产交易市场	193
+fang cheng gang shi gang kou qu	防城港市港口区	189
+fang cao jie	芳草街	186
+fang cao yuan	芳草园	184
+fang cheng gang shi fang cheng qu	防城港市防城区	184
+fang bin	方斌	182
+fang zhi lu	纺织路	181
+fang zhi xue yuan	纺织学院	180
+fang jia hu tong	方家胡同	176
+fang shi	方市	176
+fang zhi fu zhuang xue yuan	纺织服装学院	175
+fang sha chang	纺纱厂	172
+fang cun	方村	171
+fang jia cun	方家村	169
+fang chan jiao yi shi chang	房产交易市场	168
+fang yuan da xia	方圆大厦	162
+fang zhi ji di	纺织基地	162
+fang cun da dao xi	芳村大道西	160
+fang xin cun	方新村	158
+fang hua xue yuan	防化学院	156
+fang xin	方鑫	149
+fang cun da dao zhong	芳村大道中	145
+fang bei cun	方碑村	144
+fang cun da dao nan	芳村大道南	144
+fang hua lu	芳华路	143
+fang jian lu	纺建路	143
+fang cao dong jie	芳草东街	141
+fang xin lu	芳信路	141
+fang zhi cheng huo che zhan	纺织城火车站	140
+fang cao xi er jie	芳草西二街	139
+fang cheng gang shi gang kou	防城港市港口	135
+fang cheng	坊城	133
+fang jia zhuang cun	方家庄村	133
+fang fei lu	芳菲路	131
+fang zhuang dong lu	方庄东路	131
+fang jia zui	方家嘴	130
+fang zhi cheng jie dao	纺织城街道	130
+fang xi	房西	129
+fang shi cun	方石村	128
+fang wu lu	纺五路	128
+fang yu	方玉	128
+fang miao jie dao	方庙街道	127
+fang yi	方易	127
+fang zhuang cun	方庄村	127
+fang cao jie jie dao	芳草街街道	125
+fang liang cun	房良村	123
+fang zhao xiang	方召乡	123
+fang cun sui dao kou	芳村隧道口	121
+fang tian	房田	121
+fang ke lu	纺科路	120
+fang man ting	芳满庭	120
+fang xiao	纺校	120
+fang zhuang qiao dong	方庄桥东	120
+fang jia tang	方家塘	118
+fang shan zhong yi yuan	房山中医院	118
+fang zhuang qiao nan	方庄桥南	118
+fang cheng gang shi fang cheng	防城港市防城	117
+fang shan qi che zhan	房山汽车站	117
+fang shan yue ge zhuang	房山岳各庄	117
+fang zhuang huan dao xi	方庄环岛西	117
+fang niu gou cun	放牛沟村	115
+fang qiang nong chang	方强农场	113
+fang zhi lu jie dao	纺织路街道	113
+fang che jie	房车节	111
+fang zhuang nan kou	方庄南口	111
+fang shan yi yuan	房山医院	108
+fang zhi cheng lu yuan jie	纺织城鹿塬街	108
+fang zhuan chang hu tong	方砖厂胡同	108
+fang zhi zhan	纺织站	106
+fang zhuang bei kou	方庄北口	106
+fang zhi cheng zao yuan liu cun	纺织城枣园刘村	103
+fang zhu zhen	放珠镇	103
+fang zhuang qiao xi	方庄桥西	103
+fang cao yuan	芳草苑	100
+fang jia zhuang zhen	方家庄镇	100
+fang wei feng	方伟峰	100
+fang zhuang huan dao nan	方庄环岛南	100
+fang an jie dao	坊安街道	96
+fang cun he xing yuan	芳村合兴苑	96
+fang jia yuan hu tong	芳嘉园胡同	96
+fang jin rong	方金荣	96
+fang shan lu	方山路	96
+fang zhuan chang	方砖厂	96
+fang zhuang huan dao bei	方庄环岛北	96
+fang cheng lu dong kou	芳城路东口	91
+fang cun hua yuan zong zhan	芳村花园总站	91
+fang cun xiang	方村乡	91
+fang fan ting	方饭亭	91
+fang guang cun	放光村	91
+fang jiao	坊脚	91
+fang ma ping xiang	放马坪乡	91
+fang shan bei guan	房山北关	91
+fang shan cheng jiao zhong xin	房山成教中心	91
+fang shan dong da qiao	房山东大桥	91
+fang shan huo che zhan	房山火车站	91
+fang shan jiao tong ju	房山交通局	91
+fang sheng yuan	放生园	91
+fang sheng yuan	方盛园	91
+fang zheng lin ye ju	方正林业局	91
+fang zhuang qiao bei	方庄桥北	91
+fang cheng dong li she qu	芳城东里社区	84
+fang cheng xian	防城县	84
+fang er yu cun	方耳峪村	84
+fang jing jie	方井街	84
+fang lu zhai xiang	防虏寨乡	84
+fang ping xiang	方坪乡	84
+fang shan lin chang	芳山林场	84
+fang shan nan guan	房山南关	84
+fang ting	芳亭	84
+fang wu	方屋	84
+fang xin dian	房辛店	84
+fang yan cun	方岩村	84
+fang yuan cheng shi lv zhou	方圆城市绿洲	84
+fang zhuang xiang	房庄乡	84
+fang an	坊安	75
+fang cao xi jie	芳草西街	75
+fang du ban shi chu	方渡办事处	75
+fang ge zhuang zhen	方各庄镇	75
+fang jia guan zhuang	房家官庄	75
+fang jia zhen	方加镇	75
+fang jiao cun	坊脚村	75
+fang qian cun	坊前村	75
+fang quan	芳泉	75
+fang shan ma ge zhuang	房山马各庄	75
+fang shan qu wei dang xiao	房山区委党校	75
+fang shan tou	方山头	75
+fang shan yao cun	方山窑村	75
+fang shan yao shang	房山窑上	75
+fang sheng yuan hu tong	方盛园胡同	75
+fang ting cun	芳亭村	75
+fang tou cun	方头村	75
+fang xi cun	方溪村	75
+fang xia dian	方下店	75
+fang xing yuan san qu she qu	芳星园三区社区	75
+fang zhuang nan lu nan kou	方庄南路南口	75

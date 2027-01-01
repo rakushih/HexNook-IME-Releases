@@ -1,0 +1,13 @@
+hpdj	琥珀胆碱	150
+hpb	黑皮病	68
+hplyhm	黄嘌呤氧化酶	68
+hpxgmb	厚皮性骨膜病	68
+hpxlt	藿朴夏苓汤	68
+hpg	槲皮苷	60
+hpwzt	厚朴温中汤	60
+hpf	厚朴酚	48
+hphjw	琥珀还睛丸	48
+hplms	琥珀氯霉素	48
+hpsyhm	琥珀酸氧化酶	48
+hpsyt	琥珀酸亚铁	48
+hpz	汗疱症	48

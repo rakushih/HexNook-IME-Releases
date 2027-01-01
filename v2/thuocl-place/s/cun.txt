@@ -1,0 +1,12 @@
+cun gong ye qu	村工业区	125
+cun ren	存仁	123
+cun zhuang cun	村庄村	108
+cun ge xiang	村戈乡	106
+cun qian lu	村前路	96
+cun chang cun	村场村	91
+cun dou cun	村兜村	84
+cun wei zong zhan	村尾总站	84
+cun ge	村戈	75
+cun jin jie dao	寸金街道	75
+cun tou fang	村头坊	75
+cun xia cun	村下村	75

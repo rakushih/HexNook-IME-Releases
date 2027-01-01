@@ -1,0 +1,83 @@
+mao ming shi	茂名市	325
+mao ye bai huo	茂业百货	228
+mao fang chang	毛纺厂	227
+mao nan	茂南	224
+mao ping	茅坪	214
+mao ming shi mao nan qu	茂名市茂南区	203
+mao jia bu	茅家埠	196
+mao ping cun	毛坪村	191
+mao tai lu	茅台路	181
+mao ming nan lu	茂名南路	179
+mao kong	猫空	177
+mao ming lu	茂名路	174
+mao nan zu	毛南族	172
+mao zhuang	毛庄	172
+mao jia cun	毛家村	158
+mao er shi	猫儿石	156
+mao er hu tong	帽儿胡同	154
+mao tian	毛田	149
+mao xi	茅溪	143
+mao ling bo wu guan	茂陵博物馆	139
+mao li qiu si dao	毛里求斯岛	137
+mao an	茅庵	133
+mao shan cun	茅山村	132
+mao qi	猫起	131
+mao jia wan hu tong	毛家湾胡同	129
+mao jia xiang	茂家乡	129
+mao jing xiang	毛井乡	128
+mao pi jiang	冒辟疆	125
+mao dong	茅东	124
+mao tian	茅田	123
+mao lu	茅麓	121
+mao chang	毛厂	120
+mao li ta ni ya	毛利塔尼亚	120
+mao feng gong yuan	帽峰公园	117
+mao ping zhen	毛坪镇	117
+mao ri xiang	毛日乡	117
+mao cang xiang	毛藏乡	115
+mao xi	毛西	115
+mao yi kai fa qu	贸易开发区	115
+mao zhu yuan	毛竹园	113
+mao jia zhuang	毛家庄	111
+mao zhu ling	茅竹岭	111
+mao jia qiao cun	毛家桥村	108
+mao nan kai fa qu	茂南开发区	108
+mao cao shan	茅草山	106
+mao shan cun	毛山村	106
+mao tiao lu	毛条路	106
+mao ying zi	毛茔子	106
+mao po cun	茅坡村	103
+mao tuo	毛脱	103
+mao yuan cun	茅园村	103
+mao gou dong	毛狗洞	100
+mao guan ying cun	毛官营村	100
+mao jia ying	毛家营	100
+mao wu	毛屋	100
+mao yan bao xiang	毛演堡乡	100
+mao cuo	毛厝	96
+mao gen er	毛根儿	96
+mao mao gou	猫猫沟	96
+mao wan cun	毛湾村	96
+mao cuo cun	毛厝村	91
+mao jia hang	冒家巷	91
+mao jiao huo la	毛椒火辣	91
+mao lv zi	毛驴子	91
+mao peng jie	茅棚街	91
+mao pu	茅埔	91
+mao xia cun	茂霞村	91
+mao zhou zhen	鄚州镇	91
+mao lin ju she qu	茂林居社区	84
+mao ming shi shi xia qu	茂名市市辖区	84
+mao xiang	冒襄	84
+mao fang xin cun	毛纺新村	75
+mao jia dian cun	毛家店村	75
+mao jia zao zhen	毛家皂镇	75
+mao jing ba xiang	茅荆坝乡	75
+mao kou bu yi zu miao zu xiang	毛口布依族苗族乡	75
+mao li cun	茅栗村	75
+mao lin cun	茅林村	75
+mao shan dong dao	茅山东道	75
+mao shan dong xiang	毛山东乡	75
+mao tiao chang lu	毛条厂路	75
+mao ting	茂亭	75
+mao ting cun	茂亭村	75

@@ -1,0 +1,89 @@
+an quan fan wei	安全范围	514
+an tai	安胎	360
+an quan xing xing wei	安全性行为	323
+an chang	暗娼	307
+an gong niu huang wan	安宫牛黄丸	288
+an ji bi lin	氨基比林	260
+an quan zhu she	安全注射	260
+an nai jin	安乃近	216
+an cha jian	氨茶碱	215
+an ji jia suan zhi lei nong yao	氨基甲酸酯类农药	186
+an wei ji xiao ying	安慰剂效应	174
+an dian tong	胺碘酮	169
+an zhong du	氨中毒	168
+an ji pu tao tang	氨基葡萄糖	157
+an bo wei	安博维	153
+an ji suan zhu she ye	氨基酸注射液	148
+an qu nan	氨曲南	148
+an bian xi lin	氨苄西林	147
+an ka huang min jiao nang	氨咖黄敏胶囊	144
+an qu	鞍区	139
+an shen bu nao ye	安神补脑液	137
+an jin huang min ke li	氨金黄敏颗粒	133
+an fen wei ma mei fen pian	氨酚伪麻美芬片	118
+an ji suan kou fu ye	氨基酸口服液	118
+an fen wan an na min jiao nang	氨酚烷胺那敏胶囊	116
+an gong huang ti tong	安宫黄体酮	116
+an shen wan	安神丸	116
+an tan	安坦	110
+an fen qiang kao tong	氨酚羟考酮	105
+an fen wei ma pian	氨酚伪麻片	101
+an mo ru	按摩乳	101
+an you jing	桉油精	101
+an shen jian nao ye	安神健脑液	98
+an ji gan lei kang sheng su	氨基苷类抗生素	90
+an ji ou dan ben	氨基偶氮苯	90
+an ji suan dai xie bing	氨基酸代谢病	86
+an jie jie nao mo liu	鞍结节脑膜瘤	86
+an shen bu nao pian	安神补脑片	86
+an yang gu ben gao	安阳固本膏	86
+an cha jian zhu she ye	氨茶碱注射液	81
+an ji bi lin ka fei yin pian	氨基比林咖啡因片	81
+an er ning ke li	安儿宁颗粒	75
+an ji suan ao he gai	氨基酸螯合钙	75
+an shen jiao nang	安神胶囊	75
+an ti bi lin	安替比林	75
+an tong ding zhu she ye	安痛定注射液	75
+an xiu te luo kou fu rong ye	氨溴特罗口服溶液	75
+an fen mei wei ma pian	氨酚美伪麻片	68
+an fen wei ma mei na min pian	氨酚伪麻美那敏片	68
+an fen wei ma na min pian	氨酚伪麻那敏片	68
+an kang xin jiao nang	安康欣胶囊	68
+an lao suan	氨酪酸	68
+an ma mei min kou fu rong ye	氨麻美敏口服溶液	68
+an ma mei min pian	氨麻美敏片	68
+an ning pai chang rong ruan jiao nang	桉柠蒎肠溶软胶囊	68
+an bian xi lin na	氨苄西林钠	60
+an gong jiang ya wan	安宫降压丸	60
+an jia ben suan	氨甲苯酸	60
+an jia huan suan zhu she ye	氨甲环酸注射液	60
+an kun zan yu wan	安坤赞育丸	60
+an le pian	安乐片	60
+an shen bu xin wan	安神补心丸	60
+an bei	鞍背	48
+an bian xi lin jiao nang	氨苄西林胶囊	48
+an fei ka pian	氨非咖片	48
+an fen dai yin pian	氨酚待因片	48
+an fen qu ma duo pian	氨酚曲马多片	48
+an fen shuang qing ke dai yin pian	氨酚双氢可待因片	48
+an fen wei ma jiao nang	氨酚伪麻胶囊	48
+an gong niu huang pian	安宫牛黄片	48
+an gong zhi xue ke li	安宫止血颗粒	48
+an ji suan dai xie wen luan	氨基酸代谢紊乱	48
+an ji suan ke li	氨基酸颗粒	48
+an ji yi huang suan	氨基乙磺酸	48
+an ka huang min ke li	氨咖黄敏颗粒	48
+an luo hua xian wan	安络化纤丸	48
+an luo tong pian	安络痛片	48
+an mian bu nao kou fu ye	安眠补脑口服液	48
+an mian bu nao tang jiang	安眠补脑糖浆	48
+an nai jin di bi ye	安乃近滴鼻液	48
+an nai jin zhu she ye	安乃近注射液	48
+an shen bu nao ke li	安神补脑颗粒	48
+an shen bu nao kou fu ye	安神补脑口服液	48
+an shen bu xin ke li	安神补心颗粒	48
+an shen yi nao wan	安神益脑丸	48
+an sou tang jiang	安嗽糖浆	48
+an wei jiao nang	安胃胶囊	48
+an xiu suo kou fu ye	氨溴索口服液	48
+an xiu suo zhu she ye	氨溴索注射液	48

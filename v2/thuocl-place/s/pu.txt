@@ -1,0 +1,137 @@
+pu er shi	普洱市	303
+pu tian shi	莆田市	297
+pu jiang	蒲江	290
+pu yang shi	濮阳市	275
+pu ning shi	普宁市	263
+pu dong nan lu	浦东南路	235
+pu dong da dao	浦东大道	214
+pu du	普渡	213
+pu huang yu	蒲黄榆	210
+pu lan dian shi	普兰店市	198
+pu dong xin	浦东新	197
+pu ding	普定	192
+pu tao jiu chang	葡萄酒厂	192
+pu bei	浦北	188
+pu dong tu shu guan	浦东图书馆	185
+pu ming	普明	184
+pu nan yi yuan	浦南医院	183
+pu yuan	浦沅	181
+pu xie shi	蒲鞋市	177
+pu ma zhen	蒲麻镇	176
+pu la di xiang	普拉底乡	173
+pu zhao si	普照寺	173
+pu san lu	浦三路	170
+pu dong	普东	168
+pu qia ke qi xiang	普恰克其乡	168
+pu an lu	普安路	165
+pu bei lu	浦北路	163
+pu dian lu	浦电路	163
+pu ji	普迹	160
+pu lan er lu	普澜二路	158
+pu jia xin cun	濮家新村	156
+pu shan lu	普善路	152
+pu tao cun	葡萄村	152
+pu tao peng	葡萄棚	151
+pu qi	蒲圻	149
+pu ji	铺集	147
+pu tuo si	普陀寺	146
+pu ning xian	普宁县	145
+pu bian	埔边	142
+pu cheng lu	浦城路	140
+pu dong yun he	浦东运河	140
+pu de cun	普德村	137
+pu ding	铺顶	137
+pu tian	埔田	136
+pu ping	普坪	135
+pu huang yu di er she qu	蒲黄榆第二社区	132
+pu jin	铺锦	132
+pu an cun	普安村	131
+pu kou xiang	铺口乡	130
+pu jin cun	铺锦村	127
+pu ming zhen	普明镇	127
+pu yan lu bin wen lu kou	浦沿路滨文路口	125
+pu er xian	普洱县	123
+pu jia dong cun	濮家东村	123
+pu xin cun	埔心村	121
+pu dong	蒲东	120
+pu dong ba shi	浦东巴士	118
+pu tao zui	葡萄嘴	118
+pu tuo yi yuan	普陀医院	118
+pu shang cun	铺尚村	117
+pu hui nan li	普惠南里	115
+pu yan zhen	浦沿镇	115
+pu ding	埔顶	113
+pu shang cun	铺上村	113
+pu ji he dao	普济河道	111
+pu xi	蒲西	111
+pu luo pu zhen	溥洛铺镇	108
+pu qian cun	铺前村	108
+pu shi xiang	普诗乡	108
+pu bao zhen	普保镇	106
+pu dong jie	浦东街	106
+pu weng xiang	普翁乡	106
+pu xi xiang	蒲西乡	106
+pu zhao she qu	普照社区	106
+pu dong hua yuan	浦东花园	103
+pu ma	普马	103
+pu sheng zhi yao	普生制药	103
+pu yan zhong xue	浦沿中学	103
+pu dong xing zheng zhong xin	浦东行政中心	100
+pu lan zhen	普兰镇	100
+pu ming she qu	普明社区	100
+pu tuo xian	普陀县	100
+pu wei	埔尾	100
+pu xiong zhen	普雄镇	100
+pu yin xian	蒲圻县	100
+pu an xin cun	普安新村	96
+pu ji he dao li jiao qiao	普济河道立交桥	96
+pu long xiang	普隆乡	96
+pu mei	埔美	96
+pu sha rong	普沙绒	96
+pu wei cun	埔尾村	96
+pu wo xiang	蒲窝乡	96
+pu xiang lu	普祥路	96
+pu yin shi	蒲圻市	96
+pu zhang xiang	蒲掌乡	96
+pu dong she qu	葡东社区	91
+pu gou	蒲沟	91
+pu huang yu di san she qu	蒲黄榆第三社区	91
+pu hui nan li she qu	普惠南里社区	91
+pu hui si she qu	普惠寺社区	91
+pu jia wan	蒲家湾	91
+pu shan lu hu tai lu	普善路沪太路	91
+pu tai xiang	蒲台乡	91
+pu tou cun	埔头村	91
+pu xia cun	铺下村	91
+pu zhong	蒲中	91
+pu zhou hua yuan	浦洲花园	91
+pu ba rong xiang	普巴绒乡	84
+pu chang zhen	普昌镇	84
+pu dang xiang	普当乡	84
+pu di xiang	菩堤乡	84
+pu dong xiao qu	葡东小区	84
+pu fu cun	普福村	84
+pu ling xiang	普岭乡	84
+pu nan xin cun	浦南新村	84
+pu pai lu	蒲排路	84
+pu sa mu chang	普萨牧场	84
+pu shang	埔上	84
+pu tai qun dao	蒲台群岛	84
+pu tou	埔头	84
+pu zai	埔仔	84
+pu ban cun	蒲坂村	75
+pu bei yi zu xiang	浦贝彝族乡	75
+pu da lu	浦达路	75
+pu dang cun	埔当村	75
+pu dian lu pu dong nan lu	浦电路浦东南路	75
+pu fang lu xi kou	蒲方路西口	75
+pu ji he dong dao	普济河东道	75
+pu jian lian quan	蒲涧帘泉	75
+pu jian lian quan	蒲间濂泉	75
+pu jin cun	埔锦村	75
+pu ma xiang	普马乡	75
+pu qian dong lu	浦前东路	75
+pu qing qiao	普庆桥	75
+pu shan	铺山	75
+pu shang xiang	蒲上乡	75
+pu shang xiang	铺上乡	75

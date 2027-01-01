@@ -1,0 +1,89 @@
+qiao kou	硚口	318
+qiao xi	桥西	270
+qiao kou	桥口	266
+qiao si	乔司	215
+qiao kou qu fa yuan	硚口区法院	188
+qiao er ma	乔尔玛	187
+qiao cheng dong lu	侨城东路	185
+qiao zhuang	乔庄	181
+qiao zi kou	桥梓口	174
+qiao nei	桥内	169
+qiao tou jie	桥头街	163
+qiao qi xiang	硗碛乡	160
+qiao xi cun	桥西村	158
+qiao tou xi xiang	桥头溪乡	148
+qiao da xiang	乔达乡	146
+qiao er tou	桥儿头	145
+qiao liang chang	桥梁厂	145
+qiao zi	桥梓	145
+qiao nan cun	桥南村	143
+qiao wan	桥湾	142
+qiao liang ming cheng	桥梁名称	140
+qiao hong yuan	乔虹苑	137
+qiao yuan	侨苑	137
+qiao chong	桥冲	134
+qiao nan she qu	桥南社区	133
+qiao hong guo ji	侨鸿国际	129
+qiao tou pu	桥头铺	117
+qiao tou pu zhen	桥头铺镇	115
+qiao zhong jie dao	桥中街道	113
+qiao ba xiang	荍坝乡	108
+qiao bei jie dao	桥北街道	108
+qiao bian cun	桥边村	108
+qiao de xiang	荞地乡	108
+qiao dong cun	桥东村	108
+qiao nan huan dao	桥南环岛	108
+qiao cha tan xiang	乔岔滩乡	106
+qiao guang xiao xue	侨光小学	106
+qiao jiao tuo	窍角沱	106
+qiao yin xiang	乔音乡	106
+qiao zi xiang	乔梓乡	106
+qiao keng	桥坑	103
+qiao nan jie dao ban shi chu	桥南街道办事处	103
+qiao si nong chang	乔司农场	103
+qiao pan zi	敲盘子	100
+qiao si jian yu yu bu	乔司监狱狱部	100
+qiao zhuang bei jie	乔庄北街	100
+qiao dong jie xi kou	桥东街西口	96
+qiao gou wan xiang	乔沟湾乡	96
+qiao guang xi	侨光西	96
+qiao qun	侨群	96
+qiao bao xiang	巧报乡	91
+qiao hu ling	樵湖岭	91
+qiao jia gou cun	乔家沟村	91
+qiao jia wan xiang	乔家湾乡	91
+qiao la ke tie re ke xiang	乔拉克铁热克乡	91
+qiao nan shang chang	桥南商场	91
+qiao ren ha sa ke zu xiang	乔仁哈萨克族乡	91
+qiao yu xiang	锹峪乡	91
+qiao cun	樵村	84
+qiao er shen ying xiang	巧尔什营乡	84
+qiao he xiang	乔河乡	84
+qiao hu cun	乔户村	84
+qiao jia hu	乔家湖	84
+qiao kou qu	乔口区	84
+qiao shi yuan cun	乔柿园村	84
+qiao tang cun	桥塘村	84
+qiao xi gong yuan	桥西公园	84
+qiao xing hua yuan	侨兴花园	84
+qiao xiong	侨雄	84
+qiao zhuang bei jie ju wei hui	乔庄北街居委会	84
+qiao zi wan xiang	桥自湾乡	84
+qiao bei zhen	桥北镇	75
+qiao he cha xiang	桥河岔乡	75
+qiao kou cun	桥口村	75
+qiao kou zhen	硚口镇	75
+qiao le pan xiang	乔勒潘乡	75
+qiao liu cun	谯琉村	75
+qiao long xiang	桥龙乡	75
+qiao nan ban	桥南办	75
+qiao shan mu yuan	乔山墓园	75
+qiao si yi jian qu	乔司一监区	75
+qiao ting cun	桥亭村	75
+qiao tou ying	桥头营	75
+qiao tun	乔屯	75
+qiao tun jie dao	乔屯街道	75
+qiao tun xiang	乔屯乡	75
+qiao wo zhen	荞窝镇	75
+qiao xi cun	乔溪村	75
+qiao yuan lu	桥园路	75

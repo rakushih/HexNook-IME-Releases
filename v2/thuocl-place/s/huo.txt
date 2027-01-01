@@ -1,0 +1,61 @@
+huo che zhan guang chang	火车站广场	328
+huo che bei zhan	火车北站	326
+huo che nan zhan	火车南站	325
+huo che dong zhan	火车东站	304
+huo yun zhan	货运站	280
+huo yun shi chang	货运市场	250
+huo che zhan dong	火车站东	243
+huo che zhan bei guang chang	火车站北广场	215
+huo che zhan xi guang chang	火车站西广场	213
+huo lin guo le shi	霍林郭勒市	203
+huo che zhan xi	火车站西	201
+huo ju lu	火炬路	196
+huo shen miao	火神庙	194
+huo xing jie dao	火星街道	189
+huo che nan zhan jie dao	火车南站街道	172
+huo che bei zhan gong jiao zhan	火车北站公交站	165
+huo ju da xia	火炬大厦	165
+huo qi ying	火器营	163
+huo wa hang	火瓦巷	159
+huo lu xian	获鹿县	141
+huo xi	霍西	137
+huo zhan lu	货站路	130
+huo xian	霍县	128
+huo che xi zhan jie dao	火车西站街道	127
+huo si lu	火寺路	125
+huo che nan zhan gong jiao zhan	火车南站公交站	124
+huo chang	货厂	121
+huo zhuang cun	霍庄村	118
+huo che tou wai mao cheng	火车头外贸城	117
+huo ju she qu	火炬社区	117
+huo chang tu jia zu xiang	火场土家族乡	113
+huo qu bing mu	霍去病墓	113
+huo la mu sha he er	霍拉姆沙赫尔	111
+huo ju gong ye qu	火炬工业区	106
+huo ying xiang	霍营乡	106
+huo dian san gong si	火电三公司	103
+huo shao bi	火烧壁	103
+huo shen ying	火神营	103
+huo che bei zhan dong guang chang	火车北站东广场	100
+huo er mu si xue yuan	霍尔姆斯学院	100
+huo yao ju hu tong	火药局胡同	100
+huo chang da jie	货场大街	96
+huo che nan zhan dong lu kou	火车南站东路口	96
+huo cun kou	火村口	96
+huo ju jie dao	火炬街道	96
+huo li cun	活力村	96
+huo piao	豁飘	96
+huo ge zhuang zhen	霍各庄镇	91
+huo shao zhai xiang	火烧寨乡	91
+huo che nan zhan ji chang lu	火车南站机场路	84
+huo che zhan ju wei hui	火车站居委会	84
+huo er ba xiang	霍尔巴乡	84
+huo hou jie	火后街	84
+huo ju zhen	火炬镇	84
+huo shui cun	活水村	84
+huo tun	霍屯	84
+huo che bang	火车浜	75
+huo lie xiang	火烈乡	75
+huo qi ying di san she qu	火器营第三社区	75
+huo shan zhang	火山嶂	75
+huo shen miao hu tong	火神庙胡同	75

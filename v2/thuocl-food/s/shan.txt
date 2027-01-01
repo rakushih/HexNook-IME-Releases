@@ -1,0 +1,38 @@
+shan li suan	山梨酸	255
+shan wai shan	山外山	226
+shan zha gao	山楂糕	201
+shan zha guo	山楂果	189
+shan li tang chun	山梨糖醇	176
+shan zha shui	山楂水	159
+shan dong jian bing	山东煎饼	154
+shan zi	闪子	134
+shan cheng xiao tang yuan	山城小汤圆	117
+shan ji pian	山鸡片	115
+shan zhi yun	山之韵	106
+shan mei	山霉	97
+shan zha he ye cha	山楂荷叶茶	86
+shan dong bao zi	山东包子	83
+shan li chun gan dan you suan zhi	山梨醇酐单油酸酯	82
+shan yao bai he da zao zhou	山药百合大枣粥	82
+shan yu liang mi xian	鳝鱼凉米线	81
+shan bei hong xiao dou	陕北红小豆	80
+shan zha he tao cha	山楂核桃茶	80
+shan hu xue hua ji	珊瑚雪花鸡	75
+shan zhen ci long ya	山珍刺龙芽	74
+shan hu gui yu	珊瑚桂鱼	72
+shan yao gui yuan dun jia yu	山药桂圆炖甲鱼	72
+shan xi fu ru	山西腐乳	70
+shan zhen ci wu jia	山珍刺五加	67
+shan zha liang cha	山楂凉茶	63
+shan yao ji yu dou fu tang	山药鲫鱼豆腐汤	61
+shan zha niu rou gan	山楂牛肉干	55
+shan zhen jue cai	山珍蕨菜	55
+shan cheng bang bang ji	山城棒棒鸡	50
+shan hu yu ding	珊瑚鱼丁	50
+shan yao zhu dou fu	山药煮豆腐	50
+shan zha yun juan gao	山楂云卷糕	50
+shan zhen da ye qin	山珍大叶芹	50
+shan kui kao niu pai	山葵烤牛排	44
+shan mao ju jian guo	山毛榉坚果	44
+shan yao zheng ji yu	山药蒸鲫鱼	44
+shan yu zhu mo	鳝鱼煮馍	44

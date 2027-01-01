@@ -1,0 +1,16 @@
+tb	糖饼	204
+tbnr	铁板牛肉	161
+tbbaxy	贴饽饽熬小鱼	124
+tby	太白鸭	115
+tbqz	铁板茄子	103
+tbnrm	台北牛肉面	95
+tbbay	贴饽饽熬鱼	90
+tbhjnl	铁板黑椒牛柳	87
+tbj	糖荸荠	86
+tbzz	铁板猪杂	72
+tbzy	太白庄园	70
+tbyyx	铁板鱿鱼须	65
+tbjz	铁板鸡杂	61
+tbnq	铁板泥鳅	50
+tbrbdf	铁板日本豆腐	50
+tbcx	糖拌菜心	44

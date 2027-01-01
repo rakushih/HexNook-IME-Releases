@@ -1,0 +1,10 @@
+fp	肺泡	456
+fps	氟哌酸	245
+fpsjn	氟哌酸胶囊	113
+fp	副脾	75
+fpxba	肺泡细胞癌	75
+fpjn	妇平胶囊	68
+fptql	肺泡通气量	60
+fpb	傅培彬	48
+fpdcp	氟哌啶醇片	48
+fpg	肺泡隔	48

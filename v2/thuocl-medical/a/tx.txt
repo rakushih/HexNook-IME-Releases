@@ -1,0 +1,14 @@
+tx	头型	338
+tx	体癣	234
+tx	头癣	201
+txljn	通心络胶囊	165
+txlfw	通宣理肺丸	147
+txx	太溪穴	142
+txbtb	体细胞突变	94
+tx	唾腺	90
+txngfy	听性脑干反应	90
+txx	同线性	81
+txyf	痛泻要方	60
+txza	体像障碍	60
+txlfp	通宣理肺片	48
+txzs	替硝唑栓	48

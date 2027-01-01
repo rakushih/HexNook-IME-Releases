@@ -1,0 +1,16 @@
+qtxpx	缺铁性贫血	372
+qty	祛痰药	182
+qtxb	前体细胞	156
+qtycx	群体遗传学	151
+qtxsza	躯体形式障碍	148
+qtzdk	曲妥珠单抗	123
+qthza	躯体化障碍	113
+qtdxnz	前庭大腺囊肿	110
+qta	去铁胺	105
+qtb	全同胞	90
+qtbxza	躯体变形障碍	90
+qtxy	躯体效应	86
+qtdxnz	前庭大腺脓肿	81
+qtmjn	全天麻胶囊	60
+qtj	青藤碱	48
+qtlkfy	祛痰灵口服液	48

@@ -1,0 +1,31 @@
+jia qiao su	甲壳素	286
+jia qu	加去	242
+jia san	贾三	217
+jia chang dou fu	家常豆腐	194
+jia xing zong zi	嘉兴粽子	172
+jia xin dan gao	夹心蛋糕	166
+jia san guan tang bao	贾三灌汤包	152
+jia chang mian	家常面	146
+jia san guan tang bao zi	贾三灌汤包子	130
+jia ji ding suan	甲基丁酸	113
+jia chang hai can	家常海参	108
+jia xiang rou	家乡肉	103
+jia ji xiang dou su	甲基香豆素	97
+jia ji ding xiang fen	甲基丁香酚	95
+jia ji ben yi tong	甲基苯乙酮	92
+jia jia guan tang bao	贾家灌汤包	88
+jia ji huan wu xi chun tong	甲基环戊烯醇酮	87
+jia wei er miao san	加味二妙散	87
+jia zhou zhuang yuan	加州庄园	87
+jia xiang lian ou bing	家乡莲藕饼	75
+jia chang chao mian	家常炒面	73
+jia le fan qie sha si	家乐番茄沙司	73
+jia xie xiao long bao	加蟹小笼包	72
+jia yi de ji rou fan	嘉义的鸡肉饭	65
+jia sha qiao gao	夹沙荞糕	63
+jia xin xia gao	夹心虾糕	61
+jia chang wang	家常旺	55
+jia xing xian rou zong zi	嘉兴鲜肉粽子	50
+jia chang kao ji	家常烤鸡	44
+jia sha tiao tou gao	夹沙条头糕	44
+jia sha yue bing	夹沙月饼	44

@@ -1,0 +1,37 @@
+si zhi	四值	135
+si jiao ha	四角蛤	111
+si jiao ha li	四角蛤蜊	103
+si bu ru pa xing dong wu	似哺乳爬行动物	94
+si chuan tao hua shui mu	四川桃花水母	89
+si fang teng	四方藤	89
+si mao song mao chong	思茅松毛虫	88
+si ta fu dou niu geng	斯塔福斗牛梗	87
+si bi shi	四笔石	86
+si chuan jian zhou mao	四川简州猫	86
+si jiao lu	四角鹿	86
+si chuan shan de wu gu ji	四川山地乌骨鸡	83
+si er mao	四耳猫	78
+si shui mei gui yu	泗水玫瑰鱼	75
+si gan	似鱤	74
+si lu long	丝路龙	74
+si chuan hui	四川鮰	72
+si mian mu jin xing chi e	丝棉木金星尺蛾	72
+si ta fu de niu tou geng	斯塔福德牛头梗	72
+si fen ke si mao	斯芬克司猫	69
+si chuan mao wei shui shu	四川毛尾睡鼠	66
+si ci bian gou	似刺鳊鮈	66
+si dian xiang tian niu	四点象天牛	66
+si wen hao shi chi wa	斯文豪氏赤蛙	66
+si bai gou	似白鮈	61
+si chuan duan wei qu	四川短尾鼩	61
+si chuan qing chuan quan	四川青川犬	61
+si dao huang mei qi e	斯岛黄眉企鹅	61
+si dian die	四点蝶	61
+si jiao zhao chao xie	四角招潮蟹	61
+si jie fu	四节蜉	61
+si kong wei li	四孔潍鲤	61
+si luo fa ke ku wa ke quan	斯洛伐克库瓦克犬	61
+si mo chong shu	四膜虫属	61
+si shi jiao kong shan hu	斯氏角孔珊瑚	61
+si tai le hai niu	斯泰勒海牛	61
+si tiao xiao shi ya ying	四条小食蚜蝇	61

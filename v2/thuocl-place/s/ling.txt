@@ -1,0 +1,116 @@
+ling ling	零陵	283
+ling nan xue yuan	岭南学院	263
+ling shui xian	陵水县	260
+ling yin	灵隐	250
+ling wu shi	灵武市	236
+ling bi	灵璧	223
+ling bao shi	灵宝市	217
+ling qiu	灵丘	217
+ling gu si	灵谷寺	215
+ling chuan	灵川	201
+ling chuan	陵川	201
+ling yuan lu	陵园路	185
+ling jing hu tong	灵境胡同	180
+ling qu	灵渠	177
+ling hai shi	凌海市	173
+ling nan lu	岭南路	171
+ling shan lu	灵山路	169
+ling shi	灵狮	167
+ling keng	凌坑	166
+ling xian	酃县	165
+ling shi lu	灵石路	164
+ling bei jie	陵北街	162
+ling qiao	凌桥	160
+ling shi guan lu	领事馆路	158
+ling yan nan lu	灵岩南路	154
+ling shan cun	灵山村	153
+ling shan zhong xue	灵山中学	148
+ling bei	岭背	147
+ling guan du	灵官渡	141
+ling zhao xin cun	凌兆新村	141
+ling he	零河	139
+ling tou cun	岭头村	139
+ling zhao lu	凌兆路	139
+ling qing	凌青	137
+ling bian	凌边	136
+ling long gong yuan	玲珑公园	132
+ling yuan xian	凌源县	132
+ling gong miao	灵宫庙	130
+ling ling xian	零陵县	130
+ling bao xian	灵宝县	129
+ling jiao cun	岭脚村	128
+ling xiu shan zhuang	灵秀山庄	124
+ling shan dong	灵山洞	123
+ling nan cun	岭南村	121
+ling po	岭坡	121
+ling dou	岭兜	118
+ling hou	岭后	118
+ling dong	凌东	117
+ling shan sheng mu	灵山圣墓	117
+ling jiao yan	菱角堰	115
+ling hou cun	岭后村	113
+ling yun lou	凌云楼	113
+ling di	岭底	111
+ling dong	灵东	111
+ling wu xian	灵武县	111
+ling xi jie dao	陵西街道	111
+ling da shi chang	凌达市场	108
+ling jin tan zhen	凌津滩镇	108
+ling qiao dong	灵桥东	108
+ling xi	菱溪	108
+ling ying si	灵应寺	108
+ling bi lu	灵璧路	106
+ling shui she qu	灵水社区	106
+ling tang hui zu xiang	菱塘回族乡	106
+ling su zhen	凌素珍	103
+ling yin ting che chang	灵隐停车场	103
+ling yuan si	灵源寺	103
+ling shan zhuang	灵山庄	100
+ling wei	岭尾	100
+ling yang lu	陵阳路	100
+ling yuan lu kou	陵园路口	100
+ling bei jie dao	菱北街道	96
+ling cheng hu tong	铃铛胡同	96
+ling jia qiao lu kou	凌家桥路口	96
+ling jiao	岭角	96
+ling jing hu tong dong kou	灵境胡同东口	96
+ling nan lu xi kou	岭南路西口	96
+ling xi cun	灵溪村	96
+ling zai	岭仔	96
+ling bi xian	灵壁县	91
+ling feng cun	灵峰村	91
+ling guan du jie	灵官渡街	91
+ling guang hu tong	灵光胡同	91
+ling hu yu chang	酃湖渔场	91
+ling jia qiao	凌家桥	91
+ling long hua yuan	玲珑花园	91
+ling xi cun	岭西村	91
+ling zhou ao fu	灵洲鳌负	91
+ling dong xiang	岭东乡	84
+ling jiao shan jie dao	菱角山街道	84
+ling jiao zhen	菱角镇	84
+ling long ta zhen	玲珑塔镇	84
+ling pai	岭排	84
+ling shan jie dao	灵山街道	84
+ling shu cun	灵树村	84
+ling tou ping	岭头坪	84
+ling xia shan	岭下山	84
+ling xiao lu	凌宵路	84
+ling xiu shan zhuang dong zhan	灵秀山庄东站	84
+ling yan xiang	灵岩乡	84
+ling cheng jie dao	陵城街道	75
+ling dou cun	岭兜村	75
+ling feng lin chang	岭峰林场	75
+ling gan yuan	灵感院	75
+ling gang	凌港	75
+ling hu lu	菱湖路	75
+ling hu zhong xue	菱湖中学	75
+ling jiang xiang	陵江乡	75
+ling jing xiang	灵境乡	75
+ling jiu zhen	灵鹫镇	75
+ling nan cun	陵南村	75
+ling shui dao	陵水道	75
+ling xi gu xuan lou	菱溪古轩楼	75
+ling xi jie dao	岭西街道	75
+ling xian xiang	灵仙乡	75
+ling zhan yao zu xiang	伶站瑶族乡	75

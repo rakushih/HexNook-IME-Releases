@@ -1,0 +1,93 @@
+dan guan ai	胆管癌	306
+dan ke long kang ti	单克隆抗体	287
+dan zhu ye	淡竹叶	280
+dan guo	单果	272
+dan bai zhi fen	蛋白质粉	265
+dan nang ai	胆囊癌	264
+dan guan jie shi	胆管结石	251
+dan bai zhi he cheng	蛋白质合成	243
+dan nang xi rou	胆囊息肉	226
+dan zong guan jie shi	胆总管结石	217
+dan nang qie chu shu	胆囊切除术	212
+dan chun pao zhen bing du	单纯疱疹病毒	201
+dan guan yan	胆管炎	196
+dan zhi yu ji	胆汁淤积	194
+dan se ku wen	淡色库蚊	191
+dan xi bao sheng wu	单细胞生物	186
+dan chun pao zhen	单纯疱疹	169
+dan zhi xing gan ying hua	胆汁性肝硬化	169
+dan shen pian	丹参片	167
+dan dao gan ran	胆道感染	154
+dan ji yin bing	单基因病	153
+dan ying zhi suan gan you zhi	单硬脂酸甘油酯	148
+dan an yang hua mei	单胺氧化酶	142
+dan bai mei yi zhi ji	蛋白酶抑制剂	142
+dan yuan xing yi xian yan	胆源性胰腺炎	142
+dan can zhu she ye	丹参注射液	140
+dan dao geng zu	胆道梗阻	139
+dan zhi fan liu xing wei yan	胆汁反流性胃炎	139
+dan ning suan	丹宁酸	137
+dan gu chun jie shi	胆固醇结石	133
+dan di	丹迪	131
+dan can tong	丹参酮	129
+dan hong zhu she ye	丹红注射液	121
+dan bai shui jie mei	蛋白水解酶	116
+dan xin fang	单心房	116
+dan he xi bao bai xue bing	单核细胞白血病	108
+dan bai zhi ying yang bu liang	蛋白质营养不良	105
+dan xiao suan yi shan li zhi	单硝酸异山梨酯	105
+dan chun xing jia zhuang xian zhong	单纯性甲状腺肿	98
+dan dao hui chong bing	胆道蛔虫病	98
+dan nang shou suo su	胆囊收缩素	98
+dan xing zu zhi	弹性组织	98
+dan zhi xiao yao wan	丹栀逍遥丸	98
+dan shu ruan jiao nang	胆舒软胶囊	94
+dan jian neng shen jing	胆碱能神经	90
+dan zong guan kuo zhang	胆总管扩张	90
+dan mian xing	单面性	86
+dan ti xing	单体性	86
+dan zhi xiao yao san	丹栀逍遥散	86
+dan he xi bao zeng duo zheng	单核细胞增多症	81
+dan pi fen	丹皮酚	81
+dan ai	胆癌	75
+dan can di zhu ye	丹参滴注液	75
+dan can jiao nang	丹参胶囊	75
+dan lin suan a tang xian gan	单磷酸阿糖腺苷	75
+dan xiao suan yi shan li zhi pian	单硝酸异山梨酯片	75
+dan can chuan xiong qin zhu she ye	丹参川芎嗪注射液	68
+dan lan tong luo kou fu ye	丹蓝通络口服液	68
+dan tai yang	单态氧	68
+dan xin zong he zheng	胆心综合征	68
+dan zhi xing fu mo yan	胆汁性腹膜炎	68
+dan can bao xin cha	丹参保心茶	60
+dan can shu xin jiao nang	丹参舒心胶囊	60
+dan ceng zhu zhuang shang pi	单层柱状上皮	60
+dan chun xing shen nang zhong	单纯性肾囊肿	60
+dan ge jing shu jiao nang	丹葛颈舒胶囊	60
+dan he tun shi xi bao	单核吞噬细胞	60
+dan jian neng xing xun ma zhen	胆碱能性荨麻疹	60
+dan nang zao lou shu	胆囊造瘘术	60
+dan qi ke li	丹杞颗粒	60
+dan qi pian	丹七片	60
+dan shi qing pian	胆石清片	60
+dan yin su fang cha fen xi	单因素方差分析	60
+dan zhi xiao yao jiao nang	丹栀逍遥胶囊	60
+dan can tong jiao nang	丹参酮胶囊	48
+dan cha jian	胆茶碱	48
+dan chun xing jing shen fen lie zheng	单纯型精神分裂症	48
+dan chun xing ya zhou yan	单纯性牙周炎	48
+dan chun xing yang zhen	单纯性痒疹	48
+dan dao xi shu	弹道系数	48
+dan gui xiang ke li	丹桂香颗粒	48
+dan hong hua yu kou fu ye	丹红化瘀口服液	48
+dan kang jiao nang	胆康胶囊	48
+dan lu tong du pian	丹鹿通督片	48
+dan mu jin gao jiao nang	胆木浸膏胶囊	48
+dan mu jin gao pian	胆木浸膏片	48
+dan mu zhu she ye	胆木注射液	48
+dan nang dan gu chun chen zhe zheng	胆囊胆固醇沉着症	48
+dan qi ruan jiao nang	丹七软胶囊	48
+dan shu jiao nang	胆舒胶囊	48
+dan xiang guan xin zhu she ye	丹香冠心注射液	48
+dan xing dan bai mei	弹性蛋白酶	48
+dan za bao gan	氮杂胞苷	48

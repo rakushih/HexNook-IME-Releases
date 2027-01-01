@@ -1,0 +1,130 @@
+lin biao	林彪	1269
+lin li guo	林立果	887
+lin yi fu	林毅夫	690
+lin zhi ling	林志玲	666
+lin yi shi	林益世	636
+lin jia long	林佳龙	585
+lin zhi ying	林志颖	547
+lin jun xian	林俊宪	530
+lin xin ru	林心如	491
+lin qiong	林琼	476
+lin bo qu	林伯渠	430
+lin wei	林蔚	429
+lin li	林莉	422
+lin yi chen	林依晨	418
+lin zhao hua	林兆华	418
+lin yong	林勇	403
+lin jue min	林觉民	397
+lin xu	林旭	385
+lin qing xuan	林清玄	378
+lin san zhi	林散之	371
+lin yi lun	林依轮	365
+lin xi lei	林熙蕾	364
+lin jia xin	林嘉欣	360
+lin feng jiao	林凤娇	350
+lin bin	林彬	333
+lin xiao feng	林晓峰	327
+lin zhi jie	林志杰	327
+lin hai feng	林海峰	325
+lin shi	林时	321
+lin qiao zhi	林巧稚	306
+lin xiu zhen	林秀贞	303
+lin ji lu	林基路	286
+lin bao yi	林保怡	284
+lin long	林龙	283
+lin zhu	林竹	283
+lin chao song	林朝崧	277
+lin xian tang	林献堂	269
+lin ge	林格	267
+lin lan	林蓝	267
+lin mei xiu	林美秀	265
+lin yu nan	林育南	263
+lin zu mi	林祖密	263
+lin hai yin	林海音	256
+lin shuang	林爽	247
+lin shan shan	林珊珊	244
+lin bu	林逋	242
+lin chao dong	林朝栋	237
+lin hao	林豪	237
+lin xiu	林岫	237
+lin yi	林艺	234
+lin guo zhen	林国桢	230
+lin dai	林黛	228
+lin shen	林申	224
+lin you li	林又立	219
+lin han	林瀚	217
+lin jun	林钧	217
+lin yong sheng	林永升	212
+lin bai shui	林白水	210
+lin jia hui	林佳慧	210
+lin wei zhou	林为洲	207
+lin yu hong	蔺玉红	202
+lin jian hong	林建宏	199
+lin jin	临晋	190
+lin wen jun	林文俊	190
+lin zhi mian	林直勉	190
+lin wei jun	林韦君	186
+lin yu ying	林育英	186
+lin wen ying	林文英	182
+lin shao mao	林少猫	174
+lin yin min	林尹民	174
+lin jin chun	林进春	169
+lin mei hui	林美惠	169
+lin yong	林泳	169
+lin yong yu	林永裕	169
+lin feng xiang	林凤祥	165
+lin chao hua	林朝华	159
+lin wen cha	林文察	159
+lin zhi chun	林枝春	159
+lin zhi xia	林之夏	159
+lin chun shan	林春山	153
+lin lv	林虑	153
+lin wei yuan	林维源	153
+lin wen qing	林文卿	153
+lin bai sheng	林柏生	146
+lin ding li	林顶立	146
+lin kui	林魁	146
+lin zhen	林针	146
+lin si jin	林思进	138
+lin gui	林圭	128
+lin heng	林衡	128
+lin ming jun	林明军	128
+lin pei qin	林佩琴	128
+lin sheng xian	林圣贤	128
+lin feng hua	林凤华	116
+lin he nian	林鹤年	116
+lin jie	林节	116
+lin ju	临沮	116
+lin pu feng	林蒲封	116
+lin quan sheng	林泉生	116
+lin shou tu	林寿图	116
+lin yao	蔺瑶	116
+lin you chun	林幼春	116
+lin zhi gong	麟趾宫	116
+lin bo tong	林伯桐	97
+lin dong	林侗	97
+lin geng bai	林庚白	97
+lin guang fa	林广发	97
+lin hong min	林宏敏	97
+lin ji	林佶	97
+lin ji	林纪	97
+lin jun hua	林君桦	97
+lin mo	林模	97
+lin nu er	林奴儿	97
+lin qi zhen	林启桢	97
+lin ren	廪人	97
+lin rong	临戎	97
+lin xi yi	林希逸	97
+lin xiang ping	林湘萍	97
+lin xie	林獬	97
+lin xiong xiang	林熊祥	97
+lin yan feng	林彦峰	97
+lin yao ying	林尧英	97
+lin ying can	林英灿	97
+lin you lin	林有麟	97
+lin yu rong	林育容	97
+lin yuan hui mei	林原惠美	97
+lin yun ming	林云铭	97
+lin zai	临菑	97
+lin zi chong	林子冲	97
+lin zong qing	林宗庆	97

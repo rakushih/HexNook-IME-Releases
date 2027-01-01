@@ -1,0 +1,51 @@
+hua shi	滑石	287
+hua xue liao fa	化学疗法	268
+hua fen zheng	花粉症	218
+hua mo rou liu	滑膜肉瘤	215
+hua xue shao shang	化学烧伤	190
+hua su pian	华素片	172
+hua nong xing zhong er yan	化脓性中耳炎	153
+hua sheng si xi suan	花生四烯酸	148
+hua tuo zai zao wan	华佗再造丸	147
+hua xing	化性	140
+hua zhi gao xi chong	华支睾吸虫	123
+hua xue gan shou qi	化学感受器	116
+hua nong xing guan jie yan	化脓性关节炎	113
+hua sheng hong yi	花生红衣	113
+hua nong xing yan nei yan	化脓性眼内炎	101
+hua zhuang pin pi yan	化妆品皮炎	98
+hua zhi gao xi chong bing	华支睾吸虫病	94
+hua nong xing nao yan	化脓性脑炎	90
+hua nong xing gu sui yan	化脓性骨髓炎	86
+hua nong xing han xian yan	化脓性汗腺炎	86
+hua tuo gao	华佗膏	86
+hua nong xing sai xian yan	化脓性腮腺炎	81
+hua chong wan	化虫丸	75
+hua tan ping chuan pian	化痰平喘片	75
+hua xue xing yan bu zhuo shang	化学性眼部灼伤	75
+hua hong pian	花红片	68
+hua mo yan ke li	滑膜炎颗粒	68
+hua nong xing bi dou yan	化脓性鼻窦炎	68
+hua nong xing xiong mo yan	化脓性胸膜炎	68
+hua xi kou qiang yi xue za zhi	华西口腔医学杂志	68
+hua xue bao tuo shu	化学剥脱术	68
+hua xue xing pi fu zhuo shang	化学性皮肤灼伤	68
+hua zheng hui sheng kou fu ye	化症回生口服液	68
+hua zheng hui sheng pian	化症回生片	68
+hua zhuang pin cuo chuang	化妆品痤疮	68
+hua chan su zhu she ye	华蟾素注射液	60
+hua feng dan	化风丹	60
+hua hong jiao nang	花红胶囊	60
+hua ji kou fu ye	化积口服液	60
+hua nong xing nao mo nao yan	化脓性脑膜脑炎	60
+hua nong xing rou ya zhong	化脓性肉芽肿	60
+hua nong xing xin bao yan	化脓性心包炎	60
+hua she jie yang jiao nang	花蛇解痒胶囊	60
+hua bai jiao nang	花百胶囊	48
+hua ban tang	化斑汤	48
+hua chan su pian	华蟾素片	48
+hua gai san	华盖散	48
+hua nong xing he gu gu sui yan	化脓性颌骨骨髓炎	48
+hua xue ji liang xue	化学计量学	48
+hua zhi jiao nang	化痔胶囊	48
+hua zhi ling pian	化痔灵片	48

@@ -1,0 +1,35 @@
+bao jian cha	保健茶	291
+bao mian	包面	268
+bao luo fen	抱罗粉	177
+bao yao hua	爆腰花	158
+bao cui bing gan	薄脆饼干	125
+bao he su you	薄荷素油	125
+bao qing zhu xue wan zi	宝庆猪血丸子	120
+bao gu ba ba	包谷粑粑	107
+bao bao fu	宝宝福	102
+bao gu xi fan	包谷稀饭	95
+bao pi xian xia jiao	薄皮鲜虾饺	95
+bao jiang dou fu	包浆豆腐	93
+bao lu song	苞芦松	88
+bao chao yang gao rou	爆炒羊羔肉	86
+bao bing yang rou	薄饼羊肉	82
+bao chao yang du	爆炒羊肚	82
+bao men yang gao rou	爆焖羊羔肉	82
+bao gu jiu	豹骨酒	81
+bao chao rou pian	爆炒肉片	78
+bao ding fu san jian bao	保定府三件宝	77
+bao san cui	爆三脆	72
+bao zhu ji	爆竹鸡	72
+bao yu ding	爆鱼丁	70
+bao wu hua	爆乌花	67
+bao chao shan pian	爆炒鳝片	65
+bao kuang li yin liao	宝矿力饮料	65
+bao yu cha	薄玉茶	65
+bao yu yu chun	宝玉鱼唇	65
+bao chao zhu xue wan zi	爆炒猪血丸子	58
+bao de wan tuo	保德碗托	58
+bao he ye song xiang	薄荷叶松香	58
+bao he shu cai sha la	薄荷蔬菜沙拉	50
+bao xiang dou fu	宝箱豆腐	50
+bao zhi bai ling gu	鲍汁百龄菇	50
+bao he xun yi cao cha	薄荷薰衣草茶	44

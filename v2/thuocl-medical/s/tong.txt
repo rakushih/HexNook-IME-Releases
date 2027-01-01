@@ -1,0 +1,47 @@
+tong feng xing guan jie yan	痛风性关节炎	272
+tong cao	通草	254
+tong bu hua	同步化	245
+tong bian ling jiao nang	通便灵胶囊	207
+tong luan shuang sheng	同卵双生	192
+tong zhong du	铜中毒	181
+tong li	通里	172
+tong xin luo jiao nang	通心络胶囊	165
+tong feng xing shen bing	痛风性肾病	153
+tong xuan li fei wan	通宣理肺丸	147
+tong tian kou fu ye	通天口服液	135
+tong yu	痛阈	121
+tong shu kou shuang jiao nang	通舒口爽胶囊	108
+tong ren wu ji bai feng wan	同仁乌鸡白凤丸	98
+tong bi jiao nang	通痹胶囊	90
+tong luo qu tong gao	通络祛痛膏	90
+tong mai yang xin wan	通脉养心丸	90
+tong bao jing zheng zhang ai	同胞竞争障碍	86
+tong can	童参	86
+tong feng shu jiao nang	痛风舒胶囊	86
+tong kang zuo xi ji	酮康唑洗剂	86
+tong ren an shen wan	同仁安神丸	86
+tong ren da huo luo wan	同仁大活络丸	81
+tong xian xing	同线性	81
+tong mai jiang tang jiao nang	通脉降糖胶囊	75
+tong shu jiao nang	痛舒胶囊	75
+tong qiao bi yan pian	通窍鼻炎片	68
+tong yuan ran se ti	同源染色体	68
+tong bian xiao cuo pian	通便消痤片	60
+tong ji yin gu sui yi zhi	同基因骨髓移植	60
+tong kang zuo ru gao	酮康唑乳膏	60
+tong mai jiao nang	通脉胶囊	60
+tong mai ke li	通脉颗粒	60
+tong qiao er long wan	通窍耳聋丸	60
+tong tan jun	童坦君	60
+tong xie yao fang	痛泻要方	60
+tong yuan si bei ti	同源四倍体	60
+tong jing ruan gao	痛经软膏	48
+tong kang ta suo ru gao	酮康他索乳膏	48
+tong kang zuo jiao nang	酮康唑胶囊	48
+tong luo fen cha ji	酮洛芬搽剂	48
+tong luo sheng gu jiao nang	通络生骨胶囊	48
+tong mai jiang zhi pian	通脉降脂片	48
+tong qiao huo xue tang	通窍活血汤	48
+tong qiao jiu xin you	通窍救心油	48
+tong qiao yi xin wan	通窍益心丸	48
+tong xuan li fei pian	通宣理肺片	48

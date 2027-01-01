@@ -1,0 +1,10 @@
+mang zi	莽子	140
+mang xin xiang	芒辛乡	106
+mang la xiang	茫拉乡	103
+mang qu zhen	茫曲镇	103
+mang zhang xiang	莽张乡	100
+mang dong cun	芒东村	84
+mang niu qiao she qu	牤牛桥社区	75
+mang niu ying zi xiang	牤牛营子乡	75
+mang pan jie dao	忙畔街道	75
+mang pu xiang	芒普乡	75

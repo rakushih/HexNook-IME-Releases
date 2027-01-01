@@ -1,0 +1,137 @@
+shen ji ju	审计局	348
+shen nong jia lin qu	神农架林区	301
+shen nan da dao	深南大道	283
+shen yang zhan	沈阳站	252
+shen da	沈大	226
+shen dian	沈甸	217
+shen zhou shi	深州市	215
+shen zhen da ju yuan	深圳大剧院	212
+shen xian shu	神仙树	209
+shen yang shi dong ling qu	沈阳市东陵区	208
+shen chi	神池	204
+shen yang lu	沈阳路	198
+shen zhuang de tie zhan	莘庄地铁站	189
+shen zhen shi gao ji zhong xue	深圳市高级中学	188
+shen jiang lu	申江路	186
+shen an	深安	184
+shen jiang	沈江	181
+shen da fu zhong	深大附中	176
+shen yong	深涌	171
+shen dou xiang	申都乡	167
+shen xian wan	神仙湾	165
+shen jia ying	沈家营	163
+shen shui bu qu	深水埗区	163
+shen yuan	沈园	163
+shen cun	深村	162
+shen wan yi lu	深湾一路	160
+shen zhen hui tang	深圳会堂	160
+shen qiao	沈桥	158
+shen gang	神岗	157
+shen xian	深县	155
+shen du	深渡	151
+shen jia cun	沈家村	148
+shen tang qiao	沈塘桥	148
+shen zhuang de tie nan guang chang	莘庄地铁南广场	148
+shen quan zhen	深甽镇	146
+shen po	深坡	145
+shen lan guang chang	深蓝广场	143
+shen tang	深塘	143
+shen hu	深湖	142
+shen shui tang	深水塘	142
+shen zhai	沈宅	141
+shen jia qiao	沈家桥	137
+shen xi kou xiang	深溪口乡	133
+shen zhang tang yao zu xiang	审章塘瑶族乡	133
+shen zhen da dao	深圳大道	133
+shen wo	深窝	132
+shen cun	沈村	130
+shen fang xian	什邡县	127
+shen xi cun	深溪村	127
+shen bing	沈兵	125
+shen jia hang	申家巷	123
+shen wan cun	沈湾村	120
+shen jia zhuang	沈家庄	118
+shen wan er lu	深湾二路	118
+shen tong	沈统	117
+shen jin hua yuan hu tong	什锦花园胡同	115
+shen sha hai gong yuan	什刹海公园	115
+shen zhuang de tie bei guang chang	莘庄地铁北广场	115
+shen zhen shi bao shui qu	深圳市保税区	113
+shen ao	沈岙	111
+shen jia yuan zi	沈家院子	108
+shen jia zhai	沈家宅	108
+shen ping lu	沈平路	108
+shen tian	莘田	108
+shen wan si lu	深湾四路	108
+shen zhen cun	深圳村	108
+shen cheng	深埕	106
+shen da dian hua gong si	深大电话公司	106
+shen gou bian	深沟边	106
+shen xi lu	莘西路	106
+shen yang	深洋	106
+shen cheng yuan	莘城苑	103
+shen jia bang	沈家浜	103
+shen jia dun cun	沈家墩村	103
+shen chong	神冲	100
+shen hui	深辉	100
+shen jia zhuang	申家庄	100
+shen tang wan	沈塘湾	100
+shen yang zhen	沈洋镇	100
+shen ye da xia	深业大厦	100
+shen zhen shi yi shu xue xiao	深圳市艺术学校	100
+shen ba zhen	神坝镇	96
+shen chang	沈场	96
+shen fu lu	沈抚路	96
+shen ping	深坪	96
+shen pu xiang	申普乡	96
+shen qu	深屈	96
+shen tang bao xiang	神堂堡乡	96
+shen wan san lu	深湾三路	96
+shen xi xiang	神西乡	96
+shen yang dao	沈阳道	96
+shen ao cun	深奥村	91
+shen ba xiang	什巴乡	91
+shen guo xiang	申果乡	91
+shen hu wan hai di gu sen lin	深沪湾海底古森林	91
+shen ji	什集	91
+shen tian lu	深田路	91
+shen wu	沈屋	91
+shen zhen shi liang shi chu bei ku	深圳市粮食储备库	91
+shen bei lu	申北路	84
+shen du cun	深度村	84
+shen dun cun	神墩村	84
+shen jia ying jie dao	沈家营街道	84
+shen jing	深径	84
+shen jiu	申九	84
+shen jun ru gu ju	沈钧儒故居	84
+shen keng xiang	深坑乡	84
+shen song xin cun	莘松新村	84
+shen tang	神塘	84
+shen tang li	深塘里	84
+shen tang yuan	沈塘苑	84
+shen xu	沈徐	84
+shen yang cun	深洋村	84
+shen yuan	绅园	84
+shen zhen wan qi lu	深圳湾七路	84
+shen fang yuan xi zhan	什坊院西站	75
+shen hui cun	深辉村	75
+shen jia lu dong xin lu kou	沈家路东新路口	75
+shen jia xiang	申家乡	75
+shen li cun	沈李村	75
+shen lou cun	沈溇村	75
+shen lu fang	神鹿坊	75
+shen niu huan dao	神牛环岛	75
+shen shan bei	神山背	75
+shen tian hu	深田湖	75
+shen ting	神亭	75
+shen tun cun wei hui	沈屯村委会	75
+shen xian cun	神仙村	75
+shen xing lu	沈兴路	75
+shen ya xiang	申亚乡	75
+shen yang he ping da jie	沈阳和平大街	75
+shen yu gou xiang	神峪沟乡	75
+shen yu hui zu xiang	神峪回族乡	75
+shen yu si gou	神峪寺沟	75
+shen zha xiang	申扎乡	75
+shen zha zhen	申扎镇	75
+shen zhou tai	神州台	75

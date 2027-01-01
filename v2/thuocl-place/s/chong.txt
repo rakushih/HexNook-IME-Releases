@@ -1,0 +1,43 @@
+chong zhou shi	崇州市	293
+chong zuo shi	崇左市	260
+chong qing lu	重庆路	258
+chong yang	崇阳	245
+chong an	崇安	198
+chong shan dong lu	崇山东路	195
+chong kou	冲口	176
+chong fu si	崇福寺	162
+chong qing	崇庆	162
+chong ye lu	崇业路	154
+chong wu gu cheng	崇武古城	153
+chong shan cun	崇山村	133
+chong lou	冲蒌	127
+chong an xian	崇安县	120
+chong xiao si	崇效寺	120
+chong keng	冲坑	118
+chong zhi hu tong	崇智胡同	118
+chong kou jie dao	冲口街道	115
+chong qing xian	崇庆县	115
+chong shan zhen	冲山镇	115
+chong wen san li he	崇文三里河	108
+chong ren bei lu	崇仁北路	106
+chong wen gong yu	崇文公寓	106
+chong he	冲鹤	103
+chong xiao hu tong	崇效胡同	103
+chong an jie dao	崇安街道	100
+chong er xiang	崇尔乡	100
+chong guo zhuang	崇国庄	100
+chong tian miao	冲天庙	100
+chong xin	冲心	100
+chong ning zhen	崇宁镇	96
+chong de zhen	崇德镇	91
+chong ming jie dao	崇明街道	91
+chong wen kan shou suo	崇文看守所	91
+chong zuo xian	崇左县	84
+chong ge zhuang	崇各庄	75
+chong gu xiang	充古乡	75
+chong jian jie dao	崇俭街道	75
+chong tang cun	冲塘村	75
+chong xiao si she qu	崇效寺社区	75
+chong ye lu jie dao	崇业路街道	75
+chong yi er jie	崇义二街	75
+chong yi san jie	崇义三街	75

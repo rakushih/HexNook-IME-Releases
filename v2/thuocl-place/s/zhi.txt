@@ -1,0 +1,82 @@
+zhi fa ju	执法局	429
+zhi jiao zhong xin	职教中心	264
+zhi shu ku	直属库	256
+zhi gong yi yuan	职工医院	252
+zhi liang jian du ju	质量监督局	226
+zhi dan	志丹	215
+zhi xiang chang	纸箱厂	210
+zhi ye jie shao zhong xin	职业介绍中心	205
+zhi cheng	枝城	190
+zhi fu	芝罘	188
+zhi zao ju	制造局	187
+zhi he	致和	186
+zhi zao ju lu	制造局路	174
+zhi chun li	知春里	170
+zhi bu	直埠	158
+zhi fang cun	纸坊村	157
+zhi gong xin cun	职工新村	156
+zhi ji shi jie	支矶石街	155
+zhi da	质大	154
+zhi fang yuan	职防院	149
+zhi er mo xiang	支尔莫乡	143
+zhi xin	志新	143
+zhi yuan fan dian	止园饭店	139
+zhi chuang ban dao	知床半岛	138
+zhi gang	直港	138
+zhi xin qiao bei	志新桥北	135
+zhi he jie	致和街	134
+zhi shui xiang	智水乡	127
+zhi xi	直溪	124
+zhi gou	枳沟	123
+zhi jiang lu	芷江路	121
+zhi yi	志义	120
+zhi cheng dao	志成道	113
+zhi jia hua yuan	芝嘉花园	113
+zhi lu bei	指路碑	113
+zhi ma	止马	113
+zhi nan	志南	108
+zhi tong huo wu lie che	直通货物列车	108
+zhi ji jie	织机街	106
+zhi jia chang	支架厂	106
+zhi keng	直坑	103
+zhi ge cun	智格村	100
+zhi ma dun jie dao	芝麻墩街道	100
+zhi shan jie	至善街	100
+zhi tan xiang	直滩乡	100
+zhi xin bei li	志新北里	100
+zhi ye jia xiao	职业驾校	100
+zhi ling	芝灵	96
+zhi xin qiao nan	志新桥南	96
+zhi xin qiao xi	志新桥西	96
+zhi yuan zhuang cun	志远庄村	96
+zhi cheng shi	枝城市	91
+zhi gang gang	直杠杠	91
+zhi he jie dao	致和街道	91
+zhi ji liang xiang	只几梁乡	91
+zhi li	直里	91
+zhi liao	纸寮	91
+zhi mu lin xiang	知木林乡	91
+zhi an da jie	治安大街	84
+zhi an zhen	治安镇	84
+zhi bao xiang	芝苞乡	84
+zhi chun li she qu	知春里社区	84
+zhi fang zhen	纸房镇	84
+zhi gu jie	直沽街	84
+zhi ji fang	织机坊	84
+zhi mu cun	志木村	84
+zhi shui miao	止水庙	84
+zhi yang xiang	指阳乡	84
+zhi cao cun	纸槽村	75
+zhi chun dong li she qu	知春东里社区	75
+zhi chun li dong zhan	知春里东站	75
+zhi gong xin cun jie dao	职工新村街道	75
+zhi gu jie hui xian li	直沽街汇贤里	75
+zhi hang xiao qu	芝巷小区	75
+zhi jia cun cun	支家村村	75
+zhi jin chang	纸筋厂	75
+zhi lou	支楼	75
+zhi nv quan	织女泉	75
+zhi qin xiang	知钦乡	75
+zhi qing song duo zhen	智青松多镇	75
+zhi quan	指泉	75
+zhi zhe ping	枝柘坪	75

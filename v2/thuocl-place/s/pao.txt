@@ -1,0 +1,10 @@
+pao zi	炮子	138
+pao chang xiao qu	炮厂小区	123
+pao tai cun	炮台村	123
+pao ju hu tong	炮局胡同	121
+pao chang xi xiao qu	炮厂西小区	118
+pao li xiang	袍里乡	100
+pao tuan dong zu miao zu xiang	炮团侗族苗族乡	96
+pao liang xiang	炮梁乡	91
+pao ma gang	跑马岗	84
+pao tai shan gong yuan	炮台山公园	84

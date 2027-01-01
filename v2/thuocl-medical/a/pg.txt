@@ -1,0 +1,7 @@
+pg	皮管	318
+pgjs	膀胱结石	275
+pgzl	膀胱肿瘤	216
+pgzxy	旁观者效应	187
+pglt	培高利特	48
+pgyjn	蒲公英胶囊	48
+pgykl	蒲公英颗粒	48

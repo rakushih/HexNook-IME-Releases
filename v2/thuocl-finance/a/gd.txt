@@ -1,0 +1,12 @@
+gd	国电	1481
+gdzb	固定资本	514
+gdhlz	固定汇率制	320
+gdnr	国电南瑞	248
+gdyt	广电运通	227
+gddl	桂东电力	207
+gdbdx	光大保德信	141
+gdxh	广东星湖	141
+gdblx	广东百灵信	117
+gddhjy	股东大会决议	78
+gdgx	广东广信	78
+gdkd	广东科德	78

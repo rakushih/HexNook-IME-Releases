@@ -1,0 +1,102 @@
+qing mu gua	青木瓜	266
+qing zhi tan suan gai	轻质碳酸钙	198
+qing feng song shuang	清风送爽	185
+qing chao xia ren	清炒虾仁	163
+qing zheng wu chang yu	清蒸武昌鱼	161
+qing dao chun sheng	青岛纯生	159
+qing feng bao zi pu	庆丰包子铺	154
+qing tang niu rou mian	清汤牛肉面	152
+qing dun xie fen shi zi tou	清炖蟹粉狮子头	148
+qing zheng shi yu	清蒸鲥鱼	148
+qing dun yang rou	清炖羊肉	142
+qing tang liu ye yan cai	清汤柳叶燕菜	138
+qing hai dai	青海带	129
+qing zheng jia ji yu	清蒸加吉鱼	126
+qing zheng shi ban yu	清蒸石斑鱼	122
+qing zheng hai xian	清蒸海鲜	120
+qing zheng jiang tuan	清蒸江团	119
+qing zheng pai gu	清蒸排骨	117
+qing cheng cha	青城茶	114
+qing zheng ya zi	清蒸鸭子	114
+qing ru lao dan gao	轻乳酪蛋糕	112
+qing chao he xia ren	清炒河虾仁	110
+qing shui bai cai	清水白菜	108
+qing zheng yang gao rou	清蒸羊羔肉	108
+qing cheng pao cai	青城泡菜	105
+qing tang yu chi	清汤鱼翅	105
+qing zheng ba bao zhu	清蒸八宝猪	105
+qing tang niu nan	清汤牛腩	104
+qing zheng ha shen ma	清蒸哈什蚂	104
+qing tang chao shou	清汤抄手	99
+qing tang hai can	清汤海参	93
+qing zheng huo tui	清蒸火腿	92
+qing bu yang rou tang	清补羊肉汤	91
+qing hai yue bing	青海月饼	89
+qing jiao hui guo rou	青椒回锅肉	88
+qing tang chai ba ya	清汤柴把鸭	88
+qing jiao niu rou si	青椒牛肉丝	87
+qing you pan si bing	清油盘丝饼	87
+qing zheng he bao hong li yu	清蒸荷包红鲤鱼	84
+qing tang huo guo di	清汤火锅底	83
+qing dao gao liang yi	青岛高粱饴	82
+qing tang yin er	清汤银耳	82
+qing dun lang shan ji	清炖狼山鸡	81
+qing zheng niu ti jin	清蒸牛蹄筋	80
+qing bo mian	青菠面	79
+qing cheng ku ding cha	青城苦丁茶	79
+qing tang dong gua	清汤冬瓜	79
+qing ban yao si er	清拌腰丝儿	78
+qing zhen jiang niu rou	清真酱牛肉	77
+qing dan gao	青蛋糕	75
+qing tang wan zi	清汤丸子	75
+qing ban fen pi er	清拌粉皮儿	74
+qing chao wo sun si	清炒莴笋丝	74
+qing zhen quan yang xi	清真全羊席	74
+qing gong yu shan yin si za mian	清宫御膳银丝杂面	73
+qing shen jian fei cha	轻身减肥茶	73
+qing zheng fu shou yu	清蒸福寿鱼	72
+qing liu sun gan	清流笋干	70
+qing tang bao yu	清汤鲍鱼	70
+qing chao sun jian	清炒笋尖	69
+qing dun wu shan ji	清炖武山鸡	69
+qing suan chao la rou	青蒜炒腊肉	69
+qing zheng shan yao	清蒸山药	67
+qing cai rou wan tang	青菜肉丸汤	65
+qing dun tu zi	清炖兔子	65
+qing tang xing pu	轻糖杏脯	65
+qing zhen shen jin xi dian	清真什锦细点	63
+qing chao xiao hua gu	清炒小花菇	61
+qing hai ming cai	青海名菜	61
+qing tai tong ya san	青苔童鸭糁	61
+qing gua pi dan tang	青瓜皮蛋汤	58
+qing hua song xiang gan you zhi	氢化松香甘油酯	58
+qing luo bo chen pi bao ya tang	青萝卜陈皮煲鸭汤	58
+qing tang mi xian	清汤米线	58
+qing dou niu rou mo	青豆牛肉末	55
+qing dou se la	青豆色拉	55
+qing dun luo bo niu rou	清炖萝卜牛肉	55
+qing jiang yu qie zi bao	清江鱼茄子煲	55
+qing zha huang he dao yu	清炸黄河刀鱼	55
+qing zheng qi jia yu	清蒸杞甲鱼	55
+qing zheng xi gua ji	清蒸西瓜鸡	55
+qing chao ya zhang	清炒鸭掌	50
+qing dun kai ling suo	清炖开凌梭	50
+qing jiao chao zi ji	青椒炒子鸡	50
+qing jiao jiang dou	青椒豇豆	50
+qing ming ai jiao	清明艾饺	50
+qing shui hua zi mo guan tou	清水滑子蘑罐头	50
+qing xie fen si bao	青蟹粉丝煲	50
+qing zheng an chun	清蒸鹌鹑	50
+qing zheng dong gua ji kuai	清蒸冬瓜鸡块	50
+qing bu liang ru ge tang	清补凉乳鸽汤	44
+qing chao hai beng	清炒海蚌	44
+qing chao san ding	清炒三丁	44
+qing dun beng rou	清炖蚌肉	44
+qing dun jiang gui yang rou tang	清炖姜归羊肉汤	44
+qing liang de bo zai gao	清凉的钵仔糕	44
+qing liang shu kou ji	清凉漱口剂	44
+qing tai tong ya dou san	青苔童鸭豆糁	44
+qing tang yin er su ge dan	清汤银耳素鸽蛋	44
+qing tang yu dai ji	清汤玉带鸡	44
+qing tang yuan zi	清汤圆子	44
+qing tang zha du	清汤炸肚	44

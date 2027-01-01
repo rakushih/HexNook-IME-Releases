@@ -1,0 +1,17 @@
+quan ke yi xue	全科医学	390
+quan shen gan ran	全身感染	272
+quan shen xing gan ran	全身性感染	135
+quan fei qie chu shu	全肺切除术	121
+quan kuan guan jie zhi huan shu	全髋关节置换术	121
+quan hou qie chu shu	全喉切除术	113
+quan shen ti ge jian cha	全身体格检查	101
+quan lu wan	全鹿丸	90
+quan tong bao	全同胞	90
+quan gou duan luo xuan ti bing	犬钩端螺旋体病	86
+quan bang guang qie chu shu	全膀胱切除术	81
+quan shen ma zui yao	全身麻醉药	81
+quan wei qie chu shu	全胃切除术	81
+quan lu da bu wan	全鹿大补丸	75
+quan ke yi xue gai lun	全科医学概论	60
+quan pu tao mo yan	全葡萄膜炎	60
+quan tian ma jiao nang	全天麻胶囊	60

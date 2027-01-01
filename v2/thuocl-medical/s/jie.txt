@@ -1,0 +1,73 @@
+jie chu zhe	接触者	533
+jie chu chuan bo	接触传播	374
+jie chu xing pi yan	接触性皮炎	351
+jie re zhen tong yao	解热镇痛药	327
+jie yu qi	节育器	304
+jie chuang	疥疮	266
+jie he xing nao mo yan	结核性脑膜炎	249
+jie du zuo yong	解毒作用	231
+jie he xing	结核性	228
+jie shi bang	杰士邦	215
+jie chang jing jian cha	结肠镜检查	213
+jie chang xi rou	结肠息肉	197
+jie mo nang	结膜囊	196
+jie za shu	结扎术	192
+jie he fen zhi gan jun	结核分枝杆菌	190
+jie di zu zhi bing	结缔组织病	189
+jie chu xing chu xue	接触性出血	187
+jie duan zong he zheng	戒断综合征	175
+jie jie xing jia zhuang xian zhong	结节性甲状腺肿	173
+jie zhi shu	截肢术	173
+jie du jiao nang	解毒胶囊	169
+jie ru yi xue	介入医学	168
+jie zhi chang zhong liu	结直肠肿瘤	168
+jie jie xing ying hua zheng	结节性硬化症	165
+jie he jun su	结核菌素	162
+jie he jun su shi yan	结核菌素试验	162
+jie zhuang ti	睫状体	157
+jie ru fang she xue	介入放射学	145
+jie chang hei bian bing	结肠黑变病	144
+jie jie xing	结节性	140
+jie gou dan yuan	结构单元	139
+jie shi tong cha	结石通茶	127
+jie he xing fu mo yan	结核性腹膜炎	125
+jie jie xing hong ban	结节性红斑	116
+jie he ci ji su	结合雌激素	101
+jie re zhen tong kang yan yao	解热镇痛抗炎药	101
+jie he dan bai zhi	结合蛋白质	98
+jie jie xing yang zhen	结节性痒疹	98
+jie mo gan zao zheng	结膜干燥症	98
+jie chang qie chu shu	结肠切除术	86
+jie pou sheng li xue	解剖生理学	86
+jie chang zao kou shu	结肠造口术	81
+jie er yin xi ye	洁尔阴洗液	81
+jie chang pu	节菖蒲	75
+jie jie xing duo dong mai yan	结节性多动脉炎	75
+jie bing yi miao	疖病疫苗	68
+jie chang lou	结肠瘘	68
+jie chu xing xun ma zhen	接触性荨麻疹	68
+jie jie xing nao ying hua	结节性脑硬化	68
+jie pou xian wei jing	解剖显微镜	68
+jie bing	疖病	60
+jie chang qi shi yan	结肠憩室炎	60
+jie chu xing chun yan	接触性唇炎	60
+jie gou dan bai zhi	结构蛋白质	60
+jie gou xing fang tan	结构性访谈	60
+jie he xing guan jie yan	结核性关节炎	60
+jie jie xing xue guan yan	结节性血管炎	60
+jie jing zhen tong ding	解痉镇痛酊	60
+jie yu he gan wan	解郁和肝丸	60
+jie di zu zhi zhi	结缔组织痣	48
+jie du sheng ji gao	解毒生肌膏	48
+jie du zhi xie jiao nang	解毒止泻胶囊	48
+jie er yin pao teng pian	洁尔阴泡腾片	48
+jie gu qi li pian	接骨七厘片	48
+jie gu xu jin pian	接骨续筋片	48
+jie he xing gang lou	结核性肛瘘	48
+jie jie xing huang se liu	结节性黄色瘤	48
+jie jie xing mei du zhen	结节性梅毒疹	48
+jie niao zhi yuan ti	解脲支原体	48
+jie re zhi tong san	解热止痛散	48
+jie shi kang jiao nang	结石康胶囊	48
+jie shi qing jiao nang	结石清胶囊	48
+jie yin ling xi ji	洁阴灵洗剂	48

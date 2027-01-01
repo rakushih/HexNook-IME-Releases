@@ -1,0 +1,14 @@
+dao lu jiao tong	道路交通	819
+dao lu jiao tong an quan fa	道路交通安全法	457
+dao lu jiao tong guan li	道路交通管理	262
+dao an jia ge	到岸价格	197
+dao lu jiao tong shi gu chu li	道路交通事故处理	197
+dao you ren yuan guan li tiao li	导游人员管理条例	124
+dao fa lin mu zui	盗伐林木罪	99
+dao jue gu mu zang zui	盗掘古墓葬罪	64
+dao de gai lun	道德概论	52
+dao qie qiang zhi dan yao zui	盗窃枪支弹药罪	44
+dao zei zhong fa	盗贼重法	38
+dao jue gu mu zui	盗掘古墓罪	26
+dao lu jiao tong an quan fa xue	道路交通安全法学	20
+dao you yuan shou ce	导游员手册	15

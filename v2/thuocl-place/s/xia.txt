@@ -1,0 +1,307 @@
+xia qiao	下桥	324
+xia dou	下都	317
+xia ying	下应	239
+xia jin	夏津	222
+xia yun ling	霞云岭	188
+xia jia hu tong	夏家胡同	183
+xia keng	下坑	183
+xia zhai	下寨	179
+xia mei lin	下梅林	178
+xia she si jie dao	下摄司街道	178
+xia he jie	下河街	176
+xia yong	下涌	176
+xia pu	下埔	175
+xia tuo	下拖	174
+xia ao	下岙	173
+xia hang	下巷	173
+xia la ba	下喇叭	173
+xia wa	下洼	164
+xia wan	夏湾	163
+xia yang	霞阳	163
+xia xi	夏西	160
+xia sha cun	下沙村	158
+xia xi	下西	158
+xia che zi	下车子	157
+xia hu	霞湖	156
+xia jia cun	夏家村	156
+xia yang cun	下洋村	156
+xia zha	下栅	156
+xia huang	下黄	155
+xia guang she qu	霞光社区	154
+xia jia zhuang	夏家庄	151
+xia ma ya xiang	下马崖乡	149
+xia tun	下屯	149
+xia ge	下格	148
+xia nong jia	下农家	148
+xia wan	下湾	146
+xia zhen	下镇	146
+xia gang	下港	145
+xia zhuang cun	夏庄村	145
+xia ma ling	下马陵	144
+xia wei	下尾	144
+xia sha cheng	下沙城	143
+xia nan lu	下南路	142
+xia ba xiang	呷巴乡	141
+xia tang cun	下塘村	141
+xia he wan	下河湾	140
+xia mu	下墓	140
+xia dian	夏店	137
+xia ling	下岭	137
+xia ku	下库	136
+xia lin	下林	136
+xia xie	下谢	136
+xia wu	下屋	135
+xia zha xiang	虾扎乡	135
+xia ping cun	下坪村	134
+xia zhen	夏镇	134
+xia mei qiao jie dao	下湄桥街道	133
+xia keng cun	下坑村	132
+xia ting	下町	132
+xia sha gao jiao wen jin zhan	下沙高教文津站	131
+xia guang li she qu	霞光里社区	130
+xia sha gao jiao dong qu	下沙高教东区	130
+xia zha jian cha zhan	下栅检查站	130
+xia lian chi	下莲池	129
+xia xu	下许	129
+xia yang	下杨	129
+xia yang cun	下杨村	129
+xia ban cun	下坂村	128
+xia xi	夏溪	128
+xia bao cun	下堡村	127
+xia zhai	下宅	127
+xia jia chong	夏家冲	125
+xia la ba xiang	下喇叭乡	125
+xia mei	霞美	125
+xia mei lin shi chang	下梅林市场	125
+xia zhai cun	下宅村	125
+xia bi xiang jie	下碧湘街	124
+xia fu	下付	124
+xia qiong zhen	夏邛镇	124
+xia sha xiao xue	下沙小学	124
+xia shan cun	下山村	124
+xia wu	夏屋	124
+xia dian	下淀	123
+xia ge zhuang cun	夏各庄村	123
+xia hai kou	下海口	123
+xia jia hang	夏家巷	123
+xia la xiang	呷拉乡	123
+xia zhen cun	下镇村	123
+xia dian cun	夏殿村	121
+xia dun	下墩	121
+xia he	厦禾	121
+xia jing	下径	121
+xia la xiu xiang	下拉秀乡	121
+xia lao ba xiang	下涝坝乡	121
+xia ban	下坂	120
+xia bu	下布	120
+xia da long	下大垅	120
+xia luo xiang	下罗乡	120
+xia qian cun	下钱村	120
+xia shan	虾山	120
+xia shi cun	下石村	120
+xia wan cun	夏湾村	120
+xia cun	霞村	118
+xia cun cun	下村村	118
+xia cuo	下厝	118
+xia sha gao jiao wen su zhan	下沙高教文溯站	118
+xia xin zhuang	下辛庄	118
+xia guang cun	霞光村	117
+xia ji	下祭	117
+xia wo	下窝	117
+xia xi	霞溪	117
+xia xi cun	下溪村	117
+xia xin bao cun	下辛堡村	117
+xia bu	下埠	115
+xia dian	夏垫	115
+xia dong zhen	下冻镇	115
+xia fang	下坊	115
+xia hong cun	下洪村	115
+xia qiao	夏桥	115
+xia huang cun	下黄村	113
+xia jia dian jie dao	夏家店街道	113
+xia jiang cun	下江村	113
+xia lin cun	下林村	113
+xia pu jie dao	下浦街道	113
+xia qu zhen	下曲镇	113
+xia quan	下泉	113
+xia shan tou	下山头	113
+xia xi xiang	夏溪乡	113
+xia yuan jie dao	下元街道	113
+xia bai cun	下柏村	111
+xia cheng cun	霞城村	111
+xia mian gao xiang	下面高乡	111
+xia po tun	下坡屯	111
+xia qi cun	下岐村	111
+xia yin	下寅	111
+xia zha	虾扎	111
+xia zheng	下郑	111
+xia zhu cun	下朱村	111
+xia bu miao	下步庙	108
+xia cai	下蔡	108
+xia guo jie dao	下郭街道	108
+xia hong	下洪	108
+xia la	呷拉	108
+xia lu cun	下炉村	108
+xia ning qiao	下宁桥	108
+xia tai	夏泰	108
+xia yuan cun	下苑村	108
+xia zao	下灶	108
+xia zhan jie dao	下站街道	108
+xia zi gou	虾子沟	108
+xia ban yu cun	下坂峪村	106
+xia jiang xiang	下江乡	106
+xia liao cun	下寮村	106
+xia ling cun	下岭村	106
+xia lu	下卢	106
+xia man xiang	辖曼乡	106
+xia meng xiang	下孟乡	106
+xia qiao cun	夏桥村	106
+xia quan cun	霞泉村	106
+xia ri gang wan	夏日港湾	106
+xia wan shi chang	夏湾市场	106
+xia wang	下旺	106
+xia xi ba	下西坝	106
+xia yao	下瑶	106
+xia ba	呷巴	103
+xia ban quan	下板泉	103
+xia ceng cun	下曾村	103
+xia de cun	下地村	103
+xia dong	下董	103
+xia dou cun	下都村	103
+xia jia qiao	夏家桥	103
+xia keng	霞坑	103
+xia lu	厦路	103
+xia ma zhuang	下马庄	103
+xia ri ha zhen	夏日哈镇	103
+xia shan cun	霞山村	103
+xia shui mo cun	下水磨村	103
+xia shui tou	下水头	103
+xia tang cun	下汤村	103
+xia tu	下涂	103
+xia tuan	下疃	103
+xia wei cun	下尾村	103
+xia xing	下星	103
+xia ya dong xiang	下亚东乡	103
+xia ba zhai xiang	下八寨乡	100
+xia chang	夏场	100
+xia cheng qu shi qiao lu	下城区石桥路	100
+xia du xiang	下渡乡	100
+xia long	下隆	100
+xia nan	峡南	100
+xia pu cun	下埔村	100
+xia qian dong cun	下钱东村	100
+xia ren jiao zi	虾仁饺子	100
+xia shui xiang	下水乡	100
+xia xi	霞西	100
+xia xi cun	霞西村	100
+xia xi keng	下西坑	100
+xia xiong xiang	下雄乡	100
+xia yun ling cun	霞云岭村	100
+xia zhou	霞洲	100
+xia ba zi	下坝子	96
+xia bei	下陂	96
+xia fang cun	下房村	96
+xia feng	霞峰	96
+xia hui cun	下会村	96
+xia jia bian	夏家边	96
+xia jia yuan	夏家园	96
+xia long	下垅	96
+xia lou jiao	下楼角	96
+xia man	下漫	96
+xia mei she qu	霞美社区	96
+xia men xiang	硖门乡	96
+xia pei	下裴	96
+xia shi hao cun	下十号村	96
+xia shi jia	下石家	96
+xia wo tou zhen	下窝头镇	96
+xia xi keng cun	下西坑村	96
+xia zao cun	下灶村	96
+xia an cun	下垵村	91
+xia cang ke xiang	下藏科乡	91
+xia hua yuan cun	下花园村	91
+xia jia he xiang	下夹河乡	91
+xia jia qiao cun	夏家桥村	91
+xia ling tou	下岭头	91
+xia long	下垄	91
+xia ma ling	下马岭	91
+xia mai de xiang	下麦地乡	91
+xia mei cun	霞美村	91
+xia mu jiao xiang	下木角乡	91
+xia mu la xiang	下木拉乡	91
+xia nian tou cun	下念头村	91
+xia sha zong he shi chang	下沙综合市场	91
+xia shan ba	下山坝	91
+xia she cun	下舍村	91
+xia shui yao cun	下水腰村	91
+xia tang dao hu tong	下唐刀胡同	91
+xia yi yao zu xiang	夏宜瑶族乡	91
+xia yuan	霞园	91
+xia zao lin xiang	下枣林乡	91
+xia zhang	下杖	91
+xia bao	夏堡	84
+xia bao zhen	夏堡镇	84
+xia chang zhen	下场镇	84
+xia da cheng	下大城	84
+xia deng cun	下灯村	84
+xia feng cun	霞峰村	84
+xia gang hu tong	下岗胡同	84
+xia gong ma xiang	下贡麻乡	84
+xia guan jie dao	下关街道	84
+xia guang jie	霞光街	84
+xia jia he zi hai bin	夏家河子海滨	84
+xia lin yuan	夏霖园	84
+xia mu cun	下木村	84
+xia po	夏坡	84
+xia shui tou xiang	下水头乡	84
+xia tan	下坦	84
+xia te ke er ke zi zu xiang	夏特柯尔克孜族乡	84
+xia wan xin cun	夏湾新村	84
+xia wei	夏圩	84
+xia wu	霞浯	84
+xia xi shi	下西市	84
+xia xin wu cun	下新屋村	84
+xia yang xiang	下垟乡	84
+xia yi	呷衣	84
+xia yi xiang	呷衣乡	84
+xia ying cang zu xiang	下营藏族乡	84
+xia yun cun	霞云村	84
+xia zhou xiang	硖州乡	84
+xia ang cun	下昂村	75
+xia bi cun	霞碧村	75
+xia cha cun	下茶村	75
+xia ge cun	下格村	75
+xia gong cun	下宫村	75
+xia gong cun xiang	下宫村乡	75
+xia gong qiao	下拱桥	75
+xia gou xiao xue	下沟小学	75
+xia hai xiang	下海乡	75
+xia he ba jie	下河坝街	75
+xia he xiang	峡河乡	75
+xia hou cun	夏侯村	75
+xia hou jie	下后街	75
+xia huai she qu	霞淮社区	75
+xia jin chang xiang	下金厂乡	75
+xia jin long lu kou	下金龙路口	75
+xia li xiang	下李乡	75
+xia ling cun	下玲村	75
+xia ma yu xiang	下马峪乡	75
+xia nian li pu xiang	下廿里铺乡	75
+xia po	霞坡	75
+xia pu she qu	下埔社区	75
+xia qu cun	下曲村	75
+xia ru xiang	夏如乡	75
+xia shan hou cun	下山后村	75
+xia shuang keng	下双坑	75
+xia shuang xiang	下双乡	75
+xia ting cun	霞庭村	75
+xia wu chang	下屋场	75
+xia wu she qu	霞浯社区	75
+xia xi cun	霞溪村	75
+xia xi she qu	下西社区	75
+xia xie cun	下谢村	75
+xia yan cun	下烟村	75
+xia yang cun	夏阳村	75
+xia yong cun	下涌村	75
+xia yuan shi chang	下元市场	75
+xia zhu zhuang jie dao	下朱庄街道	75
+xia zi ping	虾子坪	75

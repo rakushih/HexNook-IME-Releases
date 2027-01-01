@@ -1,0 +1,9 @@
+lan han mo shi	懒汉模式	205
+lan ya xie yi	蓝牙协议	183
+lan ya tong xin	蓝牙通信	169
+lan ya kai fa	蓝牙开发	156
+lan ya di gong hao	蓝牙低功耗	134
+lan qiao bei bi sai	蓝桥杯比赛	76
+lan qiao bei sheng sai	蓝桥杯省赛	74
+lan qiao bei da sai	蓝桥杯大赛	60
+lan hai zhuo yue	蓝海卓越	59

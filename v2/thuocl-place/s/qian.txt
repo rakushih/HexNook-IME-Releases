@@ -1,0 +1,248 @@
+qian jiang	钱江	384
+qian dong nan zhou	黔东南州	291
+qian jiang shi	潜江市	280
+qian nan zhou	黔南州	279
+qian xi nan zhou	黔西南州	276
+qian dian	前店	268
+qian jie	前街	266
+qian jiang xin cheng	钱江新城	265
+qian jin lu	前进路	257
+qian wei	犍为	220
+qian si men	千厮门	210
+qian jin da jie	前进大街	207
+qian cun	前村	206
+qian men dong	前门东	206
+qian jiang er qiao	钱江二桥	205
+qian jin yi lu	前进一路	192
+qian xi	前溪	192
+qian jian	前见	190
+qian feng nan lu	千峰南路	188
+qian an	乾安	187
+qian zhang	前张	184
+qian huang	前黄	178
+qian tao yuan	前桃园	177
+qian gang	前港	173
+qian shan	钱山	173
+qian wang	前网	173
+qian zhou	前州	171
+qian keng	茜坑	169
+qian shao	前烧	168
+qian jia dian	千家店	167
+qian jin dong lu	前进东路	167
+qian lin	前林	165
+qian jiang xiao nan hai	黔江小南海	163
+qian jing	前京	163
+qian jia jie	千家街	160
+qian jiang da qiao	钱江大桥	160
+qian dui	前堆	159
+qian ning	乾宁	155
+qian cheng	前城	154
+qian feng	前峰	152
+qian guo er luo si	前郭尔罗斯	151
+qian wu	乾务	151
+qian jiang wan hua yuan	钱江湾花园	150
+qian hai xi jie	前海西街	149
+qian liang hu tong	钱粮胡同	149
+qian yuan	前园	149
+qian jiang xian	黔江县	148
+qian gong ping xiang	千工坪乡	147
+qian hu cun	千户村	146
+qian chun	前春	145
+qian feng cun	前锋村	145
+qian gang	钱岗	145
+qian jing hu tong	前井胡同	144
+qian yang	前杨	143
+qian wei jie dao	前卫街道	141
+qian tou cun	前头村	140
+qian zhuang	前庄	140
+qian jin xi lu	前进西路	138
+qian wang xiang	钱旺乡	137
+qian xu	前徐	137
+qian yuan en si hu tong	前圆恩寺胡同	136
+qian he cun	前河村	135
+qian qiu cun	千秋村	134
+qian wang cun	前王村	132
+qian an	前安	131
+qian gou	前沟	131
+qian lu	前鲁	131
+qian men xi he yan she qu	前门西河沿社区	131
+qian zhang	钱长	131
+qian shui wan cheng shi hua yuan	浅水湾城市花园	130
+qian zhang cun	前张村	130
+qian pu cun	前埔村	129
+qian yang xian	黔阳县	129
+qian jin zhong lu	前进中路	128
+qian wei jie	前卫街	128
+qian an xian	迁安县	127
+qian yu	前屿	127
+qian chuan jie dao	前川街道	125
+qian long	前龙	125
+qian cai	前蔡	124
+qian yang cun	前洋村	124
+qian tang ren jia	钱塘人家	123
+qian xiang	前乡	123
+qian zhai	前宅	123
+qian qun	前群	121
+qian ou	前欧	120
+qian xi cun	前溪村	120
+qian cao jie dao	茜草街道	118
+qian jia ping xiang	钱家坪乡	118
+qian ma chang hu tong	前马厂胡同	118
+qian wei	前尾	118
+qian yang	前洋	118
+qian gu lou yuan hu tong	前鼓楼苑胡同	117
+qian miao	钱庙	117
+qian ting	前亭	117
+qian tang cun	钱塘村	115
+qian yang lu	千阳路	115
+qian guai bang hu tong	前拐棒胡同	113
+qian zhao jia lou hu tong	前赵家楼胡同	113
+qian bei gong cun	前北宫村	111
+qian hu cun	前湖村	111
+qian jun tai cun	千军台村	111
+qian mei	前梅	111
+qian san yan qiao	前三眼桥	111
+qian shi hu tong	钱市胡同	111
+qian xin zhuang	前辛庄	111
+qian bei ying cun	前北营村	108
+qian chang hu tong	前厂胡同	108
+qian fan	前凡	108
+qian jin gong she	前进公社	108
+qian jing	千井	108
+qian shan gang	前山港	108
+qian tou	钱头	108
+qian yan cun	前盐村	108
+qian an cun	前垵村	106
+qian cang lu	钱仓路	106
+qian feng	前冯	106
+qian feng cun	千丰村	106
+qian jin gou zhen	千斤沟镇	106
+qian keng	前坑	106
+qian keng cun	前坑村	106
+qian liu	前柳	106
+qian po cun	前坡村	106
+qian qiu cun	千丘村	106
+qian tun lu	前屯路	106
+qian ya	前崖	106
+qian cao ming yuan	浅草名苑	103
+qian chao mian hu tong	前炒面胡同	103
+qian cun cun	前村村	103
+qian hong	前洪	103
+qian jian cun	前见村	103
+qian jiang xian	潜江县	103
+qian jin xin cun	前进新村	103
+qian lu cun	前卢村	103
+qian wang ci lu kou	钱王祠路口	103
+qian xi yuan	千禧园	103
+qian xing	前型	103
+qian yan	前岩	103
+qian an cun	前安村	100
+qian fo dong shi	千佛洞是	100
+qian jin shui ku	前进水库	100
+qian wa cun	前洼村	100
+qian xi xiang	前溪乡	100
+qian ban	前坂	96
+qian cai cun	前蔡村	96
+qian da ying cun	前大营村	96
+qian feng xue xiao	前锋学校	96
+qian gang cun	前港村	96
+qian huang cun	前黄村	96
+qian jia wan	钱家湾	96
+qian jiang lu yao jiang lu kou	钱江路姚江路口	96
+qian shan shi chang	前山市场	96
+qian tang chun xiao hua yuan	钱塘春晓花园	96
+qian tou cun	钱头村	96
+qian tun she qu	前屯社区	96
+qian ying zi hu tong	前英子胡同	96
+qian yong kang hu tong	前永康胡同	96
+qian yu xiang	前域乡	96
+qian zhao cun	前赵村	96
+qian zhuang cun	钱庄村	96
+qian an ding	前安定	91
+qian da mo xiang	前大磨乡	91
+qian dai	前埭	91
+qian feng cai cui	千峰彩翠	91
+qian feng cun	前峰村	91
+qian fo ge cun	千佛阁村	91
+qian fo lin	千佛林	91
+qian hong cun	前洪村	91
+qian jia lou	钱家溇	91
+qian lin cun	前林村	91
+qian ping fang cun	前平坊村	91
+qian qiao xiao qu	前桥小区	91
+qian qiu jie	千秋街	91
+qian qu	前渠	91
+qian shan cun	钱山村	91
+qian shan ha sa ke zu xiang	前山哈萨克族乡	91
+qian shan qiao dong	前山桥东	91
+qian shan xi men	前山西门	91
+qian tie she qu	前铁社区	91
+qian wan guan xiang	千万贯乡	91
+qian wang zhuang	前王庄	91
+qian xi wa chang hu tong	前细瓦厂胡同	91
+qian xi xin cun	乾溪新村	91
+qian xin fang cun	前辛房村	91
+qian yi shan zhuang	千亿山庄	91
+qian yuan cun	前园村	91
+qian zong hang	千总巷	91
+qian cao ge zhuang cun	前曹各庄村	84
+qian da ying	前大营	84
+qian dao long ting	千岛龙庭	84
+qian fo ling xiang	千佛岭乡	84
+qian gao mi dian cun	前高米店村	84
+qian guo cun	前郭村	84
+qian hai cun	前海村	84
+qian jia dian zhen she qu	千家店镇社区	84
+qian jia qiao	钱家桥	84
+qian jiang lu nan kou	钱江路南口	84
+qian jiang lu wang jiang lu kou	钱江路望江路口	84
+qian jin ping	千金坪	84
+qian li yuan	前栗园	84
+qian pu cun	钱埔村	84
+qian qi li he	前七里河	84
+qian qing yuan liao shi chang	钱清原料市场	84
+qian tang ya yuan	钱塘雅苑	84
+qian tao wa cun	前桃洼村	84
+qian tou she qu	前头社区	84
+qian wei gou	前苇沟	84
+qian ying hu tong	前营胡同	84
+qian yuan shang cun	前苑上村	84
+qian an ding cun	前安定村	75
+qian ban cun	前坂村	75
+qian cao ge zhuang	前曹各庄	75
+qian dai cun	前埭村	75
+qian dian kou	前店口	75
+qian feng lin chang	前丰林场	75
+qian hong jing hu tong	前红井胡同	75
+qian jia zhou xiang	千家洲乡	75
+qian jiang dao	钱江道	75
+qian jiang xin cun	钱江新村	75
+qian jie cun cun wei hui	前街村村委会	75
+qian jin cun	千金村	75
+qian keng qiao cun	钱坑桥村	75
+qian li ma huan dao	千里马环岛	75
+qian long cun	千龙村	75
+qian long man hai ning hua yuan	潜龙曼海宁花园	75
+qian long xiang	乾龙乡	75
+qian niu jiao hu tong	前牛角胡同	75
+qian qing tang cun	千顷堂村	75
+qian qun cun	前群村	75
+qian shan ju hu tong	迁善居胡同	75
+qian shao cun	前烧村	75
+qian shao yan chang	前哨盐场	75
+qian shi qiao	前石桥	75
+qian su zhuang	前苏庄	75
+qian ting cun	前亭村	75
+qian wang hui cun	前王会村	75
+qian wei cun	前尾村	75
+qian wu cun	前梧村	75
+qian xi lu	乾溪路	75
+qian xi xiao qu	千禧小区	75
+qian xia xing ge zhuang	前下邢各庄	75
+qian xin zhen	铅锌镇	75
+qian yan she qu	前沿社区	75
+qian yang cun cun wei hui	前杨村村委会	75
+qian yang guan li chu	钤阳管理处	75
+qian yuan	钱园	75
+qian zhang hu tong	前章胡同	75
+qian zhang jia zhuang	前张家庄	75

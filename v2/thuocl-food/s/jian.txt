@@ -1,0 +1,23 @@
+jian li	健力	421
+jian bing guo zi	煎饼果子	242
+jian e gan	煎鹅肝	159
+jian mei cha	健美茶	143
+jian yang yang rou tang	简阳羊肉汤	119
+jian guan chang	煎灌肠	116
+jian mi la	尖蜜拉	96
+jian feng chang yu	煎封鲳鱼	86
+jian wan tuo	煎碗坨	86
+jian yu bing	煎芋饼	80
+jian ba qing yu tou wei	煎扒鲭鱼头尾	69
+jian jun bian rou	建郡扁肉	67
+jian zi mi ou jia	煎紫米藕夹	65
+jian lian ke xie	煎连壳蟹	63
+jian su bing	碱酥饼	61
+jian shan can ting	兼善餐厅	58
+jian jiao hao er yu	尖椒耗儿鱼	55
+jian dou fu yu lao	煎豆腐鱼烙	50
+jian jin qian niu liu	煎金钱牛柳	50
+jian de shao bing	建德烧饼	44
+jian yun tun	煎云吞	44
+jian zheng huang yu	煎蒸黄鱼	44
+jian zhuan ji yu	煎转鲫鱼	44

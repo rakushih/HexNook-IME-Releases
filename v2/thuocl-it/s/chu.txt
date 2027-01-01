@@ -1,0 +1,25 @@
+chu zhan	出栈	496
+chu shi hua fang fa	初始化方法	435
+chu mo shi jian	触摸事件	407
+chu li shi jian	处理事件	400
+chu shi hua lie biao	初始化列表	309
+chu shi hua shun xu	初始化顺序	281
+chu cuo chu li	出错处理	259
+chu shi xu lie	初始序列	257
+chu li liu	处理流	239
+chu shi hua kuai	初始化块	235
+chu li qi diao du	处理器调度	164
+chu li qi guan li	处理器管理	141
+chu shi ji shu	初始计数	139
+chu li qi fen pei	处理器分配	124
+chu cuo wen jian	出错文件	118
+chu mo ji zhi	触摸机制	111
+chu xian xu lie	出现序列	111
+chu li bu jian	处理部件	104
+chu ji shi jue	初级视觉	102
+chu li qi ji shu	处理器技术	92
+chu shi tou ming du	初始透明度	85
+chu shi dai ma kuai	初始代码块	75
+chu li ji dui	处理机对	67
+chu li ji zhuang tai zi	处理机状态字	63
+chu ji suan fa	初级算法	59

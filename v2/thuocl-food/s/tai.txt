@@ -1,0 +1,46 @@
+tai zi nai	太子奶	276
+tai mo	台蘑	162
+tai cang rou song	太仓肉松	153
+tai ye ji	太爷鸡	146
+tai wan qing zao	台湾青枣	137
+tai shan chi lin yu	泰山赤鳞鱼	128
+tai shan nv er cha	泰山女儿茶	126
+tai shi mian	太师面	123
+tai ping hou kui cha	太平猴魁茶	117
+tai bai ya	太白鸭	115
+tai cai xiao fang kao	苔菜小方烤	114
+tai an yu	太安鱼	112
+tai wan lu rou fan	台湾卤肉饭	104
+tai an jian bing	泰安煎饼	103
+tai shi san bei ji	台式三杯鸡	101
+tai ji gan ba jun	太极干巴菌	99
+tai bei niu rou mian	台北牛肉面	95
+tai hou huo guo	太后火锅	93
+tai hou yu shan pao pao gao	太后御膳泡泡糕	80
+tai de ma di	泰德马帝	79
+tai shi ka li pang xie	泰式咖哩螃蟹	74
+tai shi suan la feng zhua	泰式酸辣凤爪	74
+tai wan gu zao wei	台湾古早味	74
+tai cai qian ceng su	苔菜千层酥	72
+tai wan yan su ji	台湾盐酥鸡	72
+tai bai zhuang yuan	太白庄园	70
+tai an san mei dou fu	泰安三美豆腐	69
+tai shi liu lian su	泰式榴莲酥	67
+tai shi ka li ji	泰式咖哩鸡	65
+tai shi liang ban hai xian	泰式凉拌海鲜	65
+tai shi lu rou su	台式卤肉酥	65
+tai shi qing mu gua sha la	泰式青木瓜沙拉	65
+tai shi suan la xia tang	泰式酸辣虾汤	65
+tai yuan jiang zhou hua	太原酱肘花	65
+tai gan yang rou si	苔干羊肉丝	63
+tai ji fa cai yan	太极发财燕	61
+tai ping hou kui lv cha	太平猴魁绿茶	61
+tai shan dou fu mian	泰山豆腐面	61
+tai ping gao	太平糕	58
+tai shi qian ceng gao	泰式千层糕	58
+tai guo zha yu	泰国炸鱼	55
+tai zi can bai he tian ji tang	太子参百合田鸡汤	55
+tai ji shuang ni	太极双泥	44
+tai ji yu tou	太极芋头	44
+tai shi liang ban hua zhi	泰式凉拌花枝	44
+tai zi mai jiao	太子麦蕉	44

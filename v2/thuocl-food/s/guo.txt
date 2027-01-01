@@ -1,0 +1,58 @@
+guo jia	果佳	281
+guo yang hua ben jia xian	过氧化苯甲酰	198
+guo dan pi	果丹皮	190
+guo dong bu ding	果冻布丁	186
+guo zheng zong	裹蒸粽	185
+guo ba cai	锅巴菜	173
+guo you rou	过油肉	172
+guo bing	锅饼	163
+guo zhi ruan tang	果汁软糖	151
+guo ba rou pian	锅巴肉片	136
+guo ta dou fu	锅塌豆腐	119
+guo shao ya	锅烧鸭	110
+guo dong san ming zhi	果冻三明治	109
+guo zhi ban lv	果汁伴侣	108
+guo zha	锅渣	105
+guo shao ji	锅烧鸡	103
+guo jiang san ming zhi	果酱三明治	100
+guo du lin yue bing	郭杜林月饼	97
+guo zi rou	果子肉	93
+guo qiao chao shou	过桥抄手	92
+guo zhi yu kuai	果汁鱼块	89
+guo tie yu	锅贴鱼	88
+guo shao zhu ti er	锅烧猪蹄儿	86
+guo tang yuan	郭汤圆	86
+guo ta bo cai	锅塌菠菜	85
+guo shao man	锅烧鳗	84
+guo tiao tong	果条筒	84
+guo zheng zong	果蒸棕	84
+guo jiang jia xin bing	果酱夹心饼	81
+guo tie yu pian	锅贴鱼片	81
+guo jiang jia xin bing gan	果酱夹心饼干	79
+guo jiang su	果酱酥	74
+guo li xuan fu yin liao	果粒悬浮饮料	73
+guo tang yin liao	果糖饮料	73
+guo kui jia lu rou	锅魁夹卤肉	70
+guo ta pu cai	锅塌蒲菜	70
+guo ban zi	果瓣子	67
+guo jiang qiao ke li	果酱巧克力	67
+guo ta huang yu	锅塌黄鱼	65
+guo jiao mei zhi ji	果胶酶制剂	61
+guo jiao lie jie mei	果胶裂解酶	58
+guo san dan	锅散丹	58
+guo shan dou fu	锅煽豆腐	58
+guo shao jiao bai	裹烧茭白	58
+guo ta yao he	锅榻腰盒	58
+guo jiang dan gao juan	果酱蛋糕卷	55
+guo tie shi ban jia	锅贴石斑夹	55
+guo jiang ka fei	果酱咖啡	50
+guo kui la zi	锅盔辣子	50
+guo qiao niu bai ye	过桥牛百叶	50
+guo ren jia xin dan gao	果仁夹心蛋糕	50
+guo yi yin yu	锅熠银鱼	50
+guo zhi jian rou pu	果汁煎肉脯	50
+guo zhi niu rou pian	果汁牛肉片	50
+guo jiang bai feng gao	果酱白蜂糕	44
+guo jiang shao bing	果酱烧饼	44
+guo su niu rou	锅酥牛肉	44
+guo tie ya fang	锅贴鸭方	44

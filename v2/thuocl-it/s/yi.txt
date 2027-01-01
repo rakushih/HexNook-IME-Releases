@@ -1,0 +1,100 @@
+yi wei shu zu	一维数组	458
+yi lai bao	依赖包	429
+yi chang xin xi	异常信息	427
+yi dong hu lian wang	移动互联网	403
+yi bu jia zai	异步加载	388
+yi bu qing qiu	异步请求	384
+yi bu cao zuo	异步操作	379
+yi bu ren wu	异步任务	369
+yi gou	异构	352
+yi bu chu li	异步处理	350
+yi bu diao yong	异步调用	334
+yi chang lei xing	异常类型	328
+yi huo yun suan	异或运算	298
+yi bu xian cheng	异步线程	293
+yi chang chu li ji zhi	异常处理机制	291
+yi bu xiao xi	异步消息	286
+yi chang zhong zhi	异常终止	279
+yi bu fang fa	异步方法	259
+yi bu jia zai tu pian	异步加载图片	257
+yi lai dao zhi yuan ze	依赖倒置原则	255
+yi wei cao zuo	移位操作	255
+yi chang bu huo	异常捕获	254
+yi chang chu li cheng xu	异常处理程序	253
+yi bu tong zhi	异步通知	244
+yi lai dao zhuan yuan ze	依赖倒转原则	244
+yi chang ji zhi	异常机制	240
+yi dong cao zuo xi tong	移动操作系统	230
+yi zhi xing ha xi	一致性哈希	228
+yi dong ke hu duan	移动客户端	223
+yi dong ying yong kai fa	移动应用开发	222
+yi dong kai fa zhe	移动开发者	215
+yi dong chuang kou	移动窗口	212
+yi bu chuan shu	异步传输	210
+yi dong liu lan qi	移动浏览器	208
+yi dong you xi	移动游戏	203
+yi lai dao zhi	依赖倒置	202
+yi chang wen ti	异常问题	200
+yi wei yun suan fu	移位运算符	200
+yi wei ji cun qi	移位寄存器	194
+yi chang an quan	异常安全	193
+yi ban chu li cheng xu	一般处理程序	186
+yi dong ji qi ren	移动机器人	186
+yi dong ji suan	移动计算	184
+yi bu shang chuan	异步上传	182
+yi xue tu xiang	医学图像	179
+yi bu guo cheng diao yong	异步过程调用	173
+yi tai wang jiao huan ji	以太网交换机	173
+yi wei hu xing	易维护性	162
+yi chang ji lu	异常记录	160
+yi bu shua xin	异步刷新	158
+yi yuan duo xiang shi	一元多项式	157
+yi dao wen jian wei	移到文件尾	156
+yi chang zhong zhi	异常中止	155
+yi nan jie da	疑难解答	154
+yi xue tu xiang chu li	医学图像处理	152
+yi lai tu	依赖图	149
+yi lai han shu	依赖函数	146
+yi bu gong zuo liu	异步工作流	141
+yi dong wang ye	移动网页	140
+yi dong qian duan	移动前端	138
+yi dong kai fa kuang jia	移动开发框架	137
+yi dong zhi neng zhong duan	移动智能终端	137
+yi dong yu yi	移动语义	135
+yi bu chuan shu mo shi	异步传输模式	133
+yi dong guang gao ping tai	移动广告平台	131
+yi dong ce shi	移动测试	130
+yi zhi xing ce shi	一致性测试	125
+yi dong kai fa ji shu	移动开发技术	121
+yi dong you xi kai fa	移动游戏开发	120
+yi chuan cao zuo	遗传操作	118
+yi zhi xing yue shu	一致性约束	118
+yi dong dian zi shang wu	移动电子商务	117
+yi dong chuang ti	移动窗体	115
+yi dong xin xi hua	移动信息化	114
+yi dong ping tai kai fa	移动平台开发	112
+yi dong ying yong ce shi	移动应用测试	103
+yi dui yi lian xi	一对一联系	102
+yi zhi xing jian yan	一致性检验	102
+yi dong kai fa gong ju	移动开发工具	100
+yi huo fang cheng zu	异或方程组	100
+yi liu lei	遗留类	96
+yi shi xing cun chu qi	易失性存储器	96
+yi wai ting ji	意外停机	93
+yi chang shou ji	异常收集	91
+yi ban tu pi pei	一般图匹配	83
+yi dong jia gou	移动架构	80
+yi dong jing tou	移动镜头	80
+yi xing wei wei zhong xin	以行为为中心	80
+yi dong dai li	移动代理	77
+yi xue ying xiang chu li	医学影像处理	73
+yi jing de qiu	易景地球	67
+yi dong qian duan kuang jia	移动前端框架	66
+yi bu shi fen fu yong	异步时分复用	65
+yi zhi ming wen gong ji	已知明文攻击	65
+yi bu suan fa	异步算法	63
+yi dong ji suan ji	移动计算机	62
+yi cun jie gou	依存结构	57
+yi dong zhi neng dian shi	移动智能电视	57
+yi wang yin zi	遗忘因子	57
+yi cun guan xi shu	依存关系树	55

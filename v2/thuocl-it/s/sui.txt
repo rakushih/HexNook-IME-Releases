@@ -1,0 +1,22 @@
+sui ji cun qu	随机存取	282
+sui ji zi fu chuan	随机字符串	268
+sui ji sen lin	随机森林	263
+sui ji han shu	随机函数	260
+sui ji shu sheng cheng qi	随机数生成器	255
+sui ji shu sheng cheng	随机数生成	237
+sui ji ti du xia jiang	随机梯度下降	233
+sui ji suan fa	随机算法	223
+sui ji yan se	随机颜色	188
+sui ji shu xu lie	随机数序列	183
+sui ji wen jian	随机文件	180
+sui ji zao sheng	随机噪声	172
+sui ji cun chu qi	随机存储器	166
+sui ji hua suan fa	随机化算法	164
+sui ji cha zhao	随机查找	153
+sui ji ce shi	随机测试	148
+sui ji bian hua	随机变化	129
+sui ji chu li	随机处理	119
+sui ji cun qu nei cun	随机存取内存	96
+sui ji zeng liang fa	随机增量法	96
+sui ji sao miao	随机扫描	87
+sui ji diao du	随机调度	85

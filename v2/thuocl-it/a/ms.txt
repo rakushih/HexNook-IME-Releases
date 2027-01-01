@@ -1,0 +1,14 @@
+mswj	描述文件	358
+msff	描述方法	245
+msfb	描述符表	240
+msms	模式描述	216
+msfl	模式分类	205
+msff	魔术方法	198
+msb	马士兵	190
+mszhq	模数转换器	133
+msss	模式搜索	126
+mssbsf	模式识别算法	102
+msgn	模式概念	99
+msbx	美术表现	67
+msb	慕司板	57
+ms	码实	55

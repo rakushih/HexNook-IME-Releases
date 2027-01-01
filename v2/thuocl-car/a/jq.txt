@@ -1,0 +1,5 @@
+jqjg	进气接管	46
+jqtlzq	进气凸轮轴前	39
+jqmd	节气门垫	30
+jqmyb	进气门摇臂	30
+jqdzhf	进气道转换阀	27

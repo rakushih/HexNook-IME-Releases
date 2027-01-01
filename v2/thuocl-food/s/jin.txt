@@ -1,0 +1,97 @@
+jin er	金耳	280
+jin ju	金菊	270
+jin hua huo tui	金华火腿	262
+jin wei pi jiu	金威啤酒	250
+jin zhong zi	金种子	241
+jin sheng yuan	今生缘	218
+jin xing pi jiu	金星啤酒	217
+jin bao yin	金包银	193
+jin gao	金糕	176
+jin hua su bing	金华酥饼	162
+jin xing	金杏	160
+jin bao ji mi hua	劲爆鸡米花	151
+jin wei	津威	151
+jin fang xiao chi dian	锦芳小吃店	142
+jin qiang yu sha la	金枪鱼沙拉	142
+jin si mi zao	金丝蜜枣	142
+jin ba li	金巴利	141
+jin qian rou	金钱肉	136
+jin zhen gu guan tou	金针菇罐头	125
+jin xian diao hu lu	金线吊葫芦	119
+jin yin man tou	金银馒头	110
+jin hua tu tou bao	金华兔头煲	109
+jin huang mi zao	金黄蜜枣	107
+jin hua tang bao	金华汤包	106
+jin si hu po mi zao	金丝琥珀蜜枣	104
+jin luo huo tui chang	金锣火腿肠	103
+jin yu jiao	金鱼饺	103
+jin han si kao rou	金汉斯烤肉	102
+jin jiang hui ming cha	金奖惠明茶	101
+jin yu ya zhang	金鱼鸭掌	100
+jin ju hua	金桔花	95
+jin gang qi	金刚脐	93
+jin pai suan xiang gu	金牌蒜香骨	93
+jin shan niu rou gan	锦山牛肉干	91
+jin qian hai can	金钱海参	90
+jin ba qing jie la	劲霸青芥辣	87
+jin cui ji tui bao	劲脆鸡腿堡	86
+jin zhao yin	津兆尹	84
+jin gou gua yu pai	金钩挂玉牌	80
+jin que she	金雀舌	80
+jin hua yu shu ji	金华玉树鸡	79
+jin zhen gu rou si	金针菇肉丝	79
+jin qian ji ta	金钱鸡塔	78
+jin jiang kao ya	锦江烤鸭	77
+jin zhen gu pei gen	金针菇培根	77
+jin qian yu du	金钱鱼肚	73
+jin qian yang yu bing	金钱洋芋饼	72
+jin yin zao	金银枣	72
+jin zhen dou fu	金针豆腐	70
+jin qian xiang gu	金钱香菇	69
+jin si hai xie	金丝海蟹	69
+jin gao juan	金糕卷	67
+jin gan bing	金柑饼	65
+jin qiang yu mian bao	金枪鱼面包	65
+jin ba bao yu zhi	劲霸鲍鱼汁	61
+jin gou fei cui	金钩翡翠	61
+jin pai cha shao su	金牌叉烧酥	61
+jin qian kou mo tang	金钱口蘑汤	61
+jin ying zi zong	金樱子棕	61
+jin ba cheng zhi	劲霸橙汁	58
+jin ba la jiao zhi	劲霸辣椒汁	58
+jin cheng chao liang fen	晋城炒凉粉	58
+jin hua man tou	金华馒头	58
+jin pai shou si ya	金牌手撕鸭	58
+jin tui shao yuan yu	金腿烧圆鱼	58
+jin wan li xiang cheng jiu	金万利香橙酒	58
+jin xi ou si tang	金溪藕丝糖	58
+jin ba jian	津八件	55
+jin yin ge rou	金银鸽肉	55
+jin zhou shen jin xiao cai	锦州什锦小菜	55
+jin ba niu rou zhi	劲霸牛肉汁	50
+jin gan ju bing	金柑桔饼	50
+jin hua dou chi	金华豆豉	50
+jin niu pai nai you dan juan	金牛牌奶油蛋卷	50
+jin niu ya zi	金牛鸭子	50
+jin pai zhu shou wang	金牌猪手王	50
+jin qian gan bei	金钱干贝	50
+jin qian niu pai	金钱牛排	50
+jin qiang yu san wen zhi	金枪鱼三文治	50
+jin se ka fei cha	金色咖啡茶	50
+jin shan shi yu cha	金山时雨茶	50
+jin shi xiu qiu	金狮绣球	50
+jin tui ji mei dun yao su	金腿脊梅炖腰酥	50
+jin tui ji yu	金腿鲫鱼	50
+jin ying zi du zhong bao zhu wei	金樱子杜仲煲猪尾	50
+jin yu jiao	金鱼角	50
+jin zhen gu rou si tang	金针菇肉丝汤	50
+jin cheng lou ya	锦城露芽	44
+jin feng lu rou fan	金锋鲁肉饭	44
+jin gou bao zi	金钩包子	44
+jin gua su	金瓜酥	44
+jin hua wu ren yue bing	金华五仁月饼	44
+jin qian ji juan	金钱鸡卷	44
+jin shi gao he zhuang yuan bing	进士糕和状元饼	44
+jin si yu tu	金丝玉兔	44
+jin xiang yu ban	金镶玉板	44
+jin zhan song rong	金盏松茸	44

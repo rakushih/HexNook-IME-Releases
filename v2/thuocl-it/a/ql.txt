@@ -1,0 +1,10 @@
+qltfl	强连通分量	262
+qlt	强连通	224
+qlms	桥梁模式	201
+qltt	强连通图	184
+qljyy	轻量级应用	168
+qltfz	强连通分支	161
+qltfl	强联通分量	155
+qltsd	强连通缩点	135
+qltsd	强联通缩点	88
+qls	取列数	55

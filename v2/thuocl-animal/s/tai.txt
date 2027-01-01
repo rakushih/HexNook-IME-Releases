@@ -1,0 +1,27 @@
+tai ge	台鸽	159
+tai wan quan	台湾犬	97
+tai wan ying hua gou wen gui	台湾樱花钩吻鲑	91
+tai ping yang ping bi hai tun	太平洋瓶鼻海豚	89
+tai wan mei hua lu	台湾梅花鹿	82
+tai wan dao ming	台湾稻螟	78
+tai wan jiao jin gui	台湾角金龟	74
+tai wan lao tie tou	台湾烙铁头	72
+tai wan tu quan	台湾土犬	72
+tai wan ye tu	台湾野兔	72
+tai wan shan qiang	台湾山羌	66
+tai wan wen bai die	台湾纹白蝶	66
+tai wan xiao ni	台湾小鲵	66
+tai ping yang yuan ji jiao diao	太平洋圆髻角吊	61
+tai ping yang zhu ce yu	太平洋竹筴鱼	61
+tai wan bai wen feng die	台湾白纹凤蝶	61
+tai wan fen die	台湾粉蝶	61
+tai wan gou wen gui	台湾钩吻鲑	61
+tai wan hua xi	台湾滑蜥	61
+tai wan ji she	台湾脊蛇	61
+tai wan jing cao she	台湾颈槽蛇	61
+tai wan shan chuang ying	台湾山窗萤	61
+tai wan shui lu	台湾水鹿	61
+tai wan xi hu	台湾蜥虎	61
+tai wan xiao piao chong	台湾小瓢虫	61
+tai wan zhao chao xie	台湾招潮蟹	61
+tai wan zi xiao dong	台湾紫啸鸫	61

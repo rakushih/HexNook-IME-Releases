@@ -1,0 +1,8 @@
+ruan zu zhi sun shang	软组织损伤	550
+ruan jiao nang	软胶囊	414
+ruan gu fa yu bu quan	软骨发育不全	200
+ruan zu zhi rou liu	软组织肉瘤	160
+ruan gu liu	软骨瘤	156
+ruan xia gan	软下疳	151
+ruan gu rou liu	软骨肉瘤	144
+ruan chan dao yi chang	软产道异常	60

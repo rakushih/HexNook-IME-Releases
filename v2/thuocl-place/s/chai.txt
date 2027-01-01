@@ -1,0 +1,23 @@
+chai da mu	柴达木	221
+chai duo	柴垛	184
+chai cun	柴村	182
+chai wo bao	柴窝堡	173
+chai gou bu	柴沟堡	151
+chai peng	柴棚	135
+chai gou	柴沟	118
+chai wo pu	柴窝铺	117
+chai da mu jian yu	柴达木监狱	111
+chai jia zhuang	柴家庄	106
+chai wan cun	柴湾村	106
+chai lin hua yuan	柴林花园	103
+chai da mu ga cha	柴达木嘎查	100
+chai jia men xiang	柴家门乡	96
+chai deng	柴登	91
+chai dui xiang	柴堆乡	91
+chai bang hu tong	柴棒胡同	84
+chai hu tong	柴胡同	84
+chai jia bang	柴家浜	84
+chai wo bao guan wei hui	柴窝堡管委会	84
+chai chang tun zhen	柴厂屯镇	75
+chai gang zhen	柴岗镇	75
+chai guan xiang	柴关乡	75

@@ -1,0 +1,8 @@
+xrxss	吸入性损伤	355
+xrxfy	吸入性肺炎	337
+xrxtj	吸入性炭疽	105
+xrzhtj	杏仁止咳糖浆	90
+xrmzy	吸入麻醉药	60
+xrs	香薷散	60
+xrstb	性染色体病	48
+xryqs	下乳涌泉散	48

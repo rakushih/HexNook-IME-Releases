@@ -1,0 +1,114 @@
+zhong zheng jian hu	重症监护	795
+zhong xi yi jie he	中西医结合	685
+zhong xi yi jie he yi yuan	中西医结合医院	614
+zhong shu shen jing xi tong	中枢神经系统	592
+zhong xin wei sheng yuan	中心卫生院	570
+zhong da chuan ran bing yi qing	重大传染病疫情	362
+zhong zheng ji wu li	重症肌无力	356
+zhong yi yao xue	中医药学	352
+zhong chong	中冲	332
+zhong yao tang ji	中药汤剂	299
+zhong mo xiao du	终末消毒	258
+zhong du xing xiu ke	中毒性休克	249
+zhong pi	种皮	232
+zhong xing li xi bao	中性粒细胞	226
+zhong yi ji chu li lun	中医基础理论	220
+zhong du xing nao bing	中毒性脑病	216
+zhong du xing gan yan	中毒性肝炎	199
+zhong zhi ji	种植机	199
+zhong jie	重接	193
+zhong e	中恶	192
+zhong zhi yi chi	种植义齿	192
+zhong wan xue	中脘穴	191
+zhong shu shen jing xi tong gan ran	中枢神经系统感染	187
+zhong yi nei ke xue	中医内科学	171
+zhong zi chu li	种子处理	171
+zhong zu ren sheng zhang ji su	重组人生长激素	169
+zhong du xing xin ji yan	中毒性心肌炎	163
+zhong hua an wen	中华按蚊	162
+zhong fu	中府	161
+zhong chang	中肠	156
+zhong fu shen	重复肾	156
+zhong du jing shen fa yu chi zhi	重度精神发育迟滞	150
+zhong liu huai si yin zi	肿瘤坏死因子	150
+zhong xin jing mai dao guan	中心静脉导管	150
+zhong xing pi fu	中性皮肤	148
+zhong yao yao li xue	中药药理学	148
+zhong yi zhen jiu liao fa	中医针灸疗法	147
+zhong yi zhen duan xue	中医诊断学	144
+zhong du xing li ji	中毒性痢疾	142
+zhong zu ren yi dao su	重组人胰岛素	142
+zhong niu dou	种牛痘	140
+zhong shu xing fen yao	中枢兴奋药	135
+zhong liu mian yi xue	肿瘤免疫学	131
+zhong yi fu ke xue	中医妇科学	131
+zhong xin jing mai ya	中心静脉压	129
+zhong du xing gan bing	中毒性肝病	127
+zhong ge	中膈	125
+zhong yi hu li ji shu	中医护理技术	123
+zhong yi er ke xue	中医儿科学	121
+zhong yi wai ke xue	中医外科学	110
+zhong du xing ruo shi	中毒性弱视	101
+zhong xing li xi bao jian shao	中性粒细胞减少	101
+zhong yi hu li xue	中医护理学	98
+zhong jian cheng xing shu	重睑成形术	94
+zhong du xing fei shui zhong	中毒性肺水肿	90
+zhong du xing xiu ke zong he zheng	中毒性休克综合征	90
+zhong hua die da wan	中华跌打丸	90
+zhong ru dong	钟乳洞	90
+zhong yi gu shang ke xue	中医骨伤科学	90
+zhong yi xin li xue	中医心理学	90
+zhong er dan zhi liu	中耳胆脂瘤	86
+zhong liu yi chuan xue	肿瘤遗传学	86
+zhong zheng lian he mian yi que xian	重症联合免疫缺陷	86
+zhong du xing fei yan	中毒性肺炎	81
+zhong hui lan	钟惠澜	81
+zhong yao jian ding xue	中药鉴定学	81
+zhong yi nan ke xue	中医男科学	81
+zhong yi xue ji chu	中医学基础	81
+zhong feng an kou fu ye	中风安口服液	75
+zhong lao nian gao gai pian	中老年高钙片	75
+zhong tong qi wu ji	肿痛气雾剂	75
+zhong yi yan ke xue	中医眼科学	75
+zhong feng hui chun pian	中风回春片	68
+zhong jian qing xing qi	中间清醒期	68
+zhong jian shen jing yuan	中间神经元	68
+zhong liu fang she zhi liao xue	肿瘤放射治疗学	68
+zhong shu xing xuan yun	中枢性眩晕	68
+zhong tong cha ji	肿痛搽剂	68
+zhong tong ning jiao	肿痛凝胶	68
+zhong yao pao zhi xue	中药炮制学	68
+zhong yao yao ji xue	中药药剂学	68
+zhong yi ge jia xue shuo	中医各家学说	68
+zhong yi yao shan xue	中医药膳学	68
+zhong zu zi	重组子	68
+zhong feng hui chun wan	中风回春丸	60
+zhong gan ling pian	重感灵片	60
+zhong hua kou qiang yi xue za zhi	中华口腔医学杂志	60
+zhong jing wei ling wan	仲景胃灵丸	60
+zhong liu xiang guan kang yuan	肿瘤相关抗原	60
+zhong mo xi zhi qi guan	终末细支气管	60
+zhong sheng jiao nang	众生胶囊	60
+zhong yi er bi yan hou ke xue	中医耳鼻咽喉科学	60
+zhong yi wu guan ke xue	中医五官科学	60
+zhong zhi mi ma zi	终止密码子	60
+zhong du xing bai nei zhang	中毒性白内障	48
+zhong du xing gan ying hua	中毒性肝硬化	48
+zhong du xing hong ban	中毒性红斑	48
+zhong du xing ju jie chang	中毒性巨结肠	48
+zhong hua die da jiu	中华跌打酒	48
+zhong jie feng fen san pian	肿节风分散片	48
+zhong jie feng zhu she ye	肿节风注射液	48
+zhong liu te yi xing kang yuan	肿瘤特异性抗原	48
+zhong mao	终毛	48
+zhong qi xia xian zheng	中气下陷证	48
+zhong shang zhi	钟尚志	48
+zhong tong an jiao nang	肿痛安胶囊	48
+zhong yao xue zhuan ye zhi shi	中药学专业知识	48
+zhong yi mei rong xue	中医美容学	48
+zhong yi shang ke xue	中医伤科学	48
+zhong yi yao xue gai lun	中医药学概论	48
+zhong yi yu fang yi xue	中医预防医学	48
+zhong yi zheng gu xue	中医正骨学	48
+zhong zi sheng huo li	种子生活力	48
+zhong zu zhi	重组值	48

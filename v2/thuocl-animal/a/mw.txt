@@ -1,0 +1,5 @@
+mwy	矛尾鱼	100
+mwm	猫尾木	88
+mwfxhy	矛尾复虾虎鱼	83
+mwfct	矛尾翻车魨	61
+mwfxhy	矛尾复鰕虎鱼	61

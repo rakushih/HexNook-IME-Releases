@@ -1,0 +1,72 @@
+di er ren min yi yuan	第二人民医院	377
+di yi yi yuan	第一医院	366
+di er yi yuan	第二医院	348
+di yi zhong xue	第一中学	325
+di san yi yuan	第三医院	304
+di si ren min yi yuan	第四人民医院	281
+di er zhong xue	第二中学	276
+di si zhong xue	第四中学	259
+di qing zhou	迪庆州	257
+di er wai guo yu xue yuan	第二外国语学院	255
+di wu yi yuan	第五医院	242
+di yi qiao	第一桥	227
+di san zhong xue	第三中学	217
+di yi jian yu	第一监狱	215
+di yi guo ji	第一国际	209
+di xia dao	地下道	208
+di qi da dao	第七大道	186
+di san jian yu	第三监狱	186
+di si jian yu	第四监狱	177
+di cun	狄村	175
+di qi yi yuan	第七医院	171
+di li bai er	迪里拜尔	168
+di ke si	迪克斯	162
+di yong	低涌	162
+di zhai	狄寨	157
+di shi fu	第十甫	154
+di pu	递铺	148
+di er pao bing gong cheng xue yuan	第二炮兵工程学院	145
+di hao hua yuan	帝豪花园	143
+di nan	堤南	136
+di er ji kun yi yuan	第二济困医院	134
+di er gong mu	第二公墓	132
+di li bai er	迪丽拜尔	132
+di yi liang ku	第一粮库	132
+di yi mu chang	第一牧场	132
+di er nong chang	第二农场	131
+di qiu xiang	狄邱乡	131
+di fang suo	堤防所	128
+di yuan jiu dian	帝苑酒店	125
+di hao jiu dian	帝豪酒店	124
+di yi nong chang	第一农场	120
+di bei	堤北	117
+di san jia you zhan	第三加油站	111
+di er liang ku	第二粮库	108
+di er mao fang chang	第二毛纺厂	106
+di gang cun	荻港村	106
+di hai	荻海	106
+di ji xiang	抵季乡	106
+di si zhi yao chang	第四制药厂	106
+di er qiao	第二桥	103
+di si cun	第四村	103
+di dou hua yuan	帝都花园	100
+di ping	低坪	100
+di shen ying xiang	第什营乡	100
+di ya xiang	底雅乡	96
+di yuan shang cheng	帝园商城	96
+di er cai shi chang	第二菜市场	91
+di gang	低港	91
+di ge	底阁	91
+di kou jie dao	堤口街道	91
+di si dian qi chang	第四电器厂	91
+di er miao pu	第二苗圃	84
+di er zhang hua shu niu da lou	第二长话枢纽大楼	84
+di pu zhong lu	递铺中路	84
+di xia jie	堤下街	84
+di ba bao xiang	第八堡乡	75
+di nan dao	堤南道	75
+di san yang mao shan chang	第三羊毛衫厂	75
+di si tuan xiang	第四疃乡	75
+di yi liang zhong chang	第一良种场	75
+di yi yang mao shan chang	第一羊毛衫厂	75
+di zhuang	迪庄	75

@@ -1,0 +1,94 @@
+xian tian xing xin zang bing	先天性心脏病	851
+xian ji yi yuan	县级医院	747
+xian tian xing ji bing	先天性疾病	481
+xian chang yan jiu	现场研究	450
+xian wei wai ke	显微外科	356
+xian zhao liu chan	先兆流产	337
+xian tian xing bai nei zhang	先天性白内障	327
+xian tian xing er long	先天性耳聋	277
+xian tian xing ju jie chang	先天性巨结肠	256
+xian wei dan bai yuan	纤维蛋白原	253
+xian yang ti fei da	腺样体肥大	243
+xian wei xing	纤维性	231
+xian wei ji shu	显微技术	224
+xian tian xing nao ji shui	先天性脑积水	215
+xian tian xing qing guang yan	先天性青光眼	194
+xian he cao	仙鹤草	183
+xian zhao zi xian	先兆子痫	180
+xian tian xing kuan guan jie tuo wei	先天性髋关节脱位	179
+xian kuang diao cha	现况调查	178
+xian wei wai ke ji shu	显微外科技术	178
+xian chong bing	线虫病	171
+xian bing du gan ran	腺病毒感染	169
+xian tian xing ruo shi	先天性弱视	169
+xian tian xing ma ti nei fan zu	先天性马蹄内翻足	167
+xian tian xing nao xue guan ji xing	先天性脑血管畸形	165
+xian xing yi chuan	显性遗传	161
+xian wei xi bao	纤维细胞	158
+xian cun liang	现存量	156
+xian dai yi xue mo shi	现代医学模式	156
+xian wei zhu she	显微注射	154
+xian ling pi	仙灵脾	153
+xian tian xing mei du	先天性梅毒	150
+xian li ti yi chuan	线粒体遗传	144
+xian tian xing yu xing	先天性愚型	137
+xian tian xing fei dong mai xia zhai	先天性肺动脉狭窄	125
+xian ling gu bao jiao nang	仙灵骨葆胶囊	121
+xian tian xing ge shan	先天性膈疝	121
+xian tian xing shi guan bi suo	先天性食管闭锁	121
+xian tian xing zhong liu	先天性肿瘤	118
+xian xing bang guang yan	腺性膀胱炎	108
+xian tian xing xie jing	先天性斜颈	105
+xian yang nang xing ai	腺样囊性癌	101
+xian tian xing feng zhen zong he zheng	先天性风疹综合征	98
+xian piao ling he gan	腺嘌呤核苷	94
+xian tian xing dong mai liu	先天性动脉瘤	90
+xian tian xing duo mao zheng	先天性多毛症	90
+xian tian xing lou dou xiong	先天性漏斗胸	86
+xian tian xing wu hong mo	先天性无虹膜	86
+xian wei hou jing jian cha	纤维喉镜检查	86
+xian le xiong jiao nang	仙乐雄胶囊	81
+xian liu yang xi rou	腺瘤样息肉	81
+xian tian xing fei nang zhong	先天性肺囊肿	81
+xian tian xing tuo fa	先天性脱发	81
+xian tian xing yan qiu zhen chan	先天性眼球震颤	81
+xian li kou fu ye	仙藜口服液	75
+xian tian xing shi guan xia zhai	先天性食管狭窄	75
+xian tian xing yin dao bi suo	先天性阴道闭锁	75
+xian zhi xing xin ji bing	限制性心肌病	75
+xian dai kou qiang zhong zhi xue	现代口腔种植学	68
+xian gan dan an suan	腺苷蛋氨酸	68
+xian tian xing hou bi kong bi suo	先天性后鼻孔闭锁	68
+xian tian xing hou chuan ming	先天性喉喘鸣	68
+xian tian xing kuan tuo wei	先天性髋脱位	68
+xian tian xing shen nang zhong	先天性肾囊肿	68
+xian tian xing zu ji xing	先天性足畸形	68
+xian gan gu an pian	腺苷钴胺片	60
+xian tian xing zhu dong mai suo zhai	先天性主动脉缩窄	60
+xian wei lian jie dan bai	纤维连接蛋白	60
+xian cai huang lian su jiao nang	苋菜黄连素胶囊	48
+xian fang huo ming yin	仙方活命饮	48
+xian qiang yan ling	先强严灵	48
+xian se xi bao ai	嫌色细胞癌	48
+xian shou li shang xu duan mi fang	仙授理伤续断秘方	48
+xian tian xing bin gu tuo wei	先天性髌骨脱位	48
+xian tian xing chui zhi ju gu	先天性垂直距骨	48
+xian tian xing dai xie que xian	先天性代谢缺陷	48
+xian tian xing er qian lou guan	先天性耳前瘘管	48
+xian tian xing fei dong jing mai lou	先天性肺动静脉瘘	48
+xian tian xing fei fa yu bu quan	先天性肺发育不全	48
+xian tian xing feng zhen zong he zheng	先天性风疹综合症	48
+xian tian xing gan nang zhong	先天性肝囊肿	48
+xian tian xing hou pu	先天性喉蹼	48
+xian tian xing ji bing	先天性肌病	48
+xian tian xing ji qiang zhi	先天性肌强直	48
+xian tian xing jian nei fan	先天性睑内翻	48
+xian tian xing jing zhuang ti tuo wei	先天性晶状体脱位	48
+xian tian xing kuan nei fan	先天性髋内翻	48
+xian tian xing que ya	先天性缺牙	48
+xian tian xing se zhi	先天性色痣	48
+xian tian xing tu fa	先天性秃发	48
+xian wei she ying shu	显微摄影术	48
+xian wei su yan sheng wu	纤维素衍生物	48
+xian wei wai ke shu	显微外科术	48
+xian wei xing gu yan	纤维性骨炎	48

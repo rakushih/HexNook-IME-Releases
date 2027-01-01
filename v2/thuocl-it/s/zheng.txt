@@ -1,0 +1,39 @@
+zheng ze biao da shi	正则表达式	647
+zheng xing bian liang	整型变量	356
+zheng ze pi pei	正则匹配	310
+zheng ze biao da	正则表达	221
+zheng shu lian	证书链	197
+zheng shu guan li	证书管理	196
+zheng chang xiang ying	正常响应	183
+zheng shu guo qi	证书过期	181
+zheng xiang dai li	正向代理	179
+zheng shu hua fen	整数划分	152
+zheng shu chai fen	整数拆分	149
+zheng jiao bian huan	正交变换	148
+zheng que xing zheng ming	正确性证明	142
+zheng shu fen jie	整数分解	140
+zheng tou ying	正投影	139
+zheng ti er fen	整体二分	135
+zheng shu wu xiao	证书无效	132
+zheng shu zhuang tai	证书状态	123
+zheng shu hua fen wen ti	整数划分问题	117
+zheng shi ce shi	正式测试	107
+zheng gui wen fa	正规文法	94
+zheng jian shi bie	证件识别	94
+zheng ze yu yan	正则语言	94
+zheng ban yan zheng	正版验证	89
+zheng ze xu	正则序	78
+zheng shu xian xing gui hua	整数线性规划	75
+zheng shu zuo fei biao	证书作废表	72
+zheng xiang tui li	正向推理	72
+zheng bi bao	正闭包	71
+zheng ju li lun	证据理论	70
+zheng ming shu	证明树	67
+zheng shu fei chu	证书废除	67
+zheng shu guan li ji gou	证书管理机构	67
+zheng yi	正易	66
+zheng wen bian ji	正文编辑	63
+zheng ti guang zhao mo xing	整体光照模型	59
+zheng jiao xiao bo bian huan	正交小波变换	58
+zheng wen bian ji qi	正文编辑器	53
+zheng ze xing shi	正则形式	53

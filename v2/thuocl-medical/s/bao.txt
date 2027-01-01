@@ -1,0 +1,42 @@
+bao he zhi fang suan	饱和脂肪酸	344
+bao zha shang	爆炸伤	305
+bao shou liao fa	保守疗法	249
+bao pi huan qie shu	包皮环切术	224
+bao ji wan	保济丸	208
+bao ying dan	保婴丹	207
+bao tai song	保泰松	206
+bao he wan	保和丸	177
+bao pi gou	包皮垢	177
+bao ya	暴牙	147
+bao pi gui tou yan	包皮龟头炎	139
+bao ji kou fu ye	保济口服液	121
+bao jiang su	胞浆素	105
+bao yuan tang	保元汤	101
+bao hu xing mian yi	保护性免疫	98
+bao pi nian lian	包皮粘连	98
+bao fa diao cha	暴发调查	90
+bao he su you	薄荷素油	86
+bao zi jun	孢子菌	81
+bao ceng se pu fa	薄层色谱法	75
+bao fa xing zi dian	暴发性紫癜	75
+bao tai ling	保胎灵	75
+bao tuo xing jiao zhi song jie zheng	剥脱性角质松解症	75
+bao zhong	胞中	75
+bao he tong	薄荷酮	68
+bao lin dan jian na zhu she ye	胞磷胆碱钠注射液	68
+bao ceng ceng xi fa	薄层层析法	60
+bao li er jiao nang	保利尔胶囊	60
+bao nang	孢囊	60
+bao wen zhuang yan di	豹纹状眼底	60
+bao er lin dan jian	胞二磷胆碱	48
+bao fu kang ning jiao	保妇康凝胶	48
+bao gan suan	胞苷酸	48
+bao he an you han pian	薄荷桉油含片	48
+bao he she xiang cao fen cha ji	薄荷麝香草酚搽剂	48
+bao hu xing kang yuan	保护性抗原	48
+bao li si	暴力死	48
+bao lin dan jian na	胞磷胆碱钠	48
+bao tai ling jiao nang	保胎灵胶囊	48
+bao tai wu you pian	保胎无忧片	48
+bao tuo xing gu ruan gu yan	剥脱性骨软骨炎	48
+bao zhi tang tai zhu she ye	薄芝糖肽注射液	48

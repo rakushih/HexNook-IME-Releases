@@ -1,0 +1,18 @@
+gui liang	桂良	328
+gui ya lei	归亚蕾	298
+gui fu	桂馥	237
+gui yong qing	桂永清	237
+gui you guang	归有光	222
+gui tai lang	桂太郎	186
+gui wang	桂王	182
+gui zhuang	归庄	153
+gui li he ye	龟梨和也	146
+gui man	妫满	138
+gui pin	贵嫔	128
+gui e	桂萼	116
+gui you	贵由	116
+gui heng	桂衡	97
+gui ji	贵姬	97
+gui jing hui li	龟井绘里	97
+gui jing zi ju	龟井兹矩	97
+gui shu qian xun	鬼束千寻	97

@@ -1,0 +1,40 @@
+mian yi gui hua	免疫规划	566
+mian yi li di xia	免疫力低下	487
+mian yi jie zhong	免疫接种	446
+mian yi qiu dan bai	免疫球蛋白	434
+mian yi cheng xu	免疫程序	327
+mian yi yi zhi ji	免疫抑制剂	312
+mian yi yu fang	免疫预防	306
+mian yi kang ti	免疫抗体	270
+mian bu shao shang	面部烧伤	269
+mian ji jing luan	面肌痉挛	218
+mian shen jing ma bi	面神经麻痹	203
+mian yi que xian bing	免疫缺陷病	163
+mian yi fu he wu	免疫复合物	160
+mian yi huo xing	免疫活性	154
+mian yi zhen duan	免疫诊断	147
+mian yi xue qing	免疫血清	144
+mian yi sheng wu xue	免疫生物学	113
+mian bu chu zhou shu	面部除皱术	110
+mian yi huo xing xi bao	免疫活性细胞	101
+mian yi cheng gong lv	免疫成功率	98
+mian bu lao hua	面部老化	94
+mian an ning kou fu ye	眠安宁口服液	75
+mian er tong	眠尔通	75
+mian heng lie	面横裂	75
+mian yi zu zhi hua xue fa	免疫组织化学法	68
+mian chen bing	棉尘病	60
+mian yi gu ding dian yong	免疫固定电泳	60
+mian yi he tang he suan	免疫核糖核酸	60
+mian yi nai shou xing	免疫耐受性	60
+mian yi xue jian yan	免疫学检验	60
+mian yi yi chuan xue	免疫遗传学	60
+mian yi yi zhi liao fa	免疫抑制疗法	60
+mian bu rou ya zhong	面部肉芽肿	48
+mian xie lie	面斜裂	48
+mian yi bing li xue	免疫病理学	48
+mian yi qiu dan bai ji yin	免疫球蛋白基因	48
+mian yi xi fu zhu	免疫吸附柱	48
+mian yi yin ji fa	免疫印迹法	48
+mian yi ying guang shi yan	免疫荧光试验	48
+mian yi zeng qiang yao	免疫增强药	48

@@ -1,0 +1,19 @@
+gai lv mo xing	概率模型	253
+gai yao she ji	概要设计	250
+gai nian mo xing	概念模型	242
+gai lv mi du han shu	概率密度函数	240
+gai lv mi du	概率密度	230
+gai lv tu mo xing	概率图模型	177
+gai shan dai ma	改善代码	166
+gai nian shu ju mo xing	概念数据模型	160
+gai lv suan fa	概率算法	153
+gai lv tui li	概率推理	141
+gai nian mo shi	概念模式	132
+gai lv qi wang	概率期望	99
+gai bian qu dong qi	改变驱动器	89
+gai nian fen xi	概念分析	87
+gai xie	盖写	60
+gai nian fen lei	概念分类	59
+gai lv chuan bo	概率传播	57
+gai lv xi tong	概率系统	54
+gai lv ce shi	概率测试	53

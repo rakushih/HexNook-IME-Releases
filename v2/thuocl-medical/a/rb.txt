@@ -1,0 +1,7 @@
+rbny	日本脑炎	189
+rbxxc	日本血吸虫	110
+rb	热痹	90
+rbcm	壬苯醇醚	75
+rbyjf	日本药局方	68
+rbcmm	壬苯醇醚膜	60
+rbcmnj	壬苯醇醚凝胶	60

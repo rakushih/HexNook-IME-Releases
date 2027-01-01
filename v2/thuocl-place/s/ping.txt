@@ -1,0 +1,142 @@
+ping ding shan shi	平顶山市	329
+ping du shi	平度市	304
+ping xiang shi	萍乡市	297
+ping liang shi	平凉市	285
+ping yao gu cheng	平遥古城	284
+ping an da jie	平安大街	263
+ping shi	坪石	248
+ping chuan	平川	246
+ping an yi yuan	平安医院	240
+ping hu shi	平湖市	235
+ping liang lu	平凉路	225
+ping an lu	平安路	223
+ping an cun	平安村	222
+ping xiang shi	凭祥市	220
+ping qiao	平桥	219
+ping an li	平安里	209
+ping luo	平罗	202
+ping shui	平水	199
+ping li	坪里	198
+ping yao	瓶窑	195
+ping gu qu zheng fu	平谷区政府	192
+ping hai lu	平海路	192
+ping bian	屏边	183
+ping xi fu	平西府	180
+ping shi jie	评事街	175
+ping shan cun	平山村	174
+ping bian xian	屏边县	171
+ping gu qu yi yuan	平谷区医院	161
+ping an jie	平安街	158
+ping guo yuan de tie	苹果园地铁	158
+ping le cun	平乐村	157
+ping xing guan lu	平型关路	157
+ping le yuan	平乐园	155
+ping shun lu	平顺路	153
+ping an qiao	平安桥	151
+ping guo yuan zhong xue	苹果园中学	151
+ping guo yuan nan lu dong kou	苹果园南路东口	147
+ping cun	坪村	146
+ping tian	坪田	145
+ping wei	平圩	142
+ping xi	屏西	142
+ping zheng lu jie dao	平政路街道	140
+ping fu lu	平福路	139
+ping shan she qu	坪山社区	139
+ping yang cun	平阳村	137
+ping lu xian	平鲁县	136
+ping yang	平洋	135
+ping hu qi che zhan	平湖汽车站	133
+ping guo yuan dong kou	苹果园东口	132
+ping yuan lin chang	平原林场	132
+ping ding	坪顶	131
+ping hu cun	平湖村	131
+ping guo yuan xiao qu	苹果园小区	129
+ping ge zhuang	平各庄	128
+ping yang jie dao	平阳街道	128
+ping du xian	平度县	127
+ping fu tou xiang	平福头乡	125
+ping guo yuan xi	苹果园西	125
+ping gu shi ji guang chang	平谷世纪广场	124
+ping xi wang fu	平西王府	124
+ping shan gong yuan	屏山公园	123
+ping feng cun	平丰村	120
+ping keng	坪坑	120
+ping tan jie jie dao	平潭街街道	120
+ping xia	坪下	118
+ping tang lu	平塘路	117
+ping yu	平峪	117
+ping gu qi che zhan	平谷汽车站	115
+ping fang	平坊	111
+ping gu zhong yi yuan	平谷中医院	111
+ping guo yuan nan	苹果园南	111
+ping le yuan xiao qu	平乐园小区	111
+ping hai gong yu	平海公寓	108
+ping le yao zu xiang	平乐瑶族乡	108
+ping shui zhen zheng fu	平水镇政府	108
+ping zhou	萍州	108
+ping ban zhen	平班镇	106
+ping ding bao	平定堡	106
+ping xi wang fu lu kou nan	平西王府路口南	106
+ping xi xiang	屏西乡	106
+ping de quan cun	平地泉村	103
+ping ding shan xiao qu	平顶山小区	103
+ping jiang lu kou	平江路口	103
+ping shan xiao xue	平山小学	103
+ping shou wai ke yi yuan	平手外科医院	103
+ping fang bei zhan	平房北站	100
+ping hu xian	平湖县	100
+ping jiang cun	平江村	100
+ping keng	平坑	100
+ping sha fa ting	平沙法庭	100
+ping yang san cun	平阳三村	100
+ping ding ying zhen	平定营镇	96
+ping le lu	平乐路	96
+ping ling	坪岭	96
+ping qi tie lu	平齐铁路	96
+ping shui	坪水	96
+ping song xiang	平松乡	96
+ping tou xiang	坪头乡	96
+ping wo xiang	平窝乡	96
+ping xiang men jie dao	屏襄门街道	96
+ping an chang	平安场	91
+ping an hu tong	平安胡同	91
+ping gou xiang	坪沟乡	91
+ping liang xian	平凉县	91
+ping xi cun	坪溪村	91
+ping xi wang fu xi	平西王府西	91
+ping xi xin cun	屏西新村	91
+ping yang	平羊	91
+ping zhuang xiang	坪庄乡	91
+ping an dong shui ku	平安洞水库	84
+ping an ju	平安居	84
+ping fang dong kou	平房东口	84
+ping guo yuan xiao qu	苹果苑小区	84
+ping hang	坪巷	84
+ping lin xiang	坪林乡	84
+ping ma xiang	平马乡	84
+ping quan dao	平泉道	84
+ping shan hu meng gu zu xiang	平山湖蒙古族乡	84
+ping xi fu dong kou	平西府东口	84
+ping yan xiang	平岩乡	84
+ping yang si	平阳寺	84
+ping an cun si zu	平安村四组	75
+ping cun yi zu dai zu xiang	平村彝族傣族乡	75
+ping ding xiang	坪定乡	75
+ping dong xiang	平洞乡	75
+ping gang xiang	平岗乡	75
+ping gu jian ce chang	平谷检测场	75
+ping gu yue ge zhuang	平谷岳各庄	75
+ping guo yuan dong	苹果园东	75
+ping jiang xiao qu	平江小区	75
+ping jin dao	平津道	75
+ping le xiang	坪乐乡	75
+ping liang lu da lian lu	平凉路大连路	75
+ping min xiang	平民乡	75
+ping nan qiang zu xiang	平南羌族乡	75
+ping sha ji xie chang	平沙机械厂	75
+ping shan mu chang	屏山牧场	75
+ping shi qiao	平石桥	75
+ping ta	坪塔	75
+ping xi lu kou	屏西路口	75
+ping yang qiao	平阳桥	75
+ping ying	坪营	75

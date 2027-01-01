@@ -1,0 +1,17 @@
+wxnr	五香牛肉	190
+wxhs	五香花生	174
+wxdfg	五香豆腐干	158
+wxcyd	五香茶叶蛋	144
+wxsmt	无锡水蜜桃	136
+wxjsz	王星记扇子	121
+wxb	闻喜饼	96
+wxjht	王兴记馄饨	93
+wxhdc	皖西黄大茶	83
+wxjlr	五香酱驴肉	72
+wxrp	无锡肉排	70
+wxdf	维西豆腐	63
+wxshd	五香松花蛋	55
+wxcpj	五香脆皮鸡	50
+wxnjd	五香牛筋斗	50
+wxjsg	无锡酱烧肝	44
+wxnrs	五香牛肉松	44

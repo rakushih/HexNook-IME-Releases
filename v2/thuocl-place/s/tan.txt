@@ -1,0 +1,63 @@
+tan zhe si	潭柘寺	226
+tan cun	潭村	210
+tan bian	潭边	181
+tan yan	谭艳	179
+tan jia qiao	谭家桥	171
+tan jun	谭俊	169
+tan xi	潭溪	161
+tan cun	谭村	160
+tan jia cun	谭家村	151
+tan jia chang xiang	谭家场乡	147
+tan wan	潭湾	147
+tan ke bo wu guan	坦克博物馆	145
+tan jia wan zhen	谭家湾镇	137
+tan tang	坦塘	136
+tan tou	坦头	135
+tan he	滩河	127
+tan tou cun	滩头村	125
+tan ying	檀营	125
+tan gu jie dao	谈固街道	123
+tan shan	檀山	123
+tan er hu tong	炭儿胡同	120
+tan mu cun	檀木村	118
+tan tou cun	潭头村	111
+tan xi	坦西	111
+tan xiang yuan	檀香园	111
+tan yao	谭尧	111
+tan shan	坛山	108
+tan xiang yuan	檀香苑	108
+tan bu	坦埠	106
+tan lin cun	檀林村	103
+tan xi cun	坦西村	103
+tan xia xiang	坛下乡	103
+tan zi kou	摊子口	103
+tan gui fen	谭桂芬	100
+tan shu cun	檀树村	100
+tan tou he	潭头河	100
+tan xia	滩下	100
+tan ying de qu	檀营地区	100
+tan zhou lu kou	坦洲路口	100
+tan he xiang	镡河乡	96
+tan jia li	谭家里	96
+tan xi cun	潭溪村	96
+tan chang cun	炭厂村	91
+tan ding	坛顶	91
+tan mu gang	檀木港	91
+tan shen miao	坛神庙	91
+tan shi	谭石	91
+tan bi	潭碧	84
+tan hei chang	碳黑厂	84
+tan shang cun	潭上村	84
+tan xiang yuan xiao qu	檀香苑小区	84
+tan yao qu	炭窑渠	84
+tan ying she qu	檀营社区	84
+tan bian cun	潭边村	75
+tan cun	檀村	75
+tan dui xiang	滩堆乡	75
+tan fang	谭坊	75
+tan gang	潭港	75
+tan jia shan cun	谈家扇村	75
+tan ku xiang	炭库乡	75
+tan mian xiang	滩面乡	75
+tan yang lu	潭阳路	75
+tan zhou jia yuan she qu	檀州家园社区	75

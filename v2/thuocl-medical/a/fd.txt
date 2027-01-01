@@ -1,0 +1,13 @@
+fdmgy	肺动脉高压	360
+fdxfy	非典型肺炎	300
+fdmbxz	肺动脉瓣狭窄	202
+fdmbs	肺动脉闭锁	174
+fdnf	伐地那非	151
+fdqcs	肺段切除术	118
+fdmbbs	肺动脉瓣闭锁	90
+fdjml	肺动静脉瘘	81
+fdlb	氟达拉滨	60
+fdst	福多司坦	60
+fdxes	反丁烯二酸	60
+fdmkz	肺动脉扩张	48
+fds	氟啶酸	48

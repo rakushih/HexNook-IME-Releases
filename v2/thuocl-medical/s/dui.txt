@@ -1,0 +1,17 @@
+dui yi xian an ji fen	对乙酰氨基酚	340
+dui qiang ji ben jia suan jia zhi	对羟基苯甲酸甲酯	175
+dui bi min gan du	对比敏感度	158
+dui qiang ji ben jia suan bing zhi	对羟基苯甲酸丙酯	113
+dui qiang ji ben jia suan yi zhi	对羟基苯甲酸乙酯	90
+dui li wei kang xing zhang ai	对立违抗性障碍	86
+dui yi xian an ji fen di ji	对乙酰氨基酚滴剂	81
+dui yi xian an ji fen pian	对乙酰氨基酚片	81
+dui yi xian an ji fen shuan	对乙酰氨基酚栓	68
+dui an ji ou dan ben	对氨基偶氮苯	60
+dui an ji shui yang suan na	对氨基水杨酸钠	60
+dui qiang ji ben gan an suan	对羟基苯甘氨酸	60
+dui an ji ben jia suan	对氨基苯甲酸	48
+dui qiang ji ben jia suan ding zhi	对羟基苯甲酸丁酯	48
+dui shu ding ji ben fen	对叔丁基苯酚	48
+dui xiao ji ben an	对硝基苯胺	48
+dui yi xian an ji fen rong ye	对乙酰氨基酚溶液	48

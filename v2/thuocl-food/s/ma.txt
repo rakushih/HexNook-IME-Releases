@@ -1,0 +1,61 @@
+ma nai jiu	马奶酒	237
+ma la niu rou gan	麻辣牛肉干	216
+ma yi shang shu	蚂蚁上树	209
+ma la xiao long xia	麻辣小龙虾	206
+ma la dou fu	麻辣豆腐	197
+ma you ji	麻油鸡	196
+ma su li la	马苏里拉	171
+ma rou mi fen	马肉米粉	167
+ma la gao	马拉糕	162
+ma zhi	麻芝	150
+ma su tang	麻酥糖	144
+ma xiang xing	马祥兴	138
+ma ti su	马蹄酥	133
+ma di shi	马谛氏	124
+ma shao mai	马烧麦	117
+ma qi lin	玛琪琳	114
+ma qiao	麻巧	114
+ma ling shu sha la	马铃薯沙拉	112
+ma da gun	马打滚	111
+ma hong gao	麻烘糕	111
+ma la huo guo di	麻辣火锅底	104
+ma sai yu geng	马赛鱼羹	104
+ma la shui zhu yu	麻辣水煮鱼	103
+ma yi xing	马义兴	101
+ma la niu rou si	麻辣牛肉丝	100
+ma la xiang shui yu	麻辣香水鱼	100
+ma you gan si	麻油干丝	100
+ma xiang xing cai guan	马祥兴菜馆	99
+ma nai si	马乃司	95
+ma la ya bo zi	麻辣鸭脖子	92
+ma ren su	麻仁酥	91
+ma zi cha	麻籽茶	91
+ma su you juan er	麻酥油卷儿	90
+ma la gou rou	麻辣狗肉	85
+ma ti song	马蹄松	84
+ma ya rou	马牙肉	84
+ma la you huo wa	麻辣诱惑蛙	82
+ma la zhu rou gan	麻辣猪肉干	79
+ma ren lu rou chuan	麻仁鹿肉串	75
+ma cheng rou gao	麻城肉糕	65
+ma la kao rou	麻辣烤肉	65
+ma nao tuan	玛瑙团	61
+ma hua su ji yu	麻花酥鲫鱼	58
+ma hua yao zi	麻花腰子	58
+ma la luo bo si	麻辣萝卜丝	58
+ma que rou bing	麻雀肉饼	58
+ma ling shu leng tang	马铃薯冷汤	55
+ma nao yin xing	玛瑙银杏	55
+ma ren su ya	麻仁酥鸭	55
+ma shi zi	麻食子	55
+ma zi guo	麻滋粿	55
+ma jia lie	玛加列	50
+ma lin zhi fang suan yan guo la	吗啉脂肪酸盐果蜡	50
+ma ma dou dou	麻麻豆豆	50
+ma po dou fu can ting	麻婆豆腐餐厅	50
+ma rong zha gao	麻蓉炸糕	50
+ma jiang ban dou fu	麻酱拌豆腐	44
+ma la dong gua	麻辣冬瓜	44
+ma la tu huo guo	麻辣兔火锅	44
+ma ti dan gao	马蹄蛋糕	44
+ma xiang su ya	麻香酥鸭	44

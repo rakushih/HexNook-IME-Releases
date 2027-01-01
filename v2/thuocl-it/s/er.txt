@@ -1,0 +1,51 @@
+er jin zhi wen jian	二进制文件	520
+er fen tu	二分图	338
+er cha sou suo shu	二叉搜索树	310
+er yi xing	二义性	301
+er jin zhi liu	二进制流	297
+er cha pai xu shu	二叉排序树	281
+er fen da an	二分答案	276
+er fen sou suo	二分搜索	273
+er jin zhi ri zhi	二进制日志	271
+er ji yu ming	二级域名	266
+er ji zhi zhen	二级指针	261
+er jin zhi shu zi	二进制数字	259
+er jin zhi zi fu	二进制字符	243
+er wei ma sao miao	二维码扫描	242
+er cha shu de bian li	二叉树的遍历	234
+er fen cha zhao fa	二分查找法	234
+er fen tu pi pei	二分图匹配	232
+er fen fa cha zhao	二分法查找	226
+er fen cha zhao suan fa	二分查找算法	202
+er lu gui bing	二路归并	202
+er cha shu bian li	二叉树遍历	200
+er fen pi pei	二分匹配	198
+er wei shu zhuang shu zu	二维树状数组	187
+er wei ma sheng cheng	二维码生成	186
+er fen cha ru pai xu	二分插入排序	178
+er jin zhi da dui xiang	二进制大对象	175
+er cha ping heng shu	二叉平衡树	161
+er wei xian duan shu	二维线段树	160
+er zhi tu xiang	二值图像	160
+er ci pai xu	二次排序	154
+er cha shu shen du	二叉树深度	153
+er jin zhi yun suan	二进制运算	153
+er ci cai yang	二次采样	152
+er jin zhi you hua	二进制优化	150
+er fen si xiang	二分思想	147
+er yuan guan xi	二元关系	142
+er zhong zhi zhen	二重指针	141
+er jin zhi mei ju	二进制枚举	137
+er fen pan duan	二分判断	124
+er fen tu ran se	二分图染色	121
+er ceng jiao huan	二层交换	120
+er fen cha ru	二分插入	103
+er fen tu pan ding	二分图判定	95
+er cha suo yin shu	二叉索引树	88
+er cha shu ge zhong	二叉树各种	84
+er ji gao su huan cun	二级高速缓存	84
+er fen cai da an	二分猜答案	80
+er yuan yu fa	二元语法	75
+er fen san fen	二分三分	63
+er wei ma qian dao	二维码签到	60
+er jin zhi dan yuan	二进制单元	55

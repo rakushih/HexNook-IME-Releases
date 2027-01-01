@@ -1,0 +1,23 @@
+xue tuan	雪团	269
+xue cai rou si	雪菜肉丝	169
+xue gao	血糕	166
+xue dan	雪蛋	136
+xue ding ka fei	雪顶咖啡	135
+xue hua yang rou	雪花羊肉	125
+xue hua dou fu	雪花豆腐	101
+xue cai da tang huang yu	雪菜大汤黄鱼	92
+xue hua dou fu geng	雪花豆腐羹	73
+xue hua tao ni	雪花桃泥	73
+xue shan dan gao	雪山蛋糕	73
+xue li dun yan wo	雪梨炖燕窝	70
+xue cai sun si tang	雪菜笋丝汤	69
+xue hua long xu mian	雪花龙须面	67
+xue li hong rou mo	雪里红肉沫	67
+xue hua yu chi	雪花鱼翅	63
+xue ha gao zhuan men dian	雪蛤膏专门店	61
+xue hua ji tang	雪花鸡汤	61
+xue hua yu du	雪花鱼肚	55
+xue er dun bai ge	雪耳炖白鸽	50
+xue li tu rou geng	雪梨兔肉羹	44
+xue shan tan xia	雪山潭虾	44
+xue yi hong sha	雪衣红沙	44

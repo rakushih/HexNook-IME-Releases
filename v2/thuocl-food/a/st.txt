@@ -1,0 +1,12 @@
+sty	沙田柚	237
+stmksb	石头门坎素包	115
+stbz	四条包子	106
+stmx	酸汤米线	82
+sttpj	司陶特啤酒	72
+sty	烧填鸭	63
+stnbc	上汤奶白菜	58
+stxw	上汤虾丸	58
+stlgm	酸汤龙骨面	55
+sts	素桃酥	55
+stkfdt	生态咖啡调糖	50
+sts	水桃酥	44

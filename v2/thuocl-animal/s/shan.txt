@@ -1,0 +1,16 @@
+shan de da xing xing	山地大猩猩	124
+shan qiang	山羌	123
+shan zha hong zhi zhu	山楂红蜘蛛	95
+shan bei ke	扇贝科	90
+shan yu	鱣鱼	86
+shan zhai xiong mao	山寨熊猫	85
+shan zha fen die	山楂粉蝶	81
+shan zha juan fen die	山楂绢粉蝶	79
+shan shan long	鄯善龙	77
+shan gu jie gu mu tian niu	山谷接骨木天牛	69
+shan chuang ying	山窗萤	66
+shan ji ling	山鹡鸰	66
+shan niu mao zhan	山牛毛毡	61
+shan xi hou leng she	山溪后棱蛇	61
+shan yao ye feng	山药叶蜂	61
+shan zi kuan dun chun	山字宽盾蝽	61

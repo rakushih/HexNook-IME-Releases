@@ -1,0 +1,45 @@
+gui zhou mao tai	贵州茅台	375
+gui lin mi fen	桂林米粉	263
+gui suan lv	硅酸铝	225
+gui fei ji	贵妃鸡	202
+gui fa xiang	桂发祥	178
+gui hua nuo mi ou	桂花糯米藕	145
+gui fa xiang ma hua	桂发祥麻花	143
+gui hua tang ou	桂花糖藕	143
+gui ping xi shan cha	桂平西山茶	113
+gui fei ji chi	贵妃鸡翅	105
+gui hua li zi geng	桂花栗子羹	104
+gui fei bing	贵妃饼	96
+gui hua tang nian gao	桂花糖年糕	96
+gui hua xian li geng	桂花鲜栗羹	94
+gui lin tian luo	桂林田螺	90
+gui hua jiu niang yuan xiao	桂花酒酿元宵	89
+gui lin su tang	桂林酥糖	86
+gui fei ji huo guo	贵妃鸡火锅	84
+gui lv suan na	硅铝酸钠	82
+gui hua chi dou tang	桂花赤豆汤	79
+gui hua he tao dong	桂花核桃冻	79
+gui hua tang da li	桂花糖大栗	79
+gui hua tang yu nai	桂花糖芋艿	79
+gui hua tian jiu niang	桂花甜酒酿	77
+gui lin song gao	桂林松糕	77
+gui ma niu rou	鬼马牛肉	72
+gui hua da tou cai	桂花大头菜	70
+gui shan cha	龟山茶	67
+gui lv suan gai	硅铝酸钙	65
+gui yu nai you dong	鲑鱼奶油冻	65
+gui hua zha gao	桂花楂糕	63
+gui suan yi zhi	癸酸乙酯	63
+gui hua li bing	桂花栗饼	61
+gui yuan yang rou bao	桂圆羊肉煲	61
+gui he yan nian tang	龟鹤延年汤	58
+gui hua chao mi gao	桂花炒米糕	58
+gui hua la jiang jie	桂花辣酱芥	58
+gui hua li zi su	桂花栗子酥	58
+gui lin zong zi	桂林粽子	58
+gui hua hong shao rou	桂花红烧肉	55
+gui can shan yao zhu yao	归参山药猪腰	50
+gui fei song hua bing	贵妃松花饼	50
+gui hua bai tang bing	桂花白糖饼	50
+gui hua gan lan	桂花橄榄	50
+gui hua bai tang tian cai tiao	桂花白糖甜菜条	44

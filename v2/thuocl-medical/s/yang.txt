@@ -1,0 +1,67 @@
+yang xu	阳虚	439
+yang xin an shen	养心安神	311
+yang di	样地	294
+yang tai su	羊胎素	255
+yang chong bing	恙虫病	239
+yang yong qiang	杨永强	236
+yang pan chi	杨泮池	209
+yang shui guo duo	羊水过多	206
+yang shui guo shao	羊水过少	173
+yang jin hua	洋金花	171
+yang xue tiao jing	养血调经	150
+yang ling quan	阳陵泉	139
+yang fu sha xing di yan ye	氧氟沙星滴眼液	135
+yang yin kou xiang he ji	养阴口香合剂	133
+yang de huang zhong du	洋地黄中毒	131
+yang hua hai yuan dian wei	氧化还原电位	131
+yang xin ning shen wan	养心宁神丸	123
+yang mo chuan ci shu	羊膜穿刺术	121
+yang yin qing fei wan	养阴清肺丸	118
+yang xue qing nao ke li	养血清脑颗粒	101
+yang xin tang	养心汤	98
+yang yin qing fei kou fu ye	养阴清肺口服液	98
+yang fu sha xing di er ye	氧氟沙星滴耳液	94
+yang mei she	杨梅舌	94
+yang xue bu shen wan	养血补肾丸	90
+yang xue an shen wan	养血安神丸	86
+yang xue sheng fa jiao nang	养血生发胶囊	86
+yang yin jiang ya jiao nang	养阴降压胶囊	86
+yang yin qing fei tang	养阴清肺汤	86
+yang hua xin ruan gao	氧化锌软膏	81
+yang wei shu jiao nang	养胃舒胶囊	81
+yang xue an shen pian	养血安神片	81
+yang xue rong jin wan	养血荣筋丸	81
+yang hua xin you	氧化锌油	75
+yang yin qing fei tang jiang	养阴清肺糖浆	75
+yang fu sha xing pian	氧氟沙星片	68
+yang mo dai zong he zheng	羊膜带综合征	68
+yang pai qin qing mei su	氧哌嗪青霉素	68
+yang shen huo xue jiu	养肾活血酒	68
+yang xue dang gui tang jiang	养血当归糖浆	68
+yang xue qing nao wan	养血清脑丸	68
+yang yin qing fei gao	养阴清肺膏	68
+yang zhi zhu gen	羊踯躅根	68
+yang can bao fei jiao nang	洋参保肺胶囊	60
+yang de huang du gan zhu she ye	洋地黄毒苷注射液	60
+yang hua xian wei su	氧化纤维素	60
+yang huo san qi pian	羊藿三七片	60
+yang rong liang	氧容量	60
+yang xin ding ji kou fu ye	养心定悸口服液	60
+yang zheng xiao ji jiao nang	养正消积胶囊	60
+yang can bao fei wan	洋参保肺丸	48
+yang can gui ling kou fu ye	洋参龟灵口服液	48
+yang can xue ha kou fu ye	洋参雪哈口服液	48
+yang chun kou fu ye	阳春口服液	48
+yang fu sha xing jiao nang	氧氟沙星胶囊	48
+yang fu sha xing yan gao	氧氟沙星眼膏	48
+yang gan jiao nang	养肝胶囊	48
+yang hua ku can jian	氧化苦参碱	48
+yang rong qu ban gao	养荣祛斑膏	48
+yang tai su jiao nang	羊胎素胶囊	48
+yang wei ke li	养胃颗粒	48
+yang wei shu ke li	养胃舒颗粒	48
+yang xiao ying	氧效应	48
+yang xin ding ji gao	养心定悸膏	48
+yang xu han ning zheng	阳虚寒凝证	48
+yang xu xue yu zheng	阳虚血瘀证	48
+yang xue kou fu ye	养血口服液	48

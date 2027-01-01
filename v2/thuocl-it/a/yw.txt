@@ -1,0 +1,14 @@
+ywsz	一维数组	458
+ywcz	移位操作	255
+ywlj	右外连接	253
+ywysf	移位运算符	200
+ywjcq	移位寄存器	194
+ywhx	易维护性	162
+ywlcgl	业务流程管理	146
+ywgj	运维工具	143
+ywlj	业务理解	139
+ywzdh	运维自动化	126
+ywtj	意外停机	93
+ywjc	运维基础	71
+ywzlfy	英文资料翻译	65
+ywyz	遗忘因子	57

@@ -1,0 +1,37 @@
+luo ji yun suan fu	逻辑运算符	378
+luo ji de zhi	逻辑地址	308
+luo ji biao da shi	逻辑表达式	272
+luo ti	裸题	263
+luo ji kong zhi	逻辑控制	246
+luo ji juan	逻辑卷	231
+luo ji she bei	逻辑设备	187
+luo ji lian lu kong zhi	逻辑链路控制	173
+luo ji hua fen	逻辑划分	169
+luo ji ce shi	逻辑测试	168
+luo ji zuo biao	逻辑坐标	168
+luo ji gong zuo dan yuan	逻辑工作单元	166
+luo ji cheng xu	裸机程序	164
+luo ji qu dong qi	逻辑驱动器	154
+luo xuan mo xing	螺旋模型	150
+luo ji zhi	逻辑值	145
+luo ji wen jian	逻辑文件	144
+luo ji ji lu	逻辑记录	143
+luo xuan ju zhen	螺旋矩阵	143
+luo ji shu ju mo xing	逻辑数据模型	133
+luo ji xi tong	逻辑系统	132
+luo ji si di hui gui	逻辑斯蒂回归	120
+luo ji que xian	逻辑缺陷	114
+luo ji bu jian	逻辑部件	107
+luo ban cheng xu	裸板程序	106
+luo ji bian cheng yu yan	逻辑编程语言	93
+luo ji she bei ming	逻辑设备名	91
+luo ji zong he	逻辑综合	90
+luo ji bu ju	逻辑布局	88
+luo ji yu fa	逻辑语法	86
+luo ji zha dan	逻辑炸弹	85
+luo ji fen ye	逻辑分页	80
+luo ji cheng xu she ji	逻辑程序设计	75
+luo ji she bei biao	逻辑设备表	67
+luo ji huan	逻辑环	62
+luo ji mo ni	逻辑模拟	62
+luo ji ge shi hua	逻辑格式化	54

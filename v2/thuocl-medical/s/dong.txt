@@ -1,0 +1,43 @@
+dong shang	冻伤	626
+dong mai zhou yang ying hua	动脉粥样硬化	471
+dong mai dao guan wei bi	动脉导管未闭	344
+dong wu hua shi	动物化石	336
+dong wu ji bing	动物疾病	316
+dong tai xin dian tu	动态心电图	249
+dong chuang gao	冻疮膏	231
+dong gua pi	冬瓜皮	214
+dong mai shuan se	动脉栓塞	199
+dong jing mai ji xing	动静脉畸形	179
+dong gan fen zhen ji	冻干粉针剂	175
+dong tai xue ya jian ce	动态血压监测	171
+dong tai nao dian tu	动态脑电图	153
+dong wu fen lei xue	动物分类学	151
+dong wu jie pou	动物解剖	148
+dong jing mai lou	动静脉瘘	147
+dong fang tian shu	东方田鼠	135
+dong gua ren	冬瓜仁	131
+dong wu sheng li xue	动物生理学	113
+dong wu sheng tai xue	动物生态学	113
+dong wu yi chuan xue	动物遗传学	105
+dong yan shen jing ma bi	动眼神经麻痹	94
+dong wu xin li xue	动物心理学	90
+dong wu sheng wu xue	动物生物学	86
+dong ya	冬芽	86
+dong ling cao jia su	冬凌草甲素	81
+dong ling cao pian	冬凌草片	81
+dong wu bing li xue	动物病理学	81
+dong gen dang jian	东茛菪碱	75
+dong mai ying hua xing nao bing	动脉硬化性脑病	75
+dong wu de li xue	动物地理学	75
+dong fang jie	东方疖	68
+dong mai ying hua xing jing shen bing	动脉硬化性精神病	68
+dong gan ren xue jiang	冻干人血浆	60
+dong mai liu yang gu nang zhong	动脉瘤样骨囊肿	60
+dong tian zhang chun gao	洞天长春膏	60
+dong fang fu er ling	东方福尔灵	48
+dong feng ju	东风桔	48
+dong ji xing yi wang	动机性遗忘	48
+dong jing mai zao lou shu	动静脉造瘘术	48
+dong li bu wen ding xing	动力不稳定性	48
+dong ling cao tang jiang	冬凌草糖浆	48
+dong mai liu xing gu nang zhong	动脉瘤性骨囊肿	48

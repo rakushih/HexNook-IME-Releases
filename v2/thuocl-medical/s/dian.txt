@@ -1,0 +1,32 @@
+dian yan	碘盐	568
+dian que fa bing	碘缺乏病	372
+dian jie zhi wen luan	电解质紊乱	364
+dian zi xian wei jing	电子显微镜	330
+dian ji shang	电击伤	323
+dian hua jia pian	碘化钾片	163
+dian shao shang	电烧伤	160
+dian xian chi xu zhuang tai	癫痫持续状态	160
+dian xiu ke zhi liao	电休克治疗	156
+dian shen xi	电渗析	147
+dian xian da fa zuo	癫痫大发作	135
+dian ci liu liang ji	电磁流量计	127
+dian han gong chen fei	电焊工尘肺	113
+dian xiu ke liao fa	电休克疗法	110
+dian zhen duan	电诊断	98
+dian xian xiao fa zuo	癫痫小发作	94
+dian bing	癫病	90
+dian xian xing jing shen zhang ai	癫痫性精神障碍	90
+dian zi shui mian yi	电子睡眠仪	90
+dian pu luo an zhu she ye	碘普罗胺注射液	81
+dian qie he ji	颠茄合剂	81
+dian fen yang bian xing	淀粉样变性	75
+dian gong yu dian zi ji shu	电工与电子技术	68
+dian qie jin gao	颠茄浸膏	68
+dian ke sha chun	碘克沙醇	60
+dian yu hong	靛玉红	60
+dian fen mei kou fu ye	淀粉酶口服液	48
+dian jie lin ding	碘解磷定	48
+dian pu luo an	碘普罗胺	48
+dian qie liu jin gao	颠茄流浸膏	48
+dian xing fei jie he	典型肺结核	48
+dian zi er wo zhi ru shu	电子耳蜗植入术	48

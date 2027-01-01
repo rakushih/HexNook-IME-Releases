@@ -1,0 +1,5 @@
+zalfdy	治安联防队员	142
+zaxzcf	治安行政处罚	84
+zaxzf	治安行政法	47
+zasfgz	阻碍司法公正	39
+zaws	障碍未遂	24

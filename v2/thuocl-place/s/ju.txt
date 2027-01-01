@@ -1,0 +1,78 @@
+ju ji guan	局机关	303
+ju zi zhou da qiao	橘子洲大桥	242
+ju ye	巨野	228
+ju yong guan zhang cheng	居庸关长城	225
+ju feng lu	巨峰路	199
+ju chao qu	居巢区	171
+ju hua yuan	菊花园	171
+ju er hu tong	菊儿胡同	168
+ju yuan xiao qu	桔园小区	161
+ju tou	咀头	159
+ju shan	巨山	153
+ju rong xian	句容县	152
+ju chang	具厂	148
+ju ge zhuang	巨各庄	148
+ju jia qiao lu	居家桥路	148
+ju cheng	具城	141
+ju yuan zhou da qiao	橘园洲大桥	140
+ju lun jie dao	巨轮街道	139
+ju zhu zhu ti gong yuan	居住主题公园	137
+ju zhen xiao qu	矩阵小区	135
+ju zi fang cun	驹子房村	124
+ju xi	举溪	123
+ju an li	居安里	121
+ju le yuan	居乐园	121
+ju yuan lu	菊苑路	117
+ju bo hua yuan	聚博花园	115
+ju yang zhen	泃阳镇	111
+ju ren cun	居仁村	108
+ju shan nong chang	巨山农场	108
+ju yang	聚阳	108
+ju yuan	举源	108
+ju guan ci	局关祠	100
+ju li lu	居里路	100
+ju bao xin cheng	聚宝新城	96
+ju fu shan zhuang	聚福山庄	96
+ju ge zhuang cun	巨各庄村	96
+ju guang	具广	96
+ju he tan	巨合滩	96
+ju jiang	菊江	96
+ju le xiang	俱乐乡	96
+ju ri he zhen	巨日合镇	96
+ju rong shi fang shan cha chang	句容市方山茶场	96
+ju sheng hua yuan	聚胜花园	96
+ju bao she qu	聚宝社区	91
+ju cheng he	拒城河	91
+ju guang xiang	炬光乡	91
+ju hao yuan xiao qu	聚豪园小区	91
+ju hong she qu	拒洪社区	91
+ju hua dao xiang	菊花岛乡	91
+ju zhang hu tong	驹章胡同	91
+ju bao zhuang zhen	巨宝庄镇	84
+ju chang cun	剧场村	84
+ju cheng	拒城	84
+ju cun	巨村	84
+ju he jia yuan	聚和家园	84
+ju jia zhen	巨家镇	84
+ju le lu dong	菊乐路东	84
+ju yi shi dai	居易时代	84
+ju yuan cun	举源村	84
+ju yuan dong zhan	菊园东站	84
+ju zhi chang	聚酯厂	84
+ju an fang	居安坊	75
+ju cheng cun	句城村	75
+ju er hu tong	局儿胡同	75
+ju er hu tong	桔儿胡同	75
+ju guang xiang	莒光乡	75
+ju hua sheng huo qu	巨化生活区	75
+ju ji zhen	居集镇	75
+ju jiang cun	菊江村	75
+ju kou cun	举口村	75
+ju kui yuan	聚奎园	75
+ju long xiang	巨龙乡	75
+ju qiao	鞠桥	75
+ju xi cun	举溪村	75
+ju xiang da dao	桔乡大道	75
+ju yuan shang chang	聚源商场	75
+ju yuan shi yan xue xiao	菊园实验学校	75
+ju zhuang	鞠庄	75

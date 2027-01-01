@@ -1,0 +1,54 @@
+fan hua da dao	繁华大道	234
+fan cheng	樊城	220
+fan bei bu wan	泛北部湾	216
+fan shi	繁峙	210
+fan yu guang chang	番禺广场	209
+fan yu xian	番禺县	174
+fan jia cun	范家村	165
+fan jia tun	范家屯	164
+fan qiao	范桥	157
+fan shen cun	翻身村	145
+fan chuan	樊川	143
+fan jia chuan xiang	樊家川乡	143
+fan ge zhuang	范各庄	138
+fan xi hang	樊西巷	131
+fan cun	梵村	130
+fan jia ying cun	范家营村	129
+fan xi	樊西	129
+fan zhuang cun	樊庄村	127
+fan bei cun	范北村	125
+fan jia zhuang	范家庄	125
+fan jia yuan	范家园	123
+fan long	范龙	123
+fan nan cun	范南村	120
+fan jiang	樊江	118
+fan ye	樊野	113
+fan gu	范固	111
+fan jia xin yuan	范家新苑	111
+fan dong	樊东	108
+fan sha	范沙	106
+fan ku jie	藩库街	103
+fan dian xiang	梵殿乡	100
+fan cheng di	藩城堤	96
+fan jia lin	范家林	96
+fan yang lu bei kou	樊羊路北口	96
+fan cun cun wei hui	范村村委会	91
+fan dian xiang	范店乡	91
+fan gu shui jun xiao qu	梵古水郡小区	91
+fan jia zhai	樊家寨	91
+fan zhuang cun wei hui	范庄村委会	91
+fan cun he xiang	樊村河乡	84
+fan ge zhuang xiang	范各庄乡	84
+fan jia si	樊家寺	84
+fan jia zhuo zi xiang	范家卓子乡	84
+fan shen da dao	翻身大道	84
+fan xi cun	范溪村	84
+fan gou cun	范沟村	75
+fan jia ci	范家祠	75
+fan jia cun bei zhan	樊家村北站	75
+fan jia guan zhuang	范家官庄	75
+fan jia qiao	范家桥	75
+fan jia zhuang xiang	范家庄乡	75
+fan jia zhuang zi	范家庄子	75
+fan sha cun	范沙村	75
+fan zheng jie	藩正街	75
